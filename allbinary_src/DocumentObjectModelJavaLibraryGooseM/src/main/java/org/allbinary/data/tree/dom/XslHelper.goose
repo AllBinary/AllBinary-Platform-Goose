@@ -17,10 +17,11 @@
 
 // jclass XslHelper extends Object
 // jfield XslHelper processor
+// jrefs XslHelper processor
 var XslHelper__sinit: i64 = 0;
 var XslHelper__sv_instance: i64 = 0;
 recursive fn XslHelper__sget_instance() -> i64 { XslHelper__clinit(); return XslHelper__sv_instance; }
-recursive fn XslHelper__sset_instance(v: i64) -> i64 { XslHelper__clinit(); if jexc != 0 { return 0; } XslHelper__sv_instance = v; return v; }
+recursive fn XslHelper__sset_instance(v: i64) -> i64 { XslHelper__clinit(); if jexc != 0 { return 0; } XslHelper__sv_instance = jr_rcSwap(XslHelper__sv_instance, v); return v; }
 recursive fn XslHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if XslHelper__sinit == 2 { return jr_noClassDef("XslHelper"); }
@@ -33,7 +34,7 @@ recursive fn XslHelper__clinit() -> i64 {
 recursive fn XslHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = XslHelper__new_0(); if jexc != 0 { return 0; } XslHelper__sv_instance = jv; }
+    if true { let jv: i64 = XslHelper__new_0(); if jexc != 0 { return 0; } XslHelper__sv_instance = jr_rcSwap(XslHelper__sv_instance, jv); }
     return 0;
 }
 recursive fn XslHelper__initFields(this: i64) -> i64 {
@@ -236,29 +237,30 @@ recursive fn XslHelper__m_export_3__pOSO(this: i64, p_outputFile: i64, p_xsltFil
 
 // jclass XslHelper_Processor extends Object
 // jfield XslHelper_Processor name factory
+// jrefs XslHelper_Processor name factory
 // jouter XslHelper_Processor XslHelper
 var XslHelper_Processor__sinit: i64 = 0;
 var XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY: i64 = 0;
 recursive fn XslHelper_Processor__sget_QUIXSLT_FACTORY_PROPERTY() -> i64 { XslHelper_Processor__clinit(); return XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY; }
-recursive fn XslHelper_Processor__sset_QUIXSLT_FACTORY_PROPERTY(v: i64) -> i64 { XslHelper_Processor__clinit(); if jexc != 0 { return 0; } XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY = v; return v; }
+recursive fn XslHelper_Processor__sset_QUIXSLT_FACTORY_PROPERTY(v: i64) -> i64 { XslHelper_Processor__clinit(); if jexc != 0 { return 0; } XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY = jr_rcSwap(XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY, v); return v; }
 var XslHelper_Processor__sv_GAE: i64 = 0;
 recursive fn XslHelper_Processor__sget_GAE() -> i64 { XslHelper_Processor__clinit(); return XslHelper_Processor__sv_GAE; }
-recursive fn XslHelper_Processor__sset_GAE(v: i64) -> i64 { XslHelper_Processor__clinit(); if jexc != 0 { return 0; } XslHelper_Processor__sv_GAE = v; return v; }
+recursive fn XslHelper_Processor__sset_GAE(v: i64) -> i64 { XslHelper_Processor__clinit(); if jexc != 0 { return 0; } XslHelper_Processor__sv_GAE = jr_rcSwap(XslHelper_Processor__sv_GAE, v); return v; }
 var XslHelper_Processor__sv_JAXP: i64 = 0;
 recursive fn XslHelper_Processor__sget_JAXP() -> i64 { XslHelper_Processor__clinit(); return XslHelper_Processor__sv_JAXP; }
-recursive fn XslHelper_Processor__sset_JAXP(v: i64) -> i64 { XslHelper_Processor__clinit(); if jexc != 0 { return 0; } XslHelper_Processor__sv_JAXP = v; return v; }
+recursive fn XslHelper_Processor__sset_JAXP(v: i64) -> i64 { XslHelper_Processor__clinit(); if jexc != 0 { return 0; } XslHelper_Processor__sv_JAXP = jr_rcSwap(XslHelper_Processor__sv_JAXP, v); return v; }
 var XslHelper_Processor__sv_JDK_XSLTC: i64 = 0;
 recursive fn XslHelper_Processor__sget_JDK_XSLTC() -> i64 { XslHelper_Processor__clinit(); return XslHelper_Processor__sv_JDK_XSLTC; }
-recursive fn XslHelper_Processor__sset_JDK_XSLTC(v: i64) -> i64 { XslHelper_Processor__clinit(); if jexc != 0 { return 0; } XslHelper_Processor__sv_JDK_XSLTC = v; return v; }
+recursive fn XslHelper_Processor__sset_JDK_XSLTC(v: i64) -> i64 { XslHelper_Processor__clinit(); if jexc != 0 { return 0; } XslHelper_Processor__sv_JDK_XSLTC = jr_rcSwap(XslHelper_Processor__sv_JDK_XSLTC, v); return v; }
 var XslHelper_Processor__sv_SAXON: i64 = 0;
 recursive fn XslHelper_Processor__sget_SAXON() -> i64 { XslHelper_Processor__clinit(); return XslHelper_Processor__sv_SAXON; }
-recursive fn XslHelper_Processor__sset_SAXON(v: i64) -> i64 { XslHelper_Processor__clinit(); if jexc != 0 { return 0; } XslHelper_Processor__sv_SAXON = v; return v; }
+recursive fn XslHelper_Processor__sset_SAXON(v: i64) -> i64 { XslHelper_Processor__clinit(); if jexc != 0 { return 0; } XslHelper_Processor__sv_SAXON = jr_rcSwap(XslHelper_Processor__sv_SAXON, v); return v; }
 var XslHelper_Processor__sv_XALAN: i64 = 0;
 recursive fn XslHelper_Processor__sget_XALAN() -> i64 { XslHelper_Processor__clinit(); return XslHelper_Processor__sv_XALAN; }
-recursive fn XslHelper_Processor__sset_XALAN(v: i64) -> i64 { XslHelper_Processor__clinit(); if jexc != 0 { return 0; } XslHelper_Processor__sv_XALAN = v; return v; }
+recursive fn XslHelper_Processor__sset_XALAN(v: i64) -> i64 { XslHelper_Processor__clinit(); if jexc != 0 { return 0; } XslHelper_Processor__sv_XALAN = jr_rcSwap(XslHelper_Processor__sv_XALAN, v); return v; }
 var XslHelper_Processor__sv_QUIXSLT: i64 = 0;
 recursive fn XslHelper_Processor__sget_QUIXSLT() -> i64 { XslHelper_Processor__clinit(); return XslHelper_Processor__sv_QUIXSLT; }
-recursive fn XslHelper_Processor__sset_QUIXSLT(v: i64) -> i64 { XslHelper_Processor__clinit(); if jexc != 0 { return 0; } XslHelper_Processor__sv_QUIXSLT = v; return v; }
+recursive fn XslHelper_Processor__sset_QUIXSLT(v: i64) -> i64 { XslHelper_Processor__clinit(); if jexc != 0 { return 0; } XslHelper_Processor__sv_QUIXSLT = jr_rcSwap(XslHelper_Processor__sv_QUIXSLT, v); return v; }
 recursive fn XslHelper_Processor__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if XslHelper_Processor__sinit == 2 { return jr_noClassDef("XslHelper_Processor"); }
@@ -271,13 +273,13 @@ recursive fn XslHelper_Processor__clinit() -> i64 {
 recursive fn XslHelper_Processor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY = jr_str("allbinary.xslt.quixslt.factory");
-    if true { let jv: i64 = XslHelper_Processor__s_named_2__hSS(jr_str("GAE"), jr_str("org.apache.xalan.processor.TransformerFactoryImpl")); if jexc != 0 { return 0; } XslHelper_Processor__sv_GAE = jv; }
-    if true { let jv: i64 = XslHelper_Processor__new_2(jr_str("JAXP"), /* Otherwise - expression - MethodReferenceExpr */); if jexc != 0 { return 0; } XslHelper_Processor__sv_JAXP = jv; }
-    if true { let jv: i64 = XslHelper_Processor__s_named_2__hSS(jr_str("JDK_XSLTC"), jr_str("com.sun.org.apache.xalan.internal.xsltc.trax.TransformerFactoryImpl")); if jexc != 0 { return 0; } XslHelper_Processor__sv_JDK_XSLTC = jv; }
-    if true { let jv: i64 = XslHelper_Processor__s_named_2__hSS(jr_str("SAXON"), jr_str("net.sf.saxon.TransformerFactoryImpl")); if jexc != 0 { return 0; } XslHelper_Processor__sv_SAXON = jv; }
-    if true { let jv: i64 = XslHelper_Processor__s_named_2__hSS(jr_str("XALAN"), jr_str("org.apache.xalan.xsltc.trax.TransformerFactoryImpl")); if jexc != 0 { return 0; } XslHelper_Processor__sv_XALAN = jv; }
-    if true { let jv: i64 = XslHelper_Processor__new_2(jr_str("QUIXSLT"), /* Otherwise - expression - MethodReferenceExpr */); if jexc != 0 { return 0; } XslHelper_Processor__sv_QUIXSLT = jv; }
+    XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY = jr_rcSwap(XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY, jr_str("allbinary.xslt.quixslt.factory"));
+    if true { let jv: i64 = XslHelper_Processor__s_named_2__hSS(jr_str("GAE"), jr_str("org.apache.xalan.processor.TransformerFactoryImpl")); if jexc != 0 { return 0; } XslHelper_Processor__sv_GAE = jr_rcSwap(XslHelper_Processor__sv_GAE, jv); }
+    if true { let jv: i64 = XslHelper_Processor__new_2(jr_str("JAXP"), /* Otherwise - expression - MethodReferenceExpr */); if jexc != 0 { return 0; } XslHelper_Processor__sv_JAXP = jr_rcSwap(XslHelper_Processor__sv_JAXP, jv); }
+    if true { let jv: i64 = XslHelper_Processor__s_named_2__hSS(jr_str("JDK_XSLTC"), jr_str("com.sun.org.apache.xalan.internal.xsltc.trax.TransformerFactoryImpl")); if jexc != 0 { return 0; } XslHelper_Processor__sv_JDK_XSLTC = jr_rcSwap(XslHelper_Processor__sv_JDK_XSLTC, jv); }
+    if true { let jv: i64 = XslHelper_Processor__s_named_2__hSS(jr_str("SAXON"), jr_str("net.sf.saxon.TransformerFactoryImpl")); if jexc != 0 { return 0; } XslHelper_Processor__sv_SAXON = jr_rcSwap(XslHelper_Processor__sv_SAXON, jv); }
+    if true { let jv: i64 = XslHelper_Processor__s_named_2__hSS(jr_str("XALAN"), jr_str("org.apache.xalan.xsltc.trax.TransformerFactoryImpl")); if jexc != 0 { return 0; } XslHelper_Processor__sv_XALAN = jr_rcSwap(XslHelper_Processor__sv_XALAN, jv); }
+    if true { let jv: i64 = XslHelper_Processor__new_2(jr_str("QUIXSLT"), /* Otherwise - expression - MethodReferenceExpr */); if jexc != 0 { return 0; } XslHelper_Processor__sv_QUIXSLT = jr_rcSwap(XslHelper_Processor__sv_QUIXSLT, jv); }
     return 0;
 }
 recursive fn XslHelper_Processor__initFields(this: i64) -> i64 {
@@ -326,7 +328,7 @@ recursive fn XslHelper_Processor__s_newQuiXsltFactory_0() -> i64 {
             let jcond_N71124: i64 = jm_isEmpty_0(l_factoryClass);
             if jexc != 0 { return 0; }
             if jt(jcond_N71124) {
-                jthrow(TransformerFactoryConfigurationError__new_1(jr_concat(jr_concat(jr_str("QuiXSLT requires a JAXP adapter on the classpath. Set "), XslHelper_Processor__uget_QUIXSLT_FACTORY_PROPERTY(0)), jr_str(" to its TransformerFactory class name."))));
+                jthrow(TransformerFactoryConfigurationError__new_1(jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "QuiXSLT requires a JAXP adapter on the classpath. Set "), XslHelper_Processor__uget_QUIXSLT_FACTORY_PROPERTY(0)), " to its TransformerFactory class name."))));
                 if jexc != 0 { return 0; }
             }
             return XslHelper_Processor__s_loadFactory_1__hS(l_factoryClass);
@@ -337,6 +339,7 @@ recursive fn XslHelper_Processor__m_newTransformerFactory_0(this: i64) -> i64 {
             return jm_get_0(XslHelper_Processor__uget_factory(this));
     return 0;
 }
+// jnothis XslHelper_Processor__m_toString_0
 recursive fn XslHelper_Processor__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
             return XslHelper_Processor__uget_name(this);
@@ -345,6 +348,7 @@ recursive fn XslHelper_Processor__m_toString_0(this: i64) -> i64 {
 
 // jclass TemplatesCache extends Object
 // jfield TemplatesCache resolver processor templates
+// jrefs TemplatesCache resolver processor templates
 // jouter TemplatesCache XslHelper
 var TemplatesCache__sinit: i64 = 0;
 recursive fn TemplatesCache__clinit() -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass TouchButtonRecognizer extends Object
 // jfield TouchButtonRecognizer logUtil rectangleCollisionUtil upGameKeyEventHandler downGameKeyEventHandler lastPressedTouchButtonInput currentlyPressedTouchButtonSingleton releaseHelper
+// jrefs TouchButtonRecognizer logUtil rectangleCollisionUtil upGameKeyEventHandler downGameKeyEventHandler lastPressedTouchButtonInput currentlyPressedTouchButtonSingleton releaseHelper
 var TouchButtonRecognizer__sinit: i64 = 0;
 recursive fn TouchButtonRecognizer__clinit() -> i64 {
     if jexc != 0 { return 0; }

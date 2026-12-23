@@ -17,6 +17,7 @@
 
 // jclass EditTitleBodyValidationView extends TitleBodyCustomizerView implements ValidationComponentInterface
 // jfield EditTitleBodyValidationView logUtil
+// jrefs EditTitleBodyValidationView logUtil
 var EditTitleBodyValidationView__sinit: i64 = 0;
 recursive fn EditTitleBodyValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

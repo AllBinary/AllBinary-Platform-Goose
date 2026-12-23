@@ -17,6 +17,7 @@
 
 // jclass StringLocationPaintable extends LocationPaintable
 // jfield StringLocationPaintable value
+// jrefs StringLocationPaintable value
 var StringLocationPaintable__sinit: i64 = 0;
 recursive fn StringLocationPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

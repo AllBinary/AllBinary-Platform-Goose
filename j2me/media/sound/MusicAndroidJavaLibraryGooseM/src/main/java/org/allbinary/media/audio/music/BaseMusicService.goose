@@ -3,6 +3,7 @@
 
 // jclass BaseMusicService extends Service
 // jfield BaseMusicService logUtil commonStrings commonStateStrings ALREADY_PLAYING WAITING_FOR_MUSIC_TO_END player songId leftVolume rightVolume
+// jrefs BaseMusicService logUtil commonStrings commonStateStrings ALREADY_PLAYING WAITING_FOR_MUSIC_TO_END player
 var BaseMusicService__sinit: i64 = 0;
 recursive fn BaseMusicService__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -146,7 +147,7 @@ recursive fn BaseMusicService__m_onStartCommandIntent_1__pO(this: i64, p_intent:
         if jt(jb(l_intent != 0)) {
             var l_command: i64 = /* junknown CONVERT */ jm_getIntExtra_2__hSI(l_intent, jgetf_ON_START_COMMAND(BaseMusicService__uget_commonStateStrings(this)), (-1));
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(BaseMusicService__uget_logUtil(this), jr_concat(jgetf_COMMAND_LABEL(CommonLabels__s_getInstance_0()), jr_strOfLong(l_command)), this, jgetf_ON_START_COMMAND(BaseMusicService__uget_commonStateStrings(this)));
+            jm_putF_3__hSOS(BaseMusicService__uget_logUtil(this), jr_cbE(jr_cbL(jr_cbS(jr_cb(), jgetf_COMMAND_LABEL(CommonLabels__s_getInstance_0())), l_command)), this, jgetf_ON_START_COMMAND(BaseMusicService__uget_commonStateStrings(this)));
             if jexc != 0 { return 0; }
             if jt(jb(l_command == 1)) {
                 jm_pause_0(this);
@@ -177,9 +178,9 @@ recursive fn BaseMusicService__m_onStartCommandIntent_1__pO(this: i64, p_intent:
                 var l_player: i64 = BaseMusicService__uget_player(this);
                 jm_putF_3__hSOS(BaseMusicService__uget_logUtil(this), BaseMusicService__uget_ALREADY_PLAYING(this), this, jgetf_ON_START_COMMAND(BaseMusicService__uget_commonStateStrings(this)));
                 if jexc != 0 { return 0; }
-                var l_runnable: i64 = MusicRunnable__new_3(this, l_player, l_intent);
+                var l_runnable: i64 = MusicRunnable__new_3(this, l_player, l_intent); var jown_runnable: bool = true; defer jr_freeIf(l_runnable, jown_runnable);
                 if jexc != 0 { return 0; }
-                var l_thread: i64 = Thread__new_1(l_runnable);
+                jown_runnable = false; var l_thread: i64 = Thread__new_1(l_runnable);
                 if jexc != 0 { return 0; }
                 jm_start_0(l_thread);
                 if jexc != 0 { return 0; }
@@ -193,6 +194,7 @@ recursive fn BaseMusicService__m_onStartCommandIntent_1__pO(this: i64, p_intent:
 
 // jclass MusicRunnable extends ARunnable
 // jfield MusicRunnable baseMusicService player intent
+// jrefs MusicRunnable baseMusicService player intent
 // jouter MusicRunnable BaseMusicService
 var MusicRunnable__sinit: i64 = 0;
 recursive fn MusicRunnable__clinit() -> i64 {
@@ -244,7 +246,7 @@ recursive fn MusicRunnable__m_run_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             loop {
                 loop {
-                    let jcond_N74090: i64 = jm_isPlaying_0(MusicRunnable__uget_player(this)); if jexc != 0 || !jt(jcond_N74090) { break; }
+                    let jcond_N74093: i64 = jm_isPlaying_0(MusicRunnable__uget_player(this)); if jexc != 0 || !jt(jcond_N74093) { break; }
                     jm_putF_3__hSOS(l_logUtil, jgetf_WAITING_FOR_MUSIC_TO_END(MusicRunnable__uget_baseMusicService(this)), this, jgetf_ON_START_COMMAND(l_commonStateStrings));
                     if jexc != 0 { break; }
                     Thread__s_sleep_1__hI__xlong(1200);

@@ -42,10 +42,10 @@ recursive fn BasicArrayListS__init_1(this: i64, p_size: i64) -> i64 {
         BasicArrayListS__initFields(this);
         if jexc != 0 { return 0; }
         if jt(jb(l_size < 0)) {
-            jthrow(IllegalArgumentException__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Init Size Exception: ")), l_size))));
+            jthrow(IllegalArgumentException__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Init Size Exception: ")), l_size))));
             if jexc != 0 { return 0; }
         }
-        BasicArrayListS__uset_objectArray(this, jr_newArray(l_size));
+        BasicArrayListS__uset_objectArray(this, jr_newArrayR(l_size));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -17,6 +17,7 @@
 
 // jclass OrientationToGameKeyEvent extends Object
 // jfield OrientationToGameKeyEvent allBinaryGyroSensor MIN
+// jrefs OrientationToGameKeyEvent allBinaryGyroSensor
 var OrientationToGameKeyEvent__sinit: i64 = 0;
 recursive fn OrientationToGameKeyEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

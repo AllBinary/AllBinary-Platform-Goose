@@ -17,6 +17,7 @@
 
 // jclass BaseResourceAnimationInterfaceFactoryInterfaceFactory extends Object implements FeatureResourceAnimationInterfaceFactoryInterface
 // jfield BaseResourceAnimationInterfaceFactoryInterfaceFactory logUtil commonStrings hashtable rectangleHashtable rectangleArrayOfArraysHashtable name initialized
+// jrefs BaseResourceAnimationInterfaceFactoryInterfaceFactory logUtil commonStrings hashtable rectangleHashtable rectangleArrayOfArraysHashtable name
 var BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit: i64 = 0;
 recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -73,7 +74,7 @@ recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI
     var l_level: i64 = p_level;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Available List of Animations: ")), jm_toString_0(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)))), this, jgetf_INIT(l_commonStrings));
+        jm_putF_3__hSOS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Available List of Animations: ")), jm_toString_0(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)))), this, jgetf_INIT(l_commonStrings));
         if jexc != 0 { return 0; }
         jm_setInitialized_1__hZ(this, 1);
         if jexc != 0 { return 0; }
@@ -89,10 +90,10 @@ recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO
     if jexc != 0 { return 0; }
     var l_resource: i64 = p_resource;
     var l_animationInterfaceFactoryInterface: i64 = p_animationInterfaceFactoryInterface;
-        let jcond_N71946: i64 = jm_containsKey_1__hO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource);
+        let jcond_N71947: i64 = jm_containsKey_1__hO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource);
         if jexc != 0 { return 0; }
-        if jt(jcond_N71946) {
-            jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Already Created: ")), l_resource))));
+        if jt(jcond_N71947) {
+            jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Resource Already Created: ")), l_resource))));
             if jexc != 0 { return 0; }
         }
         jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface);
@@ -160,9 +161,9 @@ recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingL
     var l_level: i64 = p_level;
         var l_resourceLoadingLevelFactory: i64 = ResourceLoadingLevelFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N73384: i64 = jb(l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)));
+        let jcond_N73386: i64 = jb(l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73384) {
+        if jt(jcond_N73386) {
             return 1;
         } else {
             return 0;

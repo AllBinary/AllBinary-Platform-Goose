@@ -17,6 +17,7 @@
 
 // jclass InputProcessor extends Object
 // jfield InputProcessor gameInputStrings
+// jrefs InputProcessor gameInputStrings
 var InputProcessor__sinit: i64 = 0;
 recursive fn InputProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

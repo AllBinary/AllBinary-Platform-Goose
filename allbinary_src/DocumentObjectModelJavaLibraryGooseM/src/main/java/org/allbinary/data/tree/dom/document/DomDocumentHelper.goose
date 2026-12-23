@@ -83,7 +83,7 @@ recursive fn DomDocumentHelper__s_create_0() -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             return 0;
         }
         if jexc != 0 { return 0; }

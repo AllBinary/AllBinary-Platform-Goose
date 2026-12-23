@@ -17,6 +17,7 @@
 
 // jclass SmallDelete extends Object
 // jfield SmallDelete logUtil commonStrings fileName string
+// jrefs SmallDelete logUtil commonStrings fileName string
 var SmallDelete__sinit: i64 = 0;
 recursive fn SmallDelete__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -119,7 +120,7 @@ recursive fn SmallDelete__m_deleteBetween_3__pSSS(this: i64, p_start: i64, p_end
                 if jexc != 0 { break; }
                 var l_idOutData: i64 = DataOutputStream__new_1(l_idFile);
                 if jexc != 0 { break; }
-                jm_writeBytes_1__hS(l_idOutData, jr_concat(jr_concat(l_newStart, l_newText), l_text));
+                jm_writeBytes_1__hS(l_idOutData, jr_cbE(jr_cbS(jr_cbS(jr_cbS(jr_cb(), l_newStart), l_newText), l_text)));
                 if jexc != 0 { break; }
                 return 1;
             }

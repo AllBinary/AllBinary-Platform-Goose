@@ -17,6 +17,7 @@
 
 // jclass PaymentProcessorComponent extends HttpStoreComponentView
 // jfield PaymentProcessorComponent logUtil
+// jrefs PaymentProcessorComponent logUtil
 var PaymentProcessorComponent__sinit: i64 = 0;
 recursive fn PaymentProcessorComponent__clinit() -> i64 {
     if jexc != 0 { return 0; }

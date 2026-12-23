@@ -19,31 +19,31 @@
 var ShippingMethodsData__sinit: i64 = 0;
 var ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES: i64 = 0;
 recursive fn ShippingMethodsData__sget_SHIPPINGMETHODSORDERSUMMARIES() -> i64 { ShippingMethodsData__clinit(); return ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES; }
-recursive fn ShippingMethodsData__sset_SHIPPINGMETHODSORDERSUMMARIES(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES = v; return v; }
+recursive fn ShippingMethodsData__sset_SHIPPINGMETHODSORDERSUMMARIES(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES = jr_rcSwap(ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES, v); return v; }
 var ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY: i64 = 0;
 recursive fn ShippingMethodsData__sget_SHIPPINGMETHODORDERSUMMARY() -> i64 { ShippingMethodsData__clinit(); return ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY; }
-recursive fn ShippingMethodsData__sset_SHIPPINGMETHODORDERSUMMARY(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY = v; return v; }
+recursive fn ShippingMethodsData__sset_SHIPPINGMETHODORDERSUMMARY(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY = jr_rcSwap(ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY, v); return v; }
 var ShippingMethodsData__sv_SHIPPINGMETHODS: i64 = 0;
 recursive fn ShippingMethodsData__sget_SHIPPINGMETHODS() -> i64 { ShippingMethodsData__clinit(); return ShippingMethodsData__sv_SHIPPINGMETHODS; }
-recursive fn ShippingMethodsData__sset_SHIPPINGMETHODS(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_SHIPPINGMETHODS = v; return v; }
+recursive fn ShippingMethodsData__sset_SHIPPINGMETHODS(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_SHIPPINGMETHODS = jr_rcSwap(ShippingMethodsData__sv_SHIPPINGMETHODS, v); return v; }
 var ShippingMethodsData__sv_NAME: i64 = 0;
 recursive fn ShippingMethodsData__sget_NAME() -> i64 { ShippingMethodsData__clinit(); return ShippingMethodsData__sv_NAME; }
-recursive fn ShippingMethodsData__sset_NAME(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_NAME = v; return v; }
+recursive fn ShippingMethodsData__sset_NAME(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_NAME = jr_rcSwap(ShippingMethodsData__sv_NAME, v); return v; }
 var ShippingMethodsData__sv_SHIPPINGCOST: i64 = 0;
 recursive fn ShippingMethodsData__sget_SHIPPINGCOST() -> i64 { ShippingMethodsData__clinit(); return ShippingMethodsData__sv_SHIPPINGCOST; }
-recursive fn ShippingMethodsData__sset_SHIPPINGCOST(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_SHIPPINGCOST = v; return v; }
+recursive fn ShippingMethodsData__sset_SHIPPINGCOST(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_SHIPPINGCOST = jr_rcSwap(ShippingMethodsData__sv_SHIPPINGCOST, v); return v; }
 var ShippingMethodsData__sv_TAXRATE: i64 = 0;
 recursive fn ShippingMethodsData__sget_TAXRATE() -> i64 { ShippingMethodsData__clinit(); return ShippingMethodsData__sv_TAXRATE; }
-recursive fn ShippingMethodsData__sset_TAXRATE(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_TAXRATE = v; return v; }
+recursive fn ShippingMethodsData__sset_TAXRATE(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_TAXRATE = jr_rcSwap(ShippingMethodsData__sv_TAXRATE, v); return v; }
 var ShippingMethodsData__sv_SUBTOTAL: i64 = 0;
 recursive fn ShippingMethodsData__sget_SUBTOTAL() -> i64 { ShippingMethodsData__clinit(); return ShippingMethodsData__sv_SUBTOTAL; }
-recursive fn ShippingMethodsData__sset_SUBTOTAL(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_SUBTOTAL = v; return v; }
+recursive fn ShippingMethodsData__sset_SUBTOTAL(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_SUBTOTAL = jr_rcSwap(ShippingMethodsData__sv_SUBTOTAL, v); return v; }
 var ShippingMethodsData__sv_TAX: i64 = 0;
 recursive fn ShippingMethodsData__sget_TAX() -> i64 { ShippingMethodsData__clinit(); return ShippingMethodsData__sv_TAX; }
-recursive fn ShippingMethodsData__sset_TAX(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_TAX = v; return v; }
+recursive fn ShippingMethodsData__sset_TAX(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_TAX = jr_rcSwap(ShippingMethodsData__sv_TAX, v); return v; }
 var ShippingMethodsData__sv_TOTAL: i64 = 0;
 recursive fn ShippingMethodsData__sget_TOTAL() -> i64 { ShippingMethodsData__clinit(); return ShippingMethodsData__sv_TOTAL; }
-recursive fn ShippingMethodsData__sset_TOTAL(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_TOTAL = v; return v; }
+recursive fn ShippingMethodsData__sset_TOTAL(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_TOTAL = jr_rcSwap(ShippingMethodsData__sv_TOTAL, v); return v; }
 recursive fn ShippingMethodsData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ShippingMethodsData__sinit == 2 { return jr_noClassDef("ShippingMethodsData"); }
@@ -56,15 +56,15 @@ recursive fn ShippingMethodsData__clinit() -> i64 {
 recursive fn ShippingMethodsData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES = jr_str("SHIPPINGMETHODS_ORDERSUMMARIES");
-    ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY = jr_str("SHIPPINGMETHOD_ORDERSUMMARY");
-    ShippingMethodsData__sv_SHIPPINGMETHODS = jr_str("SHIPPINGMETHODS");
-    ShippingMethodsData__sv_NAME = jr_str("SHIPPINGMETHODS_NAME");
-    ShippingMethodsData__sv_SHIPPINGCOST = jr_str("SHIPPINGMETHOD_SHIPPINGCOST");
-    ShippingMethodsData__sv_TAXRATE = jr_str("SHIPPINGMETHOD_TAXRATE");
-    ShippingMethodsData__sv_SUBTOTAL = jr_str("SHIPPINGMETHOD_SUBTOTAL");
-    ShippingMethodsData__sv_TAX = jr_str("SHIPPINGMETHOD_TAX");
-    ShippingMethodsData__sv_TOTAL = jr_str("SHIPPINGMETHOD_TOTAL");
+    ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES = jr_rcSwap(ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES, jr_str("SHIPPINGMETHODS_ORDERSUMMARIES"));
+    ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY = jr_rcSwap(ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY, jr_str("SHIPPINGMETHOD_ORDERSUMMARY"));
+    ShippingMethodsData__sv_SHIPPINGMETHODS = jr_rcSwap(ShippingMethodsData__sv_SHIPPINGMETHODS, jr_str("SHIPPINGMETHODS"));
+    ShippingMethodsData__sv_NAME = jr_rcSwap(ShippingMethodsData__sv_NAME, jr_str("SHIPPINGMETHODS_NAME"));
+    ShippingMethodsData__sv_SHIPPINGCOST = jr_rcSwap(ShippingMethodsData__sv_SHIPPINGCOST, jr_str("SHIPPINGMETHOD_SHIPPINGCOST"));
+    ShippingMethodsData__sv_TAXRATE = jr_rcSwap(ShippingMethodsData__sv_TAXRATE, jr_str("SHIPPINGMETHOD_TAXRATE"));
+    ShippingMethodsData__sv_SUBTOTAL = jr_rcSwap(ShippingMethodsData__sv_SUBTOTAL, jr_str("SHIPPINGMETHOD_SUBTOTAL"));
+    ShippingMethodsData__sv_TAX = jr_rcSwap(ShippingMethodsData__sv_TAX, jr_str("SHIPPINGMETHOD_TAX"));
+    ShippingMethodsData__sv_TOTAL = jr_rcSwap(ShippingMethodsData__sv_TOTAL, jr_str("SHIPPINGMETHOD_TOTAL"));
     return 0;
 }
 recursive fn ShippingMethodsData__initFields(this: i64) -> i64 {

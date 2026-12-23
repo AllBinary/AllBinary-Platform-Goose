@@ -17,6 +17,7 @@
 
 // jclass ArcedMultiBeamWeaponPart extends BasicWeaponPart
 // jfield ArcedMultiBeamWeaponPart weaponLayerCircularStaticPool total TOTAL_ANGLE
+// jrefs ArcedMultiBeamWeaponPart weaponLayerCircularStaticPool
 var ArcedMultiBeamWeaponPart__sinit: i64 = 0;
 recursive fn ArcedMultiBeamWeaponPart__clinit() -> i64 {
     if jexc != 0 { return 0; }

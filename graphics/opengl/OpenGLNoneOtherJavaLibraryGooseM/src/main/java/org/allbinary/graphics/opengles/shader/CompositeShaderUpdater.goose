@@ -17,10 +17,11 @@
 
 // jclass CompositeShaderUpdater extends ShaderUpdater
 // jfield CompositeShaderUpdater commonSeps
+// jrefs CompositeShaderUpdater commonSeps
 var CompositeShaderUpdater__sinit: i64 = 0;
 var CompositeShaderUpdater__sv_instanceC: i64 = 0;
 recursive fn CompositeShaderUpdater__sget_instanceC() -> i64 { CompositeShaderUpdater__clinit(); return CompositeShaderUpdater__sv_instanceC; }
-recursive fn CompositeShaderUpdater__sset_instanceC(v: i64) -> i64 { CompositeShaderUpdater__clinit(); if jexc != 0 { return 0; } CompositeShaderUpdater__sv_instanceC = v; return v; }
+recursive fn CompositeShaderUpdater__sset_instanceC(v: i64) -> i64 { CompositeShaderUpdater__clinit(); if jexc != 0 { return 0; } CompositeShaderUpdater__sv_instanceC = jr_rcSwap(CompositeShaderUpdater__sv_instanceC, v); return v; }
 recursive fn CompositeShaderUpdater__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CompositeShaderUpdater__sinit == 2 { return jr_noClassDef("CompositeShaderUpdater"); }
@@ -33,7 +34,7 @@ recursive fn CompositeShaderUpdater__clinit() -> i64 {
 recursive fn CompositeShaderUpdater__clinitBody() -> i64 {
     ShaderUpdater__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CompositeShaderUpdater__new_4(jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0())); if jexc != 0 { return 0; } CompositeShaderUpdater__sv_instanceC = jv; }
+    if true { let jv: i64 = CompositeShaderUpdater__new_4(jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0())); if jexc != 0 { return 0; } CompositeShaderUpdater__sv_instanceC = jr_rcSwap(CompositeShaderUpdater__sv_instanceC, jv); }
     return 0;
 }
 recursive fn CompositeShaderUpdater__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass AudioContentTypeData extends Object
 // jfield AudioContentTypeData name
+// jrefs AudioContentTypeData name
 var AudioContentTypeData__sinit: i64 = 0;
 recursive fn AudioContentTypeData__clinit() -> i64 {
     if jexc != 0 { return 0; }

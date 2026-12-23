@@ -17,10 +17,11 @@
 
 // jclass ImageRotationUtil extends Object
 // jfield ImageRotationUtil imageSwtRotationUtil features
+// jrefs ImageRotationUtil imageSwtRotationUtil features
 var ImageRotationUtil__sinit: i64 = 0;
 var ImageRotationUtil__sv_instance: i64 = 0;
 recursive fn ImageRotationUtil__sget_instance() -> i64 { ImageRotationUtil__clinit(); return ImageRotationUtil__sv_instance; }
-recursive fn ImageRotationUtil__sset_instance(v: i64) -> i64 { ImageRotationUtil__clinit(); if jexc != 0 { return 0; } ImageRotationUtil__sv_instance = v; return v; }
+recursive fn ImageRotationUtil__sset_instance(v: i64) -> i64 { ImageRotationUtil__clinit(); if jexc != 0 { return 0; } ImageRotationUtil__sv_instance = jr_rcSwap(ImageRotationUtil__sv_instance, v); return v; }
 recursive fn ImageRotationUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImageRotationUtil__sinit == 2 { return jr_noClassDef("ImageRotationUtil"); }
@@ -33,7 +34,7 @@ recursive fn ImageRotationUtil__clinit() -> i64 {
 recursive fn ImageRotationUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ImageRotationUtil__new_0(); if jexc != 0 { return 0; } ImageRotationUtil__sv_instance = jv; }
+    if true { let jv: i64 = ImageRotationUtil__new_0(); if jexc != 0 { return 0; } ImageRotationUtil__sv_instance = jr_rcSwap(ImageRotationUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn ImageRotationUtil__initFields(this: i64) -> i64 {
@@ -83,7 +84,7 @@ recursive fn ImageRotationUtil__m_rotateImage_3__pOOI(this: i64, p_originalImage
                 if jexc != 0 { return 0; }
                 return 0;
             } else {
-                PreLogUtil__s_put_3__hSOS(jr_concat(jr_concat(jr_concat(jr_str("OpenGL but image is: "), jr_strOf(l_image)), jr_str(" type: ")), jr_strOfLong(jm_getType_0(l_image))), this, jr_str("rotateImage"));
+                PreLogUtil__s_put_3__hSOS(jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cbO(jr_cbA(jr_cb(), "OpenGL but image is: "), l_image), " type: "), jm_getType_0(l_image)))), this, jr_str("rotateImage"));
                 if jexc != 0 { return 0; }
             }
         }
@@ -91,9 +92,9 @@ recursive fn ImageRotationUtil__m_rotateImage_3__pOOI(this: i64, p_originalImage
         if jexc != 0 { return 0; }
         var l_gc: i64 = 0;
         var l_copySwtImage: i64 = 0;
-        let jcond_N74506: i64 = jm_isMutable_0(l_image);
+        let jcond_N74507: i64 = jm_isMutable_0(l_image);
         if jexc != 0 { return 0; }
-        if jt(jcond_N74506) {
+        if jt(jcond_N74507) {
             var l_swtImage: i64 = l_image;
             jasg(l_copySwtImage, jm_getImage_0(l_swtImage));
             if jexc != 0 { return 0; }
@@ -102,7 +103,7 @@ recursive fn ImageRotationUtil__m_rotateImage_3__pOOI(this: i64, p_originalImage
             jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle);
             if jexc != 0 { return 0; }
         } else {
-            PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("No rotation for: "), jm_toString_0(l_image)), this, jr_str("rotateImage"));
+            PreLogUtil__s_put_3__hSOS(jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "No rotation for: "), jm_toString_0(l_image)))), this, jr_str("rotateImage"));
             if jexc != 0 { return 0; }
         }
     return 0;

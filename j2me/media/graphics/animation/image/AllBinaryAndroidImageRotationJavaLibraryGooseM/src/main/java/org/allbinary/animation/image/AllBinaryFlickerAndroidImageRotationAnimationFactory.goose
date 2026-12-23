@@ -17,6 +17,7 @@
 
 // jclass AllBinaryFlickerAndroidImageRotationAnimationFactory extends Object implements AnimationInterfaceFactoryInterface
 // jfield AllBinaryFlickerAndroidImageRotationAnimationFactory image angleIncrement animationBehaviorFactory
+// jrefs AllBinaryFlickerAndroidImageRotationAnimationFactory image animationBehaviorFactory
 var AllBinaryFlickerAndroidImageRotationAnimationFactory__sinit: i64 = 0;
 recursive fn AllBinaryFlickerAndroidImageRotationAnimationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -67,7 +68,7 @@ recursive fn AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getInstance
     var l_instanceId: i64 = p_instanceId;
         var l_image: i64 = jm_createImage_1__hO(ImageCopyUtil__s_getInstance_0(), jm_getImage_0(this));
         if jexc != 0 { return 0; }
-        return AllBinaryFlickerAndroidImageRotationAnimation__new_5(jm_getImage_0(this), l_image, AngleInfo__s_getInstance_1__hI(AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_angleIncrement(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_animationBehaviorFactory(this)));
+        return AllBinaryFlickerAndroidImageRotationAnimation__new_5(jm_getImage_0(this), l_image, jr_dropArg(AngleInfo__s_getInstance_1__hI(AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_angleIncrement(this))), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_animationBehaviorFactory(this)));
     return 0;
 }
 recursive fn AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getAngleIncrement_0(this: i64) -> i64 {

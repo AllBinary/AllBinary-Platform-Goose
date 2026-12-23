@@ -19,10 +19,10 @@
 var AbSqlData__sinit: i64 = 0;
 var AbSqlData__sv_ANYSINGLECHARACTERMATCH: i64 = 0;
 recursive fn AbSqlData__sget_ANYSINGLECHARACTERMATCH() -> i64 { AbSqlData__clinit(); return AbSqlData__sv_ANYSINGLECHARACTERMATCH; }
-recursive fn AbSqlData__sset_ANYSINGLECHARACTERMATCH(v: i64) -> i64 { AbSqlData__clinit(); if jexc != 0 { return 0; } AbSqlData__sv_ANYSINGLECHARACTERMATCH = v; return v; }
+recursive fn AbSqlData__sset_ANYSINGLECHARACTERMATCH(v: i64) -> i64 { AbSqlData__clinit(); if jexc != 0 { return 0; } AbSqlData__sv_ANYSINGLECHARACTERMATCH = jr_rcSwap(AbSqlData__sv_ANYSINGLECHARACTERMATCH, v); return v; }
 var AbSqlData__sv_ANYMULTICHARACTERMATCH: i64 = 0;
 recursive fn AbSqlData__sget_ANYMULTICHARACTERMATCH() -> i64 { AbSqlData__clinit(); return AbSqlData__sv_ANYMULTICHARACTERMATCH; }
-recursive fn AbSqlData__sset_ANYMULTICHARACTERMATCH(v: i64) -> i64 { AbSqlData__clinit(); if jexc != 0 { return 0; } AbSqlData__sv_ANYMULTICHARACTERMATCH = v; return v; }
+recursive fn AbSqlData__sset_ANYMULTICHARACTERMATCH(v: i64) -> i64 { AbSqlData__clinit(); if jexc != 0 { return 0; } AbSqlData__sv_ANYMULTICHARACTERMATCH = jr_rcSwap(AbSqlData__sv_ANYMULTICHARACTERMATCH, v); return v; }
 var AbSqlData__sv_MAXNUM: i64 = 0;
 recursive fn AbSqlData__sget_MAXNUM() -> i64 { AbSqlData__clinit(); return AbSqlData__sv_MAXNUM; }
 recursive fn AbSqlData__sset_MAXNUM(v: i64) -> i64 { AbSqlData__clinit(); if jexc != 0 { return 0; } AbSqlData__sv_MAXNUM = v; return v; }
@@ -47,8 +47,8 @@ recursive fn AbSqlData__clinit() -> i64 {
 recursive fn AbSqlData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    AbSqlData__sv_ANYSINGLECHARACTERMATCH = jr_str("_");
-    AbSqlData__sv_ANYMULTICHARACTERMATCH = jr_str("%");
+    AbSqlData__sv_ANYSINGLECHARACTERMATCH = jr_rcSwap(AbSqlData__sv_ANYSINGLECHARACTERMATCH, jr_str("_"));
+    AbSqlData__sv_ANYMULTICHARACTERMATCH = jr_rcSwap(AbSqlData__sv_ANYMULTICHARACTERMATCH, jr_str("%"));
     AbSqlData__sv_MAXNUM = 19;
     AbSqlData__sv_MINSTRING = 1;
     AbSqlData__sv_MAXSTRING = 255;

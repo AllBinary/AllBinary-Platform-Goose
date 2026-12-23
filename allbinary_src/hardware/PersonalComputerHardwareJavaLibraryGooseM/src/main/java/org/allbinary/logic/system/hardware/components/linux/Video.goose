@@ -17,6 +17,7 @@
 
 // jclass Video extends Object implements HardwareComponentInterface VideoInterface
 // jfield Video data
+// jrefs Video data
 var Video__sinit: i64 = 0;
 recursive fn Video__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -59,6 +60,7 @@ recursive fn Video__m_compareTo_1__pO(this: i64, p_componentInterface: i64) -> i
         return 1;
     return 0;
 }
+// jnothis Video__m_toString_0
 recursive fn Video__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return Video__uget_data(this);

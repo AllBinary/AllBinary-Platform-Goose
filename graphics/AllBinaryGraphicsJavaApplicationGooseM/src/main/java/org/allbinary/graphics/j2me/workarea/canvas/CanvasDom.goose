@@ -17,40 +17,41 @@
 
 // jclass CanvasDom extends Object
 // jfield CanvasDom graphicsStrings graphicItemHashMap angle dimension grid
+// jrefs CanvasDom graphicsStrings graphicItemHashMap dimension grid
 var CanvasDom__sinit: i64 = 0;
 var CanvasDom__sv_FRAME: i64 = 0;
 recursive fn CanvasDom__sget_FRAME() -> i64 { CanvasDom__clinit(); return CanvasDom__sv_FRAME; }
-recursive fn CanvasDom__sset_FRAME(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_FRAME = v; return v; }
+recursive fn CanvasDom__sset_FRAME(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_FRAME = jr_rcSwap(CanvasDom__sv_FRAME, v); return v; }
 var CanvasDom__sv_ROTATE: i64 = 0;
 recursive fn CanvasDom__sget_ROTATE() -> i64 { CanvasDom__clinit(); return CanvasDom__sv_ROTATE; }
-recursive fn CanvasDom__sset_ROTATE(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_ROTATE = v; return v; }
+recursive fn CanvasDom__sset_ROTATE(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_ROTATE = jr_rcSwap(CanvasDom__sv_ROTATE, v); return v; }
 var CanvasDom__sv_SIZE: i64 = 0;
 recursive fn CanvasDom__sget_SIZE() -> i64 { CanvasDom__clinit(); return CanvasDom__sv_SIZE; }
-recursive fn CanvasDom__sset_SIZE(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_SIZE = v; return v; }
+recursive fn CanvasDom__sset_SIZE(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_SIZE = jr_rcSwap(CanvasDom__sv_SIZE, v); return v; }
 var CanvasDom__sv_X: i64 = 0;
 recursive fn CanvasDom__sget_X() -> i64 { CanvasDom__clinit(); return CanvasDom__sv_X; }
-recursive fn CanvasDom__sset_X(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_X = v; return v; }
+recursive fn CanvasDom__sset_X(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_X = jr_rcSwap(CanvasDom__sv_X, v); return v; }
 var CanvasDom__sv_Y: i64 = 0;
 recursive fn CanvasDom__sget_Y() -> i64 { CanvasDom__clinit(); return CanvasDom__sv_Y; }
-recursive fn CanvasDom__sset_Y(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_Y = v; return v; }
+recursive fn CanvasDom__sset_Y(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_Y = jr_rcSwap(CanvasDom__sv_Y, v); return v; }
 var CanvasDom__sv_ZOOM: i64 = 0;
 recursive fn CanvasDom__sget_ZOOM() -> i64 { CanvasDom__clinit(); return CanvasDom__sv_ZOOM; }
-recursive fn CanvasDom__sset_ZOOM(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_ZOOM = v; return v; }
+recursive fn CanvasDom__sset_ZOOM(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_ZOOM = jr_rcSwap(CanvasDom__sv_ZOOM, v); return v; }
 var CanvasDom__sv_GRID: i64 = 0;
 recursive fn CanvasDom__sget_GRID() -> i64 { CanvasDom__clinit(); return CanvasDom__sv_GRID; }
-recursive fn CanvasDom__sset_GRID(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_GRID = v; return v; }
+recursive fn CanvasDom__sset_GRID(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_GRID = jr_rcSwap(CanvasDom__sv_GRID, v); return v; }
 var CanvasDom__sv_ENABLED: i64 = 0;
 recursive fn CanvasDom__sget_ENABLED() -> i64 { CanvasDom__clinit(); return CanvasDom__sv_ENABLED; }
-recursive fn CanvasDom__sset_ENABLED(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_ENABLED = v; return v; }
+recursive fn CanvasDom__sset_ENABLED(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_ENABLED = jr_rcSwap(CanvasDom__sv_ENABLED, v); return v; }
 var CanvasDom__sv_POSSIBLE: i64 = 0;
 recursive fn CanvasDom__sget_POSSIBLE() -> i64 { CanvasDom__clinit(); return CanvasDom__sv_POSSIBLE; }
-recursive fn CanvasDom__sset_POSSIBLE(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_POSSIBLE = v; return v; }
+recursive fn CanvasDom__sset_POSSIBLE(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_POSSIBLE = jr_rcSwap(CanvasDom__sv_POSSIBLE, v); return v; }
 var CanvasDom__sv_GRAPHICITEMS: i64 = 0;
 recursive fn CanvasDom__sget_GRAPHICITEMS() -> i64 { CanvasDom__clinit(); return CanvasDom__sv_GRAPHICITEMS; }
-recursive fn CanvasDom__sset_GRAPHICITEMS(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_GRAPHICITEMS = v; return v; }
+recursive fn CanvasDom__sset_GRAPHICITEMS(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_GRAPHICITEMS = jr_rcSwap(CanvasDom__sv_GRAPHICITEMS, v); return v; }
 var CanvasDom__sv_REAL_SIZE: i64 = 0;
 recursive fn CanvasDom__sget_REAL_SIZE() -> i64 { CanvasDom__clinit(); return CanvasDom__sv_REAL_SIZE; }
-recursive fn CanvasDom__sset_REAL_SIZE(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_REAL_SIZE = v; return v; }
+recursive fn CanvasDom__sset_REAL_SIZE(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_REAL_SIZE = jr_rcSwap(CanvasDom__sv_REAL_SIZE, v); return v; }
 recursive fn CanvasDom__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CanvasDom__sinit == 2 { return jr_noClassDef("CanvasDom"); }
@@ -63,17 +64,17 @@ recursive fn CanvasDom__clinit() -> i64 {
 recursive fn CanvasDom__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    CanvasDom__sv_FRAME = jr_str("frame");
-    CanvasDom__sv_ROTATE = jr_str("rotate");
-    CanvasDom__sv_SIZE = jr_str("size");
-    CanvasDom__sv_X = jr_str("X");
-    CanvasDom__sv_Y = jr_str("Y");
-    CanvasDom__sv_ZOOM = jr_str("zoom");
-    CanvasDom__sv_GRID = jr_str("grid");
-    CanvasDom__sv_ENABLED = jr_str("enabled");
-    CanvasDom__sv_POSSIBLE = jr_str("possible");
-    CanvasDom__sv_GRAPHICITEMS = jr_str("graphicItems");
-    CanvasDom__sv_REAL_SIZE = jr_str("realSize");
+    CanvasDom__sv_FRAME = jr_rcSwap(CanvasDom__sv_FRAME, jr_str("frame"));
+    CanvasDom__sv_ROTATE = jr_rcSwap(CanvasDom__sv_ROTATE, jr_str("rotate"));
+    CanvasDom__sv_SIZE = jr_rcSwap(CanvasDom__sv_SIZE, jr_str("size"));
+    CanvasDom__sv_X = jr_rcSwap(CanvasDom__sv_X, jr_str("X"));
+    CanvasDom__sv_Y = jr_rcSwap(CanvasDom__sv_Y, jr_str("Y"));
+    CanvasDom__sv_ZOOM = jr_rcSwap(CanvasDom__sv_ZOOM, jr_str("zoom"));
+    CanvasDom__sv_GRID = jr_rcSwap(CanvasDom__sv_GRID, jr_str("grid"));
+    CanvasDom__sv_ENABLED = jr_rcSwap(CanvasDom__sv_ENABLED, jr_str("enabled"));
+    CanvasDom__sv_POSSIBLE = jr_rcSwap(CanvasDom__sv_POSSIBLE, jr_str("possible"));
+    CanvasDom__sv_GRAPHICITEMS = jr_rcSwap(CanvasDom__sv_GRAPHICITEMS, jr_str("graphicItems"));
+    CanvasDom__sv_REAL_SIZE = jr_rcSwap(CanvasDom__sv_REAL_SIZE, jr_str("realSize"));
     return 0;
 }
 recursive fn CanvasDom__initFields(this: i64) -> i64 {
@@ -168,7 +169,7 @@ recursive fn CanvasDom__init_1(this: i64, p_canvasNode: i64) -> i64 {
                 if jexc != 0 { return 0; }
             }
         } else {
-            jthrow(Exception__new_1(jr_concat(jr_str("Frame Element Not Found but Found: "), l_name)));
+            jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Frame Element Not Found but Found: "), l_name))));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -311,13 +312,13 @@ recursive fn CanvasDom__m_toDom_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_realSizeNode: i64 = jm_createElement_1__hS(l_document, CanvasDom__uget_REAL_SIZE(this));
         if jexc != 0 { return 0; }
-        var l_vectorCenterGenerator: i64 = VectorCenterGenerator__new_0();
+        var l_vectorCenterGenerator: i64 = VectorCenterGenerator__new_0(); var jown_vectorCenterGenerator: bool = true; defer jr_freeIf(l_vectorCenterGenerator, jown_vectorCenterGenerator);
         if jexc != 0 { return 0; }
-        jm_calculate_1__hO(l_vectorCenterGenerator, jm_getGraphicItemHashMap_0(this));
+        jown_vectorCenterGenerator = false; jm_calculate_1__hO(l_vectorCenterGenerator, jm_getGraphicItemHashMap_0(this));
         if jexc != 0 { return 0; }
         var l_widthNode: i64 = jm_createElement_1__hS(l_document, jgetf_WIDTH(CanvasDom__uget_graphicsStrings(this)));
         if jexc != 0 { return 0; }
-        var l_widthTextNode: i64 = jm_createTextNode_1__hS(l_document, jr_strOfLong(jm_getWidth_0(l_vectorCenterGenerator)));
+        jown_vectorCenterGenerator = false; var l_widthTextNode: i64 = jm_createTextNode_1__hS(l_document, jr_strOfLong(jm_getWidth_0(l_vectorCenterGenerator)));
         if jexc != 0 { return 0; }
         jm_appendChild_1__hO(l_widthNode, l_widthTextNode);
         if jexc != 0 { return 0; }
@@ -325,7 +326,7 @@ recursive fn CanvasDom__m_toDom_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_heightNode: i64 = jm_createElement_1__hS(l_document, jgetf_HEIGHT(CanvasDom__uget_graphicsStrings(this)));
         if jexc != 0 { return 0; }
-        var l_heightTextNode: i64 = jm_createTextNode_1__hS(l_document, jr_strOfLong(jm_getHeight_0(l_vectorCenterGenerator)));
+        jown_vectorCenterGenerator = false; var l_heightTextNode: i64 = jm_createTextNode_1__hS(l_document, jr_strOfLong(jm_getHeight_0(l_vectorCenterGenerator)));
         if jexc != 0 { return 0; }
         jm_appendChild_1__hO(l_heightNode, l_heightTextNode);
         if jexc != 0 { return 0; }
@@ -349,21 +350,21 @@ recursive fn CanvasDom__m_toDom_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N80742 = true;
+            var jfirst_N80747 = true;
             loop {
-                if !jfirst_N80742 {
+                if !jfirst_N80747 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N80742 = false;
+                jfirst_N80747 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_item: i64 = jm_get_1__hO(CanvasDom__uget_graphicItemHashMap(this), jr_aget(l_graphicItemArray, l_index));
             if jexc != 0 { break; }
-            let jcond_N80847: i64 = jb(jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0());
+            let jcond_N80852: i64 = jb(jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0());
             if jexc != 0 { break; }
-            if jt(jcond_N80847) {
-                let jcond_N80899: i64 = jm_isValid_0(l_item);
+            if jt(jcond_N80852) {
+                let jcond_N80904: i64 = jm_isValid_0(l_item);
                 if jexc != 0 { break; }
-                if jt(jcond_N80899) {
+                if jt(jcond_N80904) {
                     jm_appendChild_1__hO(l_graphicItemNode, jm_toDom_1__hO(l_item, this));
                     if jexc != 0 { break; }
                 }

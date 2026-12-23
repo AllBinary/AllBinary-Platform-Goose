@@ -17,6 +17,7 @@
 
 // jclass TileLayerPositionIntoViewPosition extends ViewPosition
 // jfield TileLayerPositionIntoViewPosition tiledLayer
+// jrefs TileLayerPositionIntoViewPosition tiledLayer
 var TileLayerPositionIntoViewPosition__sinit: i64 = 0;
 recursive fn TileLayerPositionIntoViewPosition__clinit() -> i64 {
     if jexc != 0 { return 0; }

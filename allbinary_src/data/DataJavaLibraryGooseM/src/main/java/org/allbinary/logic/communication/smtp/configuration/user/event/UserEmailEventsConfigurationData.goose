@@ -19,7 +19,7 @@
 var UserEmailEventsConfigurationData__sinit: i64 = 0;
 var UserEmailEventsConfigurationData__sv_NAME: i64 = 0;
 recursive fn UserEmailEventsConfigurationData__sget_NAME() -> i64 { UserEmailEventsConfigurationData__clinit(); return UserEmailEventsConfigurationData__sv_NAME; }
-recursive fn UserEmailEventsConfigurationData__sset_NAME(v: i64) -> i64 { UserEmailEventsConfigurationData__clinit(); if jexc != 0 { return 0; } UserEmailEventsConfigurationData__sv_NAME = v; return v; }
+recursive fn UserEmailEventsConfigurationData__sset_NAME(v: i64) -> i64 { UserEmailEventsConfigurationData__clinit(); if jexc != 0 { return 0; } UserEmailEventsConfigurationData__sv_NAME = jr_rcSwap(UserEmailEventsConfigurationData__sv_NAME, v); return v; }
 recursive fn UserEmailEventsConfigurationData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UserEmailEventsConfigurationData__sinit == 2 { return jr_noClassDef("UserEmailEventsConfigurationData"); }
@@ -32,7 +32,7 @@ recursive fn UserEmailEventsConfigurationData__clinit() -> i64 {
 recursive fn UserEmailEventsConfigurationData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    UserEmailEventsConfigurationData__sv_NAME = jr_str("EMAIL_EVENTS_CONFIGURATION_NAME");
+    UserEmailEventsConfigurationData__sv_NAME = jr_rcSwap(UserEmailEventsConfigurationData__sv_NAME, jr_str("EMAIL_EVENTS_CONFIGURATION_NAME"));
     return 0;
 }
 recursive fn UserEmailEventsConfigurationData__initFields(this: i64) -> i64 {

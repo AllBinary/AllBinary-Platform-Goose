@@ -17,6 +17,7 @@
 
 // jclass SpecialGameInputInterfaceProcessor extends GameInputProcessor
 // jfield SpecialGameInputInterfaceProcessor specialGameInputInterface
+// jrefs SpecialGameInputInterfaceProcessor specialGameInputInterface
 var SpecialGameInputInterfaceProcessor__sinit: i64 = 0;
 recursive fn SpecialGameInputInterfaceProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

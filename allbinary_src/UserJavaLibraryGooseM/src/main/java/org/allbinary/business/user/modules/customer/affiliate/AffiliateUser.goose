@@ -17,6 +17,7 @@
 
 // jclass AffiliateUser extends User
 // jfield AffiliateUser affiliateSales
+// jrefs AffiliateUser affiliateSales
 var AffiliateUser__sinit: i64 = 0;
 recursive fn AffiliateUser__clinit() -> i64 {
     if jexc != 0 { return 0; }

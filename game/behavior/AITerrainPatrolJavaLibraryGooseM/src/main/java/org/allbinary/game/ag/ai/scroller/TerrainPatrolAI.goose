@@ -17,6 +17,7 @@
 
 // jclass TerrainPatrolAI extends PacePatrolAI
 // jfield TerrainPatrolAI terrainEventListener DOWN CLIFF
+// jrefs TerrainPatrolAI terrainEventListener DOWN CLIFF
 var TerrainPatrolAI__sinit: i64 = 0;
 recursive fn TerrainPatrolAI__clinit() -> i64 {
     if jexc != 0 { return 0; }

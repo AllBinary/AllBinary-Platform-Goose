@@ -17,10 +17,11 @@
 
 // jclass GeographicMapCellPositionEventHandler extends BasicEventHandler
 // jfield GeographicMapCellPositionEventHandler list
+// jrefs GeographicMapCellPositionEventHandler list
 var GeographicMapCellPositionEventHandler__sinit: i64 = 0;
 var GeographicMapCellPositionEventHandler__sv_instance: i64 = 0;
 recursive fn GeographicMapCellPositionEventHandler__sget_instance() -> i64 { GeographicMapCellPositionEventHandler__clinit(); return GeographicMapCellPositionEventHandler__sv_instance; }
-recursive fn GeographicMapCellPositionEventHandler__sset_instance(v: i64) -> i64 { GeographicMapCellPositionEventHandler__clinit(); if jexc != 0 { return 0; } GeographicMapCellPositionEventHandler__sv_instance = v; return v; }
+recursive fn GeographicMapCellPositionEventHandler__sset_instance(v: i64) -> i64 { GeographicMapCellPositionEventHandler__clinit(); if jexc != 0 { return 0; } GeographicMapCellPositionEventHandler__sv_instance = jr_rcSwap(GeographicMapCellPositionEventHandler__sv_instance, v); return v; }
 recursive fn GeographicMapCellPositionEventHandler__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GeographicMapCellPositionEventHandler__sinit == 2 { return jr_noClassDef("GeographicMapCellPositionEventHandler"); }
@@ -33,7 +34,7 @@ recursive fn GeographicMapCellPositionEventHandler__clinit() -> i64 {
 recursive fn GeographicMapCellPositionEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GeographicMapCellPositionEventHandler__new_0(); if jexc != 0 { return 0; } GeographicMapCellPositionEventHandler__sv_instance = jv; }
+    if true { let jv: i64 = GeographicMapCellPositionEventHandler__new_0(); if jexc != 0 { return 0; } GeographicMapCellPositionEventHandler__sv_instance = jr_rcSwap(GeographicMapCellPositionEventHandler__sv_instance, jv); }
     return 0;
 }
 recursive fn GeographicMapCellPositionEventHandler__initFields(this: i64) -> i64 {

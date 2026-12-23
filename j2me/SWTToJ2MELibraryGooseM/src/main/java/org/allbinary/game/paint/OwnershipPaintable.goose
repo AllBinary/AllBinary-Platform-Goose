@@ -17,6 +17,7 @@
 
 // jclass OwnershipPaintable extends Paintable implements UpdateMyFontInterface
 // jfield OwnershipPaintable logUtil displayInfo myFontProcessor COPYRIGHT basicColor color anchor COPYRIGHT_Y beginWidth
+// jrefs OwnershipPaintable logUtil displayInfo myFontProcessor COPYRIGHT basicColor
 var OwnershipPaintable__sinit: i64 = 0;
 recursive fn OwnershipPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

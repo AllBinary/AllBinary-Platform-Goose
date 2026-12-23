@@ -19,10 +19,10 @@
 var AdminConfigurationRequestHelperFactory__sinit: i64 = 0;
 var AdminConfigurationRequestHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn AdminConfigurationRequestHelperFactory__sget_CLASSNAME() -> i64 { AdminConfigurationRequestHelperFactory__clinit(); return AdminConfigurationRequestHelperFactory__sv_CLASSNAME; }
-recursive fn AdminConfigurationRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { AdminConfigurationRequestHelperFactory__clinit(); if jexc != 0 { return 0; } AdminConfigurationRequestHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn AdminConfigurationRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { AdminConfigurationRequestHelperFactory__clinit(); if jexc != 0 { return 0; } AdminConfigurationRequestHelperFactory__sv_CLASSNAME = jr_rcSwap(AdminConfigurationRequestHelperFactory__sv_CLASSNAME, v); return v; }
 var AdminConfigurationRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn AdminConfigurationRequestHelperFactory__sget_FACTORYNAME() -> i64 { AdminConfigurationRequestHelperFactory__clinit(); return AdminConfigurationRequestHelperFactory__sv_FACTORYNAME; }
-recursive fn AdminConfigurationRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { AdminConfigurationRequestHelperFactory__clinit(); if jexc != 0 { return 0; } AdminConfigurationRequestHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn AdminConfigurationRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { AdminConfigurationRequestHelperFactory__clinit(); if jexc != 0 { return 0; } AdminConfigurationRequestHelperFactory__sv_FACTORYNAME = jr_rcSwap(AdminConfigurationRequestHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn AdminConfigurationRequestHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AdminConfigurationRequestHelperFactory__sinit == 2 { return jr_noClassDef("AdminConfigurationRequestHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn AdminConfigurationRequestHelperFactory__clinit() -> i64 {
 recursive fn AdminConfigurationRequestHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    AdminConfigurationRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.AdminConfigurationRequestHelper");
-    AdminConfigurationRequestHelperFactory__sv_FACTORYNAME = jr_str("AdminConfigurationRequestHelperFactory");
+    AdminConfigurationRequestHelperFactory__sv_CLASSNAME = jr_rcSwap(AdminConfigurationRequestHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.AdminConfigurationRequestHelper"));
+    AdminConfigurationRequestHelperFactory__sv_FACTORYNAME = jr_rcSwap(AdminConfigurationRequestHelperFactory__sv_FACTORYNAME, jr_str("AdminConfigurationRequestHelperFactory"));
     return 0;
 }
 recursive fn AdminConfigurationRequestHelperFactory__initFields(this: i64) -> i64 {

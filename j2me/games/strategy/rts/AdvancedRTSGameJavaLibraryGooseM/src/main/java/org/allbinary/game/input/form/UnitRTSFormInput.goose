@@ -16,10 +16,11 @@
 
 // jclass UnitRTSFormInput extends RTSFormInput
 // jfield UnitRTSFormInput noMoneyGameNotificationEvent newUnitGameNotificationEvent
+// jrefs UnitRTSFormInput noMoneyGameNotificationEvent newUnitGameNotificationEvent
 var UnitRTSFormInput__sinit: i64 = 0;
 var UnitRTSFormInput__sv_DECAL_ID: i64 = 0;
 recursive fn UnitRTSFormInput__sget_DECAL_ID() -> i64 { UnitRTSFormInput__clinit(); return UnitRTSFormInput__sv_DECAL_ID; }
-recursive fn UnitRTSFormInput__sset_DECAL_ID(v: i64) -> i64 { UnitRTSFormInput__clinit(); if jexc != 0 { return 0; } UnitRTSFormInput__sv_DECAL_ID = v; return v; }
+recursive fn UnitRTSFormInput__sset_DECAL_ID(v: i64) -> i64 { UnitRTSFormInput__clinit(); if jexc != 0 { return 0; } UnitRTSFormInput__sv_DECAL_ID = jr_rcSwap(UnitRTSFormInput__sv_DECAL_ID, v); return v; }
 recursive fn UnitRTSFormInput__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UnitRTSFormInput__sinit == 2 { return jr_noClassDef("UnitRTSFormInput"); }
@@ -32,7 +33,7 @@ recursive fn UnitRTSFormInput__clinit() -> i64 {
 recursive fn UnitRTSFormInput__clinitBody() -> i64 {
     RTSFormInput__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 23); if jexc != 0 { return 0; } UnitRTSFormInput__sv_DECAL_ID = jv; }
+    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 23); if jexc != 0 { return 0; } UnitRTSFormInput__sv_DECAL_ID = jr_rcSwap(UnitRTSFormInput__sv_DECAL_ID, jv); }
     return 0;
 }
 recursive fn UnitRTSFormInput__initFields(this: i64) -> i64 {
@@ -137,25 +138,25 @@ recursive fn UnitRTSFormInput__m_attemptBuild_5__pOOOOI(this: i64, p_associatedR
         if jexc != 0 { return 0; }
         var l_capital: i64 = jm_getCapital_0(l_rtsPlayerLayerInterface);
         if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("Trying to Build: "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Trying to Build: "));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_layerInterface));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getName_0(l_layerInterface));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str(" for: $"));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" for: $"));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, l_cost);
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_cost);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str(" with "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" with "));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, jm_getTotalMoney_0(l_capital));
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, jm_getTotalMoney_0(l_capital));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(UnitRTSFormInput__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("attemptBuild"));
+        jown_stringBuffer = false; jm_putF_3__hSOS(UnitRTSFormInput__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("attemptBuild"));
         if jexc != 0 { return 0; }
-        let jcond_N89478: i64 = jb(l_cost <= jm_getTotalMoney_0(l_capital));
+        let jcond_N89487: i64 = jb(l_cost <= jm_getTotalMoney_0(l_capital));
         if jexc != 0 { return 0; }
-        if jt(jcond_N89478) {
+        if jt(jcond_N89487) {
             jm_construct_1__hO(l_layerInterface, l_rtsPlayerLayerInterface);
             if jexc != 0 { return 0; }
             jr_aset(UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this), l_itemIndex, CollidableDestroyableDamageableLayer__s_getNullInstance_0());
@@ -173,18 +174,18 @@ recursive fn UnitRTSFormInput__m_attemptBuild_5__pOOOOI(this: i64, p_associatedR
             if jexc != 0 { return 0; }
             jm_addUnit_1__hO(l_advancedPlayerOwnedRTSLayers, l_layerInterface);
             if jexc != 0 { return 0; }
-            let jcond_N90125: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
+            let jcond_N90134: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
             if jexc != 0 { return 0; }
-            if jt(jcond_N90125) {
+            if jt(jcond_N90134) {
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), UnitRTSFormInput__uget_newUnitGameNotificationEvent(this));
                 if jexc != 0 { return 0; }
             }
         } else {
             jm_add_1__hO(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
             if jexc != 0 { return 0; }
-            let jcond_N89570: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
+            let jcond_N89579: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
             if jexc != 0 { return 0; }
-            if jt(jcond_N89570) {
+            if jt(jcond_N89579) {
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), UnitRTSFormInput__uget_noMoneyGameNotificationEvent(this));
                 if jexc != 0 { return 0; }
             }

@@ -17,6 +17,7 @@
 
 // jclass PathAnimation extends Animation
 // jfield PathAnimation logUtil linePathAnimation pathFindingLayer allBinaryGameLayerManagerP startColor middleColor endColor
+// jrefs PathAnimation logUtil linePathAnimation pathFindingLayer allBinaryGameLayerManagerP startColor middleColor endColor
 var PathAnimation__sinit: i64 = 0;
 recursive fn PathAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -149,7 +150,7 @@ recursive fn PathAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             jm_putF_3__hSOS(PathAnimation__uget_logUtil(this), jr_str("Cleared Target"), this, jgetf_PAINT(CanvasStrings__s_getInstance_0()));
             if jexc != 0 { return 0; }
         }

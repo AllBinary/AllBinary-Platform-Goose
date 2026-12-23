@@ -17,6 +17,7 @@
 
 // jclass EditValidationView extends DownloadableInventoryItemView implements ValidationComponentInterface
 // jfield EditValidationView downloadItemId
+// jrefs EditValidationView downloadItemId
 var EditValidationView__sinit: i64 = 0;
 recursive fn EditValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,10 +17,11 @@
 
 // jclass InputRobotFactory extends Object
 // jfield InputRobotFactory logUtil commonStrings hashtable helpSetListenerInterface
+// jrefs InputRobotFactory logUtil commonStrings hashtable helpSetListenerInterface
 var InputRobotFactory__sinit: i64 = 0;
 var InputRobotFactory__sv_inputRobotFactory: i64 = 0;
 recursive fn InputRobotFactory__sget_inputRobotFactory() -> i64 { InputRobotFactory__clinit(); return InputRobotFactory__sv_inputRobotFactory; }
-recursive fn InputRobotFactory__sset_inputRobotFactory(v: i64) -> i64 { InputRobotFactory__clinit(); if jexc != 0 { return 0; } InputRobotFactory__sv_inputRobotFactory = v; return v; }
+recursive fn InputRobotFactory__sset_inputRobotFactory(v: i64) -> i64 { InputRobotFactory__clinit(); if jexc != 0 { return 0; } InputRobotFactory__sv_inputRobotFactory = jr_rcSwap(InputRobotFactory__sv_inputRobotFactory, v); return v; }
 recursive fn InputRobotFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InputRobotFactory__sinit == 2 { return jr_noClassDef("InputRobotFactory"); }
@@ -33,7 +34,7 @@ recursive fn InputRobotFactory__clinit() -> i64 {
 recursive fn InputRobotFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = InputRobotFactory__new_0(); if jexc != 0 { return 0; } InputRobotFactory__sv_inputRobotFactory = jv; }
+    if true { let jv: i64 = InputRobotFactory__new_0(); if jexc != 0 { return 0; } InputRobotFactory__sv_inputRobotFactory = jr_rcSwap(InputRobotFactory__sv_inputRobotFactory, jv); }
     return 0;
 }
 recursive fn InputRobotFactory__initFields(this: i64) -> i64 {
@@ -71,23 +72,23 @@ recursive fn InputRobotFactory__init_0(this: i64) -> i64 {
                         l_i = ji(l_i + 1);
                     }
                     jfirst_N70530 = false;
-                    let jcond_N70748: i64 = jb(l_i < jr_alen(l_screens)); if jexc != 0 || !jt(jcond_N70748) { break; }
+                    let jcond_N70749: i64 = jb(l_i < jr_alen(l_screens)); if jexc != 0 || !jt(jcond_N70749) { break; }
                 jasg(l_inputRobotInterface, InputRobot__new_1(jr_aget(l_screens, l_i)));
                 if jexc != 0 { break; }
-                jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str("Adding Robot: "), jm_getName_0(l_inputRobotInterface)), this, jr_str("getRobots"));
+                jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Adding Robot: "), jm_getName_0(l_inputRobotInterface)))), this, jr_str("getRobots"));
                 if jexc != 0 { break; }
                 jm_put_2__hSO(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface);
                 if jexc != 0 { break; }
                 }
             }
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str("Number Of Robots: "), jr_strOfLong(jm_size_0(InputRobotFactory__uget_hashtable(this)))), this, jr_str("getRobots"));
+            jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Number Of Robots: "), jm_size_0(InputRobotFactory__uget_hashtable(this))))), this, jr_str("getRobots"));
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jgetf_EXCEPTION(InputRobotFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(InputRobotFactory__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
@@ -111,7 +112,7 @@ recursive fn InputRobotFactory__m_addListener_1__pO(this: i64, p_helpSetListener
 recursive fn InputRobotFactory__m_add_1__pO(this: i64, p_inputRobotInterface: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_inputRobotInterface: i64 = p_inputRobotInterface;
-        jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str("Adding InputRobotInterface: "), jm_getName_0(l_inputRobotInterface)), this, jr_str("add"));
+        jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Adding InputRobotInterface: "), jm_getName_0(l_inputRobotInterface)))), this, jr_str("add"));
         if jexc != 0 { return 0; }
         jm_put_2__hSO(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface);
         if jexc != 0 { return 0; }
@@ -119,16 +120,16 @@ recursive fn InputRobotFactory__m_add_1__pO(this: i64, p_inputRobotInterface: i6
         if jexc != 0 { return 0; }
         if jt(jb(InputRobotFactory__uget_helpSetListenerInterface(this) != 0)) {
             if jt(jb(l_helpSet != 0)) {
-                let jcond_N71502: i64 = jnot(JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet));
+                let jcond_N71507: i64 = jnot(JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N71502) {
+                if jt(jcond_N71507) {
                     var l_helpSetEvent: i64 = HelpSetEvent__new_3(this, l_helpSet, HelpSetEvent__sget_HELPSET_ADDED());
                     if jexc != 0 { return 0; }
                     jm_helpSetAdded_1__hO(InputRobotFactory__uget_helpSetListenerInterface(this), l_helpSetEvent);
                     if jexc != 0 { return 0; }
                 }
             } else {
-                jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str("Null HelpSet For: "), jm_getName_0(l_inputRobotInterface)), this, jr_str("add"));
+                jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Null HelpSet For: "), jm_getName_0(l_inputRobotInterface)))), this, jr_str("add"));
                 if jexc != 0 { return 0; }
             }
         } else {
@@ -149,12 +150,12 @@ recursive fn InputRobotFactory__m_loadLibraries_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71966 = true;
+            var jfirst_N71971 = true;
             loop {
-                if !jfirst_N71966 {
+                if !jfirst_N71971 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71966 = false;
+                jfirst_N71971 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_inputRobotInterface: i64 = jm_get_1__hS(InputRobotFactory__s_getInstance_0(), jr_aget(l_nameArray, l_index));
             if jexc != 0 { break; }
@@ -176,7 +177,7 @@ recursive fn InputRobotFactory__s_loadLibraries_1__pO(p_collection: i64) -> i64 
         var l_iterator: i64 = jm_iterator_0(l_collection);
         if jexc != 0 { return 0; }
         loop {
-            let jcond_N72442: i64 = jm_hasNext_0(l_iterator); if jexc != 0 || !jt(jcond_N72442) { break; }
+            let jcond_N72447: i64 = jm_hasNext_0(l_iterator); if jexc != 0 || !jt(jcond_N72447) { break; }
             InputRobotFactory__s_loadLibrary_1__hO(jm_next_0(l_iterator));
             if jexc != 0 { break; }
         }
@@ -189,10 +190,10 @@ recursive fn InputRobotFactory__s_loadLibrary_1__pO(p_inputRobotInterface: i64) 
     var l_inputRobotInterface: i64 = p_inputRobotInterface;
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N72578: i64 = InterfaceUtil__s_isImplemented_2__hOO(jr_str("SecuredNativeLibraryInterface"), l_inputRobotInterface);
+        let jcond_N72583: i64 = InterfaceUtil__s_isImplemented_2__hOO(jr_str("SecuredNativeLibraryInterface"), l_inputRobotInterface);
         if jexc != 0 { return 0; }
-        if jt(jcond_N72578) {
-            jm_putF_3__hSSS(l_logUtil, jr_concat(jr_str("Loading Library: "), jm_getName_0(l_inputRobotInterface)), jr_str("InputRobotFactory"), jr_str("loadLibraries"));
+        if jt(jcond_N72583) {
+            jm_putF_3__hSSS(l_logUtil, jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Loading Library: "), jm_getName_0(l_inputRobotInterface)))), jr_str("InputRobotFactory"), jr_str("loadLibraries"));
             if jexc != 0 { return 0; }
             var l_securedNativeLibraryInterface: i64 = l_inputRobotInterface;
             jm_load_0(l_securedNativeLibraryInterface);
@@ -213,19 +214,19 @@ recursive fn InputRobotFactory__m_unloadLibraries_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73098 = true;
+            var jfirst_N73104 = true;
             loop {
-                if !jfirst_N73098 {
+                if !jfirst_N73104 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73098 = false;
+                jfirst_N73104 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_inputRobotInterface, jm_get_1__hS(this, jr_aget(l_inputRobotArray, l_index)));
             if jexc != 0 { break; }
-            let jcond_N73183: i64 = InterfaceUtil__s_isImplemented_2__hOO(jr_str("SecuredNativeLibraryInterface"), l_inputRobotInterface);
+            let jcond_N73189: i64 = InterfaceUtil__s_isImplemented_2__hOO(jr_str("SecuredNativeLibraryInterface"), l_inputRobotInterface);
             if jexc != 0 { break; }
-            if jt(jcond_N73183) {
-                jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str("Unloading Library: "), jm_getName_0(l_inputRobotInterface)), this, jr_str("unloadLibraries"));
+            if jt(jcond_N73189) {
+                jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Unloading Library: "), jm_getName_0(l_inputRobotInterface)))), this, jr_str("unloadLibraries"));
                 if jexc != 0 { break; }
                 var l_securedNativeLibraryInterface: i64 = l_inputRobotInterface;
                 jm_unload_0(l_securedNativeLibraryInterface);
@@ -244,7 +245,7 @@ recursive fn InputRobotFactory__m_get_0(this: i64) -> i64 {
 recursive fn InputRobotFactory__m_get_1__pS(this: i64, p_name: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
-        jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str("Getting Robot: "), l_name), this, jr_str("getRobots"));
+        jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Getting Robot: "), l_name))), this, jr_str("getRobots"));
         if jexc != 0 { return 0; }
         return jm_get_1__hS(InputRobotFactory__uget_hashtable(this), l_name);
     return 0;

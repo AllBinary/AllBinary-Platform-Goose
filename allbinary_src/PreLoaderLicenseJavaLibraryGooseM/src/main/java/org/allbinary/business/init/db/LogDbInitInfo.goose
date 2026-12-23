@@ -19,7 +19,7 @@
 var LogDbInitInfo__sinit: i64 = 0;
 var LogDbInitInfo__sv_INITFILE: i64 = 0;
 recursive fn LogDbInitInfo__sget_INITFILE() -> i64 { LogDbInitInfo__clinit(); return LogDbInitInfo__sv_INITFILE; }
-recursive fn LogDbInitInfo__sset_INITFILE(v: i64) -> i64 { LogDbInitInfo__clinit(); if jexc != 0 { return 0; } LogDbInitInfo__sv_INITFILE = v; return v; }
+recursive fn LogDbInitInfo__sset_INITFILE(v: i64) -> i64 { LogDbInitInfo__clinit(); if jexc != 0 { return 0; } LogDbInitInfo__sv_INITFILE = jr_rcSwap(LogDbInitInfo__sv_INITFILE, v); return v; }
 recursive fn LogDbInitInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LogDbInitInfo__sinit == 2 { return jr_noClassDef("LogDbInitInfo"); }
@@ -32,7 +32,7 @@ recursive fn LogDbInitInfo__clinit() -> i64 {
 recursive fn LogDbInitInfo__clinitBody() -> i64 {
     DbInitInfo__clinit();
     if jexc != 0 { return 0; }
-    LogDbInitInfo__sv_INITFILE = jr_str("logdbinitdata.dat");
+    LogDbInitInfo__sv_INITFILE = jr_rcSwap(LogDbInitInfo__sv_INITFILE, jr_str("logdbinitdata.dat"));
     return 0;
 }
 recursive fn LogDbInitInfo__initFields(this: i64) -> i64 {

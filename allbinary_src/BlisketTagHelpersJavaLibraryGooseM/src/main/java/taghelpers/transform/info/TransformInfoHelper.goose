@@ -17,6 +17,7 @@
 
 // jclass TransformInfoHelper extends BasicTable
 // jfield TransformInfoHelper logUtil portion
+// jrefs TransformInfoHelper logUtil portion
 var TransformInfoHelper__sinit: i64 = 0;
 recursive fn TransformInfoHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

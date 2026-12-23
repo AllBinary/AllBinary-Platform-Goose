@@ -17,10 +17,11 @@
 
 // jclass TransformInfoData extends Object
 // jfield TransformInfoData PARENT MAPPED NAME DESCRIPTION CATEGORY OBJECTFILENAME OBJECT OBJECTCONFIGFILENAME OBJECTCONFIG TEMPLATEFILENAME TEMPLATE DATAFILENAME DATA LABEL OWNER PARTIAL
+// jrefs TransformInfoData PARENT MAPPED NAME DESCRIPTION CATEGORY OBJECTFILENAME OBJECT OBJECTCONFIGFILENAME OBJECTCONFIG TEMPLATEFILENAME TEMPLATE DATAFILENAME DATA LABEL OWNER PARTIAL
 var TransformInfoData__sinit: i64 = 0;
 var TransformInfoData__sv_instance: i64 = 0;
 recursive fn TransformInfoData__sget_instance() -> i64 { TransformInfoData__clinit(); return TransformInfoData__sv_instance; }
-recursive fn TransformInfoData__sset_instance(v: i64) -> i64 { TransformInfoData__clinit(); if jexc != 0 { return 0; } TransformInfoData__sv_instance = v; return v; }
+recursive fn TransformInfoData__sset_instance(v: i64) -> i64 { TransformInfoData__clinit(); if jexc != 0 { return 0; } TransformInfoData__sv_instance = jr_rcSwap(TransformInfoData__sv_instance, v); return v; }
 recursive fn TransformInfoData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TransformInfoData__sinit == 2 { return jr_noClassDef("TransformInfoData"); }
@@ -33,7 +34,7 @@ recursive fn TransformInfoData__clinit() -> i64 {
 recursive fn TransformInfoData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = TransformInfoData__new_0(); if jexc != 0 { return 0; } TransformInfoData__sv_instance = jv; }
+    if true { let jv: i64 = TransformInfoData__new_0(); if jexc != 0 { return 0; } TransformInfoData__sv_instance = jr_rcSwap(TransformInfoData__sv_instance, jv); }
     return 0;
 }
 recursive fn TransformInfoData__initFields(this: i64) -> i64 {
@@ -51,8 +52,8 @@ recursive fn TransformInfoData__initFields(this: i64) -> i64 {
     TransformInfoData__uset_DATAFILENAME(this, jr_str("TRANSFORM_INFO_DATAFILENAME"));
     TransformInfoData__uset_DATA(this, jr_str("TRANSFORM_INFO_DATA"));
     TransformInfoData__uset_LABEL(this, jr_str("TRANSFORM_INFO_LABEL"));
-    TransformInfoData__uset_OWNER(this, jr_concat(jr_str("OWNER_"), TransformInfoData__uget_NAME(this)));
-    TransformInfoData__uset_PARTIAL(this, jr_concat(jr_str("PARTIAL_"), TransformInfoData__uget_NAME(this)));
+    TransformInfoData__uset_OWNER(this, jr_cbE(jr_cbS(jr_cbA(jr_cb(), "OWNER_"), TransformInfoData__uget_NAME(this))));
+    TransformInfoData__uset_PARTIAL(this, jr_cbE(jr_cbS(jr_cbA(jr_cb(), "PARTIAL_"), TransformInfoData__uget_NAME(this))));
     return 0;
 }
 recursive fn TransformInfoData__s_getInstance_0() -> i64 {

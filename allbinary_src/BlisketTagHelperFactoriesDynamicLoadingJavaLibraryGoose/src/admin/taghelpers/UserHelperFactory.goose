@@ -19,10 +19,10 @@
 var UserHelperFactory__sinit: i64 = 0;
 var UserHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn UserHelperFactory__sget_CLASSNAME() -> i64 { UserHelperFactory__clinit(); return UserHelperFactory__sv_CLASSNAME; }
-recursive fn UserHelperFactory__sset_CLASSNAME(v: i64) -> i64 { UserHelperFactory__clinit(); if jexc != 0 { return 0; } UserHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn UserHelperFactory__sset_CLASSNAME(v: i64) -> i64 { UserHelperFactory__clinit(); if jexc != 0 { return 0; } UserHelperFactory__sv_CLASSNAME = jr_rcSwap(UserHelperFactory__sv_CLASSNAME, v); return v; }
 var UserHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn UserHelperFactory__sget_FACTORYNAME() -> i64 { UserHelperFactory__clinit(); return UserHelperFactory__sv_FACTORYNAME; }
-recursive fn UserHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { UserHelperFactory__clinit(); if jexc != 0 { return 0; } UserHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn UserHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { UserHelperFactory__clinit(); if jexc != 0 { return 0; } UserHelperFactory__sv_FACTORYNAME = jr_rcSwap(UserHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn UserHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UserHelperFactory__sinit == 2 { return jr_noClassDef("UserHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn UserHelperFactory__clinit() -> i64 {
 recursive fn UserHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    UserHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.UserHelper");
-    UserHelperFactory__sv_FACTORYNAME = jr_str("UserHelperFactory");
+    UserHelperFactory__sv_CLASSNAME = jr_rcSwap(UserHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.UserHelper"));
+    UserHelperFactory__sv_FACTORYNAME = jr_rcSwap(UserHelperFactory__sv_FACTORYNAME, jr_str("UserHelperFactory"));
     return 0;
 }
 recursive fn UserHelperFactory__initFields(this: i64) -> i64 {

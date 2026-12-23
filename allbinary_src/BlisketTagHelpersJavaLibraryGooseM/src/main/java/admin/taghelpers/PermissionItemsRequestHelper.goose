@@ -17,6 +17,7 @@
 
 // jclass PermissionItemsRequestHelper extends ModifyTable
 // jfield PermissionItemsRequestHelper logUtil basicItemData request id enabled number who what type remoteAddr startTime endTime price timeEntered lastModified
+// jrefs PermissionItemsRequestHelper logUtil basicItemData request id enabled number who what type remoteAddr startTime endTime price timeEntered lastModified
 var PermissionItemsRequestHelper__sinit: i64 = 0;
 recursive fn PermissionItemsRequestHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -129,38 +130,38 @@ recursive fn PermissionItemsRequestHelper__m_insert_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_time: i64 = jr_newString1(jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar))));
             if jexc != 0 { break; }
-            var l_values: i64 = BasicArrayListD__new_0();
+            var l_values: i64 = BasicArrayListD__new_0(); var jown_values: bool = true; defer jr_freeIf(l_values, jown_values);
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_id(this));
+            jown_values = false; jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_id(this));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_number(this));
+            jown_values = false; jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_number(this));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_enabled(this));
+            jown_values = false; jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_enabled(this));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_who(this));
+            jown_values = false; jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_who(this));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_what(this));
+            jown_values = false; jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_what(this));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_type(this));
+            jown_values = false; jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_type(this));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_remoteAddr(this));
+            jown_values = false; jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_remoteAddr(this));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_startTime(this));
+            jown_values = false; jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_startTime(this));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_endTime(this));
+            jown_values = false; jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_endTime(this));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_price(this));
+            jown_values = false; jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_price(this));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, l_time);
+            jown_values = false; jm_add_1__hS(l_values, l_time);
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, l_time);
+            jown_values = false; jm_add_1__hS(l_values, l_time);
             if jexc != 0 { break; }
-            jm_insert_1__hO(jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()), l_values);
+            jown_values = false; jm_insert_1__hO(jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()), l_values);
             if jexc != 0 { break; }
-            var l_success: i64 = jr_concat(jr_concat(jr_str("Successfully inserted "), PermissionItemsRequestHelper__uget_id(this)), jr_str(" into items table"));
-            let jcond_N74440: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            var l_success: i64 = jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Successfully inserted "), PermissionItemsRequestHelper__uget_id(this)), " into items table"));
+            let jcond_N74455: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N74440) {
+            if jt(jcond_N74455) {
                 jm_putF_3__hSOS(PermissionItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("insert()"));
                 if jexc != 0 { break; }
             }
@@ -170,10 +171,10 @@ recursive fn PermissionItemsRequestHelper__m_insert_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            var l_error: i64 = jr_concat(jr_concat(jr_str("Failed to insert "), PermissionItemsRequestHelper__uget_id(this)), jr_str(" into items table"));
-            let jcond_N74647: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            var l_error: i64 = jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Failed to insert "), PermissionItemsRequestHelper__uget_id(this)), " into items table"));
+            let jcond_N74662: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74647) {
+            if jt(jcond_N74662) {
                 jm_put_4__hSOSO(PermissionItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(PermissionItemsRequestHelper__uget_commonStrings(this)), this, jr_str("inserts()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -188,9 +189,9 @@ recursive fn PermissionItemsRequestHelper__m_delete_0(this: i64) -> i64 {
             jm_delete_1__hS(jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()), PermissionItemsRequestHelper__uget_id(this));
             if jexc != 0 { break; }
             var l_success: i64 = jr_str("Successfully deleted");
-            let jcond_N74954: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74969: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N74954) {
+            if jt(jcond_N74969) {
                 jm_putF_3__hSOS(PermissionItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("delete()"));
                 if jexc != 0 { break; }
             }
@@ -201,9 +202,9 @@ recursive fn PermissionItemsRequestHelper__m_delete_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to delete");
-            let jcond_N75131: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75146: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75131) {
+            if jt(jcond_N75146) {
                 jm_put_4__hSOSO(PermissionItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(PermissionItemsRequestHelper__uget_commonStrings(this)), this, jr_str("delete()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -220,10 +221,10 @@ recursive fn PermissionItemsRequestHelper__m_update_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_update_1__hO(jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()), l_values);
             if jexc != 0 { break; }
-            let jcond_N75479: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75494: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N75479) {
-                jm_putF_3__hSOS(PermissionItemsRequestHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), PermissionItemsRequestHelper__uget_id(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success)), this, jr_str("update()"));
+            if jt(jcond_N75494) {
+                jm_putF_3__hSOS(PermissionItemsRequestHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), PermissionItemsRequestHelper__uget_id(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success)), this, jr_str("update()"));
                 if jexc != 0 { break; }
             }
             return l_success;
@@ -232,10 +233,10 @@ recursive fn PermissionItemsRequestHelper__m_update_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            var l_error: i64 = jr_concat(jr_str("Failed to update: "), PermissionItemsRequestHelper__uget_id(this));
-            let jcond_N75781: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            var l_error: i64 = jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Failed to update: "), PermissionItemsRequestHelper__uget_id(this)));
+            let jcond_N75797: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75781) {
+            if jt(jcond_N75797) {
                 jm_put_4__hSOSO(PermissionItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(PermissionItemsRequestHelper__uget_commonStrings(this)), this, jr_str("update()"), l_e);
                 if jexc != 0 { return 0; }
             }

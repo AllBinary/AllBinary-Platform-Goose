@@ -17,6 +17,7 @@
 
 // jclass CompoundComponentView extends HttpStoreComponentView
 // jfield CompoundComponentView logUtil
+// jrefs CompoundComponentView logUtil
 var CompoundComponentView__sinit: i64 = 0;
 recursive fn CompoundComponentView__clinit() -> i64 {
     if jexc != 0 { return 0; }

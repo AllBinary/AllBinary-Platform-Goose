@@ -17,13 +17,14 @@
 
 // jclass InputAutomationBundleActivator extends Object implements BundleActivator InputAutomationBundleActivatorListenerInterface
 // jfield InputAutomationBundleActivator logUtil commonStrings
+// jrefs InputAutomationBundleActivator logUtil commonStrings
 var InputAutomationBundleActivator__sinit: i64 = 0;
 var InputAutomationBundleActivator__sv_moduleManagementThread: i64 = 0;
 recursive fn InputAutomationBundleActivator__sget_moduleManagementThread() -> i64 { InputAutomationBundleActivator__clinit(); return InputAutomationBundleActivator__sv_moduleManagementThread; }
-recursive fn InputAutomationBundleActivator__sset_moduleManagementThread(v: i64) -> i64 { InputAutomationBundleActivator__clinit(); if jexc != 0 { return 0; } InputAutomationBundleActivator__sv_moduleManagementThread = v; return v; }
+recursive fn InputAutomationBundleActivator__sset_moduleManagementThread(v: i64) -> i64 { InputAutomationBundleActivator__clinit(); if jexc != 0 { return 0; } InputAutomationBundleActivator__sv_moduleManagementThread = jr_rcSwap(InputAutomationBundleActivator__sv_moduleManagementThread, v); return v; }
 var InputAutomationBundleActivator__sv_bundleContext: i64 = 0;
 recursive fn InputAutomationBundleActivator__sget_bundleContext() -> i64 { InputAutomationBundleActivator__clinit(); return InputAutomationBundleActivator__sv_bundleContext; }
-recursive fn InputAutomationBundleActivator__sset_bundleContext(v: i64) -> i64 { InputAutomationBundleActivator__clinit(); if jexc != 0 { return 0; } InputAutomationBundleActivator__sv_bundleContext = v; return v; }
+recursive fn InputAutomationBundleActivator__sset_bundleContext(v: i64) -> i64 { InputAutomationBundleActivator__clinit(); if jexc != 0 { return 0; } InputAutomationBundleActivator__sv_bundleContext = jr_rcSwap(InputAutomationBundleActivator__sv_bundleContext, v); return v; }
 recursive fn InputAutomationBundleActivator__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InputAutomationBundleActivator__sinit == 2 { return jr_noClassDef("InputAutomationBundleActivator"); }
@@ -73,7 +74,7 @@ recursive fn InputAutomationBundleActivator__m_start_1__pO(this: i64, p_bundleCo
             if jexc != 0 { break; }
             InputAutomationBundleActivator__uset_bundleContext(this, l_bundleContext);
             if jexc != 0 { break; }
-            InputAutomationBundleActivator__sset_moduleManagementThread(Thread__new_1(InputAutomationNewBundleRunnable__new_1(this)));
+            InputAutomationBundleActivator__sset_moduleManagementThread(Thread__new_1(jr_dropArg(InputAutomationNewBundleRunnable__new_1(this))));
             if jexc != 0 { break; }
             jm_start_0(InputAutomationBundleActivator__sget_moduleManagementThread());
             if jexc != 0 { break; }
@@ -113,9 +114,9 @@ recursive fn InputAutomationBundleActivator__m_stop_1__pO(this: i64, p_context: 
     var l_context: i64 = p_context;
         jm_putF_3__hSOS(InputAutomationBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationBundleActivator__uget_commonStrings(this)), this, jr_str("stop"));
         if jexc != 0 { return 0; }
-        let jcond_N71587: i64 = jb(InputAutomationJFrame__s_getInstance_0() != 0);
+        let jcond_N71588: i64 = jb(InputAutomationJFrame__s_getInstance_0() != 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N71587) {
+        if jt(jcond_N71588) {
             InputAutomationJFrame__s_destroy_0();
             if jexc != 0 { return 0; }
         } else {

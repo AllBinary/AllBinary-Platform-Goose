@@ -17,10 +17,11 @@
 
 // jclass PathFindingInfoFactory extends BasePathFindingInfoFactory
 // jfield PathFindingInfoFactory MAX_DIRECTIONS pathFindingInfo basicGeographicMapGraph basicGeographicMapPathFinder pathFinderGraphVisitorFactoryInterface
+// jrefs PathFindingInfoFactory pathFindingInfo basicGeographicMapGraph basicGeographicMapPathFinder pathFinderGraphVisitorFactoryInterface
 var PathFindingInfoFactory__sinit: i64 = 0;
 var PathFindingInfoFactory__sv_instance: i64 = 0;
 recursive fn PathFindingInfoFactory__sget_instance() -> i64 { PathFindingInfoFactory__clinit(); return PathFindingInfoFactory__sv_instance; }
-recursive fn PathFindingInfoFactory__sset_instance(v: i64) -> i64 { PathFindingInfoFactory__clinit(); if jexc != 0 { return 0; } PathFindingInfoFactory__sv_instance = v; return v; }
+recursive fn PathFindingInfoFactory__sset_instance(v: i64) -> i64 { PathFindingInfoFactory__clinit(); if jexc != 0 { return 0; } PathFindingInfoFactory__sv_instance = jr_rcSwap(PathFindingInfoFactory__sv_instance, v); return v; }
 recursive fn PathFindingInfoFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PathFindingInfoFactory__sinit == 2 { return jr_noClassDef("PathFindingInfoFactory"); }
@@ -49,7 +50,7 @@ recursive fn PathFindingInfoFactory__s_initMax_1__pI(p_max: i64) -> i64 {
     PathFindingInfoFactory__clinit();
     if jexc != 0 { return 0; }
     var l_max: i64 = p_max;
-        PathFindingInfoFactory__sset_instance(PathFindingInfoFactory__new_2(SimplePathFinderGraphVisitorFactory__new_3(1, 1, Integer__sget_MAX_VALUE()), l_max));
+        PathFindingInfoFactory__sset_instance(PathFindingInfoFactory__new_2(jr_dropArg(SimplePathFinderGraphVisitorFactory__new_3(1, 1, Integer__sget_MAX_VALUE())), l_max));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -67,7 +68,7 @@ recursive fn PathFindingInfoFactory__init_2(this: i64, p_pathFinderGraphVisitorF
         if jexc != 0 { return 0; }
         PathFindingInfoFactory__uset_basicGeographicMapPathFinder(this, BasicGeographicMapPathFinder__new_1(l_max));
         if jexc != 0 { return 0; }
-        PathFindingInfoFactory__uset_pathFindingInfo(this, PathFindingInfo__new_3(PathFindingNodeCostInfoFactory__new_1(l_max), BasicArrayListS__new_1(1), BasicArrayListS__new_1(1)));
+        PathFindingInfoFactory__uset_pathFindingInfo(this, PathFindingInfo__new_3(jr_dropArg(PathFindingNodeCostInfoFactory__new_1(l_max)), jr_dropArg(BasicArrayListS__new_1(1)), jr_dropArg(BasicArrayListS__new_1(1))));
         if jexc != 0 { return 0; }
         PathFindingInfoFactory__uset_basicGeographicMapGraph(this, BasicGeographicMapGraph__new_1(jm_getPathFindingNodeCostInfoFactoryInterface_0(PathFindingInfoFactory__uget_pathFindingInfo(this))));
         if jexc != 0 { return 0; }
@@ -86,7 +87,7 @@ recursive fn PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this: i
     if jexc != 0 { return 0; }
     var l_geographicMapInterface: i64 = p_geographicMapInterface;
     var l_mapArray: i64 = p_mapArray;
-        var l_pathFindingInfo: i64 = PathFindingInfo__new_3(jm_getPathFindingNodeCostInfoFactoryInterface_0(PathFindingInfoFactory__uget_pathFindingInfo(this)), BasicArrayListS__new_1(1), BasicArrayListS__new_1(1));
+        var l_pathFindingInfo: i64 = PathFindingInfo__new_3(jm_getPathFindingNodeCostInfoFactoryInterface_0(PathFindingInfoFactory__uget_pathFindingInfo(this)), jr_dropArg(BasicArrayListS__new_1(1)), jr_dropArg(BasicArrayListS__new_1(1)));
         if jexc != 0 { return 0; }
         jm_init_0(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
@@ -136,20 +137,20 @@ recursive fn PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__p
         var l_costToEnd: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73034 = true;
+            var jfirst_N73040 = true;
             loop {
-                if !jfirst_N73034 {
+                if !jfirst_N73040 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73034 = false;
+                jfirst_N73040 = false;
                 if !jt(jb(l_index < PathFindingInfoFactory__uget_MAX_DIRECTIONS(this))) { break; }
             jasg(l_row, jm_getBorderingRow_2__hIO(l_basicGeographicMapUtil, l_index, l_cellPosition));
             if jexc != 0 { break; }
             jasg(l_column, jm_getBorderingColumn_2__hIO(l_basicGeographicMapUtil, l_index, l_cellPosition));
             if jexc != 0 { break; }
-            let jcond_N73162: i64 = jb(((jt(jb(l_row < jm_getRows_0(l_allBinaryTiledLayer))) && jt(jb(l_column < jm_getColumns_0(l_allBinaryTiledLayer)))) && jt(jb(l_row >= 0))) && jt(jb(l_column >= 0)));
+            let jcond_N73168: i64 = jb(((jt(jb(l_row < jm_getRows_0(l_allBinaryTiledLayer))) && jt(jb(l_column < jm_getColumns_0(l_allBinaryTiledLayer)))) && jt(jb(l_row >= 0))) && jt(jb(l_column >= 0)));
             if jexc != 0 { break; }
-            if jt(jcond_N73162) {
+            if jt(jcond_N73168) {
                 jasg(l_goingToGeographicMapCellPosition, jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row));
                 if jexc != 0 { break; }
                 jasg(l_costFromStart, jm_getTravelCost_0(l_raceTrackGeographicMapCellType));
@@ -178,21 +179,21 @@ recursive fn PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA(this: i64, 
         if jexc != 0 { return 0; }
         if true {
             var l_column: i64 = 0;
-            var jfirst_N73964 = true;
+            var jfirst_N73970 = true;
             loop {
-                if !jfirst_N73964 {
+                if !jfirst_N73970 {
                     l_column = ji(l_column + 1);
                 }
-                jfirst_N73964 = false;
+                jfirst_N73970 = false;
                 if !jt(jb(l_column < l_totalColumns)) { break; }
             if true {
                 var l_row: i64 = 0;
-                var jfirst_N73972 = true;
+                var jfirst_N73978 = true;
                 loop {
-                    if !jfirst_N73972 {
+                    if !jfirst_N73978 {
                         l_row = ji(l_row + 1);
                     }
-                    jfirst_N73972 = false;
+                    jfirst_N73978 = false;
                     if !jt(jb(l_row < l_totalRows)) { break; }
                 jm_buildPathFindingNodesForCellPosition_4__hOOAO(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray, jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row));
                 if jexc != 0 { break; }

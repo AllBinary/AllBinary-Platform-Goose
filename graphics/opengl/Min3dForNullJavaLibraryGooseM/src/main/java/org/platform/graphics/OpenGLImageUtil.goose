@@ -5,7 +5,7 @@
 var OpenGLImageUtil__sinit: i64 = 0;
 var OpenGLImageUtil__sv_instance: i64 = 0;
 recursive fn OpenGLImageUtil__sget_instance() -> i64 { OpenGLImageUtil__clinit(); return OpenGLImageUtil__sv_instance; }
-recursive fn OpenGLImageUtil__sset_instance(v: i64) -> i64 { OpenGLImageUtil__clinit(); if jexc != 0 { return 0; } OpenGLImageUtil__sv_instance = v; return v; }
+recursive fn OpenGLImageUtil__sset_instance(v: i64) -> i64 { OpenGLImageUtil__clinit(); if jexc != 0 { return 0; } OpenGLImageUtil__sv_instance = jr_rcSwap(OpenGLImageUtil__sv_instance, v); return v; }
 recursive fn OpenGLImageUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if OpenGLImageUtil__sinit == 2 { return jr_noClassDef("OpenGLImageUtil"); }
@@ -18,7 +18,7 @@ recursive fn OpenGLImageUtil__clinit() -> i64 {
 recursive fn OpenGLImageUtil__clinitBody() -> i64 {
     OpenGLImageUtilBase__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = OpenGLImageUtil__new_0(); if jexc != 0 { return 0; } OpenGLImageUtil__sv_instance = jv; }
+    if true { let jv: i64 = OpenGLImageUtil__new_0(); if jexc != 0 { return 0; } OpenGLImageUtil__sv_instance = jr_rcSwap(OpenGLImageUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn OpenGLImageUtil__initFields(this: i64) -> i64 {

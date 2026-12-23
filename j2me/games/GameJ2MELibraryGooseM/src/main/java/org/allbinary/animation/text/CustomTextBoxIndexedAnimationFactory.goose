@@ -17,6 +17,7 @@
 
 // jclass CustomTextBoxIndexedAnimationFactory extends Object implements AnimationInterfaceFactoryInterface
 // jfield CustomTextBoxIndexedAnimationFactory logUtil scaleProperties maxLength
+// jrefs CustomTextBoxIndexedAnimationFactory logUtil scaleProperties
 var CustomTextBoxIndexedAnimationFactory__sinit: i64 = 0;
 recursive fn CustomTextBoxIndexedAnimationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass SecretComposite extends BaseSecretComposite
 // jfield SecretComposite byteUtil cipher secretKey key
+// jrefs SecretComposite byteUtil cipher secretKey key
 var SecretComposite__sinit: i64 = 0;
 recursive fn SecretComposite__clinit() -> i64 {
     if jexc != 0 { return 0; }

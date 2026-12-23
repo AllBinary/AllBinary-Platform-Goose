@@ -19,7 +19,7 @@
 var GenericProfileData__sinit: i64 = 0;
 var GenericProfileData__sv_NAME: i64 = 0;
 recursive fn GenericProfileData__sget_NAME() -> i64 { GenericProfileData__clinit(); return GenericProfileData__sv_NAME; }
-recursive fn GenericProfileData__sset_NAME(v: i64) -> i64 { GenericProfileData__clinit(); if jexc != 0 { return 0; } GenericProfileData__sv_NAME = v; return v; }
+recursive fn GenericProfileData__sset_NAME(v: i64) -> i64 { GenericProfileData__clinit(); if jexc != 0 { return 0; } GenericProfileData__sv_NAME = jr_rcSwap(GenericProfileData__sv_NAME, v); return v; }
 recursive fn GenericProfileData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GenericProfileData__sinit == 2 { return jr_noClassDef("GenericProfileData"); }
@@ -32,7 +32,7 @@ recursive fn GenericProfileData__clinit() -> i64 {
 recursive fn GenericProfileData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    GenericProfileData__sv_NAME = jr_str("GENERIC_PROFILE_NAME");
+    GenericProfileData__sv_NAME = jr_rcSwap(GenericProfileData__sv_NAME, jr_str("GENERIC_PROFILE_NAME"));
     return 0;
 }
 recursive fn GenericProfileData__initFields(this: i64) -> i64 {

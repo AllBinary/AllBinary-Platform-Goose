@@ -17,6 +17,7 @@
 
 // jclass ExitRunnable extends Object implements Runnable
 // jfield ExitRunnable logUtil commonStrings midlet processor isProgress
+// jrefs ExitRunnable logUtil commonStrings midlet processor
 var ExitRunnable__sinit: i64 = 0;
 recursive fn ExitRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -90,7 +91,7 @@ recursive fn ExitRunnable__m_run_0(this: i64) -> i64 {
             }
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e2: i64 = jexc;
-                jexc = 0;
+                jexc = 0; defer jr_freeCaught(l_e2, true);
                 jm_put_4__hSOSO(ExitRunnable__uget_logUtil(this), jgetf_EXCEPTION(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }

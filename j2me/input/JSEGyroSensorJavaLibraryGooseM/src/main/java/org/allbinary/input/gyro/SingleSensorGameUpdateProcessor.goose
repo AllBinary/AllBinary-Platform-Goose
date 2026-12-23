@@ -17,6 +17,7 @@
 
 // jclass SingleSensorGameUpdateProcessor extends SensorGameUpdateProcessor
 // jfield SingleSensorGameUpdateProcessor accelerometerSensorUpdateProcessor gyroSensorUpdateProcessor
+// jrefs SingleSensorGameUpdateProcessor accelerometerSensorUpdateProcessor gyroSensorUpdateProcessor
 var SingleSensorGameUpdateProcessor__sinit: i64 = 0;
 recursive fn SingleSensorGameUpdateProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass HtmlRadioInput extends HtmlValueInput
 // jfield HtmlRadioInput CHECKED
+// jrefs HtmlRadioInput CHECKED
 var HtmlRadioInput__sinit: i64 = 0;
 recursive fn HtmlRadioInput__clinit() -> i64 {
     if jexc != 0 { return 0; }

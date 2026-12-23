@@ -17,6 +17,7 @@
 
 // jclass ViewHelper extends Object implements TransformInterface
 // jfield ViewHelper logUtil commonStrings abeClientInformation componentInterface NO_TYPE
+// jrefs ViewHelper logUtil commonStrings abeClientInformation componentInterface
 var ViewHelper__sinit: i64 = 0;
 recursive fn ViewHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -76,16 +77,16 @@ recursive fn ViewHelper__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            var l_error: i64 = jr_str("Failed to View: ");
+            var l_error: i64 = jr_str("Failed to View: "); defer jr_free(l_error);
             if jt(jb(ViewHelper__uget_componentInterface(this) != 0)) {
-                jasg(l_error, jr_concat(l_error, jr_classNameOf(ViewHelper__uget_componentInterface(this))));
+                jr_freeStore(l_error, jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_error), jr_classNameOf(ViewHelper__uget_componentInterface(this)))));
             if jexc != 0 { return 0; }
             } else {
-                l_error = jr_concat(l_error, jr_str("Unknown"));
+                jr_freeStore(l_error, jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_error), "Unknown")));
             }
-            let jcond_N72072: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72075: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72072) {
+            if jt(jcond_N72075) {
                 jm_put_4__hSOSO(ViewHelper__uget_logUtil(this), jgetf_EXCEPTION(ViewHelper__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -98,23 +99,23 @@ recursive fn ViewHelper__m_view_0(this: i64) -> i64 {
 recursive fn ViewHelper__m_toXmlDoc_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            jthrow(Exception__new_1(jr_concat(jr_str("Hmm: "), jr_strOf(jm_getDoc_0(jm_getTransformDocumentInterface_0(ViewHelper__uget_componentInterface(this)))))));
+            jthrow(Exception__new_1(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Hmm: "), jm_getDoc_0(jm_getTransformDocumentInterface_0(ViewHelper__uget_componentInterface(this)))))));
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            var l_error: i64 = jr_str("Failed to View: ");
+            var l_error: i64 = jr_str("Failed to View: "); defer jr_free(l_error);
             if jt(jb(ViewHelper__uget_componentInterface(this) != 0)) {
-                jasg(l_error, jr_concat(l_error, jr_classNameOf(ViewHelper__uget_componentInterface(this))));
+                jr_freeStore(l_error, jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_error), jr_classNameOf(ViewHelper__uget_componentInterface(this)))));
             if jexc != 0 { return 0; }
             } else {
-                l_error = jr_concat(l_error, jr_str("Unknown"));
+                jr_freeStore(l_error, jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_error), "Unknown")));
             }
-            let jcond_N72515: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72521: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72515) {
+            if jt(jcond_N72521) {
                 jm_put_4__hSOSO(ViewHelper__uget_logUtil(this), jgetf_EXCEPTION(ViewHelper__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

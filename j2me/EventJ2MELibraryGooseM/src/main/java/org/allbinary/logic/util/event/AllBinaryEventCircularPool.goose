@@ -41,7 +41,7 @@ recursive fn AllBinaryEventCircularPool__init_1(this: i64, p_max: i64) -> i64 {
     if jexc != 0 { return 0; }
     AllBinaryEventCircularPool__initFields(this);
     if jexc != 0 { return 0; }
-        AllBinaryEventCircularPool__uset_OBJECT_ARRAY(this, jr_newArray(l_max));
+        AllBinaryEventCircularPool__uset_OBJECT_ARRAY(this, jr_newArrayR(l_max));
         if jexc != 0 { return 0; }
         AllBinaryEventCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(l_max));
         if jexc != 0 { return 0; }

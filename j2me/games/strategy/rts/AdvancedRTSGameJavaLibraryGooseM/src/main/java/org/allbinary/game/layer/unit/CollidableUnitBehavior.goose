@@ -17,6 +17,7 @@
 
 // jclass CollidableUnitBehavior extends CollidableRTSBehavior
 // jfield CollidableUnitBehavior layerPartialCellPositionsUtil simpleSteeringVisitor
+// jrefs CollidableUnitBehavior layerPartialCellPositionsUtil simpleSteeringVisitor
 var CollidableUnitBehavior__sinit: i64 = 0;
 recursive fn CollidableUnitBehavior__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -219,6 +220,7 @@ recursive fn CollidableUnitBehavior__m_collideUnit_2__pOO(this: i64, p_ownerLaye
 
 // jclass SimpleSteeringVisitor extends SteeringVisitor
 // jfield SimpleSteeringVisitor jouter
+// jrefs SimpleSteeringVisitor jouter
 // jouter SimpleSteeringVisitor CollidableUnitBehavior
 var SimpleSteeringVisitor__sinit: i64 = 0;
 recursive fn SimpleSteeringVisitor__clinit() -> i64 {

@@ -17,10 +17,11 @@
 
 // jclass PersistentInputMapping extends Object
 // jfield PersistentInputMapping logUtil commonStrings enumerationUtil inputMapping inputMappingEventListenerInterface inputPersistance inputMappingEvent
+// jrefs PersistentInputMapping logUtil commonStrings enumerationUtil inputMapping inputMappingEventListenerInterface inputPersistance inputMappingEvent
 var PersistentInputMapping__sinit: i64 = 0;
 var PersistentInputMapping__sv_instance: i64 = 0;
 recursive fn PersistentInputMapping__sget_instance() -> i64 { PersistentInputMapping__clinit(); return PersistentInputMapping__sv_instance; }
-recursive fn PersistentInputMapping__sset_instance(v: i64) -> i64 { PersistentInputMapping__clinit(); if jexc != 0 { return 0; } PersistentInputMapping__sv_instance = v; return v; }
+recursive fn PersistentInputMapping__sset_instance(v: i64) -> i64 { PersistentInputMapping__clinit(); if jexc != 0 { return 0; } PersistentInputMapping__sv_instance = jr_rcSwap(PersistentInputMapping__sv_instance, v); return v; }
 recursive fn PersistentInputMapping__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PersistentInputMapping__sinit == 2 { return jr_noClassDef("PersistentInputMapping"); }
@@ -33,7 +34,7 @@ recursive fn PersistentInputMapping__clinit() -> i64 {
 recursive fn PersistentInputMapping__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } PersistentInputMapping__sv_instance = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } PersistentInputMapping__sv_instance = jr_rcSwap(PersistentInputMapping__sv_instance, jv); }
     return 0;
 }
 recursive fn PersistentInputMapping__initFields(this: i64) -> i64 {
@@ -191,17 +192,17 @@ recursive fn PersistentInputMapping__m_init_1__pO(this: i64, p_abeClientInformat
             }
         }
         if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("End - Total Loaded Keys Mapped: "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("End - Total Loaded Keys Mapped: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, jm_getTotalMapped_0(this));
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, jm_getTotalMapped_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str(" to: "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" to: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, l_totalMappedTo);
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_totalMappedTo);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)));
+        jown_stringBuffer = false; jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }

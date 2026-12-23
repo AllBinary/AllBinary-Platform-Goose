@@ -17,6 +17,7 @@
 
 // jclass LayerBounds extends Object implements BoundsChangeEventListener
 // jfield LayerBounds logUtil rectangle
+// jrefs LayerBounds logUtil rectangle
 var LayerBounds__sinit: i64 = 0;
 recursive fn LayerBounds__clinit() -> i64 {
     if jexc != 0 { return 0; }

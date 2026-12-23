@@ -17,10 +17,11 @@
 
 // jclass PaymentTransactionInterfaceFactory extends Object
 // jfield PaymentTransactionInterfaceFactory logUtil
+// jrefs PaymentTransactionInterfaceFactory logUtil
 var PaymentTransactionInterfaceFactory__sinit: i64 = 0;
 var PaymentTransactionInterfaceFactory__sv_instance: i64 = 0;
 recursive fn PaymentTransactionInterfaceFactory__sget_instance() -> i64 { PaymentTransactionInterfaceFactory__clinit(); return PaymentTransactionInterfaceFactory__sv_instance; }
-recursive fn PaymentTransactionInterfaceFactory__sset_instance(v: i64) -> i64 { PaymentTransactionInterfaceFactory__clinit(); if jexc != 0 { return 0; } PaymentTransactionInterfaceFactory__sv_instance = v; return v; }
+recursive fn PaymentTransactionInterfaceFactory__sset_instance(v: i64) -> i64 { PaymentTransactionInterfaceFactory__clinit(); if jexc != 0 { return 0; } PaymentTransactionInterfaceFactory__sv_instance = jr_rcSwap(PaymentTransactionInterfaceFactory__sv_instance, v); return v; }
 recursive fn PaymentTransactionInterfaceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PaymentTransactionInterfaceFactory__sinit == 2 { return jr_noClassDef("PaymentTransactionInterfaceFactory"); }
@@ -33,7 +34,7 @@ recursive fn PaymentTransactionInterfaceFactory__clinit() -> i64 {
 recursive fn PaymentTransactionInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PaymentTransactionInterfaceFactory__new_0(); if jexc != 0 { return 0; } PaymentTransactionInterfaceFactory__sv_instance = jv; }
+    if true { let jv: i64 = PaymentTransactionInterfaceFactory__new_0(); if jexc != 0 { return 0; } PaymentTransactionInterfaceFactory__sv_instance = jr_rcSwap(PaymentTransactionInterfaceFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn PaymentTransactionInterfaceFactory__initFields(this: i64) -> i64 {
@@ -78,7 +79,7 @@ recursive fn PaymentTransactionInterfaceFactory__m_getInstance_1__pO(this: i64, 
                 if jexc != 0 { break; }
                 return l_paymentTransactionInterface;
             }
-            jthrow(Exception__new_1(jr_concat(jr_concat(jr_str("Failed to create PaymentTransactionInterface: "), jr_str("GatewayName is: ")), l_gatewayName)));
+            jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cbA(jr_cb(), "Failed to create PaymentTransactionInterface: "), "GatewayName is: "), l_gatewayName))));
             if jexc != 0 { break; }
             break;
         }

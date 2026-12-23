@@ -17,6 +17,7 @@
 
 // jclass TransformInfoProperties extends Object
 // jfield TransformInfoProperties name label description objectFileName objectConfigFileName templateFileName
+// jrefs TransformInfoProperties name label description objectFileName objectConfigFileName templateFileName
 var TransformInfoProperties__sinit: i64 = 0;
 recursive fn TransformInfoProperties__clinit() -> i64 {
     if jexc != 0 { return 0; }

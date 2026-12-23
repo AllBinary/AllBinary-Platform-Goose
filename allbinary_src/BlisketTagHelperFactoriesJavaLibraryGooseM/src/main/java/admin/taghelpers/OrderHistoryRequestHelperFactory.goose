@@ -17,6 +17,7 @@
 
 // jclass OrderHistoryRequestHelperFactory extends TagHelperFactory
 // jfield OrderHistoryRequestHelperFactory logUtil
+// jrefs OrderHistoryRequestHelperFactory logUtil
 var OrderHistoryRequestHelperFactory__sinit: i64 = 0;
 recursive fn OrderHistoryRequestHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

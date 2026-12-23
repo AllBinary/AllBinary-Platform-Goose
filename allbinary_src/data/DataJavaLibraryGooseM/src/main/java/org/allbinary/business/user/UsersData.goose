@@ -19,7 +19,7 @@
 var UsersData__sinit: i64 = 0;
 var UsersData__sv_NAME: i64 = 0;
 recursive fn UsersData__sget_NAME() -> i64 { UsersData__clinit(); return UsersData__sv_NAME; }
-recursive fn UsersData__sset_NAME(v: i64) -> i64 { UsersData__clinit(); if jexc != 0 { return 0; } UsersData__sv_NAME = v; return v; }
+recursive fn UsersData__sset_NAME(v: i64) -> i64 { UsersData__clinit(); if jexc != 0 { return 0; } UsersData__sv_NAME = jr_rcSwap(UsersData__sv_NAME, v); return v; }
 recursive fn UsersData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UsersData__sinit == 2 { return jr_noClassDef("UsersData"); }
@@ -32,7 +32,7 @@ recursive fn UsersData__clinit() -> i64 {
 recursive fn UsersData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    UsersData__sv_NAME = jr_str("USERS_NAME");
+    UsersData__sv_NAME = jr_rcSwap(UsersData__sv_NAME, jr_str("USERS_NAME"));
     return 0;
 }
 recursive fn UsersData__initFields(this: i64) -> i64 {

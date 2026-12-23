@@ -17,6 +17,7 @@
 
 // jclass KeyFactoryInitializer extends Init
 // jfield KeyFactoryInitializer logUtil
+// jrefs KeyFactoryInitializer logUtil
 var KeyFactoryInitializer__sinit: i64 = 0;
 recursive fn KeyFactoryInitializer__clinit() -> i64 {
     if jexc != 0 { return 0; }

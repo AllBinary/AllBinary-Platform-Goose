@@ -17,6 +17,7 @@
 
 // jclass EditValidationView extends UserView implements ValidationComponentInterface
 // jfield EditValidationView logUtil
+// jrefs EditValidationView logUtil
 var EditValidationView__sinit: i64 = 0;
 recursive fn EditValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

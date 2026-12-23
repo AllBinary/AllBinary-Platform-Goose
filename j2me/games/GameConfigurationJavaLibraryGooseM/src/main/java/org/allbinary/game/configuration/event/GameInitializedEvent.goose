@@ -17,6 +17,7 @@
 
 // jclass GameInitializedEvent extends AllBinaryEventObject
 // jfield GameInitializedEvent resourceLoadingLevel level
+// jrefs GameInitializedEvent resourceLoadingLevel
 var GameInitializedEvent__sinit: i64 = 0;
 recursive fn GameInitializedEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

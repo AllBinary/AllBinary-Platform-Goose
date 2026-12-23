@@ -17,6 +17,7 @@
 
 // jclass CreditCardType extends Object
 // jfield CreditCardType name
+// jrefs CreditCardType name
 var CreditCardType__sinit: i64 = 0;
 var CreditCardType__sv_MAXLEN: i64 = 0;
 recursive fn CreditCardType__sget_MAXLEN() -> i64 { CreditCardType__clinit(); return CreditCardType__sv_MAXLEN; }
@@ -57,6 +58,7 @@ recursive fn CreditCardType__new_1(p_cardType: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
+// jnothis CreditCardType__m_toString_0
 recursive fn CreditCardType__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return CreditCardType__uget_name(this);

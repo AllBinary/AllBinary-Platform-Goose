@@ -17,6 +17,7 @@
 
 // jclass MetasValidation extends Validation implements DomNodeInterface
 // jfield MetasValidation logUtil storeFrontInterface metaValidationVector
+// jrefs MetasValidation logUtil storeFrontInterface metaValidationVector
 var MetasValidation__sinit: i64 = 0;
 recursive fn MetasValidation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -48,19 +49,19 @@ recursive fn MetasValidation__init_1(this: i64, p_storeName: i64) -> i64 {
         if jexc != 0 { return 0; }
         MetasValidation__uset_metaValidationVector(this, BasicArrayListD__new_0());
         if jexc != 0 { return 0; }
-        var l_contentValue: i64 = jr_concat(jm_getName_0(MetasValidation__uget_storeFrontInterface(this)), jr_str(" E-Commerce Site"));
+        var l_contentValue: i64 = jr_cbE(jr_cbA(jr_cbS(jr_cb(), jm_getName_0(MetasValidation__uget_storeFrontInterface(this))), " E-Commerce Site")); defer jr_drop(l_contentValue);
         if jexc != 0 { return 0; }
-        var l_keywordsMetaValidation: i64 = MetaValidation__new_4(jgetf_NAME(HtmlMetaAttributeDataFactory__s_getInstance_0()), jr_str("Keywords"), jgetf_KEYWORDS(HtmlMetaAttributeValuesData__s_getInstance_0()), l_contentValue);
+        var l_keywordsMetaValidation: i64 = MetaValidation__new_4(jgetf_NAME(HtmlMetaAttributeDataFactory__s_getInstance_0()), jr_str("Keywords"), jgetf_KEYWORDS(HtmlMetaAttributeValuesData__s_getInstance_0()), l_contentValue); var jown_keywordsMetaValidation: bool = true; defer jr_freeIf(l_keywordsMetaValidation, jown_keywordsMetaValidation);
         if jexc != 0 { return 0; }
-        var l_abstractMetaValidation: i64 = MetaValidation__new_4(jgetf_NAME(HtmlMetaAttributeDataFactory__s_getInstance_0()), jr_str("Abstract"), jgetf_ABSTRACT(HtmlMetaAttributeValuesData__s_getInstance_0()), l_contentValue);
+        var l_abstractMetaValidation: i64 = MetaValidation__new_4(jgetf_NAME(HtmlMetaAttributeDataFactory__s_getInstance_0()), jr_str("Abstract"), jgetf_ABSTRACT(HtmlMetaAttributeValuesData__s_getInstance_0()), l_contentValue); var jown_abstractMetaValidation: bool = true; defer jr_freeIf(l_abstractMetaValidation, jown_abstractMetaValidation);
         if jexc != 0 { return 0; }
-        var l_descriptionMetaValidation: i64 = MetaValidation__new_4(jgetf_NAME(HtmlMetaAttributeDataFactory__s_getInstance_0()), jr_str("Description"), jgetf_DESCRIPTION(HtmlMetaAttributeValuesData__s_getInstance_0()), l_contentValue);
+        var l_descriptionMetaValidation: i64 = MetaValidation__new_4(jgetf_NAME(HtmlMetaAttributeDataFactory__s_getInstance_0()), jr_str("Description"), jgetf_DESCRIPTION(HtmlMetaAttributeValuesData__s_getInstance_0()), l_contentValue); var jown_descriptionMetaValidation: bool = true; defer jr_freeIf(l_descriptionMetaValidation, jown_descriptionMetaValidation);
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MetasValidation__uget_metaValidationVector(this), l_keywordsMetaValidation);
+        jown_keywordsMetaValidation = false; jm_add_1__hO(MetasValidation__uget_metaValidationVector(this), l_keywordsMetaValidation);
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MetasValidation__uget_metaValidationVector(this), l_abstractMetaValidation);
+        jown_abstractMetaValidation = false; jm_add_1__hO(MetasValidation__uget_metaValidationVector(this), l_abstractMetaValidation);
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MetasValidation__uget_metaValidationVector(this), l_descriptionMetaValidation);
+        jown_descriptionMetaValidation = false; jm_add_1__hO(MetasValidation__uget_metaValidationVector(this), l_descriptionMetaValidation);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -101,9 +102,9 @@ recursive fn MetasValidation__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73951: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73961: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73951) {
+            if jt(jcond_N73961) {
                 jm_put_4__hSOSO(MetasValidation__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(MetasValidation__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -123,9 +124,9 @@ recursive fn MetasValidation__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74265: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74275: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74265) {
+            if jt(jcond_N74275) {
                 jm_put_4__hSOSO(MetasValidation__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -150,18 +151,18 @@ recursive fn MetasValidation__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i
     var l_document: i64 = p_document;
         var l_node: i64 = jm_createElement_1__hS(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        var l_metaArray: i64 = jm_toArrayType_1__hA(MetasValidation__uget_metaValidationVector(this), jr_newArray(jm_size_0(MetasValidation__uget_metaValidationVector(this))));
+        var l_metaArray: i64 = jm_toArrayType_1__hA(MetasValidation__uget_metaValidationVector(this), jr_newArrayR(jm_size_0(MetasValidation__uget_metaValidationVector(this))));
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_metaArray);
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N74806 = true;
+            var jfirst_N74816 = true;
             loop {
-                if !jfirst_N74806 {
+                if !jfirst_N74816 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N74806 = false;
+                jfirst_N74816 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_metaValidation: i64 = jr_aget(l_metaArray, l_i);
             if jexc != 0 { break; }

@@ -17,6 +17,7 @@
 
 // jclass TrueTypeFontUtilBase extends Object
 // jfield TrueTypeFontUtilBase shortPattern patternAsBytes pattern charArray _characterWidth characterArray size lastCapIndex currentFont scale CELLS_PER_ROW fontSize baseCharWidth cellSize textureSize actualCellsPerRow
+// jrefs TrueTypeFontUtilBase shortPattern patternAsBytes pattern charArray _characterWidth characterArray currentFont
 var TrueTypeFontUtilBase__sinit: i64 = 0;
 recursive fn TrueTypeFontUtilBase__clinit() -> i64 {
     if jexc != 0 { return 0; }

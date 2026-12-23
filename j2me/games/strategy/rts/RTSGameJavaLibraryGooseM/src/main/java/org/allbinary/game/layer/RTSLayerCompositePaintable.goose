@@ -17,6 +17,7 @@
 
 // jclass RTSLayerCompositePaintable extends Paintable
 // jfield RTSLayerCompositePaintable upgradeCost downGradeCost UPGRADE DOWNGRADE upgradableRTSLayerHudPaintable
+// jrefs RTSLayerCompositePaintable upgradeCost downGradeCost UPGRADE DOWNGRADE upgradableRTSLayerHudPaintable
 var RTSLayerCompositePaintable__sinit: i64 = 0;
 recursive fn RTSLayerCompositePaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -65,16 +66,16 @@ recursive fn RTSLayerCompositePaintable__m_update_1__pO(this: i64, p_rtsLayer: i
         let jcond_N76227: i64 = jm_isUpgradeable_0(l_rtsLayer);
         if jexc != 0 { return 0; }
         if jt(jcond_N76227) {
-            jm_setUpgradeCost_1__hS(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), RTSLayerCompositePaintable__uget_UPGRADE(this)), jm_getUpgradeCost_0(l_rtsLayer))));
+            jm_setUpgradeCost_1__hS(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), RTSLayerCompositePaintable__uget_UPGRADE(this)), jm_getUpgradeCost_0(l_rtsLayer))));
             if jexc != 0 { return 0; }
         } else {
             jm_setUpgradeCost_1__hS(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
             if jexc != 0 { return 0; }
         }
-        let jcond_N76419: i64 = jm_isDowngradeable_0(l_rtsLayer);
+        let jcond_N76420: i64 = jm_isDowngradeable_0(l_rtsLayer);
         if jexc != 0 { return 0; }
-        if jt(jcond_N76419) {
-            jm_setDownGradeCost_1__hS(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), RTSLayerCompositePaintable__uget_DOWNGRADE(this)), jm_getDowngradeCost_0(l_rtsLayer))));
+        if jt(jcond_N76420) {
+            jm_setDownGradeCost_1__hS(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), RTSLayerCompositePaintable__uget_DOWNGRADE(this)), jm_getDowngradeCost_0(l_rtsLayer))));
             if jexc != 0 { return 0; }
         } else {
             jm_setDownGradeCost_1__hS(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));

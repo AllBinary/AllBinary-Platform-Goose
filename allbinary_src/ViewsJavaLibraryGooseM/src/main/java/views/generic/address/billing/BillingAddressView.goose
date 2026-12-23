@@ -17,6 +17,7 @@
 
 // jclass BillingAddressView extends HttpStoreComponentView implements DomNodeInterface
 // jfield BillingAddressView logUtil request streetAddress
+// jrefs BillingAddressView logUtil request streetAddress
 var BillingAddressView__sinit: i64 = 0;
 recursive fn BillingAddressView__clinit() -> i64 {
     if jexc != 0 { return 0; }

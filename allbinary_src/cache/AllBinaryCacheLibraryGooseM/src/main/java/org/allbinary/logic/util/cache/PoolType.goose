@@ -17,6 +17,7 @@
 
 // jclass PoolType extends Object
 // jfield PoolType cacheType
+// jrefs PoolType cacheType
 var PoolType__sinit: i64 = 0;
 recursive fn PoolType__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -60,8 +61,8 @@ recursive fn PoolType__m_getCacheType_0(this: i64) -> i64 {
 }
 recursive fn PoolType__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        var l_POOL_TYPE: i64 = jr_str("PoolType: ");
-        return jr_concat(l_POOL_TYPE, jm_toString_0(jm_getCacheType_0(this)));
+        var l_POOL_TYPE: i64 = jr_str("PoolType: "); defer jr_free(l_POOL_TYPE);
+        return jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_POOL_TYPE), jm_toString_0(jm_getCacheType_0(this))));
     return 0;
 }
 

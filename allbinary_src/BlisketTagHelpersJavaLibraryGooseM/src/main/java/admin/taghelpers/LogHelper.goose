@@ -17,6 +17,7 @@
 
 // jclass LogHelper extends BasicTable
 // jfield LogHelper logUtil portion
+// jrefs LogHelper logUtil portion
 var LogHelper__sinit: i64 = 0;
 recursive fn LogHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

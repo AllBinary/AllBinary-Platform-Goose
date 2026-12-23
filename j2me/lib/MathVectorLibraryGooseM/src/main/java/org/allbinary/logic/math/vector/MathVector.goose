@@ -17,6 +17,7 @@
 
 // jclass MathVector extends Object implements MathVectorInterface
 // jfield MathVector magnitudeBasicDecimal direction resultBasicDecimal
+// jrefs MathVector magnitudeBasicDecimal resultBasicDecimal
 var MathVector__sinit: i64 = 0;
 recursive fn MathVector__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass OpenGLBitmapConfig extends Object
 // jfield OpenGLBitmapConfig bitmapConfig
+// jrefs OpenGLBitmapConfig bitmapConfig
 var OpenGLBitmapConfig__sinit: i64 = 0;
 recursive fn OpenGLBitmapConfig__clinit() -> i64 {
     if jexc != 0 { return 0; }

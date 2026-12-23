@@ -17,6 +17,7 @@
 
 // jclass HtmlForm extends Object
 // jfield HtmlForm FORMBEGIN END FORMEND ACTION GET POST METHODS METHOD method action inputs
+// jrefs HtmlForm FORMBEGIN END FORMEND ACTION GET POST METHODS METHOD method action inputs
 var HtmlForm__sinit: i64 = 0;
 recursive fn HtmlForm__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -39,7 +40,7 @@ recursive fn HtmlForm__initFields(this: i64) -> i64 {
     HtmlForm__uset_ACTION(this, jr_str("ACTION=\""));
     HtmlForm__uset_GET(this, jr_str("GET\""));
     HtmlForm__uset_POST(this, jr_str("POST\""));
-    HtmlForm__uset_METHODS(this, jr_arrayOf([HtmlForm__uget_GET(this), HtmlForm__uget_POST(this)]));
+    HtmlForm__uset_METHODS(this, jr_arrayOfR([HtmlForm__uget_GET(this), HtmlForm__uget_POST(this)]));
     HtmlForm__uset_METHOD(this, jr_str("METHOD=\""));
     return 0;
 }
@@ -87,6 +88,7 @@ recursive fn HtmlForm__m_addTable_1__pO(this: i64, p_htmlTable: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
+// jnothis HtmlForm__m_toString_0
 recursive fn HtmlForm__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
@@ -98,29 +100,29 @@ recursive fn HtmlForm__m_toString_0(this: i64) -> i64 {
         var l_inputSize: i64 = jr_alen(l_inputArray);
         if jexc != 0 { return 0; }
         l_result = HtmlForm__uget_FORMBEGIN(this);
-        l_result = jr_concat(l_result, HtmlForm__uget_METHOD(this));
-        l_result = jr_concat(l_result, HtmlForm__uget_method(this));
-        l_result = jr_concat(l_result, jr_str("\" "));
-        l_result = jr_concat(l_result, HtmlForm__uget_ACTION(this));
-        l_result = jr_concat(l_result, HtmlForm__uget_action(this));
-        l_result = jr_concat(l_result, jr_str("\" "));
-        l_result = jr_concat(l_result, HtmlForm__uget_END(this));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlForm__uget_METHOD(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlForm__uget_method(this)));
+        l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), "\" "));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlForm__uget_ACTION(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlForm__uget_action(this)));
+        l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), "\" "));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlForm__uget_END(this)));
         if true {
             var l_i: i64 = 0;
-            var jfirst_N69159 = true;
+            var jfirst_N69160 = true;
             loop {
-                if !jfirst_N69159 {
+                if !jfirst_N69160 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N69159 = false;
+                jfirst_N69160 = false;
                 if !jt(jb(l_i < l_inputSize)) { break; }
-            jasg(l_result, jr_concat(l_result, jm_toString_0(jr_aget(l_inputArray, l_i))));
+            jasg(l_result, jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), jm_toString_0(jr_aget(l_inputArray, l_i)))));
             if jexc != 0 { break; }
-            l_result = jr_concat(l_result, jr_str(" "));
+            l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), " "));
             }
         }
         if jexc != 0 { return 0; }
-        l_result = jr_concat(l_result, HtmlForm__uget_FORMEND(this));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlForm__uget_FORMEND(this)));
         return l_result;
     return 0;
 }

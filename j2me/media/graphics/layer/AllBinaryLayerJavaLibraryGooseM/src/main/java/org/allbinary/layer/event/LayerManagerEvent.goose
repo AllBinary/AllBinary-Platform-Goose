@@ -17,6 +17,7 @@
 
 // jclass LayerManagerEvent extends AllBinaryEventObject
 // jfield LayerManagerEvent layerInterface crud
+// jrefs LayerManagerEvent layerInterface crud
 var LayerManagerEvent__sinit: i64 = 0;
 recursive fn LayerManagerEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

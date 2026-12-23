@@ -3,6 +3,7 @@
 
 // jclass ABTextFieldItem extends ABTextItem
 // jfield ABTextFieldItem font
+// jrefs ABTextFieldItem font
 var ABTextFieldItem__sinit: i64 = 0;
 recursive fn ABTextFieldItem__clinit() -> i64 {
     if jexc != 0 { return 0; }

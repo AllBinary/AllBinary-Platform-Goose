@@ -17,6 +17,7 @@
 
 // jclass GeographicMapCellHistoryProgress extends GeographicMapCellHistoryProgressBase
 // jfield GeographicMapCellHistoryProgress totalVisitedArray geographicMapCellHistoryArray
+// jrefs GeographicMapCellHistoryProgress totalVisitedArray geographicMapCellHistoryArray
 var GeographicMapCellHistoryProgress__sinit: i64 = 0;
 recursive fn GeographicMapCellHistoryProgress__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass ShippingTag extends CustomTagSupport
 // jfield ShippingTag logUtil command storeName propertiesHashMap
+// jrefs ShippingTag logUtil command storeName propertiesHashMap
 var ShippingTag__sinit: i64 = 0;
 recursive fn ShippingTag__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass BasicUserRole extends Object implements Serializable
 // jfield BasicUserRole m_int_RoleId role displayValue sessionTimeout sessionInactivityTimeout
+// jrefs BasicUserRole role displayValue
 var BasicUserRole__sinit: i64 = 0;
 recursive fn BasicUserRole__clinit() -> i64 {
     if jexc != 0 { return 0; }

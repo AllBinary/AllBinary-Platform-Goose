@@ -17,6 +17,7 @@
 
 // jclass AllBinaryNoFlickerAndroidImageRotationAnimation extends ImageBaseRotationAnimation
 // jfield AllBinaryNoFlickerAndroidImageRotationAnimation imageModifierUtil androidImageUtil matrix halfWidth halfHeight increment originalImage twoImages imageToShow bufferedImageIndex
+// jrefs AllBinaryNoFlickerAndroidImageRotationAnimation imageModifierUtil androidImageUtil matrix originalImage twoImages imageToShow
 var AllBinaryNoFlickerAndroidImageRotationAnimation__sinit: i64 = 0;
 recursive fn AllBinaryNoFlickerAndroidImageRotationAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -39,7 +40,7 @@ recursive fn AllBinaryNoFlickerAndroidImageRotationAnimation__initFields(this: i
     if jexc != 0 { return 0; }
     AllBinaryNoFlickerAndroidImageRotationAnimation__uset_matrix(this, Matrix__new_0());
     if jexc != 0 { return 0; }
-    AllBinaryNoFlickerAndroidImageRotationAnimation__uset_twoImages(this, jr_newArray(2));
+    AllBinaryNoFlickerAndroidImageRotationAnimation__uset_twoImages(this, jr_newArrayR(2));
     if jexc != 0 { return 0; }
     return 0;
 }

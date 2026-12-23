@@ -17,6 +17,7 @@
 
 // jclass TestInputForMotionRectanglesResultsWorker extends Object implements MotionRectanglesResultsListener
 // jfield TestInputForMotionRectanglesResultsWorker logUtil commonStrings index running motionRectanglesVector
+// jrefs TestInputForMotionRectanglesResultsWorker logUtil commonStrings motionRectanglesVector
 var TestInputForMotionRectanglesResultsWorker__sinit: i64 = 0;
 recursive fn TestInputForMotionRectanglesResultsWorker__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -189,7 +190,7 @@ recursive fn TestInputForMotionRectanglesResultsWorker__m_run_0(this: i64) -> i6
             TestInputForMotionRectanglesResultsWorker__uset_index(this, jladd(TestInputForMotionRectanglesResultsWorker__uget_index(this), 1));
             jm_remove_1__hO(jm_getMotionRectanglesVector_0(this), l_motionRectangles);
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(TestInputForMotionRectanglesResultsWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this)));
+            jm_putF_3__hSOS(TestInputForMotionRectanglesResultsWorker__uget_logUtil(this), jr_cbE(jr_cbL(jr_cbS(jr_cb(), jgetf_ELAPSED(CommonLabels__s_getInstance_0())), jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this)));
             if jexc != 0 { break; }
             jm_putF_3__hSOS(TestInputForMotionRectanglesResultsWorker__uget_logUtil(this), jgetf_END(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this)), this, jgetf_RUN(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this)));
             if jexc != 0 { break; }

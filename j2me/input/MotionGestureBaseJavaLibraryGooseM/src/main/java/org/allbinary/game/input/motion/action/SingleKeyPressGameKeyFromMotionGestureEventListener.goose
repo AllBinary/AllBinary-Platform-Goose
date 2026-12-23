@@ -17,6 +17,7 @@
 
 // jclass SingleKeyPressGameKeyFromMotionGestureEventListener extends CompleteMotionGestureInputEventListener
 // jfield SingleKeyPressGameKeyFromMotionGestureEventListener logUtil
+// jrefs SingleKeyPressGameKeyFromMotionGestureEventListener logUtil
 var SingleKeyPressGameKeyFromMotionGestureEventListener__sinit: i64 = 0;
 recursive fn SingleKeyPressGameKeyFromMotionGestureEventListener__clinit() -> i64 {
     if jexc != 0 { return 0; }

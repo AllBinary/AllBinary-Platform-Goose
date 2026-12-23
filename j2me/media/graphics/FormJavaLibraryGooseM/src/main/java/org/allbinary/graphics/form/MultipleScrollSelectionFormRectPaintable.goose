@@ -17,6 +17,7 @@
 
 // jclass MultipleScrollSelectionFormRectPaintable extends Paintable
 // jfield MultipleScrollSelectionFormRectPaintable multipleScrollSelectionForm
+// jrefs MultipleScrollSelectionFormRectPaintable multipleScrollSelectionForm
 var MultipleScrollSelectionFormRectPaintable__sinit: i64 = 0;
 recursive fn MultipleScrollSelectionFormRectPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

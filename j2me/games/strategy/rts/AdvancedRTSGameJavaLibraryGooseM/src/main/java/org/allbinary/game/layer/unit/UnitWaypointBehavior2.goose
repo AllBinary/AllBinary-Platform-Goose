@@ -17,16 +17,17 @@
 
 // jclass UnitWaypointBehavior2 extends UnitWaypointBehavior
 // jfield UnitWaypointBehavior2 logUtil unitWaypointStrings basicColorFactory layerDistanceUtil pathFindingThreadPool progressTimeDelayHelper wanderPathsList waypointPathRunnable sensorRange closeRange nextUnvisitedPathGeographicMapCellPosition afterNextUnvisitedPathGeographicMapCellPosition waitingOnTargetPath waitingOnWaypointPath targetWithoutCachedPathLayerInterface buildingSteeringVisitor
+// jrefs UnitWaypointBehavior2 logUtil unitWaypointStrings basicColorFactory layerDistanceUtil pathFindingThreadPool progressTimeDelayHelper wanderPathsList waypointPathRunnable nextUnvisitedPathGeographicMapCellPosition afterNextUnvisitedPathGeographicMapCellPosition targetWithoutCachedPathLayerInterface buildingSteeringVisitor
 var UnitWaypointBehavior2__sinit: i64 = 0;
 var UnitWaypointBehavior2__sv_runningWaypointPathList: i64 = 0;
 recursive fn UnitWaypointBehavior2__sget_runningWaypointPathList() -> i64 { UnitWaypointBehavior2__clinit(); return UnitWaypointBehavior2__sv_runningWaypointPathList; }
-recursive fn UnitWaypointBehavior2__sset_runningWaypointPathList(v: i64) -> i64 { UnitWaypointBehavior2__clinit(); if jexc != 0 { return 0; } UnitWaypointBehavior2__sv_runningWaypointPathList = v; return v; }
+recursive fn UnitWaypointBehavior2__sset_runningWaypointPathList(v: i64) -> i64 { UnitWaypointBehavior2__clinit(); if jexc != 0 { return 0; } UnitWaypointBehavior2__sv_runningWaypointPathList = jr_rcSwap(UnitWaypointBehavior2__sv_runningWaypointPathList, v); return v; }
 var UnitWaypointBehavior2__sv_TARGET_DISTANCE: i64 = 0;
 recursive fn UnitWaypointBehavior2__sget_TARGET_DISTANCE() -> i64 { UnitWaypointBehavior2__clinit(); return UnitWaypointBehavior2__sv_TARGET_DISTANCE; }
-recursive fn UnitWaypointBehavior2__sset_TARGET_DISTANCE(v: i64) -> i64 { UnitWaypointBehavior2__clinit(); if jexc != 0 { return 0; } UnitWaypointBehavior2__sv_TARGET_DISTANCE = v; return v; }
+recursive fn UnitWaypointBehavior2__sset_TARGET_DISTANCE(v: i64) -> i64 { UnitWaypointBehavior2__clinit(); if jexc != 0 { return 0; } UnitWaypointBehavior2__sv_TARGET_DISTANCE = jr_rcSwap(UnitWaypointBehavior2__sv_TARGET_DISTANCE, v); return v; }
 var UnitWaypointBehavior2__sv_TARGET_LAYER: i64 = 0;
 recursive fn UnitWaypointBehavior2__sget_TARGET_LAYER() -> i64 { UnitWaypointBehavior2__clinit(); return UnitWaypointBehavior2__sv_TARGET_LAYER; }
-recursive fn UnitWaypointBehavior2__sset_TARGET_LAYER(v: i64) -> i64 { UnitWaypointBehavior2__clinit(); if jexc != 0 { return 0; } UnitWaypointBehavior2__sv_TARGET_LAYER = v; return v; }
+recursive fn UnitWaypointBehavior2__sset_TARGET_LAYER(v: i64) -> i64 { UnitWaypointBehavior2__clinit(); if jexc != 0 { return 0; } UnitWaypointBehavior2__sv_TARGET_LAYER = jr_rcSwap(UnitWaypointBehavior2__sv_TARGET_LAYER, v); return v; }
 recursive fn UnitWaypointBehavior2__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UnitWaypointBehavior2__sinit == 2 { return jr_noClassDef("UnitWaypointBehavior2"); }
@@ -39,9 +40,9 @@ recursive fn UnitWaypointBehavior2__clinit() -> i64 {
 recursive fn UnitWaypointBehavior2__clinitBody() -> i64 {
     UnitWaypointBehavior__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicArrayListD__new_0(); if jexc != 0 { return 0; } UnitWaypointBehavior2__sv_runningWaypointPathList = jv; }
-    UnitWaypointBehavior2__sv_TARGET_DISTANCE = jr_str("Target Distance");
-    UnitWaypointBehavior2__sv_TARGET_LAYER = jr_str("Target Layer");
+    if true { let jv: i64 = BasicArrayListD__new_0(); if jexc != 0 { return 0; } UnitWaypointBehavior2__sv_runningWaypointPathList = jr_rcSwap(UnitWaypointBehavior2__sv_runningWaypointPathList, jv); }
+    UnitWaypointBehavior2__sv_TARGET_DISTANCE = jr_rcSwap(UnitWaypointBehavior2__sv_TARGET_DISTANCE, jr_str("Target Distance"));
+    UnitWaypointBehavior2__sv_TARGET_LAYER = jr_rcSwap(UnitWaypointBehavior2__sv_TARGET_LAYER, jr_str("Target Layer"));
     return 0;
 }
 recursive fn UnitWaypointBehavior2__initFields(this: i64) -> i64 {
@@ -737,7 +738,7 @@ recursive fn UnitWaypointBehavior2__m_addWaypointFromUser_1__pO(this: i64, p_adv
         let jcond_N94541: i64 = jm_isDestroyed_0(l_advancedRTSGameLayer);
         if jexc != 0 { return 0; }
         if jt(jcond_N94541) {
-            jthrow(Exception__new_1(jr_concat(jr_str("Trying to add a dead: "), jr_strOf(l_advancedRTSGameLayer))));
+            jthrow(Exception__new_1(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Trying to add a dead: "), l_advancedRTSGameLayer))));
             if jexc != 0 { return 0; }
         }
         jm_addWaypointFromUser_2__hOO(jgetf_waypoint2LogHelperP(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this), l_advancedRTSGameLayer);
@@ -780,6 +781,7 @@ recursive fn UnitWaypointBehavior2__m_buildingChase_2__pOO(this: i64, p_allbinar
 
 // jclass BuildingSteeringVisitor extends SteeringVisitor
 // jfield BuildingSteeringVisitor jouter positionList
+// jrefs BuildingSteeringVisitor jouter positionList
 // jouter BuildingSteeringVisitor UnitWaypointBehavior2
 var BuildingSteeringVisitor__sinit: i64 = 0;
 recursive fn BuildingSteeringVisitor__clinit() -> i64 {

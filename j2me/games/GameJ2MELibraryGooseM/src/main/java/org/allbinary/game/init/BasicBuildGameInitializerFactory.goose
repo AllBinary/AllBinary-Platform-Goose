@@ -19,7 +19,7 @@
 var BasicBuildGameInitializerFactory__sinit: i64 = 0;
 var BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY: i64 = 0;
 recursive fn BasicBuildGameInitializerFactory__sget_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY() -> i64 { BasicBuildGameInitializerFactory__clinit(); return BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY; }
-recursive fn BasicBuildGameInitializerFactory__sset_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY(v: i64) -> i64 { BasicBuildGameInitializerFactory__clinit(); if jexc != 0 { return 0; } BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = v; return v; }
+recursive fn BasicBuildGameInitializerFactory__sset_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY(v: i64) -> i64 { BasicBuildGameInitializerFactory__clinit(); if jexc != 0 { return 0; } BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = jr_rcSwap(BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY, v); return v; }
 recursive fn BasicBuildGameInitializerFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicBuildGameInitializerFactory__sinit == 2 { return jr_noClassDef("BasicBuildGameInitializerFactory"); }
@@ -32,7 +32,7 @@ recursive fn BasicBuildGameInitializerFactory__clinit() -> i64 {
 recursive fn BasicBuildGameInitializerFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicBuildGameInitializerFactory__new_0(); if jexc != 0 { return 0; } BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = jv; }
+    if true { let jv: i64 = BasicBuildGameInitializerFactory__new_0(); if jexc != 0 { return 0; } BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = jr_rcSwap(BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY, jv); }
     return 0;
 }
 recursive fn BasicBuildGameInitializerFactory__initFields(this: i64) -> i64 {

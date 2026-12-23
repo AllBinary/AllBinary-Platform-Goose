@@ -17,6 +17,7 @@
 
 // jclass StoreValidationTransformTag extends ValidationTransformTag
 // jfield StoreValidationTransformTag logUtil storeName
+// jrefs StoreValidationTransformTag logUtil storeName
 var StoreValidationTransformTag__sinit: i64 = 0;
 recursive fn StoreValidationTransformTag__clinit() -> i64 {
     if jexc != 0 { return 0; }

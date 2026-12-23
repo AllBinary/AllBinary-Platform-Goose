@@ -17,10 +17,11 @@
 
 // jclass TransactionTypeFactory extends Object
 // jfield TransactionTypeFactory SALE CREDIT AUTHORIZATION DELAYEDCAPTURE VOID INQUIRY
+// jrefs TransactionTypeFactory SALE CREDIT AUTHORIZATION DELAYEDCAPTURE VOID INQUIRY
 var TransactionTypeFactory__sinit: i64 = 0;
 var TransactionTypeFactory__sv_instance: i64 = 0;
 recursive fn TransactionTypeFactory__sget_instance() -> i64 { TransactionTypeFactory__clinit(); return TransactionTypeFactory__sv_instance; }
-recursive fn TransactionTypeFactory__sset_instance(v: i64) -> i64 { TransactionTypeFactory__clinit(); if jexc != 0 { return 0; } TransactionTypeFactory__sv_instance = v; return v; }
+recursive fn TransactionTypeFactory__sset_instance(v: i64) -> i64 { TransactionTypeFactory__clinit(); if jexc != 0 { return 0; } TransactionTypeFactory__sv_instance = jr_rcSwap(TransactionTypeFactory__sv_instance, v); return v; }
 recursive fn TransactionTypeFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TransactionTypeFactory__sinit == 2 { return jr_noClassDef("TransactionTypeFactory"); }
@@ -33,7 +34,7 @@ recursive fn TransactionTypeFactory__clinit() -> i64 {
 recursive fn TransactionTypeFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = TransactionTypeFactory__new_0(); if jexc != 0 { return 0; } TransactionTypeFactory__sv_instance = jv; }
+    if true { let jv: i64 = TransactionTypeFactory__new_0(); if jexc != 0 { return 0; } TransactionTypeFactory__sv_instance = jr_rcSwap(TransactionTypeFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn TransactionTypeFactory__initFields(this: i64) -> i64 {

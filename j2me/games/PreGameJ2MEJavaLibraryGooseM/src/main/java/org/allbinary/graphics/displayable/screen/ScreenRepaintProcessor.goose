@@ -17,6 +17,7 @@
 
 // jclass ScreenRepaintProcessor extends Processor
 // jfield ScreenRepaintProcessor displayable
+// jrefs ScreenRepaintProcessor displayable
 var ScreenRepaintProcessor__sinit: i64 = 0;
 recursive fn ScreenRepaintProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

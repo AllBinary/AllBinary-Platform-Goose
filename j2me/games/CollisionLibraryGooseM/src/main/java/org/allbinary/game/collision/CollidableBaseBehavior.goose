@@ -17,6 +17,7 @@
 
 // jclass CollidableBaseBehavior extends Object implements CollidableInterface
 // jfield CollidableBaseBehavior logUtil commonStrings layerCollisionUtil collidable
+// jrefs CollidableBaseBehavior logUtil commonStrings layerCollisionUtil
 var CollidableBaseBehavior__sinit: i64 = 0;
 recursive fn CollidableBaseBehavior__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -85,7 +86,7 @@ recursive fn CollidableBaseBehavior__m_collide_2__pOO(this: i64, p_ownerLayer: i
     if jexc != 0 { return 0; }
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_allbinaryCollidableLayer: i64 = p_allbinaryCollidableLayer;
-        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(this)))));
+        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(this)))));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -17,6 +17,7 @@
 
 // jclass SpinnerAI extends BasicAI
 // jfield SpinnerAI isEven direction
+// jrefs SpinnerAI direction
 var SpinnerAI__sinit: i64 = 0;
 recursive fn SpinnerAI__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass ViewPosition extends ViewPositionBase
 // jfield ViewPosition allbinaryLayer
+// jrefs ViewPosition allbinaryLayer
 var ViewPosition__sinit: i64 = 0;
 recursive fn ViewPosition__clinit() -> i64 {
     if jexc != 0 { return 0; }

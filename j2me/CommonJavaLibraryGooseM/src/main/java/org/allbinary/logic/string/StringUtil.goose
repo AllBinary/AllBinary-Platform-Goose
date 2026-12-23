@@ -17,10 +17,11 @@
 
 // jclass StringUtil extends Object
 // jfield StringUtil INIT_STRING NULL_STRING EMPTY_STRING ONE_EMPTY_STRING_ARRAY ONE_EMPTY_STRING_ARRAY_OF_ARRAYS stringArray
+// jrefs StringUtil INIT_STRING NULL_STRING EMPTY_STRING ONE_EMPTY_STRING_ARRAY ONE_EMPTY_STRING_ARRAY_OF_ARRAYS stringArray
 var StringUtil__sinit: i64 = 0;
 var StringUtil__sv_instance: i64 = 0;
 recursive fn StringUtil__sget_instance() -> i64 { StringUtil__clinit(); return StringUtil__sv_instance; }
-recursive fn StringUtil__sset_instance(v: i64) -> i64 { StringUtil__clinit(); if jexc != 0 { return 0; } StringUtil__sv_instance = v; return v; }
+recursive fn StringUtil__sset_instance(v: i64) -> i64 { StringUtil__clinit(); if jexc != 0 { return 0; } StringUtil__sv_instance = jr_rcSwap(StringUtil__sv_instance, v); return v; }
 recursive fn StringUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if StringUtil__sinit == 2 { return jr_noClassDef("StringUtil"); }
@@ -33,7 +34,7 @@ recursive fn StringUtil__clinit() -> i64 {
 recursive fn StringUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = StringUtil__new_0(); if jexc != 0 { return 0; } StringUtil__sv_instance = jv; }
+    if true { let jv: i64 = StringUtil__new_0(); if jexc != 0 { return 0; } StringUtil__sv_instance = jr_rcSwap(StringUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn StringUtil__initFields(this: i64) -> i64 {
@@ -41,10 +42,10 @@ recursive fn StringUtil__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     StringUtil__uset_NULL_STRING(this, jr_str("null"));
     StringUtil__uset_EMPTY_STRING(this, jr_str(""));
-    StringUtil__uset_ONE_EMPTY_STRING_ARRAY(this, jr_arrayOf([StringUtil__uget_EMPTY_STRING(this)]));
-    StringUtil__uset_ONE_EMPTY_STRING_ARRAY_OF_ARRAYS(this, jr_newArray2(0, 0));
+    StringUtil__uset_ONE_EMPTY_STRING_ARRAY(this, jr_arrayOfR([StringUtil__uget_EMPTY_STRING(this)]));
+    StringUtil__uset_ONE_EMPTY_STRING_ARRAY_OF_ARRAYS(this, jr_newArray2R(0, 0));
     if jexc != 0 { return 0; }
-    StringUtil__uset_stringArray(this, jr_newArray(0));
+    StringUtil__uset_stringArray(this, jr_newArrayR(0));
     if jexc != 0 { return 0; }
     return 0;
 }

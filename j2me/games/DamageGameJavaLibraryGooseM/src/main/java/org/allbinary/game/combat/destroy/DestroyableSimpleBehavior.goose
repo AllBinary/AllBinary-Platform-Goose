@@ -17,6 +17,7 @@
 
 // jclass DestroyableSimpleBehavior extends DestroyableBaseBehavior
 // jfield DestroyableSimpleBehavior ownerLayer destroyed
+// jrefs DestroyableSimpleBehavior ownerLayer
 var DestroyableSimpleBehavior__sinit: i64 = 0;
 recursive fn DestroyableSimpleBehavior__clinit() -> i64 {
     if jexc != 0 { return 0; }

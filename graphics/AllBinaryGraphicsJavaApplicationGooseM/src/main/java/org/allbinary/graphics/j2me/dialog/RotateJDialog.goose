@@ -17,6 +17,7 @@
 
 // jclass RotateJDialog extends JDialog
 // jfield RotateJDialog logUtil hashMap angleIncrementJTextField jButton1 jLabel1 jLabel2 jPanel1 totalRotationJTextField
+// jrefs RotateJDialog logUtil hashMap angleIncrementJTextField jButton1 jLabel1 jLabel2 jPanel1 totalRotationJTextField
 var RotateJDialog__sinit: i64 = 0;
 recursive fn RotateJDialog__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -123,7 +124,7 @@ recursive fn RotateJDialog__m_jButton1ActionPerformed_1__pO(this: i64, p_evt: i6
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(RotateJDialog__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("jButton1ActionPerformed"));
@@ -143,6 +144,7 @@ recursive fn RotateJDialog__s_main_1__pA(p_args: i64) -> i64 {
 
 // jclass RotateJDialog_1 extends ActionListener
 // jfield RotateJDialog_1 jouter
+// jrefs RotateJDialog_1 jouter
 // jouter RotateJDialog_1 RotateJDialog
 fn RotateJDialog_1__clinit() -> i64 { return 0; }
 recursive fn RotateJDialog_1__initFields(this: i64) -> i64 {
@@ -168,6 +170,7 @@ recursive fn RotateJDialog_1__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> 
 
 // jclass RotateJDialog_2 extends ARunnable
 // jfield RotateJDialog_2 jouter
+// jrefs RotateJDialog_2 jouter
 // jouter RotateJDialog_2 RotateJDialog
 fn RotateJDialog_2__clinit() -> i64 { return 0; }
 recursive fn RotateJDialog_2__initFields(this: i64) -> i64 {
@@ -196,6 +199,7 @@ recursive fn RotateJDialog_2__m_run_0(this: i64) -> i64 {
 
 // jclass RotateJDialog_3 extends WindowAdapter
 // jfield RotateJDialog_3 jouter
+// jrefs RotateJDialog_3 jouter
 // jouter RotateJDialog_3 RotateJDialog_2
 fn RotateJDialog_3__clinit() -> i64 { return 0; }
 recursive fn RotateJDialog_3__initFields(this: i64) -> i64 {

@@ -3,6 +3,7 @@
 
 // jclass AndroidMediaPlayerWrapperListener extends Object
 // jfield AndroidMediaPlayerWrapperListener logUtil commonStrings androidMediaPlayerWrapper mOnBufferingUpdateListener mOnPreparedListener mOnErrorListener mOnCompletionListener
+// jrefs AndroidMediaPlayerWrapperListener logUtil commonStrings androidMediaPlayerWrapper mOnBufferingUpdateListener mOnPreparedListener mOnErrorListener mOnCompletionListener
 var AndroidMediaPlayerWrapperListener__sinit: i64 = 0;
 recursive fn AndroidMediaPlayerWrapperListener__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -78,6 +79,7 @@ recursive fn AndroidMediaPlayerWrapperListener__new_1(p_androidMediaPlayerWrappe
 
 // jclass MediaPlayerOnBufferingUpdateListener extends Object implements OnBufferingUpdateListener
 // jfield MediaPlayerOnBufferingUpdateListener jouter
+// jrefs MediaPlayerOnBufferingUpdateListener jouter
 // jouter MediaPlayerOnBufferingUpdateListener AndroidMediaPlayerWrapperListener
 var MediaPlayerOnBufferingUpdateListener__sinit: i64 = 0;
 recursive fn MediaPlayerOnBufferingUpdateListener__clinit() -> i64 {
@@ -121,6 +123,7 @@ recursive fn MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI(th
 
 // jclass MediaPlayerOnPreparedListener extends Object implements OnPreparedListener
 // jfield MediaPlayerOnPreparedListener jouter
+// jrefs MediaPlayerOnPreparedListener jouter
 // jouter MediaPlayerOnPreparedListener AndroidMediaPlayerWrapperListener
 var MediaPlayerOnPreparedListener__sinit: i64 = 0;
 recursive fn MediaPlayerOnPreparedListener__clinit() -> i64 {
@@ -163,6 +166,7 @@ recursive fn MediaPlayerOnPreparedListener__m_onPrepared_1__pO(this: i64, p_mp: 
 
 // jclass MediaPlayerOnErrorListener extends Object implements OnErrorListener
 // jfield MediaPlayerOnErrorListener jouter
+// jrefs MediaPlayerOnErrorListener jouter
 // jouter MediaPlayerOnErrorListener AndroidMediaPlayerWrapperListener
 var MediaPlayerOnErrorListener__sinit: i64 = 0;
 recursive fn MediaPlayerOnErrorListener__clinit() -> i64 {
@@ -208,6 +212,7 @@ recursive fn MediaPlayerOnErrorListener__m_onError_3__pOII(this: i64, p_mp: i64,
 
 // jclass MediaPlayerOnCompletionListener extends Object implements OnCompletionListener
 // jfield MediaPlayerOnCompletionListener jouter
+// jrefs MediaPlayerOnCompletionListener jouter
 // jouter MediaPlayerOnCompletionListener AndroidMediaPlayerWrapperListener
 var MediaPlayerOnCompletionListener__sinit: i64 = 0;
 recursive fn MediaPlayerOnCompletionListener__clinit() -> i64 {
@@ -250,6 +255,7 @@ recursive fn MediaPlayerOnCompletionListener__m_onCompletion_1__pO(this: i64, p_
 
 // jclass AndroidMediaPlayerOnBufferingUpdateListener extends MediaPlayerOnBufferingUpdateListener
 // jfield AndroidMediaPlayerOnBufferingUpdateListener jouter ON_BUFFERING_UPDATE androidMediaPlayerWrapperListener
+// jrefs AndroidMediaPlayerOnBufferingUpdateListener jouter ON_BUFFERING_UPDATE androidMediaPlayerWrapperListener
 // jouter AndroidMediaPlayerOnBufferingUpdateListener AndroidMediaPlayerWrapperListener
 var AndroidMediaPlayerOnBufferingUpdateListener__sinit: i64 = 0;
 recursive fn AndroidMediaPlayerOnBufferingUpdateListener__clinit() -> i64 {
@@ -295,7 +301,7 @@ recursive fn AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2_
     var l_i: i64 = p_i;
             var l_logUtil: i64 = LogUtil__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Update buffer: ")), l_i), jr_str("%"))), this, AndroidMediaPlayerOnBufferingUpdateListener__uget_ON_BUFFERING_UPDATE(this));
+            jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Update buffer: ")), l_i), jr_str("%"))), this, AndroidMediaPlayerOnBufferingUpdateListener__uget_ON_BUFFERING_UPDATE(this));
             if jexc != 0 { return 0; }
             jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnBufferingUpdateListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_DEVICE_UNAVAILABLE());
             if jexc != 0 { return 0; }
@@ -304,6 +310,7 @@ recursive fn AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2_
 
 // jclass AndroidMediaPlayerOnPreparedListener extends MediaPlayerOnPreparedListener
 // jfield AndroidMediaPlayerOnPreparedListener jouter ON_PREPARE androidMediaPlayerWrapperListener
+// jrefs AndroidMediaPlayerOnPreparedListener jouter ON_PREPARE androidMediaPlayerWrapperListener
 // jouter AndroidMediaPlayerOnPreparedListener AndroidMediaPlayerWrapperListener
 var AndroidMediaPlayerOnPreparedListener__sinit: i64 = 0;
 recursive fn AndroidMediaPlayerOnPreparedListener__clinit() -> i64 {
@@ -359,6 +366,7 @@ recursive fn AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO(this: i64,
 
 // jclass AndroidMediaPlayerOnErrorListener extends MediaPlayerOnErrorListener
 // jfield AndroidMediaPlayerOnErrorListener jouter ON_ERROR androidMediaPlayerWrapperListener
+// jrefs AndroidMediaPlayerOnErrorListener jouter ON_ERROR androidMediaPlayerWrapperListener
 // jouter AndroidMediaPlayerOnErrorListener AndroidMediaPlayerWrapperListener
 var AndroidMediaPlayerOnErrorListener__sinit: i64 = 0;
 recursive fn AndroidMediaPlayerOnErrorListener__clinit() -> i64 {
@@ -405,7 +413,7 @@ recursive fn AndroidMediaPlayerOnErrorListener__m_onError_3__pOII(this: i64, p_m
     var l_extra: i64 = p_extra;
             var l_logUtil: i64 = LogUtil__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str("What: ")), l_what), jr_str(" Extra: ")), l_extra)), this, AndroidMediaPlayerOnErrorListener__uget_ON_ERROR(this));
+            jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str("What: ")), l_what), jr_str(" Extra: ")), l_extra)), this, AndroidMediaPlayerOnErrorListener__uget_ON_ERROR(this));
             if jexc != 0 { return 0; }
             jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnErrorListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_ERROR());
             if jexc != 0 { return 0; }
@@ -415,6 +423,7 @@ recursive fn AndroidMediaPlayerOnErrorListener__m_onError_3__pOII(this: i64, p_m
 
 // jclass AndroidMediaPlayerOnCompletionListener extends MediaPlayerOnCompletionListener
 // jfield AndroidMediaPlayerOnCompletionListener jouter ON_COMPLETE androidMediaPlayerWrapperListener
+// jrefs AndroidMediaPlayerOnCompletionListener jouter ON_COMPLETE androidMediaPlayerWrapperListener
 // jouter AndroidMediaPlayerOnCompletionListener AndroidMediaPlayerWrapperListener
 var AndroidMediaPlayerOnCompletionListener__sinit: i64 = 0;
 recursive fn AndroidMediaPlayerOnCompletionListener__clinit() -> i64 {

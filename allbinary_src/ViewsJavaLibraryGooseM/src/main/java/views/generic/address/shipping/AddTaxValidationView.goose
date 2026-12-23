@@ -17,6 +17,7 @@
 
 // jclass AddTaxValidationView extends ShippingAddressView implements ValidationComponentInterface
 // jfield AddTaxValidationView logUtil
+// jrefs AddTaxValidationView logUtil
 var AddTaxValidationView__sinit: i64 = 0;
 recursive fn AddTaxValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

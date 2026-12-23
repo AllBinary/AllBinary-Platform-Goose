@@ -53,7 +53,7 @@ recursive fn FileWrapperUtil__s_wrapFiles_1__pA(p_files: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_files: i64 = p_files;
         loop {
-            var l_abFileArray: i64 = jr_newArray(jr_alen(l_files));
+            var l_abFileArray: i64 = jr_newArrayR(jr_alen(l_files));
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = ji(jr_alen(l_files) - 1);
@@ -78,7 +78,7 @@ recursive fn FileWrapperUtil__s_wrapFiles_1__pA(p_files: i64) -> i64 {
             jexc = 0;
             PreLogUtil__s_putSE_4__hSSSO(jr_str("Exception Wrapping Files"), jr_str("FileWrapperUtil"), jr_str("wrapFiles"), l_e);
             if jexc != 0 { return 0; }
-            return jr_newArray(0);
+            return jr_newArrayR(0);
         }
         if jexc != 0 { return 0; }
     return 0;

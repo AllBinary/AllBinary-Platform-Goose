@@ -17,6 +17,7 @@
 
 // jclass CollidableDestroyableDamageableBehavior extends CollidableBaseBehavior
 // jfield CollidableDestroyableDamageableBehavior damageUtil
+// jrefs CollidableDestroyableDamageableBehavior damageUtil
 var CollidableDestroyableDamageableBehavior__sinit: i64 = 0;
 recursive fn CollidableDestroyableDamageableBehavior__clinit() -> i64 {
     if jexc != 0 { return 0; }

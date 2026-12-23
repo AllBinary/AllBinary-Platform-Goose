@@ -19,7 +19,7 @@
 var AllBinaryNoVibration__sinit: i64 = 0;
 var AllBinaryNoVibration__sv_NO_VIBRATION: i64 = 0;
 recursive fn AllBinaryNoVibration__sget_NO_VIBRATION() -> i64 { AllBinaryNoVibration__clinit(); return AllBinaryNoVibration__sv_NO_VIBRATION; }
-recursive fn AllBinaryNoVibration__sset_NO_VIBRATION(v: i64) -> i64 { AllBinaryNoVibration__clinit(); if jexc != 0 { return 0; } AllBinaryNoVibration__sv_NO_VIBRATION = v; return v; }
+recursive fn AllBinaryNoVibration__sset_NO_VIBRATION(v: i64) -> i64 { AllBinaryNoVibration__clinit(); if jexc != 0 { return 0; } AllBinaryNoVibration__sv_NO_VIBRATION = jr_rcSwap(AllBinaryNoVibration__sv_NO_VIBRATION, v); return v; }
 recursive fn AllBinaryNoVibration__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AllBinaryNoVibration__sinit == 2 { return jr_noClassDef("AllBinaryNoVibration"); }
@@ -32,7 +32,7 @@ recursive fn AllBinaryNoVibration__clinit() -> i64 {
 recursive fn AllBinaryNoVibration__clinitBody() -> i64 {
     AllBinaryVibrationME__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AllBinaryNoVibration__new_0(); if jexc != 0 { return 0; } AllBinaryNoVibration__sv_NO_VIBRATION = jv; }
+    if true { let jv: i64 = AllBinaryNoVibration__new_0(); if jexc != 0 { return 0; } AllBinaryNoVibration__sv_NO_VIBRATION = jr_rcSwap(AllBinaryNoVibration__sv_NO_VIBRATION, jv); }
     return 0;
 }
 recursive fn AllBinaryNoVibration__initFields(this: i64) -> i64 {

@@ -17,10 +17,11 @@
 
 // jclass PageData extends Object
 // jfield PageData NAME
+// jrefs PageData NAME
 var PageData__sinit: i64 = 0;
 var PageData__sv_instance: i64 = 0;
 recursive fn PageData__sget_instance() -> i64 { PageData__clinit(); return PageData__sv_instance; }
-recursive fn PageData__sset_instance(v: i64) -> i64 { PageData__clinit(); if jexc != 0 { return 0; } PageData__sv_instance = v; return v; }
+recursive fn PageData__sset_instance(v: i64) -> i64 { PageData__clinit(); if jexc != 0 { return 0; } PageData__sv_instance = jr_rcSwap(PageData__sv_instance, v); return v; }
 recursive fn PageData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PageData__sinit == 2 { return jr_noClassDef("PageData"); }
@@ -33,7 +34,7 @@ recursive fn PageData__clinit() -> i64 {
 recursive fn PageData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PageData__new_0(); if jexc != 0 { return 0; } PageData__sv_instance = jv; }
+    if true { let jv: i64 = PageData__new_0(); if jexc != 0 { return 0; } PageData__sv_instance = jr_rcSwap(PageData__sv_instance, jv); }
     return 0;
 }
 recursive fn PageData__initFields(this: i64) -> i64 {

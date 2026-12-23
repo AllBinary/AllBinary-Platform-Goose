@@ -17,10 +17,11 @@
 
 // jclass SmallLongFactory extends Object
 // jfield SmallLongFactory NEGATIVE_MAX POSITIVE_MAX INTEGER_ARRAY STRING_ARRAY MIN lastMin lastNegativeMin
+// jrefs SmallLongFactory INTEGER_ARRAY STRING_ARRAY
 var SmallLongFactory__sinit: i64 = 0;
 var SmallLongFactory__sv_instance: i64 = 0;
 recursive fn SmallLongFactory__sget_instance() -> i64 { SmallLongFactory__clinit(); return SmallLongFactory__sv_instance; }
-recursive fn SmallLongFactory__sset_instance(v: i64) -> i64 { SmallLongFactory__clinit(); if jexc != 0 { return 0; } SmallLongFactory__sv_instance = v; return v; }
+recursive fn SmallLongFactory__sset_instance(v: i64) -> i64 { SmallLongFactory__clinit(); if jexc != 0 { return 0; } SmallLongFactory__sv_instance = jr_rcSwap(SmallLongFactory__sv_instance, v); return v; }
 recursive fn SmallLongFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if SmallLongFactory__sinit == 2 { return jr_noClassDef("SmallLongFactory"); }
@@ -33,15 +34,15 @@ recursive fn SmallLongFactory__clinit() -> i64 {
 recursive fn SmallLongFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = SmallLongFactory__new_0(); if jexc != 0 { return 0; } SmallLongFactory__sv_instance = jv; }
+    if true { let jv: i64 = SmallLongFactory__new_0(); if jexc != 0 { return 0; } SmallLongFactory__sv_instance = jr_rcSwap(SmallLongFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn SmallLongFactory__initFields(this: i64) -> i64 {
     SmallLongFactory__uset_NEGATIVE_MAX(this, 500);
     SmallLongFactory__uset_POSITIVE_MAX(this, 0x2D1);
-    SmallLongFactory__uset_INTEGER_ARRAY(this, jr_newArray(ji(SmallLongFactory__uget_NEGATIVE_MAX(this) + SmallLongFactory__uget_POSITIVE_MAX(this))));
+    SmallLongFactory__uset_INTEGER_ARRAY(this, jr_newArrayR(ji(SmallLongFactory__uget_NEGATIVE_MAX(this) + SmallLongFactory__uget_POSITIVE_MAX(this))));
     if jexc != 0 { return 0; }
-    SmallLongFactory__uset_STRING_ARRAY(this, jr_newArray(ji(SmallLongFactory__uget_NEGATIVE_MAX(this) + SmallLongFactory__uget_POSITIVE_MAX(this))));
+    SmallLongFactory__uset_STRING_ARRAY(this, jr_newArrayR(ji(SmallLongFactory__uget_NEGATIVE_MAX(this) + SmallLongFactory__uget_POSITIVE_MAX(this))));
     if jexc != 0 { return 0; }
     SmallLongFactory__uset_MIN(this, 0);
     SmallLongFactory__uset_lastMin(this, 0);

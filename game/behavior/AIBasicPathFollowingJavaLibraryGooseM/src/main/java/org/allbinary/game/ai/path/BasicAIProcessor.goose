@@ -17,6 +17,7 @@
 
 // jclass BasicAIProcessor extends Object
 // jfield BasicAIProcessor name geographicMapCellHistory geographicMapCellPositionBasicArrayList geographicMapCellPathHistoryInfo basicAI geographicMapDirectionUtil
+// jrefs BasicAIProcessor name geographicMapCellHistory geographicMapCellPositionBasicArrayList geographicMapCellPathHistoryInfo basicAI geographicMapDirectionUtil
 var BasicAIProcessor__sinit: i64 = 0;
 recursive fn BasicAIProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

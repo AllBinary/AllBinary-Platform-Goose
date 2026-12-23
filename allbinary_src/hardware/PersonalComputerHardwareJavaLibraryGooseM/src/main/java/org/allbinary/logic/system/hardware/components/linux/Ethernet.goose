@@ -17,6 +17,7 @@
 
 // jclass Ethernet extends Object implements HardwareComponentInterface EthernetInterface
 // jfield Ethernet data
+// jrefs Ethernet data
 var Ethernet__sinit: i64 = 0;
 recursive fn Ethernet__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -59,6 +60,7 @@ recursive fn Ethernet__m_compareTo_1__pO(this: i64, p_componentInterface: i64) -
         return 1;
     return 0;
 }
+// jnothis Ethernet__m_toString_0
 recursive fn Ethernet__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return Ethernet__uget_data(this);

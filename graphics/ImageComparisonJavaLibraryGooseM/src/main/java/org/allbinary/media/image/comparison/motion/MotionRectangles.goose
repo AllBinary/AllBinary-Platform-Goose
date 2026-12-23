@@ -17,6 +17,7 @@
 
 // jclass MotionRectangles extends Object
 // jfield MotionRectangles name rectangleVector imageComparisonResult MAX_PIXEL_DISTANCE_THRESHOLD
+// jrefs MotionRectangles name rectangleVector imageComparisonResult
 var MotionRectangles__sinit: i64 = 0;
 recursive fn MotionRectangles__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -47,7 +48,7 @@ recursive fn MotionRectangles__init_2(this: i64, p_name: i64, p_imageComparisonR
         MotionRectangles__uset_name(this, l_name);
         jm_setImageComparisonResult_1__hO(this, l_imageComparisonResult);
         if jexc != 0 { return 0; }
-        jm_setVector_1__hO(this, BasicArrayListD__new_0());
+        jm_setVector_1__hO(this, jr_dropArg(BasicArrayListD__new_0()));
         if jexc != 0 { return 0; }
     return 0;
 }

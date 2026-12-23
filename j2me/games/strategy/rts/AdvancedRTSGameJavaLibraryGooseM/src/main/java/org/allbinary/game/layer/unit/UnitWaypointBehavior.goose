@@ -17,6 +17,7 @@
 
 // jclass UnitWaypointBehavior extends WaypointBehaviorBase implements WaypointEventListenerInterface
 // jfield UnitWaypointBehavior commonSeps unitWaypointStrings longWeaponRange sensorAction completeTimeDelayHelper currentGeographicMapCellHistoryP lastPathGeographicMapCellPosition currentPathGeographicMapCellPosition FAKE_WAYPOINT_LAYER targetList possibleTargetList associatedAdvancedRTSGameLayer moving movingFromStopped waypointPathsListP currentTargetDistance currentTargetLayerInterfaceP trackingWaypoint repeatedToLong
+// jrefs UnitWaypointBehavior commonSeps unitWaypointStrings sensorAction completeTimeDelayHelper currentGeographicMapCellHistoryP lastPathGeographicMapCellPosition currentPathGeographicMapCellPosition FAKE_WAYPOINT_LAYER targetList possibleTargetList associatedAdvancedRTSGameLayer waypointPathsListP currentTargetLayerInterfaceP repeatedToLong
 var UnitWaypointBehavior__sinit: i64 = 0;
 recursive fn UnitWaypointBehavior__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -140,7 +141,7 @@ recursive fn UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO(this: i64, p_
                 let jcond_N81271: i64 = jm_isDestroyed_0(l_advancedRTSGameLayer);
                 if jexc != 0 { return 0; }
                 if jt(jcond_N81271) {
-                    jthrow(Exception__new_1(jr_concat(jr_str("Trying to add a dead: "), jr_strOf(l_advancedRTSGameLayer))));
+                    jthrow(Exception__new_1(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Trying to add a dead: "), l_advancedRTSGameLayer))));
                     if jexc != 0 { return 0; }
                 }
                 jm_add_1__hO(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer);
@@ -168,7 +169,7 @@ recursive fn UnitWaypointBehavior__m_insertWaypoint_2__pIO(this: i64, p_index: i
             let jcond_N81703: i64 = jm_isDestroyed_0(l_rtsLayer);
             if jexc != 0 { return 0; }
             if jt(jcond_N81703) {
-                jthrow(Exception__new_1(jr_concat(jr_str("Trying to add a dead: "), jr_strOf(l_rtsLayer))));
+                jthrow(Exception__new_1(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Trying to add a dead: "), l_rtsLayer))));
                 if jexc != 0 { return 0; }
             }
             jm_addAt_2__hIO(UnitWaypointBehavior__uget_targetList(this), l_index, l_rtsLayer);
@@ -294,7 +295,7 @@ recursive fn UnitWaypointBehavior__m_needToMove_0(this: i64) -> i64 {
         let jcond_N83968: i64 = jm_isTimeTNT_0(UnitWaypointBehavior__uget_repeatedToLong(this));
         if jexc != 0 { return 0; }
         if jt(jcond_N83968) {
-            var l_message: i64 = jr_concat(jr_str("Repeating too long: "), jm_getMovementLogicAsString_0(this));
+            var l_message: i64 = jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Repeating too long: "), jm_getMovementLogicAsString_0(this))); defer jr_drop(l_message);
             if jexc != 0 { return 0; }
             ForcedLogUtil__s_log_2__hSO(l_message, UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this));
             if jexc != 0 { return 0; }
@@ -318,9 +319,9 @@ recursive fn UnitWaypointBehavior__m_getMovementLogicAsString_0(this: i64) -> i6
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), UnitWaypointBehavior__uget_currentTargetLayerInterfaceP(this)));
         if jexc != 0 { return 0; }
-        let jcond_N84466: i64 = jb(UnitWaypointBehavior__uget_currentTargetLayerInterfaceP(this) != CollidableDestroyableDamageableLayer__s_getNullInstance_0());
+        let jcond_N84467: i64 = jb(UnitWaypointBehavior__uget_currentTargetLayerInterfaceP(this) != CollidableDestroyableDamageableLayer__s_getNullInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jcond_N84466) {
+        if jt(jcond_N84467) {
             jm_append_1__hS(l_stringBuffer, jr_str(" Target Range: "));
             if jexc != 0 { return 0; }
             jm_appendint_1__hI(l_stringBuffer, jm_getCurrentTargetDistance_0(this));

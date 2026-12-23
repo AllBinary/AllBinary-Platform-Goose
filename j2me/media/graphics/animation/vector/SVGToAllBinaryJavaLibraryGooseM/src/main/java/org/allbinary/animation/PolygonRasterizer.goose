@@ -5,7 +5,7 @@
 var PolygonRasterizer__sinit: i64 = 0;
 var PolygonRasterizer__sv_instance: i64 = 0;
 recursive fn PolygonRasterizer__sget_instance() -> i64 { PolygonRasterizer__clinit(); return PolygonRasterizer__sv_instance; }
-recursive fn PolygonRasterizer__sset_instance(v: i64) -> i64 { PolygonRasterizer__clinit(); if jexc != 0 { return 0; } PolygonRasterizer__sv_instance = v; return v; }
+recursive fn PolygonRasterizer__sset_instance(v: i64) -> i64 { PolygonRasterizer__clinit(); if jexc != 0 { return 0; } PolygonRasterizer__sv_instance = jr_rcSwap(PolygonRasterizer__sv_instance, v); return v; }
 recursive fn PolygonRasterizer__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PolygonRasterizer__sinit == 2 { return jr_noClassDef("PolygonRasterizer"); }
@@ -18,7 +18,7 @@ recursive fn PolygonRasterizer__clinit() -> i64 {
 recursive fn PolygonRasterizer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PolygonRasterizer__new_0(); if jexc != 0 { return 0; } PolygonRasterizer__sv_instance = jv; }
+    if true { let jv: i64 = PolygonRasterizer__new_0(); if jexc != 0 { return 0; } PolygonRasterizer__sv_instance = jr_rcSwap(PolygonRasterizer__sv_instance, jv); }
     return 0;
 }
 recursive fn PolygonRasterizer__initFields(this: i64) -> i64 {
@@ -87,34 +87,34 @@ recursive fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: i64, p_polyX: i6
         }
         var l_fixedPoint: i64 = FixedPoint__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_x: i64 = jr_newArray(l_numPoints);
+        var l_x: i64 = jr_newArray(l_numPoints); defer jr_free(l_x);
         if jexc != 0 { return 0; }
-        var l_y: i64 = jr_newArray(l_numPoints);
+        var l_y: i64 = jr_newArray(l_numPoints); defer jr_free(l_y);
         if jexc != 0 { return 0; }
         var l_minY: i64 = l_height;
         var l_maxY: i64 = 0;
         if true {
             var l_i: i64 = 0;
-            var jfirst_N66852 = true;
+            var jfirst_N66856 = true;
             loop {
-                if !jfirst_N66852 {
+                if !jfirst_N66856 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N66852 = false;
+                jfirst_N66856 = false;
                 if !jt(jb(l_i < l_numPoints)) { break; }
             jr_aset(l_x, l_i, jm_toInt_1__hI(l_fixedPoint, jr_aget(l_polyX, l_i)));
             if jexc != 0 { break; }
             jr_aset(l_y, l_i, jm_toInt_1__hI(l_fixedPoint, jr_aget(l_polyY, l_i)));
             if jexc != 0 { break; }
-            let jcond_N67028: i64 = jb(jr_aget(l_y, l_i) < l_minY);
+            let jcond_N67032: i64 = jb(jr_aget(l_y, l_i) < l_minY);
             if jexc != 0 { break; }
-            if jt(jcond_N67028) {
+            if jt(jcond_N67032) {
                 jasg(l_minY, jr_aget(l_y, l_i));
             if jexc != 0 { break; }
             }
-            let jcond_N67118: i64 = jb(jr_aget(l_y, l_i) > l_maxY);
+            let jcond_N67122: i64 = jb(jr_aget(l_y, l_i) > l_maxY);
             if jexc != 0 { break; }
-            if jt(jcond_N67118) {
+            if jt(jcond_N67122) {
                 jasg(l_maxY, jr_aget(l_y, l_i));
             if jexc != 0 { break; }
             }
@@ -127,26 +127,26 @@ recursive fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: i64, p_polyX: i6
         if jt(jb(l_maxY >= l_height)) {
             l_maxY = ji(l_height - 1);
         }
-        var l_scanlineX: i64 = jr_newArray(l_numPoints);
+        var l_scanlineX: i64 = jr_newArray(l_numPoints); defer jr_free(l_scanlineX);
         if jexc != 0 { return 0; }
         if true {
             var l_scanY: i64 = l_minY;
-            var jfirst_N67463 = true;
+            var jfirst_N67469 = true;
             loop {
-                if !jfirst_N67463 {
+                if !jfirst_N67469 {
                     l_scanY = ji(l_scanY + 1);
                 }
-                jfirst_N67463 = false;
+                jfirst_N67469 = false;
                 if !jt(jb(l_scanY <= l_maxY)) { break; }
             var l_intersectCount: i64 = 0;
             if true {
                 var l_i: i64 = 0;
-                var jfirst_N67500 = true;
+                var jfirst_N67506 = true;
                 loop {
-                    if !jfirst_N67500 {
+                    if !jfirst_N67506 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N67500 = false;
+                    jfirst_N67506 = false;
                     if !jt(jb(l_i < l_numPoints)) { break; }
                 var l_next: i64 = jirem((ji(l_i + 1)), l_numPoints);
                 if jexc != 0 { break; }
@@ -169,25 +169,25 @@ recursive fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: i64, p_polyX: i6
             if jexc != 0 { break; }
             if true {
                 var l_i: i64 = 0;
-                var jfirst_N68201 = true;
+                var jfirst_N68207 = true;
                 loop {
-                    if !jfirst_N68201 {
+                    if !jfirst_N68207 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N68201 = false;
+                    jfirst_N68207 = false;
                     if !jt(jb(l_i < ji(l_intersectCount - 1))) { break; }
                 if true {
                     var l_j: i64 = ji(l_i + 1);
-                    var jfirst_N68209 = true;
+                    var jfirst_N68215 = true;
                     loop {
-                        if !jfirst_N68209 {
+                        if !jfirst_N68215 {
                             l_j = ji(l_j + 1);
                         }
-                        jfirst_N68209 = false;
+                        jfirst_N68215 = false;
                         if !jt(jb(l_j < l_intersectCount)) { break; }
-                    let jcond_N68217: i64 = jb(jr_aget(l_scanlineX, l_i) > jr_aget(l_scanlineX, l_j));
+                    let jcond_N68223: i64 = jb(jr_aget(l_scanlineX, l_i) > jr_aget(l_scanlineX, l_j));
                     if jexc != 0 { break; }
-                    if jt(jcond_N68217) {
+                    if jt(jcond_N68223) {
                         var l_temp: i64 = jr_aget(l_scanlineX, l_i);
                         if jexc != 0 { break; }
                         jr_aset(l_scanlineX, l_i, jr_aget(l_scanlineX, l_j));
@@ -203,12 +203,12 @@ recursive fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: i64, p_polyX: i6
             if jexc != 0 { break; }
             if true {
                 var l_i: i64 = 0;
-                var jfirst_N68619 = true;
+                var jfirst_N68625 = true;
                 loop {
-                    if !jfirst_N68619 {
+                    if !jfirst_N68625 {
                         l_i = ji(l_i + 2);
                     }
-                    jfirst_N68619 = false;
+                    jfirst_N68625 = false;
                     if !jt(jb(l_i < l_intersectCount)) { break; }
                 if jt(jb(ji(l_i + 1) >= l_intersectCount)) {
                     break;
@@ -226,12 +226,12 @@ recursive fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: i64, p_polyX: i6
                 var l_rowOffset: i64 = ji(l_scanY * l_width);
                 if true {
                     var l_pixelX: i64 = l_startX;
-                    var jfirst_N68947 = true;
+                    var jfirst_N68953 = true;
                     loop {
-                        if !jfirst_N68947 {
+                        if !jfirst_N68953 {
                             l_pixelX = ji(l_pixelX + 1);
                         }
-                        jfirst_N68947 = false;
+                        jfirst_N68953 = false;
                         if !jt(jb(l_pixelX <= l_endX)) { break; }
                     jr_aset(l_buffer, ji(l_rowOffset + l_pixelX), l_colorRGB);
                     if jexc != 0 { break; }
@@ -251,14 +251,14 @@ recursive fn PolygonRasterizer__m_main_1__pA(this: i64, p_args: i64) -> i64 {
     var l_args: i64 = p_args;
         var l_width: i64 = 100;
         var l_height: i64 = 100;
-        var l_pathX: i64 = jr_newArray(200);
+        var l_pathX: i64 = jr_newArray(200); var jown_pathX: bool = true; defer jr_freeIf(l_pathX, jown_pathX);
         if jexc != 0 { return 0; }
         var l_pathY: i64 = jr_newArray(200);
         if jexc != 0 { return 0; }
         var l_pixelBuffer: i64 = jr_newArray(ji(l_width * l_height));
         if jexc != 0 { return 0; }
         var l_svgPath: i64 = jr_str("M 32.139812,81.554575 14.450128,74.294372 V 50.000034 25.705697 l 17.73231,-7.268329 C 41.935209,14.439788 49.953112,11.168898 50,11.168723 c 0.04689,-1.74e-4 8.064791,3.270238 17.817562,7.267583 l 17.73231,7.267899 V 50 74.295795 l -17.73231,7.2679 c -9.752771,3.997344 -17.789855,7.264116 -17.860188,7.259492 -0.07033,-0.0046 -8.088235,-3.275499 -17.817562,-7.268612 z");
-        jm_getPixelBuffer_6__hSAAAII(PolygonRasterizer__s_getInstance_0(), l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height);
+        jown_pathX = false; jm_getPixelBuffer_6__hSAAAII(PolygonRasterizer__s_getInstance_0(), l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height);
         if jexc != 0 { return 0; }
     return 0;
 }

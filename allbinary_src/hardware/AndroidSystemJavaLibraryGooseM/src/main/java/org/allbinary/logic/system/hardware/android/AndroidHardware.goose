@@ -17,6 +17,7 @@
 
 // jclass AndroidHardware extends Object implements HardwareInterface
 // jfield AndroidHardware logUtil commonStrings componentInterfaceVector PROC_BUS_INPUT_DIRECTORY DEVICES MINHARDWARE
+// jrefs AndroidHardware logUtil commonStrings componentInterfaceVector PROC_BUS_INPUT_DIRECTORY DEVICES
 var AndroidHardware__sinit: i64 = 0;
 recursive fn AndroidHardware__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -40,7 +41,7 @@ recursive fn AndroidHardware__initFields(this: i64) -> i64 {
     AndroidHardware__uset_componentInterfaceVector(this, BasicArrayListD__new_0());
     if jexc != 0 { return 0; }
     AndroidHardware__uset_PROC_BUS_INPUT_DIRECTORY(this, jr_str("/proc/bus/input/"));
-    AndroidHardware__uset_DEVICES(this, jr_concat(AndroidHardware__uget_PROC_BUS_INPUT_DIRECTORY(this), jr_str("devices/")));
+    AndroidHardware__uset_DEVICES(this, jr_cbE(jr_cbA(jr_cbS(jr_cb(), AndroidHardware__uget_PROC_BUS_INPUT_DIRECTORY(this)), "devices/")));
     AndroidHardware__uset_MINHARDWARE(this, 3);
     return 0;
 }
@@ -82,7 +83,7 @@ recursive fn AndroidHardware__m_init_1__pS(this: i64, p_filePath: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSO(AndroidHardware__uget_logUtil(this), jr_concat(jr_str("Hardware Data: "), jm_toString_0(this)), this, jgetf_INIT(AndroidHardware__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSO(AndroidHardware__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Hardware Data: "), jm_toString_0(this)))), this, jgetf_INIT(AndroidHardware__uget_commonStrings(this)), l_e);
             if jexc != 0 { break; }
             jthrow(l_e);
             if jexc != 0 { break; }
@@ -118,7 +119,7 @@ recursive fn AndroidHardware__m_get_1__pS(this: i64, p_filePath: i64) -> i64 {
             jasg(l_nextLine, jm_readLine_0(l_lineNumberReader));
             if jexc != 0 { break; }
             if jt(jb(l_nextLine != 0)) {
-                jm_add_1__hO(AndroidHardware__uget_componentInterfaceVector(this), UnknownHardware__new_1(l_nextLine));
+                jm_add_1__hO(AndroidHardware__uget_componentInterfaceVector(this), jr_dropArg(UnknownHardware__new_1(l_nextLine)));
                 if jexc != 0 { break; }
             }
         }
@@ -132,6 +133,7 @@ recursive fn AndroidHardware__m_getComponent_1__pI(this: i64, p_index: i64) -> i
         return jm_get_1__hI(AndroidHardware__uget_componentInterfaceVector(this), l_index);
     return 0;
 }
+// jnothis AndroidHardware__m_toString_0
 recursive fn AndroidHardware__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringBuilder: i64 = StringMaker__new_0();
@@ -140,12 +142,12 @@ recursive fn AndroidHardware__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71120 = true;
+            var jfirst_N71123 = true;
             loop {
-                if !jfirst_N71120 {
+                if !jfirst_N71123 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71120 = false;
+                jfirst_N71123 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_componentInterface: i64 = jm_get_1__hI(AndroidHardware__uget_componentInterfaceVector(this), l_index);
             if jexc != 0 { break; }

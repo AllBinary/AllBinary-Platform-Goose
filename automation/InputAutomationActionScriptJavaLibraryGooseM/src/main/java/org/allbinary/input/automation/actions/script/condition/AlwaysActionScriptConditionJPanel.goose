@@ -17,6 +17,7 @@
 
 // jclass AlwaysActionScriptConditionJPanel extends JPanel
 // jfield AlwaysActionScriptConditionJPanel logUtil commonStrings alwaysActionScriptConditionInterface alwaysActionJButton alwaysActionJDialog alwaysJComboBox jLabel1 jLabel2 okJButton titleJLabel
+// jrefs AlwaysActionScriptConditionJPanel logUtil commonStrings alwaysActionScriptConditionInterface alwaysActionJButton alwaysActionJDialog alwaysJComboBox jLabel1 jLabel2 okJButton titleJLabel
 var AlwaysActionScriptConditionJPanel__sinit: i64 = 0;
 recursive fn AlwaysActionScriptConditionJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -130,7 +131,7 @@ recursive fn AlwaysActionScriptConditionJPanel__m_initComponents_0(this: i64) ->
         if jexc != 0 { return 0; }
         jm_setText_1__hS(AlwaysActionScriptConditionJPanel__uget_jLabel2(this), jr_str("On:"));
         if jexc != 0 { return 0; }
-        jm_setModel_1__hO(AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox(this), DefaultComboBoxModel__new_1(jr_arrayOf([jr_str("true"), jr_str("false")])));
+        jm_setModel_1__hO(AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox(this), DefaultComboBoxModel__new_1(jr_arrayOfR([jr_str("true"), jr_str("false")])));
         if jexc != 0 { return 0; }
         var l_alwaysActionJDialogLayout: i64 = GroupLayout__new_1(jm_getContentPane_0(AlwaysActionScriptConditionJPanel__uget_alwaysActionJDialog(this)));
         if jexc != 0 { return 0; }
@@ -177,6 +178,7 @@ recursive fn AlwaysActionScriptConditionJPanel__m_alwaysActionJButtonActionPerfo
 
 // jclass AlwaysActionScriptConditionJPanel_1 extends ActionListener
 // jfield AlwaysActionScriptConditionJPanel_1 jouter
+// jrefs AlwaysActionScriptConditionJPanel_1 jouter
 // jouter AlwaysActionScriptConditionJPanel_1 AlwaysActionScriptConditionJPanel
 fn AlwaysActionScriptConditionJPanel_1__clinit() -> i64 { return 0; }
 recursive fn AlwaysActionScriptConditionJPanel_1__initFields(this: i64) -> i64 {
@@ -202,6 +204,7 @@ recursive fn AlwaysActionScriptConditionJPanel_1__m_actionPerformed_1__pO(this: 
 
 // jclass AlwaysActionScriptConditionJPanel_2 extends ActionListener
 // jfield AlwaysActionScriptConditionJPanel_2 jouter
+// jrefs AlwaysActionScriptConditionJPanel_2 jouter
 // jouter AlwaysActionScriptConditionJPanel_2 AlwaysActionScriptConditionJPanel
 fn AlwaysActionScriptConditionJPanel_2__clinit() -> i64 { return 0; }
 recursive fn AlwaysActionScriptConditionJPanel_2__initFields(this: i64) -> i64 {

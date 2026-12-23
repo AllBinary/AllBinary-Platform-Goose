@@ -17,10 +17,11 @@
 
 // jclass PaymentTransactionKeysFactory extends Object
 // jfield PaymentTransactionKeysFactory TRXTYPE TENDER ACCT EXPDATE AMT AUTHCODE MICR CHECKNUM NAME STREET CITY STATE ZIP DL EMAIL COMMENT1 COMMENT2 ORIGID PONUM DESC DESC1TO4 INVNUM SHIPTOZIP SWIPE TAXAMT COMMCARD DUTYAMT FRIEGHTAMT ORDERDATE TAXEXEMPT COUNTRYCODE CUSTCODE CVV2 ABA ACCTTYPE DISCOUNT FIRSTNAME LASTNAME SHIPFROMZIP PRENOTE CHKTYPE DOB PHONENUM SS COMPANYNAME COUNTRY FREIGHTAMT SHIPTOCITY SHIPTOFIRSTNAME SHIPTOLASTNAME SHIPTOSTATE SHIPTOSTREET SPECIAL1 SPECIAL2 SPECIAL3 PARTNER VENDOR USER PWD CHKNUM AVSADDR AVSZIP PNREF RESPMSG RESULT ORIGRESULT STATUS FRAUDCODE FRAUDMSG ERRCODE SCORE REASON1 REASON2 REASON3 EXCEPTION1 EXCEPTION2 EXCEPTION3 EXCEPTION4 EXCEPTION5 EXCEPTION6 EXCEPTION7
+// jrefs PaymentTransactionKeysFactory TRXTYPE TENDER ACCT EXPDATE AMT AUTHCODE MICR CHECKNUM NAME STREET CITY STATE ZIP DL EMAIL COMMENT1 COMMENT2 ORIGID PONUM DESC DESC1TO4 INVNUM SHIPTOZIP SWIPE TAXAMT COMMCARD DUTYAMT FRIEGHTAMT ORDERDATE TAXEXEMPT COUNTRYCODE CUSTCODE CVV2 ABA ACCTTYPE DISCOUNT FIRSTNAME LASTNAME SHIPFROMZIP PRENOTE CHKTYPE DOB PHONENUM SS COMPANYNAME COUNTRY FREIGHTAMT SHIPTOCITY SHIPTOFIRSTNAME SHIPTOLASTNAME SHIPTOSTATE SHIPTOSTREET SPECIAL1 SPECIAL2 SPECIAL3 PARTNER VENDOR USER PWD CHKNUM AVSADDR AVSZIP PNREF RESPMSG RESULT ORIGRESULT STATUS FRAUDCODE FRAUDMSG ERRCODE SCORE REASON1 REASON2 REASON3 EXCEPTION1 EXCEPTION2 EXCEPTION3 EXCEPTION4 EXCEPTION5 EXCEPTION6 EXCEPTION7
 var PaymentTransactionKeysFactory__sinit: i64 = 0;
 var PaymentTransactionKeysFactory__sv_instance: i64 = 0;
 recursive fn PaymentTransactionKeysFactory__sget_instance() -> i64 { PaymentTransactionKeysFactory__clinit(); return PaymentTransactionKeysFactory__sv_instance; }
-recursive fn PaymentTransactionKeysFactory__sset_instance(v: i64) -> i64 { PaymentTransactionKeysFactory__clinit(); if jexc != 0 { return 0; } PaymentTransactionKeysFactory__sv_instance = v; return v; }
+recursive fn PaymentTransactionKeysFactory__sset_instance(v: i64) -> i64 { PaymentTransactionKeysFactory__clinit(); if jexc != 0 { return 0; } PaymentTransactionKeysFactory__sv_instance = jr_rcSwap(PaymentTransactionKeysFactory__sv_instance, v); return v; }
 recursive fn PaymentTransactionKeysFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PaymentTransactionKeysFactory__sinit == 2 { return jr_noClassDef("PaymentTransactionKeysFactory"); }
@@ -33,7 +34,7 @@ recursive fn PaymentTransactionKeysFactory__clinit() -> i64 {
 recursive fn PaymentTransactionKeysFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PaymentTransactionKeysFactory__new_0(); if jexc != 0 { return 0; } PaymentTransactionKeysFactory__sv_instance = jv; }
+    if true { let jv: i64 = PaymentTransactionKeysFactory__new_0(); if jexc != 0 { return 0; } PaymentTransactionKeysFactory__sv_instance = jr_rcSwap(PaymentTransactionKeysFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn PaymentTransactionKeysFactory__initFields(this: i64) -> i64 {

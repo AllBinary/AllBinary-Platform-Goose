@@ -17,6 +17,7 @@
 
 // jclass TextAnimation extends IndexedAnimation implements UpdateMyFontInterface
 // jfield TextAnimation updateMyFontProcessor myFontProcessor textArrayP anchor fontHeight offsetY textChangeListener
+// jrefs TextAnimation updateMyFontProcessor myFontProcessor textArrayP textChangeListener
 var TextAnimation__sinit: i64 = 0;
 recursive fn TextAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -165,25 +166,25 @@ recursive fn TextAnimation__m_setText_1__pS(this: i64, p_text: i64) -> i64 {
         let jcond_N78539: i64 = jb(jm_size_0(l_list) > 0);
         if jexc != 0 { return 0; }
         if jt(jcond_N78539) {
-            var l_textArray: i64 = jr_newArray(jm_size_0(l_list));
+            var l_textArray: i64 = jr_newArrayR(jm_size_0(l_list)); var jown_textArray: bool = true; defer jr_freeIf(l_textArray, jown_textArray);
             if jexc != 0 { return 0; }
             var l_size: i64 = jm_size_0(l_list);
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N78779 = true;
+                var jfirst_N78782 = true;
                 loop {
-                    if !jfirst_N78779 {
+                    if !jfirst_N78782 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N78779 = false;
+                    jfirst_N78782 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jr_aset(l_textArray, l_index, jm_get_1__hI(l_list, l_index));
                 if jexc != 0 { break; }
                 }
             }
             if jexc != 0 { return 0; }
-            TextAnimation__uset_textArrayP(this, l_textArray);
+            jown_textArray = false; TextAnimation__uset_textArrayP(this, l_textArray);
         } else {
             TextAnimation__uset_textArrayP(this, jgetf_ONE_EMPTY_STRING_ARRAY(StringUtil__s_getInstance_0()));
             if jexc != 0 { return 0; }

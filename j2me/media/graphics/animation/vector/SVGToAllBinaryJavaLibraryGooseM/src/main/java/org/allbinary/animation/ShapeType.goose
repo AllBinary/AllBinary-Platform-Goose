@@ -17,6 +17,7 @@
 
 // jclass ShapeType extends Object
 // jfield ShapeType name
+// jrefs ShapeType name
 var ShapeType__sinit: i64 = 0;
 recursive fn ShapeType__clinit() -> i64 {
     if jexc != 0 { return 0; }

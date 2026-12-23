@@ -17,6 +17,7 @@
 
 // jclass KeyValueDrawString extends Object implements UpdateMyFontInterface
 // jfield KeyValueDrawString myFontProcessor LABEL labelX valueX value
+// jrefs KeyValueDrawString myFontProcessor LABEL value
 var KeyValueDrawString__sinit: i64 = 0;
 recursive fn KeyValueDrawString__clinit() -> i64 {
     if jexc != 0 { return 0; }

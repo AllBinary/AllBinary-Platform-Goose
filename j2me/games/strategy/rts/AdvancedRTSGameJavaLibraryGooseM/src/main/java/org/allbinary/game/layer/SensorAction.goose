@@ -17,6 +17,7 @@
 
 // jclass SensorAction extends Object
 // jfield SensorAction name
+// jrefs SensorAction name
 var SensorAction__sinit: i64 = 0;
 recursive fn SensorAction__clinit() -> i64 {
     if jexc != 0 { return 0; }

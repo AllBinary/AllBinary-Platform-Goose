@@ -17,6 +17,7 @@
 
 // jclass GeographicMapCellPositionEvent extends AllBinaryEventObject
 // jfield GeographicMapCellPositionEvent geographicMapCellPosition
+// jrefs GeographicMapCellPositionEvent geographicMapCellPosition
 var GeographicMapCellPositionEvent__sinit: i64 = 0;
 recursive fn GeographicMapCellPositionEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

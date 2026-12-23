@@ -17,10 +17,11 @@
 
 // jclass GeographicPathFinderBase extends Object
 // jfield GeographicPathFinderBase commonStrings
+// jrefs GeographicPathFinderBase commonStrings
 var GeographicPathFinderBase__sinit: i64 = 0;
 var GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE: i64 = 0;
 recursive fn GeographicPathFinderBase__sget_NULL_GEOGRAPHIC_PATH_FINDER_BASE() -> i64 { GeographicPathFinderBase__clinit(); return GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE; }
-recursive fn GeographicPathFinderBase__sset_NULL_GEOGRAPHIC_PATH_FINDER_BASE(v: i64) -> i64 { GeographicPathFinderBase__clinit(); if jexc != 0 { return 0; } GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = v; return v; }
+recursive fn GeographicPathFinderBase__sset_NULL_GEOGRAPHIC_PATH_FINDER_BASE(v: i64) -> i64 { GeographicPathFinderBase__clinit(); if jexc != 0 { return 0; } GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = jr_rcSwap(GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE, v); return v; }
 recursive fn GeographicPathFinderBase__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GeographicPathFinderBase__sinit == 2 { return jr_noClassDef("GeographicPathFinderBase"); }
@@ -33,7 +34,7 @@ recursive fn GeographicPathFinderBase__clinit() -> i64 {
 recursive fn GeographicPathFinderBase__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GeographicPathFinderBase__new_0(); if jexc != 0 { return 0; } GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = jv; }
+    if true { let jv: i64 = GeographicPathFinderBase__new_0(); if jexc != 0 { return 0; } GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = jr_rcSwap(GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE, jv); }
     return 0;
 }
 recursive fn GeographicPathFinderBase__initFields(this: i64) -> i64 {

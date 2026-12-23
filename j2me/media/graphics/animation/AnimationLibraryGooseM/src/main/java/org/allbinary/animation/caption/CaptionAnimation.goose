@@ -17,6 +17,7 @@
 
 // jclass CaptionAnimation extends Animation
 // jfield CaptionAnimation animationInterface overlayAnimationInterface captionDx captionDy dx dy
+// jrefs CaptionAnimation animationInterface overlayAnimationInterface
 var CaptionAnimation__sinit: i64 = 0;
 recursive fn CaptionAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

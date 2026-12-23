@@ -17,6 +17,7 @@
 
 // jclass CollidableDamageWeaponBehavior extends CollidableDestroyableDamageableBehavior
 // jfield CollidableDamageWeaponBehavior collided collisionHelper
+// jrefs CollidableDamageWeaponBehavior collisionHelper
 var CollidableDamageWeaponBehavior__sinit: i64 = 0;
 recursive fn CollidableDamageWeaponBehavior__clinit() -> i64 {
     if jexc != 0 { return 0; }

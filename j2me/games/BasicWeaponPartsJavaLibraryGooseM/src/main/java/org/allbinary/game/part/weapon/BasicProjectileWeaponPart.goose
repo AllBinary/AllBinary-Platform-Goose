@@ -17,6 +17,7 @@
 
 // jclass BasicProjectileWeaponPart extends BasicWeaponPart
 // jfield BasicProjectileWeaponPart weaponLayerCircularStaticPool
+// jrefs BasicProjectileWeaponPart weaponLayerCircularStaticPool
 var BasicProjectileWeaponPart__sinit: i64 = 0;
 recursive fn BasicProjectileWeaponPart__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass MagicGameObject extends MeteredGameObject implements MagicGameObjectInterface
 // jfield MagicGameObject MP_LABEL
+// jrefs MagicGameObject MP_LABEL
 var MagicGameObject__sinit: i64 = 0;
 recursive fn MagicGameObject__clinit() -> i64 {
     if jexc != 0 { return 0; }

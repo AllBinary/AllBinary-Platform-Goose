@@ -19,10 +19,10 @@
 var CustomLoaderHelperFactory__sinit: i64 = 0;
 var CustomLoaderHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn CustomLoaderHelperFactory__sget_CLASSNAME() -> i64 { CustomLoaderHelperFactory__clinit(); return CustomLoaderHelperFactory__sv_CLASSNAME; }
-recursive fn CustomLoaderHelperFactory__sset_CLASSNAME(v: i64) -> i64 { CustomLoaderHelperFactory__clinit(); if jexc != 0 { return 0; } CustomLoaderHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn CustomLoaderHelperFactory__sset_CLASSNAME(v: i64) -> i64 { CustomLoaderHelperFactory__clinit(); if jexc != 0 { return 0; } CustomLoaderHelperFactory__sv_CLASSNAME = jr_rcSwap(CustomLoaderHelperFactory__sv_CLASSNAME, v); return v; }
 var CustomLoaderHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn CustomLoaderHelperFactory__sget_FACTORYNAME() -> i64 { CustomLoaderHelperFactory__clinit(); return CustomLoaderHelperFactory__sv_FACTORYNAME; }
-recursive fn CustomLoaderHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { CustomLoaderHelperFactory__clinit(); if jexc != 0 { return 0; } CustomLoaderHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn CustomLoaderHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { CustomLoaderHelperFactory__clinit(); if jexc != 0 { return 0; } CustomLoaderHelperFactory__sv_FACTORYNAME = jr_rcSwap(CustomLoaderHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn CustomLoaderHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CustomLoaderHelperFactory__sinit == 2 { return jr_noClassDef("CustomLoaderHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn CustomLoaderHelperFactory__clinit() -> i64 {
 recursive fn CustomLoaderHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    CustomLoaderHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.CustomLoaderHelper");
-    CustomLoaderHelperFactory__sv_FACTORYNAME = jr_str("CustomLoaderHelperFactory");
+    CustomLoaderHelperFactory__sv_CLASSNAME = jr_rcSwap(CustomLoaderHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.CustomLoaderHelper"));
+    CustomLoaderHelperFactory__sv_FACTORYNAME = jr_rcSwap(CustomLoaderHelperFactory__sv_FACTORYNAME, jr_str("CustomLoaderHelperFactory"));
     return 0;
 }
 recursive fn CustomLoaderHelperFactory__initFields(this: i64) -> i64 {

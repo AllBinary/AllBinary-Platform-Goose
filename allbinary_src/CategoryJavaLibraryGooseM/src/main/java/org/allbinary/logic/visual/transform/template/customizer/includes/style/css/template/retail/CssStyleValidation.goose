@@ -17,6 +17,7 @@
 
 // jclass CssStyleValidation extends Validation implements DomNodeInterface
 // jfield CssStyleValidation logUtil cssStyleElementVector
+// jrefs CssStyleValidation logUtil cssStyleElementVector
 var CssStyleValidation__sinit: i64 = 0;
 recursive fn CssStyleValidation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -127,7 +128,7 @@ recursive fn CssStyleValidation__m_isValid_0(this: i64) -> i64 {
             let jcond_N72528: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
             if jt(jcond_N72528) {
-                jm_putF_3__hSOS(CssStyleValidation__uget_logUtil(this), jr_concat(jr_str("End: "), jr_strOf(l_isValid)), this, jgetf_IS_VALID(CssStyleValidation__uget_commonStrings(this)));
+                jm_putF_3__hSOS(CssStyleValidation__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "End: "), l_isValid))), this, jgetf_IS_VALID(CssStyleValidation__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
             return l_isValid;
@@ -136,9 +137,9 @@ recursive fn CssStyleValidation__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N72704: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72705: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72704) {
+            if jt(jcond_N72705) {
                 jm_put_4__hSOSO(CssStyleValidation__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(CssStyleValidation__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -158,9 +159,9 @@ recursive fn CssStyleValidation__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73010: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73011: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73010) {
+            if jt(jcond_N73011) {
                 jm_put_4__hSOSO(CssStyleValidation__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -193,12 +194,12 @@ recursive fn CssStyleValidation__m_toXmlNode_1__pO(this: i64, p_document: i64) -
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N73540 = true;
+            var jfirst_N73541 = true;
             loop {
-                if !jfirst_N73540 {
+                if !jfirst_N73541 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N73540 = false;
+                jfirst_N73541 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_styleDomNodeInterface: i64 = jm_get_1__hI(CssStyleValidation__uget_cssStyleElementVector(this), l_i);
             if jexc != 0 { break; }

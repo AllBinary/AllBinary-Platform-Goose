@@ -19,7 +19,7 @@
 var DragVelocityBehavior__sinit: i64 = 0;
 var DragVelocityBehavior__sv_instance: i64 = 0;
 recursive fn DragVelocityBehavior__sget_instance() -> i64 { DragVelocityBehavior__clinit(); return DragVelocityBehavior__sv_instance; }
-recursive fn DragVelocityBehavior__sset_instance(v: i64) -> i64 { DragVelocityBehavior__clinit(); if jexc != 0 { return 0; } DragVelocityBehavior__sv_instance = v; return v; }
+recursive fn DragVelocityBehavior__sset_instance(v: i64) -> i64 { DragVelocityBehavior__clinit(); if jexc != 0 { return 0; } DragVelocityBehavior__sv_instance = jr_rcSwap(DragVelocityBehavior__sv_instance, v); return v; }
 recursive fn DragVelocityBehavior__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if DragVelocityBehavior__sinit == 2 { return jr_noClassDef("DragVelocityBehavior"); }
@@ -32,7 +32,7 @@ recursive fn DragVelocityBehavior__clinit() -> i64 {
 recursive fn DragVelocityBehavior__clinitBody() -> i64 {
     VelocityBehaviorBase__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = DragVelocityBehavior__new_0(); if jexc != 0 { return 0; } DragVelocityBehavior__sv_instance = jv; }
+    if true { let jv: i64 = DragVelocityBehavior__new_0(); if jexc != 0 { return 0; } DragVelocityBehavior__sv_instance = jr_rcSwap(DragVelocityBehavior__sv_instance, jv); }
     return 0;
 }
 recursive fn DragVelocityBehavior__initFields(this: i64) -> i64 {

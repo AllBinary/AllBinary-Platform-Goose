@@ -17,6 +17,7 @@
 
 // jclass BasicItem extends Object implements ItemInterface
 // jfield BasicItem logUtil commonStrings basicItemData itemId number inBaskets weight enabled newOrUsed summary distributor idUsedByDistributor producedBy productionDate startProductionDate description keywords category type smallImage mediumImage largeImage price comment customs downloads groups options permissions specials downloadable timeEntered lastModified
+// jrefs BasicItem logUtil commonStrings basicItemData itemId number inBaskets weight enabled newOrUsed summary distributor idUsedByDistributor producedBy productionDate startProductionDate description keywords category type smallImage mediumImage largeImage price comment customs downloads groups options permissions specials timeEntered lastModified
 var BasicItem__sinit: i64 = 0;
 recursive fn BasicItem__clinit() -> i64 {
     if jexc != 0 { return 0; }

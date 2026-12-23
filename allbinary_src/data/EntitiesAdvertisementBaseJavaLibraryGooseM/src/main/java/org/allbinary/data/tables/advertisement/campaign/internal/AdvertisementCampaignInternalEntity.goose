@@ -17,6 +17,7 @@
 
 // jclass AdvertisementCampaignInternalEntity extends AbSqlBean implements AdvertisementCampaignInternalEntityInterface
 // jfield AdvertisementCampaignInternalEntity logUtil tableName
+// jrefs AdvertisementCampaignInternalEntity logUtil tableName
 var AdvertisementCampaignInternalEntity__sinit: i64 = 0;
 recursive fn AdvertisementCampaignInternalEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -92,23 +93,23 @@ recursive fn AdvertisementCampaignInternalEntity__m_getCampaignsInStore_1__pS(th
         if jexc != 0 { return 0; }
         var l_hashMapVector: i64 = AbSqlBean__m_getRows_1__hO(this, l_keysAndValues);
         if jexc != 0 { return 0; }
-        var l_vector: i64 = BasicArrayListD__new_0();
+        var l_vector: i64 = BasicArrayListD__new_0(); var jown_vector: bool = true; defer jr_freeIf(l_vector, jown_vector);
         if jexc != 0 { return 0; }
         var l_size: i64 = jm_size_0(l_hashMapVector);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74408 = true;
+            var jfirst_N74410 = true;
             loop {
-                if !jfirst_N74408 {
+                if !jfirst_N74410 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74408 = false;
+                jfirst_N74410 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_hashMap: i64 = jm_get_1__hI(l_hashMapVector, l_index);
             if jexc != 0 { break; }
             if jt(jb(l_hashMap != 0)) {
-                jm_add_1__hO(l_vector, AdvertisementCampaign__new_1(l_hashMap));
+                jown_vector = false; jm_add_1__hO(l_vector, AdvertisementCampaign__new_1(l_hashMap));
                 if jexc != 0 { break; }
             }
             }

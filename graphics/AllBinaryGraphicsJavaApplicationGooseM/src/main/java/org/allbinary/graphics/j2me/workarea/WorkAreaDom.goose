@@ -17,16 +17,17 @@
 
 // jclass WorkAreaDom extends Object
 // jfield WorkAreaDom name canvasNodeList
+// jrefs WorkAreaDom name canvasNodeList
 var WorkAreaDom__sinit: i64 = 0;
 var WorkAreaDom__sv_WORKAREA: i64 = 0;
 recursive fn WorkAreaDom__sget_WORKAREA() -> i64 { WorkAreaDom__clinit(); return WorkAreaDom__sv_WORKAREA; }
-recursive fn WorkAreaDom__sset_WORKAREA(v: i64) -> i64 { WorkAreaDom__clinit(); if jexc != 0 { return 0; } WorkAreaDom__sv_WORKAREA = v; return v; }
+recursive fn WorkAreaDom__sset_WORKAREA(v: i64) -> i64 { WorkAreaDom__clinit(); if jexc != 0 { return 0; } WorkAreaDom__sv_WORKAREA = jr_rcSwap(WorkAreaDom__sv_WORKAREA, v); return v; }
 var WorkAreaDom__sv_NAME: i64 = 0;
 recursive fn WorkAreaDom__sget_NAME() -> i64 { WorkAreaDom__clinit(); return WorkAreaDom__sv_NAME; }
-recursive fn WorkAreaDom__sset_NAME(v: i64) -> i64 { WorkAreaDom__clinit(); if jexc != 0 { return 0; } WorkAreaDom__sv_NAME = v; return v; }
+recursive fn WorkAreaDom__sset_NAME(v: i64) -> i64 { WorkAreaDom__clinit(); if jexc != 0 { return 0; } WorkAreaDom__sv_NAME = jr_rcSwap(WorkAreaDom__sv_NAME, v); return v; }
 var WorkAreaDom__sv_FRAMES: i64 = 0;
 recursive fn WorkAreaDom__sget_FRAMES() -> i64 { WorkAreaDom__clinit(); return WorkAreaDom__sv_FRAMES; }
-recursive fn WorkAreaDom__sset_FRAMES(v: i64) -> i64 { WorkAreaDom__clinit(); if jexc != 0 { return 0; } WorkAreaDom__sv_FRAMES = v; return v; }
+recursive fn WorkAreaDom__sset_FRAMES(v: i64) -> i64 { WorkAreaDom__clinit(); if jexc != 0 { return 0; } WorkAreaDom__sv_FRAMES = jr_rcSwap(WorkAreaDom__sv_FRAMES, v); return v; }
 recursive fn WorkAreaDom__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if WorkAreaDom__sinit == 2 { return jr_noClassDef("WorkAreaDom"); }
@@ -39,9 +40,9 @@ recursive fn WorkAreaDom__clinit() -> i64 {
 recursive fn WorkAreaDom__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    WorkAreaDom__sv_WORKAREA = jr_str("workArea");
-    WorkAreaDom__sv_NAME = jr_str("name");
-    WorkAreaDom__sv_FRAMES = jr_str("frames");
+    WorkAreaDom__sv_WORKAREA = jr_rcSwap(WorkAreaDom__sv_WORKAREA, jr_str("workArea"));
+    WorkAreaDom__sv_NAME = jr_rcSwap(WorkAreaDom__sv_NAME, jr_str("name"));
+    WorkAreaDom__sv_FRAMES = jr_rcSwap(WorkAreaDom__sv_FRAMES, jr_str("frames"));
     return 0;
 }
 recursive fn WorkAreaDom__initFields(this: i64) -> i64 {
@@ -69,7 +70,7 @@ recursive fn WorkAreaDom__init_1(this: i64, p_document: i64) -> i64 {
                 WorkAreaDom__uset_name(this, jm_getNodeValue_0(l_nameTextNode));
                 if jexc != 0 { return 0; }
             } else {
-                jthrow(Exception__new_1(jr_concat(jr_str("Wrong Number of WorkAreas: "), jr_strOfLong(l_numberOfworkAreas))));
+                jthrow(Exception__new_1(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Wrong Number of WorkAreas: "), l_numberOfworkAreas))));
                 if jexc != 0 { return 0; }
             }
             WorkAreaDom__uset_canvasNodeList(this, jm_getChildrenWithoutTextNodes_2__hSO(DomHelper__s_getInstance_0(), WorkAreaDom__sget_FRAMES(), jm_getChildNodes_0(jm_item_1__hI(l_workAreaNodeList, 0))));

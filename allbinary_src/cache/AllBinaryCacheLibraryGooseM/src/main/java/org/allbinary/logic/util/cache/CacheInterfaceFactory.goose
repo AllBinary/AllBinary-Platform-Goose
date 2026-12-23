@@ -55,7 +55,7 @@ recursive fn CacheInterfaceFactory__s_getInstance_2__pOO(p_cacheType: i64, p_cac
     if jexc != 0 { return 0; }
     var l_cacheType: i64 = p_cacheType;
     var l_cachePolicy: i64 = p_cachePolicy;
-        jthrow(Exception__new_1(jr_concat(jr_str("No such "), jm_toString_0(l_cacheType))));
+        jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "No such "), jm_toString_0(l_cacheType)))));
         if jexc != 0 { return 0; }
     return 0;
 }

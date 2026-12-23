@@ -17,6 +17,7 @@
 
 // jclass MotionRectanglesWorker extends BasicEventHandler implements ImageComparisonResultsListener
 // jfield MotionRectanglesWorker logUtil commonStrings imageComparisonInfoVector motionRectangleConstraintsInterface index running
+// jrefs MotionRectanglesWorker logUtil commonStrings imageComparisonInfoVector motionRectangleConstraintsInterface
 var MotionRectanglesWorker__sinit: i64 = 0;
 recursive fn MotionRectanglesWorker__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -122,7 +123,7 @@ recursive fn MotionRectanglesWorker__m_run_0(this: i64) -> i64 {
             jm_remove_1__hO(MotionRectanglesWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent);
             if jexc != 0 { break; }
             MotionRectanglesWorker__uset_index(this, jladd(MotionRectanglesWorker__uget_index(this), 1));
-            jm_putF_3__hSOS(MotionRectanglesWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(MotionRectanglesWorker__uget_commonStrings(this)));
+            jm_putF_3__hSOS(MotionRectanglesWorker__uget_logUtil(this), jr_cbE(jr_cbL(jr_cbS(jr_cb(), jgetf_ELAPSED(CommonLabels__s_getInstance_0())), jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(MotionRectanglesWorker__uget_commonStrings(this)));
             if jexc != 0 { break; }
             jm_setRunning_1__hZ(this, 0);
             if jexc != 0 { break; }

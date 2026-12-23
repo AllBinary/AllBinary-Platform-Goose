@@ -17,6 +17,7 @@
 
 // jclass ImageComparisonSearchWorker extends BasicEventHandler implements ImageComparisonResultsListener
 // jfield ImageComparisonSearchWorker logUtil commonStrings imageComparisonInfoVector index running imageSearchConstraintsInterface
+// jrefs ImageComparisonSearchWorker logUtil commonStrings imageComparisonInfoVector imageSearchConstraintsInterface
 var ImageComparisonSearchWorker__sinit: i64 = 0;
 recursive fn ImageComparisonSearchWorker__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -106,7 +107,7 @@ recursive fn ImageComparisonSearchWorker__m_run_0(this: i64) -> i64 {
             jm_remove_1__hO(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this), l_imageComparisonInfo);
             if jexc != 0 { break; }
             ImageComparisonSearchWorker__uset_index(this, jladd(ImageComparisonSearchWorker__uget_index(this), 1));
-            jm_putF_3__hSOS(ImageComparisonSearchWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(ImageComparisonSearchWorker__uget_commonStrings(this)));
+            jm_putF_3__hSOS(ImageComparisonSearchWorker__uget_logUtil(this), jr_cbE(jr_cbL(jr_cbS(jr_cb(), jgetf_ELAPSED(CommonLabels__s_getInstance_0())), jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(ImageComparisonSearchWorker__uget_commonStrings(this)));
             if jexc != 0 { break; }
             jm_setRunning_1__hZ(this, 0);
             if jexc != 0 { break; }

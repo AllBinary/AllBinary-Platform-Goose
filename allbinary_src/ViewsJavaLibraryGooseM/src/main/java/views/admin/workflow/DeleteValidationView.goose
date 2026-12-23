@@ -17,6 +17,7 @@
 
 // jclass DeleteValidationView extends WorkFlowView implements ValidationComponentInterface
 // jfield DeleteValidationView logUtil workFlowName
+// jrefs DeleteValidationView logUtil workFlowName
 var DeleteValidationView__sinit: i64 = 0;
 recursive fn DeleteValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -49,7 +50,7 @@ recursive fn DeleteValidationView__init_1(this: i64, p_transformInfoInterface: i
         let jcond_N72147: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N72147) {
-            jm_putF_3__hSOS(DeleteValidationView__uget_logUtil(this), jr_concat(jr_str("Name: "), DeleteValidationView__uget_workFlowName(this)), this, jgetf_CONSTRUCTOR(DeleteValidationView__uget_commonStrings(this)));
+            jm_putF_3__hSOS(DeleteValidationView__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Name: "), DeleteValidationView__uget_workFlowName(this)))), this, jgetf_CONSTRUCTOR(DeleteValidationView__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -68,12 +69,12 @@ recursive fn DeleteValidationView__m_isValid_0(this: i64) -> i64 {
             if jt(jb(DeleteValidationView__uget_workFlowName(this) == 0)) {
                 return Boolean__s_valueOf_1(0);
             }
-            let jcond_N72418: i64 = jb(jm_get_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), DeleteValidationView__uget_workFlowName(this), jm_getStoreName_0(jm_getWeblisketSession_0(this))) == 0);
+            let jcond_N72419: i64 = jb(jm_get_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), DeleteValidationView__uget_workFlowName(this), jm_getStoreName_0(jm_getWeblisketSession_0(this))) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N72418) {
-                let jcond_N72516: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N72419) {
+                let jcond_N72517: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N72516) {
+                if jt(jcond_N72517) {
                     jm_putF_3__hSOS(DeleteValidationView__uget_logUtil(this), jr_str("WorkFlow does not exist."), this, jgetf_IS_VALID(DeleteValidationView__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }
@@ -85,9 +86,9 @@ recursive fn DeleteValidationView__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N72711: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72712: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72711) {
+            if jt(jcond_N72712) {
                 jm_put_4__hSOSO(DeleteValidationView__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(DeleteValidationView__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -105,12 +106,12 @@ recursive fn DeleteValidationView__m_validationInfo_0(this: i64) -> i64 {
                 jm_append_1__hS(l_stringBuffer, jr_str("WorkFlow name is invalid<br />"));
                 if jexc != 0 { break; }
             }
-            let jcond_N73047: i64 = jb(jm_get_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), DeleteValidationView__uget_workFlowName(this), jm_getStoreName_0(jm_getWeblisketSession_0(this))) == 0);
+            let jcond_N73048: i64 = jb(jm_get_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), DeleteValidationView__uget_workFlowName(this), jm_getStoreName_0(jm_getWeblisketSession_0(this))) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N73047) {
-                let jcond_N73145: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N73048) {
+                let jcond_N73146: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N73145) {
+                if jt(jcond_N73146) {
                     jm_putF_3__hSOS(DeleteValidationView__uget_logUtil(this), jr_str("WorkFlow does not exist."), this, jr_str("validationInfo()"));
                     if jexc != 0 { break; }
                 }
@@ -123,9 +124,9 @@ recursive fn DeleteValidationView__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73329: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73330: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73329) {
+            if jt(jcond_N73330) {
                 jm_put_4__hSOSO(DeleteValidationView__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }

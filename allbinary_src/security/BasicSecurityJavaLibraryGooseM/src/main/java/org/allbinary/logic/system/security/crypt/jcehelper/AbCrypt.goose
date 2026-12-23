@@ -17,6 +17,7 @@
 
 // jclass AbCrypt extends Object implements CryptInterface
 // jfield AbCrypt tsUtil secretComposite algorithm
+// jrefs AbCrypt tsUtil secretComposite algorithm
 var AbCrypt__sinit: i64 = 0;
 recursive fn AbCrypt__clinit() -> i64 {
     if jexc != 0 { return 0; }

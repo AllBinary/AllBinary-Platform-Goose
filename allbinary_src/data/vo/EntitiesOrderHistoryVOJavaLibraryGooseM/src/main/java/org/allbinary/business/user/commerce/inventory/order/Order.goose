@@ -17,6 +17,7 @@
 
 // jclass Order extends Object implements OrderInterface Serializable
 // jfield Order basket paymentMethod shippingType storeName special id userComment userCancelComment storeComment storeCancelComment
+// jrefs Order basket paymentMethod shippingType storeName special id userComment userCancelComment storeComment storeCancelComment
 var Order__sinit: i64 = 0;
 recursive fn Order__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -106,7 +107,7 @@ recursive fn Order__m_getIdValidationInfo_0(this: i64) -> i64 {
         let jcond_N72878: i64 = jb(((jt(jb(jm_getId_0(this) == 0)) || jt(jb(jm_compareTo_1__hS__xString(jm_getId_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN()))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(this)))));
         if jexc != 0 { return 0; }
         if jt(jcond_N72878) {
-            return jr_concat(jr_concat(jr_str("Please enter a valid order Id < "), jr_strOfLong(OrderHistoryData__sget_MAXIDLEN())), jr_str(" digits in length.<br>"));
+            return jr_cbE(jr_cbA(jr_cbL(jr_cbA(jr_cb(), "Please enter a valid order Id < "), OrderHistoryData__sget_MAXIDLEN()), " digits in length.<br>"));
         }
         return l_EMPTY_STRING;
     return 0;

@@ -17,10 +17,11 @@
 
 // jclass UploadMediaSingleton extends Object
 // jfield UploadMediaSingleton logUtil commonStrings readerFileTypesHashMap writerFileTypesHashMap
+// jrefs UploadMediaSingleton logUtil commonStrings readerFileTypesHashMap writerFileTypesHashMap
 var UploadMediaSingleton__sinit: i64 = 0;
 var UploadMediaSingleton__sv_uploadMedia: i64 = 0;
 recursive fn UploadMediaSingleton__sget_uploadMedia() -> i64 { UploadMediaSingleton__clinit(); return UploadMediaSingleton__sv_uploadMedia; }
-recursive fn UploadMediaSingleton__sset_uploadMedia(v: i64) -> i64 { UploadMediaSingleton__clinit(); if jexc != 0 { return 0; } UploadMediaSingleton__sv_uploadMedia = v; return v; }
+recursive fn UploadMediaSingleton__sset_uploadMedia(v: i64) -> i64 { UploadMediaSingleton__clinit(); if jexc != 0 { return 0; } UploadMediaSingleton__sv_uploadMedia = jr_rcSwap(UploadMediaSingleton__sv_uploadMedia, v); return v; }
 recursive fn UploadMediaSingleton__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UploadMediaSingleton__sinit == 2 { return jr_noClassDef("UploadMediaSingleton"); }
@@ -117,17 +118,17 @@ recursive fn UploadMediaSingleton__init_0(this: i64) -> i64 {
         let jcond_N70939: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N70939) {
-            var l_stringBuffer: i64 = StringMaker__new_0();
+            var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jr_str("Supported Media Readers: "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Supported Media Readers: "));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_0(UploadMediaSingleton__uget_readerFileTypesHashMap(this)));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_0(UploadMediaSingleton__uget_readerFileTypesHashMap(this)));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jr_str(" Writers: "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" Writers: "));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_0(UploadMediaSingleton__uget_writerFileTypesHashMap(this)));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_0(UploadMediaSingleton__uget_writerFileTypesHashMap(this)));
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(UploadMediaSingleton__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_CONSTRUCTOR(UploadMediaSingleton__uget_commonStrings(this)));
+            jown_stringBuffer = false; jm_putF_3__hSOS(UploadMediaSingleton__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_CONSTRUCTOR(UploadMediaSingleton__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -143,9 +144,9 @@ recursive fn UploadMediaSingleton__new_0() -> i64 {
 recursive fn UploadMediaSingleton__s_getInstance_0() -> i64 {
     UploadMediaSingleton__clinit();
     if jexc != 0 { return 0; }
-        let jcond_N71316: i64 = jb(UploadMediaSingleton__sget_uploadMedia() == 0);
+        let jcond_N71323: i64 = jb(UploadMediaSingleton__sget_uploadMedia() == 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N71316) {
+        if jt(jcond_N71323) {
             UploadMediaSingleton__sset_uploadMedia(UploadMediaSingleton__new_0());
             if jexc != 0 { return 0; }
         }
@@ -196,14 +197,14 @@ recursive fn UploadMediaSingleton__m_isMedia_3__pSSO(this: i64, p_mediaFileType:
     var l_mediaFileType: i64 = p_mediaFileType;
     var l_aMediaType: i64 = p_aMediaType;
     var l_hashMap: i64 = p_hashMap;
-        let jcond_N72112: i64 = jm_containsKey_1__hS(l_hashMap, l_mediaFileType);
+        let jcond_N72119: i64 = jm_containsKey_1__hS(l_hashMap, l_mediaFileType);
         if jexc != 0 { return 0; }
-        if jt(jcond_N72112) {
+        if jt(jcond_N72119) {
             var l_mediaType: i64 = jm_get_1__hS(l_hashMap, l_mediaFileType);
             if jexc != 0 { return 0; }
-            let jcond_N72243: i64 = jb(jm_compareTo_1__hS__xString(l_mediaType, l_aMediaType) == 0);
+            let jcond_N72250: i64 = jb(jm_compareTo_1__hS__xString(l_mediaType, l_aMediaType) == 0);
             if jexc != 0 { return 0; }
-            if jt(jcond_N72243) {
+            if jt(jcond_N72250) {
                 return 1;
             } else {
                 return 0;

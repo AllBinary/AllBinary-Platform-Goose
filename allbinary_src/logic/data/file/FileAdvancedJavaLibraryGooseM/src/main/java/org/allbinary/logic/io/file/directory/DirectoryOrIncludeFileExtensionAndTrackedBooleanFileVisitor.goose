@@ -17,6 +17,7 @@
 
 // jclass DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor extends IncludeFileExtensionsBooleanFileVisitor
 // jfield DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor trackedStrings gitProcessHelper includesString
+// jrefs DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor trackedStrings gitProcessHelper includesString
 var DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__sinit: i64 = 0;
 recursive fn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -128,14 +129,14 @@ recursive fn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__s_main
     var l_args: i64 = p_args;
         var l_commonFileStrings: i64 = CommonDataFileStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_list: i64 = BasicArrayListD__new_0();
+        var l_list: i64 = BasicArrayListD__new_0(); var jown_list: bool = true; defer jr_freeIf(l_list, jown_list);
         if jexc != 0 { return 0; }
-        jm_add_1__hS(l_list, jgetf_JAVA(l_commonFileStrings));
+        jown_list = false; jm_add_1__hS(l_list, jgetf_JAVA(l_commonFileStrings));
         if jexc != 0 { return 0; }
         var l_filePath: i64 = jr_str("G:\\mnt\\bc\\mydev\\games\\ZeptoRacer\\platform\\j2se\\ZeptoRacerStaticPathsJ2SEM\\target\\dependency\\org\\allbinary\\logic\\system\\security\\licensing\\ZeptoRacerPCClientInformation.java");
-        var l_result: i64 = jm_booleanValue_0(jm_visit_1__hO__xAbFile(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(l_list), AbFile__s_createAbFileFromRawPath_1__hS(l_filePath)));
+        jown_list = false; var l_result: i64 = jm_booleanValue_0(jm_visit_1__hO__xAbFile(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(l_list), AbFile__s_createAbFileFromRawPath_1__hS(l_filePath)));
         if jexc != 0 { return 0; }
-        jr_println(jr_concat(jr_concat(l_filePath, jr_str(" is Tracked: ")), jr_strOfBool(l_result)));
+        jr_printlnF(jr_cbE(jr_cbZ(jr_cbA(jr_cbS(jr_cb(), l_filePath), " is Tracked: "), l_result)));
         if jexc != 0 { return 0; }
     return 0;
 }

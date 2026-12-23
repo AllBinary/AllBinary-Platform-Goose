@@ -17,6 +17,7 @@
 
 // jclass JOGL10 extends Object implements GL10
 // jfield JOGL10 RED GREEN BLUE ALPHA PNAME _PNAME PARAM PARAMS LIGHT FACE TARGET gl10 glu GL_LINE GL_QUAD_STRIP
+// jrefs JOGL10 RED GREEN BLUE ALPHA PNAME _PNAME PARAM PARAMS LIGHT FACE TARGET gl10 glu
 var JOGL10__sinit: i64 = 0;
 recursive fn JOGL10__clinit() -> i64 {
     if jexc != 0 { return 0; }

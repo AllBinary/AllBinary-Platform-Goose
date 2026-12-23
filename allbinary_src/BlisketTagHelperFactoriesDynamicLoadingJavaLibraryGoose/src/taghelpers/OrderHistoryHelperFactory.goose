@@ -19,10 +19,10 @@
 var OrderHistoryHelperFactory__sinit: i64 = 0;
 var OrderHistoryHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn OrderHistoryHelperFactory__sget_CLASSNAME() -> i64 { OrderHistoryHelperFactory__clinit(); return OrderHistoryHelperFactory__sv_CLASSNAME; }
-recursive fn OrderHistoryHelperFactory__sset_CLASSNAME(v: i64) -> i64 { OrderHistoryHelperFactory__clinit(); if jexc != 0 { return 0; } OrderHistoryHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn OrderHistoryHelperFactory__sset_CLASSNAME(v: i64) -> i64 { OrderHistoryHelperFactory__clinit(); if jexc != 0 { return 0; } OrderHistoryHelperFactory__sv_CLASSNAME = jr_rcSwap(OrderHistoryHelperFactory__sv_CLASSNAME, v); return v; }
 var OrderHistoryHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn OrderHistoryHelperFactory__sget_FACTORYNAME() -> i64 { OrderHistoryHelperFactory__clinit(); return OrderHistoryHelperFactory__sv_FACTORYNAME; }
-recursive fn OrderHistoryHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { OrderHistoryHelperFactory__clinit(); if jexc != 0 { return 0; } OrderHistoryHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn OrderHistoryHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { OrderHistoryHelperFactory__clinit(); if jexc != 0 { return 0; } OrderHistoryHelperFactory__sv_FACTORYNAME = jr_rcSwap(OrderHistoryHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn OrderHistoryHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if OrderHistoryHelperFactory__sinit == 2 { return jr_noClassDef("OrderHistoryHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn OrderHistoryHelperFactory__clinit() -> i64 {
 recursive fn OrderHistoryHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    OrderHistoryHelperFactory__sv_CLASSNAME = jr_str("taghelpers.OrderHistoryHelper");
-    OrderHistoryHelperFactory__sv_FACTORYNAME = jr_str("taghelpers.OrderHistoryHelperFactory");
+    OrderHistoryHelperFactory__sv_CLASSNAME = jr_rcSwap(OrderHistoryHelperFactory__sv_CLASSNAME, jr_str("taghelpers.OrderHistoryHelper"));
+    OrderHistoryHelperFactory__sv_FACTORYNAME = jr_rcSwap(OrderHistoryHelperFactory__sv_FACTORYNAME, jr_str("taghelpers.OrderHistoryHelperFactory"));
     return 0;
 }
 recursive fn OrderHistoryHelperFactory__initFields(this: i64) -> i64 {

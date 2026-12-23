@@ -17,6 +17,7 @@
 
 // jclass TransformInfoRequestHelper extends ModifyTable
 // jfield TransformInfoRequestHelper logUtil transformInfoInterface
+// jrefs TransformInfoRequestHelper logUtil transformInfoInterface
 var TransformInfoRequestHelper__sinit: i64 = 0;
 recursive fn TransformInfoRequestHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

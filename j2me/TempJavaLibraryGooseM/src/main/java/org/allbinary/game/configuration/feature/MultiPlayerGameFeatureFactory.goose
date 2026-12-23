@@ -5,7 +5,7 @@
 var MultiPlayerGameFeatureFactory__sinit: i64 = 0;
 var MultiPlayerGameFeatureFactory__sv_instance: i64 = 0;
 recursive fn MultiPlayerGameFeatureFactory__sget_instance() -> i64 { MultiPlayerGameFeatureFactory__clinit(); return MultiPlayerGameFeatureFactory__sv_instance; }
-recursive fn MultiPlayerGameFeatureFactory__sset_instance(v: i64) -> i64 { MultiPlayerGameFeatureFactory__clinit(); if jexc != 0 { return 0; } MultiPlayerGameFeatureFactory__sv_instance = v; return v; }
+recursive fn MultiPlayerGameFeatureFactory__sset_instance(v: i64) -> i64 { MultiPlayerGameFeatureFactory__clinit(); if jexc != 0 { return 0; } MultiPlayerGameFeatureFactory__sv_instance = jr_rcSwap(MultiPlayerGameFeatureFactory__sv_instance, v); return v; }
 recursive fn MultiPlayerGameFeatureFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if MultiPlayerGameFeatureFactory__sinit == 2 { return jr_noClassDef("MultiPlayerGameFeatureFactory"); }
@@ -18,7 +18,7 @@ recursive fn MultiPlayerGameFeatureFactory__clinit() -> i64 {
 recursive fn MultiPlayerGameFeatureFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = MultiPlayerGameFeatureFactory__new_0(); if jexc != 0 { return 0; } MultiPlayerGameFeatureFactory__sv_instance = jv; }
+    if true { let jv: i64 = MultiPlayerGameFeatureFactory__new_0(); if jexc != 0 { return 0; } MultiPlayerGameFeatureFactory__sv_instance = jr_rcSwap(MultiPlayerGameFeatureFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn MultiPlayerGameFeatureFactory__initFields(this: i64) -> i64 {

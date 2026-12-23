@@ -17,10 +17,11 @@
 
 // jclass OpenGLFeatureFactory extends Object
 // jfield OpenGLFeatureFactory OPENGL_OPTIONS OPENGL OPENGL_SURFACE_VIEW OPENGL_2D OPENGL_3D OPENGL_2D_AND_3D OPENGL_AUTO_SELECT OPENGL_MINIMUM OPENGL_AS_GAME_THREAD OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS IMAGE_COLOR_DEPTH_4444 IMAGE_COLOR_DEPTH_8888 IMAGE_COLOR_DEPTH_565 OPENGL_COLOR_DEPTH_4444 OPENGL_COLOR_DEPTH_8888 OPENGL_COLOR_DEPTH_565 OPENGL_DRAW_TEXTURE OPENGL_VERTEX_BUFFER_OBJECT OPENGL_SIMPLE_OBJECT3D_PROCESSOR OPENGL_COMPLEX_OBJECT3D_PROCESSOR OPENGL_SIMPLE_TEXTURE_PROCESSOR OPENGL_COMPLEX_TEXTURE_PROCESSOR
+// jrefs OpenGLFeatureFactory OPENGL_OPTIONS OPENGL OPENGL_SURFACE_VIEW OPENGL_2D OPENGL_3D OPENGL_2D_AND_3D OPENGL_AUTO_SELECT OPENGL_MINIMUM OPENGL_AS_GAME_THREAD OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS IMAGE_COLOR_DEPTH_4444 IMAGE_COLOR_DEPTH_8888 IMAGE_COLOR_DEPTH_565 OPENGL_COLOR_DEPTH_4444 OPENGL_COLOR_DEPTH_8888 OPENGL_COLOR_DEPTH_565 OPENGL_DRAW_TEXTURE OPENGL_VERTEX_BUFFER_OBJECT OPENGL_SIMPLE_OBJECT3D_PROCESSOR OPENGL_COMPLEX_OBJECT3D_PROCESSOR OPENGL_SIMPLE_TEXTURE_PROCESSOR OPENGL_COMPLEX_TEXTURE_PROCESSOR
 var OpenGLFeatureFactory__sinit: i64 = 0;
 var OpenGLFeatureFactory__sv_instance: i64 = 0;
 recursive fn OpenGLFeatureFactory__sget_instance() -> i64 { OpenGLFeatureFactory__clinit(); return OpenGLFeatureFactory__sv_instance; }
-recursive fn OpenGLFeatureFactory__sset_instance(v: i64) -> i64 { OpenGLFeatureFactory__clinit(); if jexc != 0 { return 0; } OpenGLFeatureFactory__sv_instance = v; return v; }
+recursive fn OpenGLFeatureFactory__sset_instance(v: i64) -> i64 { OpenGLFeatureFactory__clinit(); if jexc != 0 { return 0; } OpenGLFeatureFactory__sv_instance = jr_rcSwap(OpenGLFeatureFactory__sv_instance, v); return v; }
 recursive fn OpenGLFeatureFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if OpenGLFeatureFactory__sinit == 2 { return jr_noClassDef("OpenGLFeatureFactory"); }
@@ -33,7 +34,7 @@ recursive fn OpenGLFeatureFactory__clinit() -> i64 {
 recursive fn OpenGLFeatureFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = OpenGLFeatureFactory__new_0(); if jexc != 0 { return 0; } OpenGLFeatureFactory__sv_instance = jv; }
+    if true { let jv: i64 = OpenGLFeatureFactory__new_0(); if jexc != 0 { return 0; } OpenGLFeatureFactory__sv_instance = jr_rcSwap(OpenGLFeatureFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn OpenGLFeatureFactory__initFields(this: i64) -> i64 {

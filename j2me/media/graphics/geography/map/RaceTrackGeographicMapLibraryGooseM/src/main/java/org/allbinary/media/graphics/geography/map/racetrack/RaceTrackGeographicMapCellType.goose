@@ -17,6 +17,7 @@
 
 // jclass RaceTrackGeographicMapCellType extends GeographicMapCellType
 // jfield RaceTrackGeographicMapCellType name travelCost
+// jrefs RaceTrackGeographicMapCellType name
 var RaceTrackGeographicMapCellType__sinit: i64 = 0;
 recursive fn RaceTrackGeographicMapCellType__clinit() -> i64 {
     if jexc != 0 { return 0; }

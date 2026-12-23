@@ -17,6 +17,7 @@
 
 // jclass OrderHistoryRequestHelper extends TagHelper
 // jfield OrderHistoryRequestHelper logUtil abeClientInformation request id groupId status
+// jrefs OrderHistoryRequestHelper logUtil abeClientInformation request id groupId status
 var OrderHistoryRequestHelper__sinit: i64 = 0;
 recursive fn OrderHistoryRequestHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -85,7 +86,7 @@ recursive fn OrderHistoryRequestHelper__m_setOrderStatus_0(this: i64) -> i64 {
                     OrderHistoryRequestHelper__uset_status(this, OrderHistoryData__sget_PARTIALLYSHIPPED());
                 }
             }
-            var l_success: i64 = jr_concat(jr_str("Status successfully set to: "), OrderHistoryRequestHelper__uget_status(this));
+            var l_success: i64 = jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Status successfully set to: "), OrderHistoryRequestHelper__uget_status(this)));
             jm_setStatus_2__hSS(OrderHistoryEntityFactory__s_getInstance_0(), OrderHistoryRequestHelper__uget_id(this), OrderHistoryRequestHelper__uget_status(this));
             if jexc != 0 { break; }
             let jcond_N74241: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
@@ -119,16 +120,16 @@ recursive fn OrderHistoryRequestHelper__m_setOrderStatus_1__pS(this: i64, p_newS
             if jt(jb(l_newStatus == 0)) {
                 l_newStatus = OrderHistoryRequestHelper__uget_status(this);
             }
-            var l_success: i64 = jr_concat(jr_str("Status successfully set to: "), l_newStatus);
+            var l_success: i64 = jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Status successfully set to: "), l_newStatus));
             jm_setStatus_2__hSS(OrderHistoryEntityFactory__s_getInstance_0(), OrderHistoryRequestHelper__uget_id(this), l_newStatus);
             if jexc != 0 { break; }
             var l_orderHistory: i64 = jm_getOrder_1__hS(OrderHistoryEntityFactory__s_getInstance_0(), OrderHistoryRequestHelper__uget_id(this));
             if jexc != 0 { break; }
-            jm_process_0(OrderStatusEmail__new_2(OrderHistoryRequestHelper__uget_abeClientInformation(this), l_orderHistory));
+            jm_process_0(jr_dropArg(OrderStatusEmail__new_2(OrderHistoryRequestHelper__uget_abeClientInformation(this), l_orderHistory)));
             if jexc != 0 { break; }
-            let jcond_N74925: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74926: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N74925) {
+            if jt(jcond_N74926) {
                 jm_putF_3__hSOS(OrderHistoryRequestHelper__uget_logUtil(this), jr_str("Success"), this, jr_str("setOrderStatus()"));
                 if jexc != 0 { break; }
             }
@@ -139,9 +140,9 @@ recursive fn OrderHistoryRequestHelper__m_setOrderStatus_1__pS(this: i64, p_newS
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to view order table");
-            let jcond_N75098: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75099: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75098) {
+            if jt(jcond_N75099) {
                 jm_put_4__hSOSO(OrderHistoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderHistoryRequestHelper__uget_commonStrings(this)), this, jr_str("setOrderStatus(newStatus)"), l_e);
                 if jexc != 0 { return 0; }
             }

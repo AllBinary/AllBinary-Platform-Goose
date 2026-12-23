@@ -89,7 +89,7 @@ recursive fn DomSearchHelper__s_getNode_2__pSO(p_nodeName: i64, p_nodeList: i64)
         if jt(jb(l_node != 0)) {
             return l_node;
         } else {
-            jthrow(Exception__new_1(jr_concat(l_nodeName, jr_str(" Node Not Found in search"))));
+            jthrow(Exception__new_1(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_nodeName), " Node Not Found in search"))));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -112,7 +112,7 @@ recursive fn DomSearchHelper__s_getAllNodes_2__pSO(p_nodeName: i64, p_nodeList: 
         var l_vector: i64 = DomSearchHelper__s_getAllNodesNoThrow_2__hSO(l_nodeName, l_nodeList);
         if jexc != 0 { return 0; }
         if jt(jb(l_vector == 0)) {
-            jthrow(Exception__new_1(jr_concat(l_nodeName, jr_str(" Node Not Found in search"))));
+            jthrow(Exception__new_1(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_nodeName), " Node Not Found in search"))));
             if jexc != 0 { return 0; }
         } else {
             return l_vector;

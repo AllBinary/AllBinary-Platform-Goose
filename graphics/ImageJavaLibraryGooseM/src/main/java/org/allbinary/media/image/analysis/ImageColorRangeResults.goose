@@ -17,6 +17,7 @@
 
 // jclass ImageColorRangeResults extends Object
 // jfield ImageColorRangeResults colorRangeInterface matchingPixelsChecked totalPixelsChecked
+// jrefs ImageColorRangeResults colorRangeInterface
 var ImageColorRangeResults__sinit: i64 = 0;
 recursive fn ImageColorRangeResults__clinit() -> i64 {
     if jexc != 0 { return 0; }

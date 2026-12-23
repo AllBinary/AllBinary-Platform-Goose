@@ -17,6 +17,7 @@
 
 // jclass MyCanvas extends Canvas implements DisplayableInterface MyCommandInterface
 // jfield MyCanvas logUtil commonStrings canvasStrings stringUtil displayInfo name childNameList commandStack commandListener paused touchME
+// jrefs MyCanvas logUtil commonStrings canvasStrings stringUtil displayInfo name childNameList commandStack commandListener touchME
 var MyCanvas__sinit: i64 = 0;
 recursive fn MyCanvas__clinit() -> i64 {
     if jexc != 0 { return 0; }

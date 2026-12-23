@@ -17,6 +17,7 @@
 
 // jclass AbstractInputRobot extends Object
 // jfield AbstractInputRobot logUtil helpSet
+// jrefs AbstractInputRobot logUtil helpSet
 var AbstractInputRobot__sinit: i64 = 0;
 recursive fn AbstractInputRobot__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -66,7 +67,7 @@ recursive fn AbstractInputRobot__m_mouseMove_1__pO(this: i64, p_point: i64) -> i
     var l_point: i64 = p_point;
         jm_mouseMove_2__hOO(this, Integer__s_valueOf_1(jgetf_x(l_point)), Integer__s_valueOf_1(jgetf_y(l_point)));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(AbstractInputRobot__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str("Moved Mouse To: x: "), jr_strOfLong(jgetf_x(l_point))), jr_str(" y: ")), jr_strOfLong(jgetf_y(l_point))), this, jr_str("moveMouse"));
+        jm_putF_3__hSOS(AbstractInputRobot__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cbL(jr_cbA(jr_cb(), "Moved Mouse To: x: "), jgetf_x(l_point)), " y: "), jgetf_y(l_point)))), this, jr_str("moveMouse"));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -79,7 +80,7 @@ recursive fn AbstractInputRobot__m_mouseMoveToTarget_3__pOOO(this: i64, p_rectan
         if jexc != 0 { return 0; }
         jm_mouseMove_2__hOO(this, Integer__s_valueOf_1(ji(jgetf_x(l_point) + jm_intValue_0(l_x))), Integer__s_valueOf_1(ji(jgetf_y(l_point) + jm_intValue_0(l_y))));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(AbstractInputRobot__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Moved Mouse To: x: "), jr_strOfLong(jgetf_x(l_point))), jr_str(" y: ")), jr_strOfLong(jgetf_y(l_point))), jr_str(" in the middle of: ")), jr_strOf(l_rectangle)), this, jr_str("moveMouseToTarget"));
+        jm_putF_3__hSOS(AbstractInputRobot__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cbL(jr_cbA(jr_cbL(jr_cbA(jr_cb(), "Moved Mouse To: x: "), jgetf_x(l_point)), " y: "), jgetf_y(l_point)), " in the middle of: "), l_rectangle))), this, jr_str("moveMouseToTarget"));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -17,6 +17,7 @@
 
 // jclass ActionScriptItemJPanel extends JPanel
 // jfield ActionScriptItemJPanel childActionScriptConditionJPanel newActionScriptConditionJPanel newActionScriptInputJPanel removeJPanel scriptItemJPanel
+// jrefs ActionScriptItemJPanel childActionScriptConditionJPanel newActionScriptConditionJPanel newActionScriptInputJPanel removeJPanel scriptItemJPanel
 var ActionScriptItemJPanel__sinit: i64 = 0;
 recursive fn ActionScriptItemJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -120,7 +121,7 @@ recursive fn ActionScriptItemJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         ActionScriptItemJPanel__uset_removeJPanel(this, JPanel__new_0());
         if jexc != 0 { return 0; }
-        jm_setLayout_1__hO(ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this), GridLayout__new_2(1, 0));
+        jm_setLayout_1__hO(ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this), jr_dropArg(GridLayout__new_2(1, 0)));
         if jexc != 0 { return 0; }
         var l_childActionScriptConditionJPanelLayout: i64 = GroupLayout__new_1(ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this));
         if jexc != 0 { return 0; }
@@ -130,11 +131,11 @@ recursive fn ActionScriptItemJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setVerticalGroup_1__hO(l_childActionScriptConditionJPanelLayout, jm_addGap_3__hIII(jm_createParallelGroup_1__hO(l_childActionScriptConditionJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0, 8, Short__sget_MAX_VALUE()));
         if jexc != 0 { return 0; }
-        jm_setLayout_1__hO(ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this), GridLayout__new_2(1, 0));
+        jm_setLayout_1__hO(ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this), jr_dropArg(GridLayout__new_2(1, 0)));
         if jexc != 0 { return 0; }
-        jm_setLayout_1__hO(ActionScriptItemJPanel__uget_scriptItemJPanel(this), GridLayout__new_2(1, 1));
+        jm_setLayout_1__hO(ActionScriptItemJPanel__uget_scriptItemJPanel(this), jr_dropArg(GridLayout__new_2(1, 1)));
         if jexc != 0 { return 0; }
-        jm_setLayout_1__hO(ActionScriptItemJPanel__uget_removeJPanel(this), GridLayout__new_2(1, 1));
+        jm_setLayout_1__hO(ActionScriptItemJPanel__uget_removeJPanel(this), jr_dropArg(GridLayout__new_2(1, 1)));
         if jexc != 0 { return 0; }
         jm_setMinimumSize_1__hO(ActionScriptItemJPanel__uget_removeJPanel(this), Dimension__new_2(30, 20));
         if jexc != 0 { return 0; }

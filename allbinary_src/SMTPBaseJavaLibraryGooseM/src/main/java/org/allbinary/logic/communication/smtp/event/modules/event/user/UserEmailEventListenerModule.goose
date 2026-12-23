@@ -17,6 +17,7 @@
 
 // jclass UserEmailEventListenerModule extends Object implements UserEmailEventListenerInterface
 // jfield UserEmailEventListenerModule logUtil userInterface
+// jrefs UserEmailEventListenerModule logUtil userInterface
 var UserEmailEventListenerModule__sinit: i64 = 0;
 recursive fn UserEmailEventListenerModule__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -60,26 +61,26 @@ recursive fn UserEmailEventListenerModule__m_onEmailSendFailure_1__pO(this: i64,
     var l_emailEvent: i64 = p_emailEvent;
         var l_to: i64 = jm_getSecondaryEmail_0(UserEmailEventListenerModule__uget_userInterface(this));
         if jexc != 0 { return 0; }
-        var l_email: i64 = BasicEmail__new_2(jm_getEmailInfo_0(l_emailEvent), l_to);
+        var l_email: i64 = BasicEmail__new_2(jm_getEmailInfo_0(l_emailEvent), l_to); var jown_email: bool = true; defer jr_freeIf(l_email, jown_email);
         if jexc != 0 { return 0; }
-        jm_offer_1__hO(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email));
+        jown_email = false; jm_offer_1__hO(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserEmailEventListenerModule__m_onEmailSendRequest_1__pO(this: i64, p_emailEvent: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_emailEvent: i64 = p_emailEvent;
-        let jcond_N69981: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N69984: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N69981) {
-            jm_putF_3__hSOS(UserEmailEventListenerModule__uget_logUtil(this), jr_concat(jr_str("Add Email To Que For Sending: "), jm_toString_0(l_emailEvent)), this, jr_str("onEmailSendRequest"));
+        if jt(jcond_N69984) {
+            jm_putF_3__hSOS(UserEmailEventListenerModule__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Add Email To Que For Sending: "), jm_toString_0(l_emailEvent)))), this, jr_str("onEmailSendRequest"));
             if jexc != 0 { return 0; }
         }
         var l_to: i64 = jm_getMainEmail_0(UserEmailEventListenerModule__uget_userInterface(this));
         if jexc != 0 { return 0; }
-        var l_email: i64 = BasicEmail__new_2(jm_getEmailInfo_0(l_emailEvent), l_to);
+        var l_email: i64 = BasicEmail__new_2(jm_getEmailInfo_0(l_emailEvent), l_to); var jown_email: bool = true; defer jr_freeIf(l_email, jown_email);
         if jexc != 0 { return 0; }
-        jm_offer_1__hO(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email));
+        jown_email = false; jm_offer_1__hO(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email));
         if jexc != 0 { return 0; }
     return 0;
 }

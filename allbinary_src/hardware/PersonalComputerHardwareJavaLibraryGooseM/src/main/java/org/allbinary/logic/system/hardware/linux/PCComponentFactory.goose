@@ -17,10 +17,11 @@
 
 // jclass PCComponentFactory extends Object
 // jfield PCComponentFactory logUtil componentFactory
+// jrefs PCComponentFactory logUtil componentFactory
 var PCComponentFactory__sinit: i64 = 0;
 var PCComponentFactory__sv_instance: i64 = 0;
 recursive fn PCComponentFactory__sget_instance() -> i64 { PCComponentFactory__clinit(); return PCComponentFactory__sv_instance; }
-recursive fn PCComponentFactory__sset_instance(v: i64) -> i64 { PCComponentFactory__clinit(); if jexc != 0 { return 0; } PCComponentFactory__sv_instance = v; return v; }
+recursive fn PCComponentFactory__sset_instance(v: i64) -> i64 { PCComponentFactory__clinit(); if jexc != 0 { return 0; } PCComponentFactory__sv_instance = jr_rcSwap(PCComponentFactory__sv_instance, v); return v; }
 recursive fn PCComponentFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PCComponentFactory__sinit == 2 { return jr_noClassDef("PCComponentFactory"); }
@@ -33,7 +34,7 @@ recursive fn PCComponentFactory__clinit() -> i64 {
 recursive fn PCComponentFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PCComponentFactory__new_0(); if jexc != 0 { return 0; } PCComponentFactory__sv_instance = jv; }
+    if true { let jv: i64 = PCComponentFactory__new_0(); if jexc != 0 { return 0; } PCComponentFactory__sv_instance = jr_rcSwap(PCComponentFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn PCComponentFactory__initFields(this: i64) -> i64 {

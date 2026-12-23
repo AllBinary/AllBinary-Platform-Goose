@@ -36,7 +36,7 @@ recursive fn NullRotationAnimation2__initFields(this: i64) -> i64 {
 }
 recursive fn NullRotationAnimation2__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        NullRotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), IndexedAnimationBehavior__new_2(1, 250));
+        NullRotationAnimation__init_3(this, jr_dropArg(AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0()))), CircularIndexUtil__s_createInstance_1__hI(4), jr_dropArg(IndexedAnimationBehavior__new_2(1, 250)));
         if jexc != 0 { return 0; }
         NullRotationAnimation2__initFields(this);
         if jexc != 0 { return 0; }

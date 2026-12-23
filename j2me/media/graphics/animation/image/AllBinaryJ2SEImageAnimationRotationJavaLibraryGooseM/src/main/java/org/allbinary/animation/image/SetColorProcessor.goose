@@ -19,7 +19,7 @@
 var SetColorProcessor__sinit: i64 = 0;
 var SetColorProcessor__sv_instanceC: i64 = 0;
 recursive fn SetColorProcessor__sget_instanceC() -> i64 { SetColorProcessor__clinit(); return SetColorProcessor__sv_instanceC; }
-recursive fn SetColorProcessor__sset_instanceC(v: i64) -> i64 { SetColorProcessor__clinit(); if jexc != 0 { return 0; } SetColorProcessor__sv_instanceC = v; return v; }
+recursive fn SetColorProcessor__sset_instanceC(v: i64) -> i64 { SetColorProcessor__clinit(); if jexc != 0 { return 0; } SetColorProcessor__sv_instanceC = jr_rcSwap(SetColorProcessor__sv_instanceC, v); return v; }
 recursive fn SetColorProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if SetColorProcessor__sinit == 2 { return jr_noClassDef("SetColorProcessor"); }
@@ -32,7 +32,7 @@ recursive fn SetColorProcessor__clinit() -> i64 {
 recursive fn SetColorProcessor__clinitBody() -> i64 {
     ModifierBaseProcessor__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = SetColorProcessor__new_0(); if jexc != 0 { return 0; } SetColorProcessor__sv_instanceC = jv; }
+    if true { let jv: i64 = SetColorProcessor__new_0(); if jexc != 0 { return 0; } SetColorProcessor__sv_instanceC = jr_rcSwap(SetColorProcessor__sv_instanceC, jv); }
     return 0;
 }
 recursive fn SetColorProcessor__initFields(this: i64) -> i64 {

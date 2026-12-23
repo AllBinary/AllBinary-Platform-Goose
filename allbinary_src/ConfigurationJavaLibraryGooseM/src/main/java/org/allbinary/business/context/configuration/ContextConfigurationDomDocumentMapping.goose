@@ -17,6 +17,7 @@
 
 // jclass ContextConfigurationDomDocumentMapping extends Object implements DomDocumentMappingInterface
 // jfield ContextConfigurationDomDocumentMapping contextConfigurationInterface
+// jrefs ContextConfigurationDomDocumentMapping contextConfigurationInterface
 var ContextConfigurationDomDocumentMapping__sinit: i64 = 0;
 recursive fn ContextConfigurationDomDocumentMapping__clinit() -> i64 {
     if jexc != 0 { return 0; }

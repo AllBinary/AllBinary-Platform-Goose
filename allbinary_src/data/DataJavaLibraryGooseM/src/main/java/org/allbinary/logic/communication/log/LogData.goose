@@ -17,6 +17,7 @@
 
 // jclass LogData extends Object
 // jfield LogData MAX extension backupFileExt ALLBINARY NAME DESCRIPTION
+// jrefs LogData extension backupFileExt ALLBINARY NAME DESCRIPTION
 var LogData__sinit: i64 = 0;
 recursive fn LogData__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -35,7 +36,7 @@ recursive fn LogData__clinitBody() -> i64 {
 recursive fn LogData__initFields(this: i64) -> i64 {
     LogData__uset_MAX(this, 5000000);
     LogData__uset_extension(this, jr_str("log"));
-    LogData__uset_backupFileExt(this, jr_concat(jr_concat(jr_concat(jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()), jr_str("bak")), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jr_str("txt")));
+    LogData__uset_backupFileExt(this, jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cbS(jr_cb(), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), "bak"), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), "txt")));
     if jexc != 0 { return 0; }
     LogData__uset_ALLBINARY(this, jr_str("allbinary"));
     LogData__uset_NAME(this, jr_str("LOG_NAME"));

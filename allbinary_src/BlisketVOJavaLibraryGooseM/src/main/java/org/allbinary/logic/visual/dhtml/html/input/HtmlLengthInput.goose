@@ -17,6 +17,7 @@
 
 // jclass HtmlLengthInput extends HtmlValueInput
 // jfield HtmlLengthInput MAXLENGTH SIZE length size
+// jrefs HtmlLengthInput MAXLENGTH SIZE length size
 var HtmlLengthInput__sinit: i64 = 0;
 recursive fn HtmlLengthInput__clinit() -> i64 {
     if jexc != 0 { return 0; }

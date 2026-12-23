@@ -17,6 +17,7 @@
 
 // jclass CssCustomizerView extends HttpStoreComponentView
 // jfield CssCustomizerView logUtil styleValidationInterface
+// jrefs CssCustomizerView logUtil styleValidationInterface
 var CssCustomizerView__sinit: i64 = 0;
 recursive fn CssCustomizerView__clinit() -> i64 {
     if jexc != 0 { return 0; }

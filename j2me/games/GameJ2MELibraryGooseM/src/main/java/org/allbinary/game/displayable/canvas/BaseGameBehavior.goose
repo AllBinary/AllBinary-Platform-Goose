@@ -19,7 +19,7 @@
 var BaseGameBehavior__sinit: i64 = 0;
 var BaseGameBehavior__sv_instanceC: i64 = 0;
 recursive fn BaseGameBehavior__sget_instanceC() -> i64 { BaseGameBehavior__clinit(); return BaseGameBehavior__sv_instanceC; }
-recursive fn BaseGameBehavior__sset_instanceC(v: i64) -> i64 { BaseGameBehavior__clinit(); if jexc != 0 { return 0; } BaseGameBehavior__sv_instanceC = v; return v; }
+recursive fn BaseGameBehavior__sset_instanceC(v: i64) -> i64 { BaseGameBehavior__clinit(); if jexc != 0 { return 0; } BaseGameBehavior__sv_instanceC = jr_rcSwap(BaseGameBehavior__sv_instanceC, v); return v; }
 recursive fn BaseGameBehavior__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BaseGameBehavior__sinit == 2 { return jr_noClassDef("BaseGameBehavior"); }
@@ -32,7 +32,7 @@ recursive fn BaseGameBehavior__clinit() -> i64 {
 recursive fn BaseGameBehavior__clinitBody() -> i64 {
     DemoGameBehavior__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BaseGameBehavior__new_0(); if jexc != 0 { return 0; } BaseGameBehavior__sv_instanceC = jv; }
+    if true { let jv: i64 = BaseGameBehavior__new_0(); if jexc != 0 { return 0; } BaseGameBehavior__sv_instanceC = jr_rcSwap(BaseGameBehavior__sv_instanceC, jv); }
     return 0;
 }
 recursive fn BaseGameBehavior__initFields(this: i64) -> i64 {

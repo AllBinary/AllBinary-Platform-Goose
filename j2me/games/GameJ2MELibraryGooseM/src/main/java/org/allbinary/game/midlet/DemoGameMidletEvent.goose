@@ -17,6 +17,7 @@
 
 // jclass DemoGameMidletEvent extends AllBinaryEventObject
 // jfield DemoGameMidletEvent demoGameMidletState
+// jrefs DemoGameMidletEvent demoGameMidletState
 var DemoGameMidletEvent__sinit: i64 = 0;
 recursive fn DemoGameMidletEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

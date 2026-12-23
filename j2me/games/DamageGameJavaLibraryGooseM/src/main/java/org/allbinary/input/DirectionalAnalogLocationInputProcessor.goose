@@ -17,6 +17,7 @@
 
 // jclass DirectionalAnalogLocationInputProcessor extends AnalogLocationInputProcessor implements GameKeyEventSourceInterface
 // jfield DirectionalAnalogLocationInputProcessor logUtil inputProcessorArray gameKeyFactory leftGameKeyEvent rightGameKeyEvent upGameKeyEvent downGameKeyEvent leftTriggerGameKeyEvent rightTriggerGameKeyEvent
+// jrefs DirectionalAnalogLocationInputProcessor logUtil inputProcessorArray gameKeyFactory leftGameKeyEvent rightGameKeyEvent upGameKeyEvent downGameKeyEvent leftTriggerGameKeyEvent rightTriggerGameKeyEvent
 var DirectionalAnalogLocationInputProcessor__sinit: i64 = 0;
 recursive fn DirectionalAnalogLocationInputProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass EditGlobalsValidationView extends GlobalsView implements ValidationComponentInterface
 // jfield EditGlobalsValidationView logUtil
+// jrefs EditGlobalsValidationView logUtil
 var EditGlobalsValidationView__sinit: i64 = 0;
 recursive fn EditGlobalsValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

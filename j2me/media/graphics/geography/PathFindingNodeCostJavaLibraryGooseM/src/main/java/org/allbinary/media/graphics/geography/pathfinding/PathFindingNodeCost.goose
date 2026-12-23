@@ -17,10 +17,11 @@
 
 // jclass PathFindingNodeCost extends PathFindingNode implements Comparable
 // jfield PathFindingNodeCost commonSeps pathFindingNodeCostInfoP
+// jrefs PathFindingNodeCost commonSeps pathFindingNodeCostInfoP
 var PathFindingNodeCost__sinit: i64 = 0;
 var PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY: i64 = 0;
 recursive fn PathFindingNodeCost__sget_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY() -> i64 { PathFindingNodeCost__clinit(); return PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY; }
-recursive fn PathFindingNodeCost__sset_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY(v: i64) -> i64 { PathFindingNodeCost__clinit(); if jexc != 0 { return 0; } PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY = v; return v; }
+recursive fn PathFindingNodeCost__sset_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY(v: i64) -> i64 { PathFindingNodeCost__clinit(); if jexc != 0 { return 0; } PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY = jr_rcSwap(PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY, v); return v; }
 recursive fn PathFindingNodeCost__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PathFindingNodeCost__sinit == 2 { return jr_noClassDef("PathFindingNodeCost"); }
@@ -33,7 +34,7 @@ recursive fn PathFindingNodeCost__clinit() -> i64 {
 recursive fn PathFindingNodeCost__clinitBody() -> i64 {
     PathFindingNode__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jr_newArray2(0, 0); if jexc != 0 { return 0; } PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY = jv; }
+    if true { let jv: i64 = jr_newArray2R(0, 0); if jexc != 0 { return 0; } PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY = jr_rcSwap(PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY, jv); }
     return 0;
 }
 recursive fn PathFindingNodeCost__initFields(this: i64) -> i64 {

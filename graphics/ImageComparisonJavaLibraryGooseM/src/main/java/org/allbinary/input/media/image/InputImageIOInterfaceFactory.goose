@@ -69,7 +69,7 @@ recursive fn InputImageIOInterfaceFactory__s_getInstance_1__pO(p_imageType: i64)
         if jt(jcond_N66629) {
             return MotionRectanglesImageInputOutput__new_0();
         } else {
-            jthrow(Exception__new_1(jr_concat(jr_str("No ImageIOInterface for: "), jm_toString_0(l_imageType))));
+            jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "No ImageIOInterface for: "), jm_toString_0(l_imageType)))));
             if jexc != 0 { return 0; }
         }
         }

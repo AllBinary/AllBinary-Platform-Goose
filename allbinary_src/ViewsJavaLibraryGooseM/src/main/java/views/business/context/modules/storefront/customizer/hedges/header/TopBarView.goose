@@ -17,6 +17,7 @@
 
 // jclass TopBarView extends HttpStoreComponentView implements DomNodeInterface
 // jfield TopBarView logUtil heading
+// jrefs TopBarView logUtil heading
 var TopBarView__sinit: i64 = 0;
 recursive fn TopBarView__clinit() -> i64 {
     if jexc != 0 { return 0; }

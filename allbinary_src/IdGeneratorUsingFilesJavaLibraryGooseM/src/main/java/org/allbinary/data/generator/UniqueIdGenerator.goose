@@ -17,10 +17,11 @@
 
 // jclass UniqueIdGenerator extends Object implements IdGeneratorInterface
 // jfield UniqueIdGenerator logUtil newFile id
+// jrefs UniqueIdGenerator logUtil newFile
 var UniqueIdGenerator__sinit: i64 = 0;
 var UniqueIdGenerator__sv_EXT: i64 = 0;
 recursive fn UniqueIdGenerator__sget_EXT() -> i64 { UniqueIdGenerator__clinit(); return UniqueIdGenerator__sv_EXT; }
-recursive fn UniqueIdGenerator__sset_EXT(v: i64) -> i64 { UniqueIdGenerator__clinit(); if jexc != 0 { return 0; } UniqueIdGenerator__sv_EXT = v; return v; }
+recursive fn UniqueIdGenerator__sset_EXT(v: i64) -> i64 { UniqueIdGenerator__clinit(); if jexc != 0 { return 0; } UniqueIdGenerator__sv_EXT = jr_rcSwap(UniqueIdGenerator__sv_EXT, v); return v; }
 recursive fn UniqueIdGenerator__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UniqueIdGenerator__sinit == 2 { return jr_noClassDef("UniqueIdGenerator"); }
@@ -33,7 +34,7 @@ recursive fn UniqueIdGenerator__clinit() -> i64 {
 recursive fn UniqueIdGenerator__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    UniqueIdGenerator__sv_EXT = jr_str(".unq");
+    UniqueIdGenerator__sv_EXT = jr_rcSwap(UniqueIdGenerator__sv_EXT, jr_str(".unq"));
     return 0;
 }
 recursive fn UniqueIdGenerator__initFields(this: i64) -> i64 {

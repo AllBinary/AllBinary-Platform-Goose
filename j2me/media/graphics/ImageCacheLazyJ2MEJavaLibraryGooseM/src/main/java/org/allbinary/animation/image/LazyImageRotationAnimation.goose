@@ -17,10 +17,11 @@
 
 // jclass LazyImageRotationAnimation extends RotationAnimation
 // jfield LazyImageRotationAnimation logUtil layoutIndex instanceId animationInterfaceFactoryInterface NULL_INDEX_ANIMATION animation scaleProperties
+// jrefs LazyImageRotationAnimation logUtil animationInterfaceFactoryInterface NULL_INDEX_ANIMATION animation scaleProperties
 var LazyImageRotationAnimation__sinit: i64 = 0;
 var LazyImageRotationAnimation__sv_SET_REAL_ANIMATION: i64 = 0;
 recursive fn LazyImageRotationAnimation__sget_SET_REAL_ANIMATION() -> i64 { LazyImageRotationAnimation__clinit(); return LazyImageRotationAnimation__sv_SET_REAL_ANIMATION; }
-recursive fn LazyImageRotationAnimation__sset_SET_REAL_ANIMATION(v: i64) -> i64 { LazyImageRotationAnimation__clinit(); if jexc != 0 { return 0; } LazyImageRotationAnimation__sv_SET_REAL_ANIMATION = v; return v; }
+recursive fn LazyImageRotationAnimation__sset_SET_REAL_ANIMATION(v: i64) -> i64 { LazyImageRotationAnimation__clinit(); if jexc != 0 { return 0; } LazyImageRotationAnimation__sv_SET_REAL_ANIMATION = jr_rcSwap(LazyImageRotationAnimation__sv_SET_REAL_ANIMATION, v); return v; }
 recursive fn LazyImageRotationAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LazyImageRotationAnimation__sinit == 2 { return jr_noClassDef("LazyImageRotationAnimation"); }
@@ -33,7 +34,7 @@ recursive fn LazyImageRotationAnimation__clinit() -> i64 {
 recursive fn LazyImageRotationAnimation__clinitBody() -> i64 {
     RotationAnimation__clinit();
     if jexc != 0 { return 0; }
-    LazyImageRotationAnimation__sv_SET_REAL_ANIMATION = jr_str("setRealAnimation");
+    LazyImageRotationAnimation__sv_SET_REAL_ANIMATION = jr_rcSwap(LazyImageRotationAnimation__sv_SET_REAL_ANIMATION, jr_str("setRealAnimation"));
     return 0;
 }
 recursive fn LazyImageRotationAnimation__initFields(this: i64) -> i64 {
@@ -50,7 +51,7 @@ recursive fn LazyImageRotationAnimation__init_5(this: i64, p_layoutIndex: i64, p
     var l_scaleProperties: i64 = p_scaleProperties;
     var l_animationInterfaceFactoryInterface: i64 = p_animationInterfaceFactoryInterface;
     var l_animationBehavior: i64 = p_animationBehavior;
-        RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), l_animationBehavior);
+        RotationAnimation__init_3(this, jr_dropArg(AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0()))), CircularIndexUtil__s_createInstance_1__hI(4), l_animationBehavior);
         if jexc != 0 { return 0; }
         LazyImageRotationAnimation__initFields(this);
         if jexc != 0 { return 0; }
@@ -344,6 +345,7 @@ recursive fn LazyImageRotationAnimation__m_toString_0(this: i64) -> i64 {
 
 // jclass ActualRotationAnimation extends RotationAnimation
 // jfield ActualRotationAnimation c_animationBehavior lazyImageRotationAnimation index
+// jrefs ActualRotationAnimation lazyImageRotationAnimation
 recursive fn ActualRotationAnimation__initCaptured(this: i64, p_c_animationBehavior: i64) -> i64 {
     if this == 0 { return 0; }
     ActualRotationAnimation__uset_c_animationBehavior(this, p_c_animationBehavior);
@@ -371,7 +373,7 @@ recursive fn ActualRotationAnimation__initFields(this: i64) -> i64 {
 recursive fn ActualRotationAnimation__init_1(this: i64, p_lazyImageRotationAnimation: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_lazyImageRotationAnimation: i64 = p_lazyImageRotationAnimation;
-                RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), ActualRotationAnimation__uget_c_animationBehavior(this));
+                RotationAnimation__init_3(this, jr_dropArg(AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0()))), CircularIndexUtil__s_createInstance_1__hI(4), ActualRotationAnimation__uget_c_animationBehavior(this));
                 if jexc != 0 { return 0; }
                 ActualRotationAnimation__initFields(this);
                 if jexc != 0 { return 0; }

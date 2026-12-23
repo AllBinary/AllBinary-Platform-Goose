@@ -17,6 +17,7 @@
 
 // jclass MultiKeyPressesAI extends KeyPressesAI
 // jfield MultiKeyPressesAI toggleTimeHelper gameTickTimeDelayHelper
+// jrefs MultiKeyPressesAI toggleTimeHelper gameTickTimeDelayHelper
 var MultiKeyPressesAI__sinit: i64 = 0;
 recursive fn MultiKeyPressesAI__clinit() -> i64 {
     if jexc != 0 { return 0; }

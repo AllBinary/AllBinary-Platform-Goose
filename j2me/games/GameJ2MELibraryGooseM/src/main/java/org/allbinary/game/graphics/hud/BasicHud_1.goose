@@ -17,6 +17,7 @@
 
 // jclass BasicHud_1 extends Object implements UpdateMyFontInterface
 // jfield BasicHud_1 logUtil commonStrings canvasStrings basicSetColorUtil displayInfo updateMyFontProcessor myFontProcessor location direction bufferZone hudGraphicsPosition x y basicColor color updateMaxWidth updateMaxHeight offsetY
+// jrefs BasicHud_1 logUtil commonStrings canvasStrings basicSetColorUtil displayInfo updateMyFontProcessor myFontProcessor hudGraphicsPosition basicColor
 var BasicHud_1__sinit: i64 = 0;
 recursive fn BasicHud_1__clinit() -> i64 {
     if jexc != 0 { return 0; }

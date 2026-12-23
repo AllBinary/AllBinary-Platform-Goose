@@ -17,6 +17,7 @@
 
 // jclass BasicProfileActionScriptCondition extends ProfileActionScriptItem implements ProfileActionScriptConditionInterface
 // jfield BasicProfileActionScriptCondition logUtil profileActionProcessorInterfaceVector profileActionConditionInterfaceVector
+// jrefs BasicProfileActionScriptCondition logUtil profileActionProcessorInterfaceVector profileActionConditionInterfaceVector
 var BasicProfileActionScriptCondition__sinit: i64 = 0;
 recursive fn BasicProfileActionScriptCondition__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -152,9 +153,9 @@ recursive fn BasicProfileActionScriptCondition__new_1(p_label: i64) -> i64 {
 }
 recursive fn BasicProfileActionScriptCondition__m_init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        jm_setProfileActionProcessorInterfaceVector_1__hO(this, BasicArrayListD__new_0());
+        jm_setProfileActionProcessorInterfaceVector_1__hO(this, jr_dropArg(BasicArrayListD__new_0()));
         if jexc != 0 { return 0; }
-        jm_setProfileActionConditionInterfaceVector_1__hO(this, BasicArrayListD__new_0());
+        jm_setProfileActionConditionInterfaceVector_1__hO(this, jr_dropArg(BasicArrayListD__new_0()));
         if jexc != 0 { return 0; }
         jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this), jm_getConditionJPopupMenu_0(this));
         if jexc != 0 { return 0; }
@@ -282,12 +283,12 @@ recursive fn BasicProfileActionScriptCondition__m_toXmlNode_1__pO(this: i64, p_d
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N76997 = true;
+            var jfirst_N76999 = true;
             loop {
-                if !jfirst_N76997 {
+                if !jfirst_N76999 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N76997 = false;
+                jfirst_N76999 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_profileActionConditionInterface: i64 = jm_get_1__hI(l_profileActionConditionInterfaceVector, l_index);
             if jexc != 0 { break; }
@@ -302,12 +303,12 @@ recursive fn BasicProfileActionScriptCondition__m_toXmlNode_1__pO(this: i64, p_d
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N77317 = true;
+            var jfirst_N77319 = true;
             loop {
-                if !jfirst_N77317 {
+                if !jfirst_N77319 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N77317 = false;
+                jfirst_N77319 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
             var l_profileActionProcessorInterface: i64 = jm_get_1__hI(l_profileActionProcessorInterfaceVector, l_index);
             if jexc != 0 { break; }
@@ -336,12 +337,12 @@ recursive fn BasicProfileActionScriptCondition__m_actionPerformed_1__pO(this: i6
         loop {
             ProfileActionScriptItem__m_actionPerformed_1__hO(this, l_actionEvent);
             if jexc != 0 { break; }
-            let jcond_N77768: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_DELETE(this)) == 0);
+            let jcond_N77770: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_DELETE(this)) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N77768) {
-                let jcond_N78544: i64 = jb(jisa(jclass(jm_getParent_0(this)), jcid_ProfileActionScriptNodeInterface));
+            if jt(jcond_N77770) {
+                let jcond_N78546: i64 = jb(jisa(jclass(jm_getParent_0(this)), jcid_ProfileActionScriptNodeInterface));
                 if jexc != 0 { break; }
-                if jt(jcond_N78544) {
+                if jt(jcond_N78546) {
                     var l_profileActionScriptNodeInterface: i64 = jm_getParent_0(this);
                     if jexc != 0 { break; }
                     jm_removeCondition_1__hO(l_profileActionScriptNodeInterface, this);
@@ -350,49 +351,49 @@ recursive fn BasicProfileActionScriptCondition__m_actionPerformed_1__pO(this: i6
                     if jexc != 0 { break; }
                 }
             } else {
-            let jcond_N77825: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_COLOR_AT(this)) == 0);
+            let jcond_N77827: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_COLOR_AT(this)) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N77825) {
+            if jt(jcond_N77827) {
                 jm_addCondition_1__hO(this, ColorAtActionScriptCondition__new_0());
                 if jexc != 0 { break; }
                 jm_updateTree_0(this);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N77882: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_ALWAYS(this)) == 0);
+            let jcond_N77884: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_ALWAYS(this)) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N77882) {
+            if jt(jcond_N77884) {
                 jm_addCondition_1__hO(this, AlwaysActionScriptCondition__new_0());
                 if jexc != 0 { break; }
                 jm_updateTree_0(this);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N77939: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_TIME_INTERVAL(this)) == 0);
+            let jcond_N77941: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_TIME_INTERVAL(this)) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N77939) {
+            if jt(jcond_N77941) {
                 jm_addCondition_1__hO(this, TimeIntervalActionScriptCondition__new_0());
                 if jexc != 0 { break; }
                 jm_updateTree_0(this);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N77996: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_KEY_INPUT(this)) == 0);
+            let jcond_N77998: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_KEY_INPUT(this)) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N77996) {
+            if jt(jcond_N77998) {
                 jm_addProcessor_1__hO(this, KeyboardActionScriptInput__new_0());
                 if jexc != 0 { break; }
                 jm_updateTree_0(this);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N78053: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_MOUSE_INPUT(this)) == 0);
+            let jcond_N78055: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_MOUSE_INPUT(this)) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N78053) {
+            if jt(jcond_N78055) {
                 jm_addProcessor_1__hO(this, MouseActionScriptInput__new_0());
                 if jexc != 0 { break; }
                 jm_updateTree_0(this);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N78110: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_IMAGE_OUTPUT(this)) == 0);
+            let jcond_N78112: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_IMAGE_OUTPUT(this)) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N78110) {
+            if jt(jcond_N78112) {
                 jm_addProcessor_1__hO(this, ImageActionScriptOutput__new_0());
                 if jexc != 0 { break; }
                 jm_updateTree_0(this);
@@ -445,18 +446,18 @@ recursive fn BasicProfileActionScriptCondition__m_shouldProcess_1__pO(this: i64,
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N79261 = true;
+            var jfirst_N79263 = true;
             loop {
-                if !jfirst_N79261 {
+                if !jfirst_N79263 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N79261 = false;
+                jfirst_N79263 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_profileActionScriptConditionInterface: i64 = jm_get_1__hI(l_profileActionConditionInterfaceVector, l_index);
             if jexc != 0 { break; }
-            let jcond_N79345: i64 = jnot(jm_shouldProcess_1__hO(l_profileActionScriptConditionInterface, l_frame));
+            let jcond_N79347: i64 = jnot(jm_shouldProcess_1__hO(l_profileActionScriptConditionInterface, l_frame));
             if jexc != 0 { break; }
-            if jt(jcond_N79345) {
+            if jt(jcond_N79347) {
                 return 0;
             }
             }
@@ -468,7 +469,7 @@ recursive fn BasicProfileActionScriptCondition__m_shouldProcess_1__pO(this: i64,
 recursive fn BasicProfileActionScriptCondition__m_process_1__pO(this: i64, p_frame: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_frame: i64 = p_frame;
-        jm_putF_3__hSOS(BasicProfileActionScriptCondition__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Start - Processing ")), jm_size_0(jm_getProfileActionProcessorInterfaceVector_0(this))), jr_str(" inputs"))), this, jgetf_PROCESS(BasicProfileActionScriptCondition__uget_commonStrings(this)));
+        jm_putF_3__hSOS(BasicProfileActionScriptCondition__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Start - Processing ")), jm_size_0(jm_getProfileActionProcessorInterfaceVector_0(this))), jr_str(" inputs"))), this, jgetf_PROCESS(BasicProfileActionScriptCondition__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         var l_profileActionProcessorInterfaceVector: i64 = jm_getProfileActionProcessorInterfaceVector_0(this);
         if jexc != 0 { return 0; }
@@ -476,12 +477,12 @@ recursive fn BasicProfileActionScriptCondition__m_process_1__pO(this: i64, p_fra
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N79803 = true;
+            var jfirst_N79806 = true;
             loop {
-                if !jfirst_N79803 {
+                if !jfirst_N79806 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N79803 = false;
+                jfirst_N79806 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_profileActionScriptProcessorInterface: i64 = jm_get_1__hI(l_profileActionProcessorInterfaceVector, l_index);
             if jexc != 0 { break; }

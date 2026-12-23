@@ -3,6 +3,7 @@
 
 // jclass StupidTimer extends Object
 // jfield StupidTimer logUtil commonStrings nullUtil threadObjectUtil
+// jrefs StupidTimer logUtil commonStrings nullUtil threadObjectUtil
 var StupidTimer__sinit: i64 = 0;
 recursive fn StupidTimer__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -59,15 +60,15 @@ recursive fn StupidTimer__m_visit_2__pOO(this: i64, p_visitorInterface: i64, p_t
     var l_timeDelayHelper: i64 = p_timeDelayHelper;
         var l_tookTooLong: i64 = 0;
         var l_WAITING_FOR: i64 = jr_str("Waiting for: ");
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface))), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)));
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), l_WAITING_FOR), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface))), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         var l_index: i64 = 0;
         loop {
-            let jcond_N68927: i64 = jm_visitBool_1__hO(this, l_visitorInterface); if jexc != 0 || !jt(jcond_N68927) { break; }
-            let jcond_N68630: i64 = jb(jirem(l_index, 10) == 0);
+            let jcond_N68929: i64 = jm_visitBool_1__hO(this, l_visitorInterface); if jexc != 0 || !jt(jcond_N68929) { break; }
+            let jcond_N68631: i64 = jb(jirem(l_index, 10) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N68630) {
-                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), l_index)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)));
+            if jt(jcond_N68631) {
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), l_WAITING_FOR), l_index)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
             l_index = ji(l_index + 1);
@@ -75,16 +76,16 @@ recursive fn StupidTimer__m_visit_2__pOO(this: i64, p_visitorInterface: i64, p_t
                 jm_waitObjectFor_2__hOI(StupidTimer__uget_threadObjectUtil(this), this, 1800);
                 if jexc != 0 { break; }
             }
-            let jcond_N68868: i64 = jm_isTimeTNT_0(l_timeDelayHelper);
+            let jcond_N68870: i64 = jm_isTimeTNT_0(l_timeDelayHelper);
             if jexc != 0 { break; }
-            if jt(jcond_N68868) {
+            if jt(jcond_N68870) {
                 l_tookTooLong = 1;
                 break;
             }
         }
         if jexc != 0 { return 0; }
         if jt(l_tookTooLong) {
-            jm_put_4__hSOSO(StupidTimer__uget_logUtil(this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(this)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Took Too Long: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface)))));
+            jm_put_4__hSOSO(StupidTimer__uget_logUtil(this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(this)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Took Too Long: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface)))));
             if jexc != 0 { return 0; }
         } else {
             PreLogUtil__s_put_3__hSOS(jm_toString_0(l_timeDelayHelper), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)));

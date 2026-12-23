@@ -3,6 +3,7 @@
 
 // jclass BasicHighScoresFactory extends HighScoresBase
 // jfield BasicHighScoresFactory logUtil abeClientInformation highScoresArray TOP SCORES PERSONAL_HIGH_SCORES FETCH
+// jrefs BasicHighScoresFactory logUtil abeClientInformation highScoresArray TOP SCORES PERSONAL_HIGH_SCORES FETCH
 var BasicHighScoresFactory__sinit: i64 = 0;
 recursive fn BasicHighScoresFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -21,7 +22,7 @@ recursive fn BasicHighScoresFactory__clinitBody() -> i64 {
 recursive fn BasicHighScoresFactory__initFields(this: i64) -> i64 {
     BasicHighScoresFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
-    BasicHighScoresFactory__uset_highScoresArray(this, jr_newArray(1));
+    BasicHighScoresFactory__uset_highScoresArray(this, jr_newArrayR(1));
     if jexc != 0 { return 0; }
     BasicHighScoresFactory__uset_TOP(this, jr_str("Top"));
     BasicHighScoresFactory__uset_SCORES(this, jr_str("Scores"));
@@ -64,7 +65,7 @@ recursive fn BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ(this: i64,
     var l_highScoresResultsListener: i64 = p_highScoresResultsListener;
     var l_preload: i64 = p_preload;
         loop {
-            jr_aset(BasicHighScoresFactory__uget_highScoresArray(this), 0, RecordStoreHighScores__s_getInstance_6__hOOSSSO(BasicHighScoresFactory__uget_abeClientInformation(this), l_gameInfo, BasicHighScoresFactory__uget_TOP(this), BasicHighScoresFactory__uget_PERSONAL_HIGH_SCORES(this), BasicHighScoresFactory__uget_SCORES(this), ScoreComparator__new_1(1)));
+            jr_aset(BasicHighScoresFactory__uget_highScoresArray(this), 0, RecordStoreHighScores__s_getInstance_6__hOOSSSO(BasicHighScoresFactory__uget_abeClientInformation(this), l_gameInfo, BasicHighScoresFactory__uget_TOP(this), BasicHighScoresFactory__uget_PERSONAL_HIGH_SCORES(this), BasicHighScoresFactory__uget_SCORES(this), jr_dropArg(ScoreComparator__new_1(1))));
             if jexc != 0 { break; }
             jm_setHighScoresArray_1__hA(l_highScoresResultsListener, BasicHighScoresFactory__uget_highScoresArray(this));
             if jexc != 0 { break; }

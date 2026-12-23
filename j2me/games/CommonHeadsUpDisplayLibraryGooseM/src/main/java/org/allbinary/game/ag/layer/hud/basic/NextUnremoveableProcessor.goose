@@ -17,6 +17,7 @@
 
 // jclass NextUnremoveableProcessor extends Processor
 // jfield NextUnremoveableProcessor updateMeasurementProcessor
+// jrefs NextUnremoveableProcessor updateMeasurementProcessor
 var NextUnremoveableProcessor__sinit: i64 = 0;
 recursive fn NextUnremoveableProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

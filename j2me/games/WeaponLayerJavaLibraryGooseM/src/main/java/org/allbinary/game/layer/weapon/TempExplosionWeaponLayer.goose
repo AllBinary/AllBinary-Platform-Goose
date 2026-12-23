@@ -3,6 +3,7 @@
 
 // jclass TempExplosionWeaponLayer extends SimpleWeaponLayer
 // jfield TempExplosionWeaponLayer weaponProperties timeDelayHelper
+// jrefs TempExplosionWeaponLayer weaponProperties timeDelayHelper
 var TempExplosionWeaponLayer__sinit: i64 = 0;
 recursive fn TempExplosionWeaponLayer__clinit() -> i64 {
     if jexc != 0 { return 0; }

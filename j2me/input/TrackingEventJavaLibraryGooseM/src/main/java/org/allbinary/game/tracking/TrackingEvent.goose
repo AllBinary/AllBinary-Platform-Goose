@@ -17,6 +17,7 @@
 
 // jclass TrackingEvent extends AllBinaryEventObject
 // jfield TrackingEvent layerInterface
+// jrefs TrackingEvent layerInterface
 var TrackingEvent__sinit: i64 = 0;
 recursive fn TrackingEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -84,6 +85,7 @@ recursive fn TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(this:
         TrackingEvent__uset_layerInterface(this, l_layerInterface);
     return 0;
 }
+// jnothis TrackingEvent__m_toString_0
 recursive fn TrackingEvent__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();

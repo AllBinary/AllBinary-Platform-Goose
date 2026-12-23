@@ -40,9 +40,9 @@ recursive fn XmlOptionItemsTag__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     XmlOptionItemsTag__initFields(this);
     if jexc != 0 { return 0; }
-        jm_setTagHelperFactory_1__hO(this, XmlOptionItemsHelperFactory__new_0());
+        jm_setTagHelperFactory_1__hO(this, jr_dropArg(XmlOptionItemsHelperFactory__new_0()));
         if jexc != 0 { return 0; }
-        jm_setTagRequestHelperFactory_1__hO(this, XmlOptionItemsRequestHelperFactory__new_0());
+        jm_setTagRequestHelperFactory_1__hO(this, jr_dropArg(XmlOptionItemsRequestHelperFactory__new_0()));
         if jexc != 0 { return 0; }
     return 0;
 }

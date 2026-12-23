@@ -17,6 +17,7 @@
 
 // jclass UserEmailEventsConfiguration extends Object implements UserEmailEventsConfigurationInterface
 // jfield UserEmailEventsConfiguration logUtil commonStrings emailEventHashMap
+// jrefs UserEmailEventsConfiguration logUtil commonStrings emailEventHashMap
 var UserEmailEventsConfiguration__sinit: i64 = 0;
 recursive fn UserEmailEventsConfiguration__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -99,7 +100,7 @@ recursive fn UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__p
         let jcond_N71103: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N71103) {
-            jm_putF_3__hSOS(UserEmailEventsConfiguration__uget_logUtil(this), jr_concat(jr_str("Adding: "), jm_log_0(l_userEmailEventConfigurationInterface)), this, jr_str("addUserEmailEventConfiguration"));
+            jm_putF_3__hSOS(UserEmailEventsConfiguration__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Adding: "), jm_log_0(l_userEmailEventConfigurationInterface)))), this, jr_str("addUserEmailEventConfiguration"));
             if jexc != 0 { return 0; }
         }
         jm_put_2__hSO(UserEmailEventsConfiguration__uget_emailEventHashMap(this), jm_getName_0(l_userEmailEventConfigurationInterface), l_userEmailEventConfigurationInterface);

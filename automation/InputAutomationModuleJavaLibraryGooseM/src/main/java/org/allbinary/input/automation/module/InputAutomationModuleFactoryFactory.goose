@@ -17,6 +17,7 @@
 
 // jclass InputAutomationModuleFactoryFactory extends Object
 // jfield InputAutomationModuleFactoryFactory logUtil hashMap defaultListModelHelper helpSetListenerInterface
+// jrefs InputAutomationModuleFactoryFactory logUtil hashMap defaultListModelHelper helpSetListenerInterface
 var InputAutomationModuleFactoryFactory__sinit: i64 = 0;
 recursive fn InputAutomationModuleFactoryFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -65,7 +66,7 @@ recursive fn InputAutomationModuleFactoryFactory__init_2(this: i64, p_inputAutom
         if jexc != 0 { return 0; }
         jm_initDefaultModelList_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Loaded "), jr_strOfLong(jm_size_0(InputAutomationModuleFactoryFactory__uget_hashMap(this)))), jr_str("/")), jr_strOfLong(jm_getSize_0(jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))))), jr_str(" Input Automation Modules")), this, jr_str("Contructor"));
+        jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbA(jr_cbL(jr_cbA(jr_cbL(jr_cbA(jr_cb(), "Loaded "), jm_size_0(InputAutomationModuleFactoryFactory__uget_hashMap(this))), "/"), jm_getSize_0(jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this)))), " Input Automation Modules"))), this, jr_str("Contructor"));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -88,9 +89,9 @@ recursive fn InputAutomationModuleFactoryFactory__m_add_1__pO(this: i64, p_input
         if jexc != 0 { return 0; }
         var l_helpSet: i64 = jm_getHelpSet_0(l_inputAutomationModuleInterface);
         if jexc != 0 { return 0; }
-        let jcond_N70492: i64 = jnot(JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet));
+        let jcond_N70493: i64 = jnot(JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet));
         if jexc != 0 { return 0; }
-        if jt(jcond_N70492) {
+        if jt(jcond_N70493) {
             var l_helpSetEvent: i64 = HelpSetEvent__new_3(this, l_helpSet, HelpSetEvent__sget_HELPSET_ADDED());
             if jexc != 0 { return 0; }
             jm_helpSetAdded_1__hO(InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface(this), l_helpSetEvent);
@@ -108,12 +109,12 @@ recursive fn InputAutomationModuleFactoryFactory__m_getInstance_1__pS(this: i64,
     var l_moduleName: i64 = p_moduleName;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_str("Getting Module: "), l_moduleName), this, jgetf_GET_INSTANCE(l_commonStrings));
+        jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Getting Module: "), l_moduleName))), this, jgetf_GET_INSTANCE(l_commonStrings));
         if jexc != 0 { return 0; }
         var l_inputAutomationModuleFactoryInterface: i64 = jm_get_1__hS(InputAutomationModuleFactoryFactory__uget_hashMap(this), l_moduleName);
         if jexc != 0 { return 0; }
         if jt(jb(l_inputAutomationModuleFactoryInterface == 0)) {
-            jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_str("Module: "), l_moduleName), jr_str(" was null")), this, jgetf_GET_INSTANCE(l_commonStrings));
+            jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Module: "), l_moduleName), " was null"))), this, jgetf_GET_INSTANCE(l_commonStrings));
             if jexc != 0 { return 0; }
         }
         return l_inputAutomationModuleFactoryInterface;

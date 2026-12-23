@@ -17,6 +17,7 @@
 
 // jclass BufferedGameCanvasPaintHelper extends ProcessPaintable
 // jfield BufferedGameCanvasPaintHelper gameCanvas offScreenImage previousImage circularIndexUtil drawCircularIndexUtil anchor
+// jrefs BufferedGameCanvasPaintHelper gameCanvas offScreenImage previousImage circularIndexUtil drawCircularIndexUtil
 var BufferedGameCanvasPaintHelper__sinit: i64 = 0;
 var BufferedGameCanvasPaintHelper__sv_MAX_IMAGES: i64 = 0;
 recursive fn BufferedGameCanvasPaintHelper__sget_MAX_IMAGES() -> i64 { BufferedGameCanvasPaintHelper__clinit(); return BufferedGameCanvasPaintHelper__sv_MAX_IMAGES; }
@@ -39,7 +40,7 @@ recursive fn BufferedGameCanvasPaintHelper__clinitBody() -> i64 {
 recursive fn BufferedGameCanvasPaintHelper__initFields(this: i64) -> i64 {
     BufferedGameCanvasPaintHelper__uset_gameCanvas(this, NullCanvas__sget_NULL_CANVAS());
     if jexc != 0 { return 0; }
-    BufferedGameCanvasPaintHelper__uset_offScreenImage(this, jr_newArray(BufferedGameCanvasPaintHelper__sget_MAX_IMAGES()));
+    BufferedGameCanvasPaintHelper__uset_offScreenImage(this, jr_newArrayR(BufferedGameCanvasPaintHelper__sget_MAX_IMAGES()));
     if jexc != 0 { return 0; }
     BufferedGameCanvasPaintHelper__uset_previousImage(this, NullImage__sget_NULL_IMAGE());
     if jexc != 0 { return 0; }

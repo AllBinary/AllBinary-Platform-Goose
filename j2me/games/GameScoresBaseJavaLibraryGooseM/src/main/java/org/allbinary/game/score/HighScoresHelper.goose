@@ -17,6 +17,7 @@
 
 // jclass HighScoresHelper extends HighScoresHelperBase
 // jfield HighScoresHelper circularIndexUtil lastIndex
+// jrefs HighScoresHelper circularIndexUtil
 var HighScoresHelper__sinit: i64 = 0;
 recursive fn HighScoresHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass EditCssValidationView extends CssCustomizerView implements ValidationComponentInterface
 // jfield EditCssValidationView logUtil
+// jrefs EditCssValidationView logUtil
 var EditCssValidationView__sinit: i64 = 0;
 recursive fn EditCssValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

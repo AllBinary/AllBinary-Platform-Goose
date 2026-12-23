@@ -19,7 +19,7 @@
 var MineVectorData__sinit: i64 = 0;
 var MineVectorData__sv_points: i64 = 0;
 recursive fn MineVectorData__sget_points() -> i64 { MineVectorData__clinit(); return MineVectorData__sv_points; }
-recursive fn MineVectorData__sset_points(v: i64) -> i64 { MineVectorData__clinit(); if jexc != 0 { return 0; } MineVectorData__sv_points = v; return v; }
+recursive fn MineVectorData__sset_points(v: i64) -> i64 { MineVectorData__clinit(); if jexc != 0 { return 0; } MineVectorData__sv_points = jr_rcSwap(MineVectorData__sv_points, v); return v; }
 recursive fn MineVectorData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if MineVectorData__sinit == 2 { return jr_noClassDef("MineVectorData"); }
@@ -32,7 +32,7 @@ recursive fn MineVectorData__clinit() -> i64 {
 recursive fn MineVectorData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    MineVectorData__sv_points = jr_arrayOf([jr_arrayOf([jr_arrayOf([10, 5]), jr_arrayOf([2, 6]), jr_arrayOf([1000, 1000]), jr_arrayOf([2, 2]), jr_arrayOf([10, 9]), jr_arrayOf([1000, 1000]), jr_arrayOf([10, 2]), jr_arrayOf([2, 9]), jr_arrayOf([1000, 1000]), jr_arrayOf([2, 5]), jr_arrayOf([10, 6]), jr_arrayOf([1000, 1000]), jr_arrayOf([7, 9]), jr_arrayOf([5, 2]), jr_arrayOf([1000, 1000]), jr_arrayOf([7, 2]), jr_arrayOf([5, 9]), jr_arrayOf([1000, 1000])])]);
+    MineVectorData__sv_points = jr_rcSwap(MineVectorData__sv_points, jr_arrayOfR([jr_arrayOfR([jr_arrayOf([10, 5]), jr_arrayOf([2, 6]), jr_arrayOf([1000, 1000]), jr_arrayOf([2, 2]), jr_arrayOf([10, 9]), jr_arrayOf([1000, 1000]), jr_arrayOf([10, 2]), jr_arrayOf([2, 9]), jr_arrayOf([1000, 1000]), jr_arrayOf([2, 5]), jr_arrayOf([10, 6]), jr_arrayOf([1000, 1000]), jr_arrayOf([7, 9]), jr_arrayOf([5, 2]), jr_arrayOf([1000, 1000]), jr_arrayOf([7, 2]), jr_arrayOf([5, 9]), jr_arrayOf([1000, 1000])])]));
     return 0;
 }
 recursive fn MineVectorData__initFields(this: i64) -> i64 {

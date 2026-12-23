@@ -19,7 +19,7 @@
 var PaymentTransactionData__sinit: i64 = 0;
 var PaymentTransactionData__sv_NAME: i64 = 0;
 recursive fn PaymentTransactionData__sget_NAME() -> i64 { PaymentTransactionData__clinit(); return PaymentTransactionData__sv_NAME; }
-recursive fn PaymentTransactionData__sset_NAME(v: i64) -> i64 { PaymentTransactionData__clinit(); if jexc != 0 { return 0; } PaymentTransactionData__sv_NAME = v; return v; }
+recursive fn PaymentTransactionData__sset_NAME(v: i64) -> i64 { PaymentTransactionData__clinit(); if jexc != 0 { return 0; } PaymentTransactionData__sv_NAME = jr_rcSwap(PaymentTransactionData__sv_NAME, v); return v; }
 recursive fn PaymentTransactionData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PaymentTransactionData__sinit == 2 { return jr_noClassDef("PaymentTransactionData"); }
@@ -32,7 +32,7 @@ recursive fn PaymentTransactionData__clinit() -> i64 {
 recursive fn PaymentTransactionData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    PaymentTransactionData__sv_NAME = jr_str("PAYMENTTRANSACTION_NAME");
+    PaymentTransactionData__sv_NAME = jr_rcSwap(PaymentTransactionData__sv_NAME, jr_str("PAYMENTTRANSACTION_NAME"));
     return 0;
 }
 recursive fn PaymentTransactionData__initFields(this: i64) -> i64 {

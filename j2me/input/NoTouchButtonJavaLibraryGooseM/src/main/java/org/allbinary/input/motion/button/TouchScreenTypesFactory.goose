@@ -17,10 +17,11 @@
 
 // jclass TouchScreenTypesFactory extends Object
 // jfield TouchScreenTypesFactory FINGER NOTOUCH STYLUS UNDEFINED
+// jrefs TouchScreenTypesFactory FINGER NOTOUCH STYLUS UNDEFINED
 var TouchScreenTypesFactory__sinit: i64 = 0;
 var TouchScreenTypesFactory__sv_instance: i64 = 0;
 recursive fn TouchScreenTypesFactory__sget_instance() -> i64 { TouchScreenTypesFactory__clinit(); return TouchScreenTypesFactory__sv_instance; }
-recursive fn TouchScreenTypesFactory__sset_instance(v: i64) -> i64 { TouchScreenTypesFactory__clinit(); if jexc != 0 { return 0; } TouchScreenTypesFactory__sv_instance = v; return v; }
+recursive fn TouchScreenTypesFactory__sset_instance(v: i64) -> i64 { TouchScreenTypesFactory__clinit(); if jexc != 0 { return 0; } TouchScreenTypesFactory__sv_instance = jr_rcSwap(TouchScreenTypesFactory__sv_instance, v); return v; }
 recursive fn TouchScreenTypesFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TouchScreenTypesFactory__sinit == 2 { return jr_noClassDef("TouchScreenTypesFactory"); }
@@ -33,7 +34,7 @@ recursive fn TouchScreenTypesFactory__clinit() -> i64 {
 recursive fn TouchScreenTypesFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = TouchScreenTypesFactory__new_0(); if jexc != 0 { return 0; } TouchScreenTypesFactory__sv_instance = jv; }
+    if true { let jv: i64 = TouchScreenTypesFactory__new_0(); if jexc != 0 { return 0; } TouchScreenTypesFactory__sv_instance = jr_rcSwap(TouchScreenTypesFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn TouchScreenTypesFactory__initFields(this: i64) -> i64 {

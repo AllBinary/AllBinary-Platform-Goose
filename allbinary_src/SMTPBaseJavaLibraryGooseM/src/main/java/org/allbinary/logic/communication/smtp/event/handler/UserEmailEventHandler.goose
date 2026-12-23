@@ -17,6 +17,7 @@
 
 // jclass UserEmailEventHandler extends Object
 // jfield UserEmailEventHandler emailVector emailInfo userEmailEventNameData
+// jrefs UserEmailEventHandler emailVector emailInfo userEmailEventNameData
 var UserEmailEventHandler__sinit: i64 = 0;
 recursive fn UserEmailEventHandler__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -102,22 +103,22 @@ recursive fn UserEmailEventHandler__m_removeListener_1__pO(this: i64, p_emailEve
 }
 recursive fn UserEmailEventHandler__m_fireEmailEvent_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        var l_emailEvent: i64 = EmailEvent__new_4(this, UserEmailEventHandler__uget_userEmailEventNameData(this), UserEmailEventHandler__uget_emailInfo(this), 0);
+        var l_emailEvent: i64 = EmailEvent__new_4(this, UserEmailEventHandler__uget_userEmailEventNameData(this), UserEmailEventHandler__uget_emailInfo(this), 0); var jown_emailEvent: bool = true; defer jr_freeIf(l_emailEvent, jown_emailEvent);
         if jexc != 0 { return 0; }
         var l_size: i64 = jm_size_0(UserEmailEventHandler__uget_emailVector(this));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68924 = true;
+            var jfirst_N68926 = true;
             loop {
-                if !jfirst_N68924 {
+                if !jfirst_N68926 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68924 = false;
+                jfirst_N68926 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_emailEventListenerInterface: i64 = jm_get_1__hI(UserEmailEventHandler__uget_emailVector(this), l_index);
             if jexc != 0 { break; }
-            jm_onEmailSendRequest_1__hO(l_emailEventListenerInterface, l_emailEvent);
+            jown_emailEvent = false; jm_onEmailSendRequest_1__hO(l_emailEventListenerInterface, l_emailEvent);
             if jexc != 0 { break; }
             }
         }

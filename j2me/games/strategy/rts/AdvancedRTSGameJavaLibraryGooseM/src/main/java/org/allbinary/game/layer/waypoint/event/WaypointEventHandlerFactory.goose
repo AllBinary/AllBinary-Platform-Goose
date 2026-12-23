@@ -19,7 +19,7 @@
 var WaypointEventHandlerFactory__sinit: i64 = 0;
 var WaypointEventHandlerFactory__sv_eventHandlerArray: i64 = 0;
 recursive fn WaypointEventHandlerFactory__sget_eventHandlerArray() -> i64 { WaypointEventHandlerFactory__clinit(); return WaypointEventHandlerFactory__sv_eventHandlerArray; }
-recursive fn WaypointEventHandlerFactory__sset_eventHandlerArray(v: i64) -> i64 { WaypointEventHandlerFactory__clinit(); if jexc != 0 { return 0; } WaypointEventHandlerFactory__sv_eventHandlerArray = v; return v; }
+recursive fn WaypointEventHandlerFactory__sset_eventHandlerArray(v: i64) -> i64 { WaypointEventHandlerFactory__clinit(); if jexc != 0 { return 0; } WaypointEventHandlerFactory__sv_eventHandlerArray = jr_rcSwap(WaypointEventHandlerFactory__sv_eventHandlerArray, v); return v; }
 recursive fn WaypointEventHandlerFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if WaypointEventHandlerFactory__sinit == 2 { return jr_noClassDef("WaypointEventHandlerFactory"); }
@@ -32,7 +32,7 @@ recursive fn WaypointEventHandlerFactory__clinit() -> i64 {
 recursive fn WaypointEventHandlerFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jr_arrayOf([WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0()]); if jexc != 0 { return 0; } WaypointEventHandlerFactory__sv_eventHandlerArray = jv; }
+    if true { let jv: i64 = jr_arrayOfR([WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0()]); if jexc != 0 { return 0; } WaypointEventHandlerFactory__sv_eventHandlerArray = jr_rcSwap(WaypointEventHandlerFactory__sv_eventHandlerArray, jv); }
     return 0;
 }
 recursive fn WaypointEventHandlerFactory__initFields(this: i64) -> i64 {

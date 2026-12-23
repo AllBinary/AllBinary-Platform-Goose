@@ -17,6 +17,7 @@
 
 // jclass RequestHandler extends HttpServlet
 // jfield RequestHandler logUtil
+// jrefs RequestHandler logUtil
 var RequestHandler__sinit: i64 = 0;
 recursive fn RequestHandler__clinit() -> i64 {
     if jexc != 0 { return 0; }

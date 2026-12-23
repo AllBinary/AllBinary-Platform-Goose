@@ -17,6 +17,7 @@
 
 // jclass ImmediateCommandFormInputProcessor extends CommandFormInputProcessor
 // jfield ImmediateCommandFormInputProcessor timeHelper gameCommandCanvas
+// jrefs ImmediateCommandFormInputProcessor timeHelper gameCommandCanvas
 var ImmediateCommandFormInputProcessor__sinit: i64 = 0;
 recursive fn ImmediateCommandFormInputProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

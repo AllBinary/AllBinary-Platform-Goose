@@ -17,6 +17,7 @@
 
 // jclass StoreFrontStatisticsComponent extends HttpStoreComponentView
 // jfield StoreFrontStatisticsComponent logUtil newStoreFrontInterface domNodeInterface
+// jrefs StoreFrontStatisticsComponent logUtil newStoreFrontInterface domNodeInterface
 var StoreFrontStatisticsComponent__sinit: i64 = 0;
 recursive fn StoreFrontStatisticsComponent__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -46,7 +47,7 @@ recursive fn StoreFrontStatisticsComponent__init_1(this: i64, p_transformInfoInt
         if jexc != 0 { return 0; }
         StoreFrontStatisticsComponent__uset_newStoreFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(l_transformInfoInterface)));
         if jexc != 0 { return 0; }
-        StoreFrontStatisticsComponent__uset_domNodeInterface(this, RealTimeStoreFrontStatisticsView__new_2(RealTimeStoreFrontStatistics__new_1(StoreFrontStatisticsComponent__uget_newStoreFrontInterface(this)), jm_getRole_0(jm_getWeblisketSession_0(this))));
+        StoreFrontStatisticsComponent__uset_domNodeInterface(this, RealTimeStoreFrontStatisticsView__new_2(jr_dropArg(RealTimeStoreFrontStatistics__new_1(StoreFrontStatisticsComponent__uget_newStoreFrontInterface(this))), jm_getRole_0(jm_getWeblisketSession_0(this))));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -75,9 +76,9 @@ recursive fn StoreFrontStatisticsComponent__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71608: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71609: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71608) {
+            if jt(jcond_N71609) {
                 jm_put_4__hSOSO(StoreFrontStatisticsComponent__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontStatisticsComponent__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

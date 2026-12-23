@@ -17,6 +17,7 @@
 
 // jclass ContextConfiguration extends Object implements ContextConfigurationInterface
 // jfield ContextConfiguration logUtil commonStrings emailServerConfigurationInterface
+// jrefs ContextConfiguration logUtil commonStrings emailServerConfigurationInterface
 var ContextConfiguration__sinit: i64 = 0;
 recursive fn ContextConfiguration__clinit() -> i64 {
     if jexc != 0 { return 0; }

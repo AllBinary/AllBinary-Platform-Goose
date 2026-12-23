@@ -17,6 +17,7 @@
 
 // jclass TouchButtonsPaintable extends Paintable
 // jfield TouchButtonsPaintable foregroundBasicColor foregroundColor basicSetColorUtil touchButtonFactory
+// jrefs TouchButtonsPaintable foregroundBasicColor basicSetColorUtil touchButtonFactory
 var TouchButtonsPaintable__sinit: i64 = 0;
 recursive fn TouchButtonsPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

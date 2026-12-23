@@ -17,6 +17,7 @@
 
 // jclass AbTransformer extends Object implements BasicTransformerInterface
 // jfield AbTransformer logUtil commonStrings transformInfoInterface inputStream uriResolver
+// jrefs AbTransformer logUtil commonStrings transformInfoInterface inputStream uriResolver
 var AbTransformer__sinit: i64 = 0;
 recursive fn AbTransformer__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -96,21 +97,21 @@ recursive fn AbTransformer__m_translate_1__pS(this: i64, p_xmlDocumentStr: i64) 
             let jcond_N71489: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
             if jt(jcond_N71489) {
-                jm_putF_3__hSOS(AbTransformer__uget_logUtil(this), jr_concat(jr_str("xml: \n"), l_xmlDocumentStr), this, jr_str("translate(String xmlDocumentStr)"));
+                jm_putF_3__hSOS(AbTransformer__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "xml: \n"), l_xmlDocumentStr))), this, jr_str("translate(String xmlDocumentStr)"));
                 if jexc != 0 { break; }
             }
-            let jcond_N71619: i64 = jb(jm_getURIResolver_0(this) == 0);
+            let jcond_N71620: i64 = jb(jm_getURIResolver_0(this) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N71619) {
+            if jt(jcond_N71620) {
                 jthrow(Exception__new_1(jr_str("No URIResolver")));
                 if jexc != 0 { break; }
             }
             var l_result: i64 = jm_translate_3__hOOO__xURIResolver_StreamSource_StreamSource(XslHelper__s_getInstance_0(), jm_getURIResolver_0(this), StreamSource__new_1(jm_getInputStream_0(this)), StreamSource__new_1(StringBufferInputStream__new_1(l_xmlDocumentStr)));
             if jexc != 0 { break; }
-            let jcond_N71835: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71836: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N71835) {
-                jm_putF_3__hSOS(AbTransformer__uget_logUtil(this), jr_concat(jr_str("translated xml: "), l_result), this, jr_str("translate(String xmlDocumentStr)"));
+            if jt(jcond_N71836) {
+                jm_putF_3__hSOS(AbTransformer__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "translated xml: "), l_result))), this, jr_str("translate(String xmlDocumentStr)"));
                 if jexc != 0 { break; }
             }
             var l_transformInfoObjectConfigGeneratorInterface: i64 = jm_getInstance_1__hO(TransformInfoObjectConfigGeneratorFactory__s_getInstance_0(), jm_getTransformInfoInterface_0(this));
@@ -121,9 +122,9 @@ recursive fn AbTransformer__m_translate_1__pS(this: i64, p_xmlDocumentStr: i64) 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N72089: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72091: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72089) {
+            if jt(jcond_N72091) {
                 jm_put_4__hSOSO(AbTransformer__uget_logUtil(this), jm_log_0(AbTransformer__uget_transformInfoInterface(this)), this, jr_str("translate(document)"), l_e);
                 if jexc != 0 { return 0; }
             }

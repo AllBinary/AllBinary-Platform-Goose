@@ -17,6 +17,7 @@
 
 // jclass StreetAddressesEntity extends AbSqlBean implements StreetAddressesEntityInterface
 // jfield StreetAddressesEntity logUtil userName
+// jrefs StreetAddressesEntity logUtil userName
 var StreetAddressesEntity__sinit: i64 = 0;
 recursive fn StreetAddressesEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -116,39 +117,39 @@ recursive fn StreetAddressesEntity__m_add_2__pOS(this: i64, p_address: i64, p_in
     var l_address: i64 = p_address;
     var l_index: i64 = p_index;
         loop {
-            var l_values: i64 = BasicArrayListD__new_0();
+            var l_values: i64 = BasicArrayListD__new_0(); var jown_values: bool = true; defer jr_freeIf(l_values, jown_values);
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, l_index);
+            jown_values = false; jm_add_1__hS(l_values, l_index);
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, StreetAddressesEntity__uget_userName(this));
+            jown_values = false; jm_add_1__hS(l_values, StreetAddressesEntity__uget_userName(this));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+            jown_values = false; jm_add_1__hS(l_values, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, jm_getName_0(l_address));
+            jown_values = false; jm_add_1__hS(l_values, jm_getName_0(l_address));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, jm_getStreet_0(l_address));
+            jown_values = false; jm_add_1__hS(l_values, jm_getStreet_0(l_address));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, jm_getCity_0(l_address));
+            jown_values = false; jm_add_1__hS(l_values, jm_getCity_0(l_address));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, jm_getState_0(l_address));
+            jown_values = false; jm_add_1__hS(l_values, jm_getState_0(l_address));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, jm_getCode_0(l_address));
+            jown_values = false; jm_add_1__hS(l_values, jm_getCode_0(l_address));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, jm_getCountry_0(l_address));
+            jown_values = false; jm_add_1__hS(l_values, jm_getCountry_0(l_address));
             if jexc != 0 { break; }
             var l_calendar: i64 = Calendar__s_getInstance_0();
             if jexc != 0 { break; }
             var l_time: i64 = jr_newString1(jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar))));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_values, l_time);
+            jown_values = false; jm_add_1__hS(l_values, l_time);
             if jexc != 0 { break; }
-            AbSqlBean__m_insert_1__hO(this, l_values);
+            jown_values = false; AbSqlBean__m_insert_1__hO(this, l_values);
             if jexc != 0 { break; }
             jm_setDefault_1__hS(this, StreetAddressesEntity__u_getLastId_0(this));
             if jexc != 0 { break; }
-            let jcond_N75851: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75864: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N75851) {
+            if jt(jcond_N75864) {
                 jm_putF_3__hSOS(StreetAddressesEntity__uget_logUtil(this), jgetf_SUCCESS(StreetAddressesEntity__uget_commonStrings(this)), this, jr_str("add"));
                 if jexc != 0 { break; }
             }
@@ -157,9 +158,9 @@ recursive fn StreetAddressesEntity__m_add_2__pOS(this: i64, p_address: i64, p_in
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N75997: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76010: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75997) {
+            if jt(jcond_N76010) {
                 jm_put_4__hSOSO(StreetAddressesEntity__uget_logUtil(this), jgetf_FAILURE(StreetAddressesEntity__uget_commonStrings(this)), this, jr_str("add"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -183,9 +184,9 @@ recursive fn StreetAddressesEntity__m_update_1__pO(this: i64, p_address: i64) ->
             if jexc != 0 { break; }
             jm_setDefault_1__hS(this, jm_getId_0(l_address));
             if jexc != 0 { break; }
-            let jcond_N76544: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76557: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N76544) {
+            if jt(jcond_N76557) {
                 jm_putF_3__hSOS(StreetAddressesEntity__uget_logUtil(this), jgetf_SUCCESS(StreetAddressesEntity__uget_commonStrings(this)), this, jr_str("update"));
                 if jexc != 0 { break; }
             }
@@ -194,9 +195,9 @@ recursive fn StreetAddressesEntity__m_update_1__pO(this: i64, p_address: i64) ->
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N76690: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76703: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76690) {
+            if jt(jcond_N76703) {
                 jm_put_4__hSOSO(StreetAddressesEntity__uget_logUtil(this), jgetf_FAILURE(StreetAddressesEntity__uget_commonStrings(this)), this, jr_str("add"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -224,12 +225,12 @@ recursive fn StreetAddressesEntity__m_get_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N77272 = true;
+                var jfirst_N77285 = true;
                 loop {
-                    if !jfirst_N77272 {
+                    if !jfirst_N77285 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N77272 = false;
+                    jfirst_N77285 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_addressHashMap: i64 = jm_get_1__hI(l_addressList, l_index);
                 if jexc != 0 { break; }
@@ -248,9 +249,9 @@ recursive fn StreetAddressesEntity__m_get_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77576: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77589: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77576) {
+            if jt(jcond_N77589) {
                 jm_put_4__hSOSO(StreetAddressesEntity__uget_logUtil(this), jgetf_FAILURE(StreetAddressesEntity__uget_commonStrings(this)), this, jgetf_GET(StreetAddressesEntity__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -281,9 +282,9 @@ recursive fn StreetAddressesEntity__m_get_1__pO(this: i64, p_index: i64) -> i64 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N78135: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78148: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N78135) {
+            if jt(jcond_N78148) {
                 jm_put_4__hSOSO(StreetAddressesEntity__uget_logUtil(this), jgetf_FAILURE(StreetAddressesEntity__uget_commonStrings(this)), this, jgetf_GET(StreetAddressesEntity__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -308,17 +309,17 @@ recursive fn StreetAddressesEntity__m_getDefault_0(this: i64) -> i64 {
             if jt(jb(l_addressHashMap != 0)) {
                 var l_streetAddress: i64 = StreetAddress__new_d_1(l_addressHashMap);
                 if jexc != 0 { break; }
-                let jcond_N78878: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N78891: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N78878) {
+                if jt(jcond_N78891) {
                     jm_putF_3__hSOS(StreetAddressesEntity__uget_logUtil(this), jgetf_SUCCESS(StreetAddressesEntity__uget_commonStrings(this)), this, jr_str("getDefault"));
                     if jexc != 0 { break; }
                 }
                 return l_streetAddress;
             } else {
-                let jcond_N78691: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N78704: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N78691) {
+                if jt(jcond_N78704) {
                     jm_putF_3__hSOS(StreetAddressesEntity__uget_logUtil(this), jr_str("No Default Address Found"), this, jr_str("getDefault"));
                     if jexc != 0 { break; }
                 }
@@ -329,9 +330,9 @@ recursive fn StreetAddressesEntity__m_getDefault_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N79040: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N79053: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N79040) {
+            if jt(jcond_N79053) {
                 jm_put_4__hSOSO(StreetAddressesEntity__uget_logUtil(this), jgetf_FAILURE(StreetAddressesEntity__uget_commonStrings(this)), this, jr_str("getDefault"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -366,9 +367,9 @@ recursive fn StreetAddressesEntity__m_setDefault_1__pS(this: i64, p_value: i64) 
             if jexc != 0 { break; }
             AbSqlBean__m_updateWhere_2__hOO(this, l_whereKeyAndValue, l_updateKeyAndValue);
             if jexc != 0 { break; }
-            let jcond_N79833: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N79846: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N79833) {
+            if jt(jcond_N79846) {
                 jm_putF_3__hSOS(StreetAddressesEntity__uget_logUtil(this), jgetf_SUCCESS(StreetAddressesEntity__uget_commonStrings(this)), this, jr_str("setDefault"));
                 if jexc != 0 { break; }
             }
@@ -377,9 +378,9 @@ recursive fn StreetAddressesEntity__m_setDefault_1__pS(this: i64, p_value: i64) 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N79979: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N79992: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N79979) {
+            if jt(jcond_N79992) {
                 jm_put_4__hSOSO(StreetAddressesEntity__uget_logUtil(this), jgetf_FAILURE(StreetAddressesEntity__uget_commonStrings(this)), this, jr_str("setShippingAddress"), l_e);
                 if jexc != 0 { return 0; }
             }

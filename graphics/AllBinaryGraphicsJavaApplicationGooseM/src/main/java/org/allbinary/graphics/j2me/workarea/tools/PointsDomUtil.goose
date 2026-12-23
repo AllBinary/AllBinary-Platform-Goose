@@ -17,10 +17,11 @@
 
 // jclass PointsDomUtil extends Object
 // jfield PointsDomUtil LINES POINTONE POINTTWO ROTATEDPOINTONE ROTATEDPOINTTWO LINE
+// jrefs PointsDomUtil LINES POINTONE POINTTWO ROTATEDPOINTONE ROTATEDPOINTTWO LINE
 var PointsDomUtil__sinit: i64 = 0;
 var PointsDomUtil__sv_instance: i64 = 0;
 recursive fn PointsDomUtil__sget_instance() -> i64 { PointsDomUtil__clinit(); return PointsDomUtil__sv_instance; }
-recursive fn PointsDomUtil__sset_instance(v: i64) -> i64 { PointsDomUtil__clinit(); if jexc != 0 { return 0; } PointsDomUtil__sv_instance = v; return v; }
+recursive fn PointsDomUtil__sset_instance(v: i64) -> i64 { PointsDomUtil__clinit(); if jexc != 0 { return 0; } PointsDomUtil__sv_instance = jr_rcSwap(PointsDomUtil__sv_instance, v); return v; }
 recursive fn PointsDomUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PointsDomUtil__sinit == 2 { return jr_noClassDef("PointsDomUtil"); }
@@ -33,7 +34,7 @@ recursive fn PointsDomUtil__clinit() -> i64 {
 recursive fn PointsDomUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PointsDomUtil__new_0(); if jexc != 0 { return 0; } PointsDomUtil__sv_instance = jv; }
+    if true { let jv: i64 = PointsDomUtil__new_0(); if jexc != 0 { return 0; } PointsDomUtil__sv_instance = jr_rcSwap(PointsDomUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn PointsDomUtil__initFields(this: i64) -> i64 {

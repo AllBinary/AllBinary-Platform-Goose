@@ -17,6 +17,7 @@
 
 // jclass StaticPagesEntity extends AbSqlBean implements StaticPagesEntityInterface
 // jfield StaticPagesEntity logUtil basicItemData TABLENAME
+// jrefs StaticPagesEntity logUtil basicItemData TABLENAME
 var StaticPagesEntity__sinit: i64 = 0;
 recursive fn StaticPagesEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }

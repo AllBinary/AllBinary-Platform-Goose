@@ -17,6 +17,7 @@
 
 // jclass AbFileItem extends Object implements FileItem
 // jfield AbFileItem logUtil commonStrings name fieldName byteArray
+// jrefs AbFileItem logUtil commonStrings name fieldName byteArray
 var AbFileItem__sinit: i64 = 0;
 recursive fn AbFileItem__clinit() -> i64 {
     if jexc != 0 { return 0; }

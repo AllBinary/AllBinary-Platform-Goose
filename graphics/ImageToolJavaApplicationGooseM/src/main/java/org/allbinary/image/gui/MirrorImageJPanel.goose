@@ -17,6 +17,7 @@
 
 // jclass MirrorImageJPanel extends JPanel implements ImageProcessorInputCompositeInterface
 // jfield MirrorImageJPanel logUtil commonStrings imageStrings imageProcessorInput result buttonGroup generateJButton horizontalJCheckBox jLabel2 jLayeredPane1 jPanel1 jPanel2 jPanel3 renameJRadioButton verticleJCheckBox writeOverOriginalJRadioButton
+// jrefs MirrorImageJPanel logUtil commonStrings imageStrings imageProcessorInput result buttonGroup generateJButton horizontalJCheckBox jLabel2 jLayeredPane1 jPanel1 jPanel2 jPanel3 renameJRadioButton verticleJCheckBox writeOverOriginalJRadioButton
 var MirrorImageJPanel__sinit: i64 = 0;
 recursive fn MirrorImageJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -175,6 +176,7 @@ recursive fn MirrorImageJPanel__m_setImageProcessorInput_1__pO(this: i64, p_imag
 
 // jclass MirrorImageJPanel_1 extends Thread
 // jfield MirrorImageJPanel_1 jouter
+// jrefs MirrorImageJPanel_1 jouter
 // jouter MirrorImageJPanel_1 MirrorImageJPanel
 fn MirrorImageJPanel_1__clinit() -> i64 { return 0; }
 recursive fn MirrorImageJPanel_1__initFields(this: i64) -> i64 {
@@ -223,9 +225,9 @@ recursive fn MirrorImageJPanel_1__m_run_0(this: i64) -> i64 {
                             if jexc != 0 { break; }
                             var l_extensionIndex: i64 = jm_indexOf_1__hS__xString(l_filePath, jgetf_PNG_EXTENSION(MirrorImageJPanel_1__uget_imageStrings(this)));
                             if jexc != 0 { break; }
-                            jasg(l_filePath, jr_concat(jr_concat(jm_substring_2__hII(l_filePath, 0, l_extensionIndex), jr_str("_mirror")), jgetf_PNG_EXTENSION(MirrorImageJPanel_1__uget_imageStrings(this))));
+                            jasg(l_filePath, jr_cbE(jr_cbS(jr_cbA(jr_cbS(jr_cb(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), "_mirror"), jgetf_PNG_EXTENSION(MirrorImageJPanel_1__uget_imageStrings(this)))));
                             if jexc != 0 { break; }
-                            jm_putF_3__hSOS(l_logUtil, jr_concat(jr_str("Renamed File: "), l_filePath), this, jgetf_RUN(MirrorImageJPanel_1__uget_commonStrings(this)));
+                            jm_putF_3__hSOS(l_logUtil, jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Renamed File: "), l_filePath)), this, jgetf_RUN(MirrorImageJPanel_1__uget_commonStrings(this)));
                             if jexc != 0 { break; }
                             jasg(l_file, File__new_1(l_filePath));
                             if jexc != 0 { break; }
@@ -233,7 +235,7 @@ recursive fn MirrorImageJPanel_1__m_run_0(this: i64) -> i64 {
                         }
                         var l_isWritten: i64 = ImageIO__s_write_3__hOSO__xRenderedImage_String_File(jgetf_result(MirrorImageJPanel_1__uget_jouter(this)), jgetf_PNG(MirrorImageJPanel_1__uget_imageStrings(this)), l_file);
                         if jexc != 0 { break; }
-                        jm_putF_3__hSOS(l_logUtil, jr_concat(jr_concat(jr_concat(jr_str("File: "), jr_strOf(l_file)), jr_str(" Wrote: ")), jr_strOfBool(l_isWritten)), this, jgetf_RUN(MirrorImageJPanel_1__uget_commonStrings(this)));
+                        jm_putF_3__hSOS(l_logUtil, jr_cbE(jr_cbZ(jr_cbA(jr_cbO(jr_cbA(jr_cb(), "File: "), l_file), " Wrote: "), l_isWritten)), this, jgetf_RUN(MirrorImageJPanel_1__uget_commonStrings(this)));
                         if jexc != 0 { break; }
                         jm_repaint_0(jm_getParent_0(MirrorImageJPanel_1__uget_jouter(this)));
                         if jexc != 0 { break; }
@@ -254,6 +256,7 @@ recursive fn MirrorImageJPanel_1__m_run_0(this: i64) -> i64 {
 
 // jclass MirrorImageJPanel_2 extends JPanel
 // jfield MirrorImageJPanel_2 jouter
+// jrefs MirrorImageJPanel_2 jouter
 // jouter MirrorImageJPanel_2 MirrorImageJPanel
 fn MirrorImageJPanel_2__clinit() -> i64 { return 0; }
 recursive fn MirrorImageJPanel_2__initFields(this: i64) -> i64 {
@@ -281,6 +284,7 @@ recursive fn MirrorImageJPanel_2__m_paint_1__pO(this: i64, p_graphics: i64) -> i
 
 // jclass MirrorImageJPanel_3 extends ActionListener
 // jfield MirrorImageJPanel_3 jouter
+// jrefs MirrorImageJPanel_3 jouter
 // jouter MirrorImageJPanel_3 MirrorImageJPanel
 fn MirrorImageJPanel_3__clinit() -> i64 { return 0; }
 recursive fn MirrorImageJPanel_3__initFields(this: i64) -> i64 {
@@ -306,6 +310,7 @@ recursive fn MirrorImageJPanel_3__m_actionPerformed_1__pO(this: i64, p_evt: i64)
 
 // jclass MirrorImageJPanel_4 extends ActionListener
 // jfield MirrorImageJPanel_4 jouter
+// jrefs MirrorImageJPanel_4 jouter
 // jouter MirrorImageJPanel_4 MirrorImageJPanel
 fn MirrorImageJPanel_4__clinit() -> i64 { return 0; }
 recursive fn MirrorImageJPanel_4__initFields(this: i64) -> i64 {

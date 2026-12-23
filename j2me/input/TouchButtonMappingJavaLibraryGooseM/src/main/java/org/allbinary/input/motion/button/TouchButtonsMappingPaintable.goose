@@ -17,6 +17,7 @@
 
 // jclass TouchButtonsMappingPaintable extends Paintable
 // jfield TouchButtonsMappingPaintable logUtil foregroundColor paintableTable touchButtonLocationHelper
+// jrefs TouchButtonsMappingPaintable logUtil paintableTable touchButtonLocationHelper
 var TouchButtonsMappingPaintable__sinit: i64 = 0;
 recursive fn TouchButtonsMappingPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -35,7 +36,7 @@ recursive fn TouchButtonsMappingPaintable__clinitBody() -> i64 {
 recursive fn TouchButtonsMappingPaintable__initFields(this: i64) -> i64 {
     TouchButtonsMappingPaintable__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
-    TouchButtonsMappingPaintable__uset_paintableTable(this, jr_newArray2(0, 0));
+    TouchButtonsMappingPaintable__uset_paintableTable(this, jr_newArray2R(0, 0));
     if jexc != 0 { return 0; }
     TouchButtonsMappingPaintable__uset_touchButtonLocationHelper(this, TouchButtonLocationHelper__new_0());
     if jexc != 0 { return 0; }
@@ -86,7 +87,7 @@ recursive fn TouchButtonsMappingPaintable__m_createPaintableTable_0(this: i64) -
         if jexc != 0 { return 0; }
         var l_totalRows: i64 = jm_getTotalRows_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this));
         if jexc != 0 { return 0; }
-        var l_paintableTable: i64 = jr_newArray2(l_totalColumns, l_totalRows);
+        var l_paintableTable: i64 = jr_newArray2R(l_totalColumns, l_totalRows);
         if jexc != 0 { return 0; }
         var l_cellPositionFactory: i64 = CellPositionFactory__s_getInstance_0();
         if jexc != 0 { return 0; }

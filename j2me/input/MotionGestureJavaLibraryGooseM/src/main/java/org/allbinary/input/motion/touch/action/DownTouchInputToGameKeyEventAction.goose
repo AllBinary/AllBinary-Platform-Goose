@@ -19,7 +19,7 @@
 var DownTouchInputToGameKeyEventAction__sinit: i64 = 0;
 var DownTouchInputToGameKeyEventAction__sv_instance: i64 = 0;
 recursive fn DownTouchInputToGameKeyEventAction__sget_instance() -> i64 { DownTouchInputToGameKeyEventAction__clinit(); return DownTouchInputToGameKeyEventAction__sv_instance; }
-recursive fn DownTouchInputToGameKeyEventAction__sset_instance(v: i64) -> i64 { DownTouchInputToGameKeyEventAction__clinit(); if jexc != 0 { return 0; } DownTouchInputToGameKeyEventAction__sv_instance = v; return v; }
+recursive fn DownTouchInputToGameKeyEventAction__sset_instance(v: i64) -> i64 { DownTouchInputToGameKeyEventAction__clinit(); if jexc != 0 { return 0; } DownTouchInputToGameKeyEventAction__sv_instance = jr_rcSwap(DownTouchInputToGameKeyEventAction__sv_instance, v); return v; }
 recursive fn DownTouchInputToGameKeyEventAction__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if DownTouchInputToGameKeyEventAction__sinit == 2 { return jr_noClassDef("DownTouchInputToGameKeyEventAction"); }
@@ -32,7 +32,7 @@ recursive fn DownTouchInputToGameKeyEventAction__clinit() -> i64 {
 recursive fn DownTouchInputToGameKeyEventAction__clinitBody() -> i64 {
     GameKeyCompleteMotionGestureInputEvent__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } DownTouchInputToGameKeyEventAction__sv_instance = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } DownTouchInputToGameKeyEventAction__sv_instance = jr_rcSwap(DownTouchInputToGameKeyEventAction__sv_instance, jv); }
     return 0;
 }
 recursive fn DownTouchInputToGameKeyEventAction__initFields(this: i64) -> i64 {

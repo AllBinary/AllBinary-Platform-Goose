@@ -17,6 +17,7 @@
 
 // jclass InputAutomationRobotChangeEvent extends Object
 // jfield InputAutomationRobotChangeEvent inputAutomationRobotInterfaceWrapper
+// jrefs InputAutomationRobotChangeEvent inputAutomationRobotInterfaceWrapper
 var InputAutomationRobotChangeEvent__sinit: i64 = 0;
 recursive fn InputAutomationRobotChangeEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

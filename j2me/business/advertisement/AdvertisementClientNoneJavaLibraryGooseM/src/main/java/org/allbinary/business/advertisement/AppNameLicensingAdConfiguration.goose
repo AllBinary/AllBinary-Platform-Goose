@@ -22,7 +22,7 @@ recursive fn AppNameLicensingAdConfiguration__initFields(this: i64) -> i64 {
 }
 recursive fn AppNameLicensingAdConfiguration__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        AdConfiguration__init_1(this, jr_arrayOf([jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())]));
+        AdConfiguration__init_1(this, jr_arrayOfR([jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())]));
         if jexc != 0 { return 0; }
         AppNameLicensingAdConfiguration__initFields(this);
         if jexc != 0 { return 0; }

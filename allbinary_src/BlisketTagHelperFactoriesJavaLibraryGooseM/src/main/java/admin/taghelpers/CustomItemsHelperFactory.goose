@@ -17,6 +17,7 @@
 
 // jclass CustomItemsHelperFactory extends TagHelperFactory
 // jfield CustomItemsHelperFactory logUtil
+// jrefs CustomItemsHelperFactory logUtil
 var CustomItemsHelperFactory__sinit: i64 = 0;
 recursive fn CustomItemsHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

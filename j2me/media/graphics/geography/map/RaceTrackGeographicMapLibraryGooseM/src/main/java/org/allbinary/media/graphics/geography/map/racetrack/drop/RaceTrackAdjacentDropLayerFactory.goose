@@ -17,10 +17,11 @@
 
 // jclass RaceTrackAdjacentDropLayerFactory extends Object
 // jfield RaceTrackAdjacentDropLayerFactory list basicArrayListUtil
+// jrefs RaceTrackAdjacentDropLayerFactory list basicArrayListUtil
 var RaceTrackAdjacentDropLayerFactory__sinit: i64 = 0;
 var RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY: i64 = 0;
 recursive fn RaceTrackAdjacentDropLayerFactory__sget_DROP_LAYER_FACTORY() -> i64 { RaceTrackAdjacentDropLayerFactory__clinit(); return RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY; }
-recursive fn RaceTrackAdjacentDropLayerFactory__sset_DROP_LAYER_FACTORY(v: i64) -> i64 { RaceTrackAdjacentDropLayerFactory__clinit(); if jexc != 0 { return 0; } RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY = v; return v; }
+recursive fn RaceTrackAdjacentDropLayerFactory__sset_DROP_LAYER_FACTORY(v: i64) -> i64 { RaceTrackAdjacentDropLayerFactory__clinit(); if jexc != 0 { return 0; } RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY = jr_rcSwap(RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY, v); return v; }
 recursive fn RaceTrackAdjacentDropLayerFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if RaceTrackAdjacentDropLayerFactory__sinit == 2 { return jr_noClassDef("RaceTrackAdjacentDropLayerFactory"); }
@@ -33,7 +34,7 @@ recursive fn RaceTrackAdjacentDropLayerFactory__clinit() -> i64 {
 recursive fn RaceTrackAdjacentDropLayerFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = RaceTrackAdjacentDropLayerFactory__new_0(); if jexc != 0 { return 0; } RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY = jv; }
+    if true { let jv: i64 = RaceTrackAdjacentDropLayerFactory__new_0(); if jexc != 0 { return 0; } RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY = jr_rcSwap(RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY, jv); }
     return 0;
 }
 recursive fn RaceTrackAdjacentDropLayerFactory__initFields(this: i64) -> i64 {

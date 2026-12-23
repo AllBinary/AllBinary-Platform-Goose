@@ -43,7 +43,7 @@ recursive fn GPointCircularPool__init_1(this: i64, p_size: i64) -> i64 {
     if jexc != 0 { return 0; }
         GPointCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(l_size));
         if jexc != 0 { return 0; }
-        GPointCircularPool__uset_OBJECT_ARRAY(this, jr_newArray(l_size));
+        GPointCircularPool__uset_OBJECT_ARRAY(this, jr_newArrayR(l_size));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(l_size - 1);

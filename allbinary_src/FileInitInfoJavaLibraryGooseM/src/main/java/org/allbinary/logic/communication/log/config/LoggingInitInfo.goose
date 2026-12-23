@@ -19,13 +19,13 @@
 var LoggingInitInfo__sinit: i64 = 0;
 var LoggingInitInfo__sv_INITFILENAME: i64 = 0;
 recursive fn LoggingInitInfo__sget_INITFILENAME() -> i64 { LoggingInitInfo__clinit(); return LoggingInitInfo__sv_INITFILENAME; }
-recursive fn LoggingInitInfo__sset_INITFILENAME(v: i64) -> i64 { LoggingInitInfo__clinit(); if jexc != 0 { return 0; } LoggingInitInfo__sv_INITFILENAME = v; return v; }
+recursive fn LoggingInitInfo__sset_INITFILENAME(v: i64) -> i64 { LoggingInitInfo__clinit(); if jexc != 0 { return 0; } LoggingInitInfo__sv_INITFILENAME = jr_rcSwap(LoggingInitInfo__sv_INITFILENAME, v); return v; }
 var LoggingInitInfo__sv_PACKAGE: i64 = 0;
 recursive fn LoggingInitInfo__sget_PACKAGE() -> i64 { LoggingInitInfo__clinit(); return LoggingInitInfo__sv_PACKAGE; }
-recursive fn LoggingInitInfo__sset_PACKAGE(v: i64) -> i64 { LoggingInitInfo__clinit(); if jexc != 0 { return 0; } LoggingInitInfo__sv_PACKAGE = v; return v; }
+recursive fn LoggingInitInfo__sset_PACKAGE(v: i64) -> i64 { LoggingInitInfo__clinit(); if jexc != 0 { return 0; } LoggingInitInfo__sv_PACKAGE = jr_rcSwap(LoggingInitInfo__sv_PACKAGE, v); return v; }
 var LoggingInitInfo__sv_logConfigInfoList: i64 = 0;
 recursive fn LoggingInitInfo__sget_logConfigInfoList() -> i64 { LoggingInitInfo__clinit(); return LoggingInitInfo__sv_logConfigInfoList; }
-recursive fn LoggingInitInfo__sset_logConfigInfoList(v: i64) -> i64 { LoggingInitInfo__clinit(); if jexc != 0 { return 0; } LoggingInitInfo__sv_logConfigInfoList = v; return v; }
+recursive fn LoggingInitInfo__sset_logConfigInfoList(v: i64) -> i64 { LoggingInitInfo__clinit(); if jexc != 0 { return 0; } LoggingInitInfo__sv_logConfigInfoList = jr_rcSwap(LoggingInitInfo__sv_logConfigInfoList, v); return v; }
 var LoggingInitInfo__sv_hasRead: i64 = 0;
 recursive fn LoggingInitInfo__sget_hasRead() -> i64 { LoggingInitInfo__clinit(); return LoggingInitInfo__sv_hasRead; }
 recursive fn LoggingInitInfo__sset_hasRead(v: i64) -> i64 { LoggingInitInfo__clinit(); if jexc != 0 { return 0; } LoggingInitInfo__sv_hasRead = v; return v; }
@@ -41,9 +41,9 @@ recursive fn LoggingInitInfo__clinit() -> i64 {
 recursive fn LoggingInitInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    LoggingInitInfo__sv_INITFILENAME = jr_str("logConfig.xml");
-    if true { let jv: i64 = jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()); if jexc != 0 { return 0; } LoggingInitInfo__sv_PACKAGE = jv; }
-    LoggingInitInfo__sv_logConfigInfoList = 0;
+    LoggingInitInfo__sv_INITFILENAME = jr_rcSwap(LoggingInitInfo__sv_INITFILENAME, jr_str("logConfig.xml"));
+    if true { let jv: i64 = jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()); if jexc != 0 { return 0; } LoggingInitInfo__sv_PACKAGE = jr_rcSwap(LoggingInitInfo__sv_PACKAGE, jv); }
+    LoggingInitInfo__sv_logConfigInfoList = jr_rcSwap(LoggingInitInfo__sv_logConfigInfoList, 0);
     LoggingInitInfo__sv_hasRead = 0;
     return 0;
 }
@@ -69,7 +69,7 @@ recursive fn LoggingInitInfo__new_0() -> i64 {
 recursive fn LoggingInitInfo__s_getDoc_0() -> i64 {
     LoggingInitInfo__clinit();
     if jexc != 0 { return 0; }
-        var l_path: i64 = jr_concat(URLGLOBALS__s_getWebappPath_0(), LoggingInitInfo__sget_PACKAGE());
+        var l_path: i64 = jr_cbE(jr_cbS(jr_cbS(jr_cb(), URLGLOBALS__s_getWebappPath_0()), LoggingInitInfo__sget_PACKAGE())); defer jr_drop(l_path);
         if jexc != 0 { return 0; }
         var l_FILEABPATH: i64 = AbPath__new_2(l_path, LoggingInitInfo__uget_INITFILENAME(0));
         if jexc != 0 { return 0; }
@@ -115,18 +115,18 @@ recursive fn LoggingInitInfo__s_read_0() -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_i: i64 = 0;
-                var jfirst_N73221 = true;
+                var jfirst_N73222 = true;
                 loop {
-                    if !jfirst_N73221 {
+                    if !jfirst_N73222 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N73221 = false;
+                    jfirst_N73222 = false;
                     if !jt(jb(l_i < l_size)) { break; }
                 var l_node: i64 = jm_get_1__hI(l_logConfigNodeVector, l_i);
                 if jexc != 0 { break; }
-                var l_logConfigInfo: i64 = LogConfig__new_1(l_node);
+                var l_logConfigInfo: i64 = LogConfig__new_1(l_node); var jown_logConfigInfo: bool = true; defer jr_freeIf(l_logConfigInfo, jown_logConfigInfo);
                 if jexc != 0 { break; }
-                jm_add_1__hO(LoggingInitInfo__sget_logConfigInfoList(), l_logConfigInfo);
+                jown_logConfigInfo = false; jm_add_1__hO(LoggingInitInfo__sget_logConfigInfoList(), l_logConfigInfo);
                 if jexc != 0 { break; }
                 }
             }
@@ -153,16 +153,16 @@ recursive fn LoggingInitInfo__s_setHasRead_1__pZ(p_value: i64) -> i64 {
 recursive fn LoggingInitInfo__s_updateIfNeeded_0() -> i64 {
     LoggingInitInfo__clinit();
     if jexc != 0 { return 0; }
-        let jcond_N73664: i64 = jnot(LoggingInitInfo__sget_hasRead());
+        let jcond_N73668: i64 = jnot(LoggingInitInfo__sget_hasRead());
         if jexc != 0 { return 0; }
-        if jt(jcond_N73664) {
+        if jt(jcond_N73668) {
             LoggingInitInfo__s_read_0();
             if jexc != 0 { return 0; }
             LoggingInitInfo__sset_hasRead(1);
             if jexc != 0 { return 0; }
-            let jcond_N73753: i64 = jb(LoggingInitInfo__sget_logConfigInfoList() == 0);
+            let jcond_N73757: i64 = jb(LoggingInitInfo__sget_logConfigInfoList() == 0);
             if jexc != 0 { return 0; }
-            if jt(jcond_N73753) {
+            if jt(jcond_N73757) {
                 jthrow(Exception__new_1(jr_str("Read Failed")));
                 if jexc != 0 { return 0; }
             }
@@ -177,7 +177,7 @@ recursive fn LoggingInitInfo__m_isValid_0(this: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             return 0;
         }
     return 0;
@@ -209,20 +209,20 @@ recursive fn LoggingInitInfo__s_getTypeNameList_0() -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74261 = true;
+            var jfirst_N74266 = true;
             loop {
-                if !jfirst_N74261 {
+                if !jfirst_N74266 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74261 = false;
+                jfirst_N74266 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_logConfigInfo: i64 = jr_aget(jgetf_objectArray(LoggingInitInfo__sget_logConfigInfoList()), l_index);
             if jexc != 0 { break; }
             var l_logTypeVector: i64 = jm_getTypeVector_0(l_logConfigInfo);
             if jexc != 0 { break; }
-            let jcond_N74415: i64 = jm_isEnabled_0(l_logConfigInfo);
+            let jcond_N74420: i64 = jm_isEnabled_0(l_logConfigInfo);
             if jexc != 0 { break; }
-            if jt(jcond_N74415) {
+            if jt(jcond_N74420) {
                 jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector);
                 if jexc != 0 { break; }
             }
@@ -243,20 +243,20 @@ recursive fn LoggingInitInfo__s_getTypeList_0() -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74747 = true;
+            var jfirst_N74752 = true;
             loop {
-                if !jfirst_N74747 {
+                if !jfirst_N74752 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74747 = false;
+                jfirst_N74752 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_logConfigInfo: i64 = jr_aget(jgetf_objectArray(LoggingInitInfo__sget_logConfigInfoList()), l_index);
             if jexc != 0 { break; }
             var l_logTypeVector: i64 = jm_getTypeVector_0(l_logConfigInfo);
             if jexc != 0 { break; }
-            let jcond_N74908: i64 = jm_isEnabled_0(l_logConfigInfo);
+            let jcond_N74913: i64 = jm_isEnabled_0(l_logConfigInfo);
             if jexc != 0 { break; }
-            if jt(jcond_N74908) {
+            if jt(jcond_N74913) {
                 jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector);
                 if jexc != 0 { break; }
             }
@@ -281,7 +281,7 @@ recursive fn LoggingInitInfo__m_toString_0(this: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             return jr_str("Error");
         }
         if jexc != 0 { return 0; }

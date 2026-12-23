@@ -17,10 +17,11 @@
 
 // jclass PixelDeltaFactory extends Object
 // jfield PixelDeltaFactory logUtil
+// jrefs PixelDeltaFactory logUtil
 var PixelDeltaFactory__sinit: i64 = 0;
 var PixelDeltaFactory__sv_cacheInterface: i64 = 0;
 recursive fn PixelDeltaFactory__sget_cacheInterface() -> i64 { PixelDeltaFactory__clinit(); return PixelDeltaFactory__sv_cacheInterface; }
-recursive fn PixelDeltaFactory__sset_cacheInterface(v: i64) -> i64 { PixelDeltaFactory__clinit(); if jexc != 0 { return 0; } PixelDeltaFactory__sv_cacheInterface = v; return v; }
+recursive fn PixelDeltaFactory__sset_cacheInterface(v: i64) -> i64 { PixelDeltaFactory__clinit(); if jexc != 0 { return 0; } PixelDeltaFactory__sv_cacheInterface = jr_rcSwap(PixelDeltaFactory__sv_cacheInterface, v); return v; }
 recursive fn PixelDeltaFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PixelDeltaFactory__sinit == 2 { return jr_noClassDef("PixelDeltaFactory"); }
@@ -33,7 +34,7 @@ recursive fn PixelDeltaFactory__clinit() -> i64 {
 recursive fn PixelDeltaFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    PixelDeltaFactory__sv_cacheInterface = 0;
+    PixelDeltaFactory__sv_cacheInterface = jr_rcSwap(PixelDeltaFactory__sv_cacheInterface, 0);
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();

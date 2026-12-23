@@ -17,6 +17,7 @@
 
 // jclass GameDifficultyOptions extends CommandForm
 // jfield GameDifficultyOptions meUtil list
+// jrefs GameDifficultyOptions meUtil list
 var GameDifficultyOptions__sinit: i64 = 0;
 recursive fn GameDifficultyOptions__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -154,7 +155,7 @@ recursive fn GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this: i64, p_list: 
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_anyType, jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(GameDifficultyOptions__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_NAME), jm_toString_0(l_anyType))), this, l_METHOD_NAME);
+            jm_putF_3__hSOS(GameDifficultyOptions__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), l_NAME), jm_toString_0(l_anyType))), this, l_METHOD_NAME);
             if jexc != 0 { break; }
             jm_append_2__hSO(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE());
             if jexc != 0 { break; }

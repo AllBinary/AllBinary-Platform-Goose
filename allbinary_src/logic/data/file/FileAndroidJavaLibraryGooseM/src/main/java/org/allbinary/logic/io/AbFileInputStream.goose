@@ -17,6 +17,7 @@
 
 // jclass AbFileInputStream extends InputStream
 // jfield AbFileInputStream fileInputStream
+// jrefs AbFileInputStream fileInputStream
 var AbFileInputStream__sinit: i64 = 0;
 recursive fn AbFileInputStream__clinit() -> i64 {
     if jexc != 0 { return 0; }

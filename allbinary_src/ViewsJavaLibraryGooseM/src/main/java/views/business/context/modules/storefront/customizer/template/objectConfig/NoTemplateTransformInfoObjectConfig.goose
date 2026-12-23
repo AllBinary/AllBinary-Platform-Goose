@@ -17,6 +17,7 @@
 
 // jclass NoTemplateTransformInfoObjectConfig extends TransformInfoObjectConfig
 // jfield NoTemplateTransformInfoObjectConfig logUtil
+// jrefs NoTemplateTransformInfoObjectConfig logUtil
 var NoTemplateTransformInfoObjectConfig__sinit: i64 = 0;
 recursive fn NoTemplateTransformInfoObjectConfig__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -103,7 +104,7 @@ recursive fn NoTemplateTransformInfoObjectConfig__m_generate_1__pO(this: i64, p_
         let jcond_N72995: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N72995) {
-            jm_putF_3__hSOS(NoTemplateTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str("Initial ObjectConfig: "), l_docString), this, jr_str("generate()"));
+            jm_putF_3__hSOS(NoTemplateTransformInfoObjectConfig__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Initial ObjectConfig: "), l_docString))), this, jr_str("generate()"));
             if jexc != 0 { return 0; }
         }
         var l_storeName: i64 = jm_getStoreName_0(jm_getTransformInfoInterface_0(this));
@@ -114,22 +115,22 @@ recursive fn NoTemplateTransformInfoObjectConfig__m_generate_1__pO(this: i64, p_
         if jexc != 0 { return 0; }
         var l_VARKEY: i64 = jgetf_VARKEY(TransformInfoObjectConfigData__s_getInstance_0());
         if jexc != 0 { return 0; }
-        jm_put_2__hSS(l_hashMap, jr_concat(l_VARKEY, jgetf_NAME(StoreFrontData__s_getInstance_0())), l_storeName);
+        jm_put_2__hSS(l_hashMap, jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_VARKEY), jgetf_NAME(StoreFrontData__s_getInstance_0()))), l_storeName);
         if jexc != 0 { return 0; }
-        jm_put_2__hSS(l_hashMap, jr_concat(l_VARKEY, jgetf_OWNER(TransformInfoData__s_getInstance_0())), l_viewName);
+        jm_put_2__hSS(l_hashMap, jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_VARKEY), jgetf_OWNER(TransformInfoData__s_getInstance_0()))), l_viewName);
         if jexc != 0 { return 0; }
         var l_pageName: i64 = jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), jm_getName_0(jm_getTransformInfoInterface_0(this)), jm_getStoreName_0(jm_getTransformInfoInterface_0(this)));
         if jexc != 0 { return 0; }
-        jm_put_2__hSS(l_hashMap, jr_concat(l_VARKEY, jgetf_PARTIAL(TransformInfoData__s_getInstance_0())), l_pageName);
+        jm_put_2__hSS(l_hashMap, jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_VARKEY), jgetf_PARTIAL(TransformInfoData__s_getInstance_0()))), l_pageName);
         if jexc != 0 { return 0; }
-        var l_replace: i64 = Replace__new_1(l_hashMap);
+        var l_replace: i64 = Replace__new_1(l_hashMap); var jown_replace: bool = true; defer jr_freeIf(l_replace, jown_replace);
         if jexc != 0 { return 0; }
-        var l_newObjectConfigDocument: i64 = DomDocumentHelper__s_create_1__hS__xString(jm_all_1__hS(l_replace, l_docString));
+        jown_replace = false; var l_newObjectConfigDocument: i64 = DomDocumentHelper__s_create_1__hS__xString(jm_all_1__hS(l_replace, l_docString));
         if jexc != 0 { return 0; }
-        let jcond_N73857: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N73861: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73857) {
-            jm_putF_3__hSOS(NoTemplateTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str("Final ObjectConfig: "), XmlDocumentHelper__s_toString_1__hO(l_newObjectConfigDocument)), this, jr_str("generate()"));
+        if jt(jcond_N73861) {
+            jm_putF_3__hSOS(NoTemplateTransformInfoObjectConfig__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Final ObjectConfig: "), XmlDocumentHelper__s_toString_1__hO(l_newObjectConfigDocument)))), this, jr_str("generate()"));
             if jexc != 0 { return 0; }
         }
         return l_newObjectConfigDocument;

@@ -17,6 +17,7 @@
 
 // jclass CacheType extends Object
 // jfield CacheType vendor type
+// jrefs CacheType vendor type
 var CacheType__sinit: i64 = 0;
 recursive fn CacheType__clinit() -> i64 {
     if jexc != 0 { return 0; }

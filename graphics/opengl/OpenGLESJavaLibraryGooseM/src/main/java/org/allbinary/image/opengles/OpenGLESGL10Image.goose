@@ -17,6 +17,7 @@
 
 // jclass OpenGLESGL10Image extends OpenGLESImage
 // jfield OpenGLESGL10Image textureVertexFloatBuffer realOpenGLESImageDraw openGLESImageDraw
+// jrefs OpenGLESGL10Image textureVertexFloatBuffer realOpenGLESImageDraw openGLESImageDraw
 var OpenGLESGL10Image__sinit: i64 = 0;
 recursive fn OpenGLESGL10Image__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -129,6 +130,7 @@ recursive fn OpenGLESGL10Image__m_draw_4__pOIII(this: i64, p_gl: i64, p_x: i64, 
 
 // jclass OpenGLESGL10Image_1 extends OpenGLESImageDraw
 // jfield OpenGLESGL10Image_1 jouter glUtil displayInfoSingleton textureVertexFloatBuffer regionTextureRectangleFloatArray regionTextureVertexFloatBuffer regionRectangleFloatArray regionRectangleVertexFloatBuffer openGLESImageProperties
+// jrefs OpenGLESGL10Image_1 jouter glUtil displayInfoSingleton textureVertexFloatBuffer regionTextureRectangleFloatArray regionTextureVertexFloatBuffer regionRectangleFloatArray regionRectangleVertexFloatBuffer openGLESImageProperties
 // jouter OpenGLESGL10Image_1 OpenGLESGL10Image
 fn OpenGLESGL10Image_1__clinit() -> i64 { return 0; }
 recursive fn OpenGLESGL10Image_1__initFields(this: i64) -> i64 {

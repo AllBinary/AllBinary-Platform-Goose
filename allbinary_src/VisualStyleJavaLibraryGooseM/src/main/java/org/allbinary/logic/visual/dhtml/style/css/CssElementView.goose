@@ -17,6 +17,7 @@
 
 // jclass CssElementView extends Object implements DomNodeInterface
 // jfield CssElementView logUtil commonStrings TITLE DESCRIPTION value title description cssElementVector cssPropertyVector
+// jrefs CssElementView logUtil commonStrings TITLE DESCRIPTION value title description cssElementVector cssPropertyVector
 var CssElementView__sinit: i64 = 0;
 recursive fn CssElementView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -102,15 +103,15 @@ recursive fn CssElementView__init_1(this: i64, p_node: i64) -> i64 {
             let jcond_N73113: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
             if jt(jcond_N73113) {
-                jm_putF_3__hSOS(CssElementView__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Value: ")), CssElementView__uget_value(this)), jr_str("\nTitle: ")), CssElementView__uget_title(this)), jr_str("\nDescription: ")), CssElementView__uget_description(this))), this, jgetf_CONSTRUCTOR(CssElementView__uget_commonStrings(this)));
+                jm_putF_3__hSOS(CssElementView__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Value: ")), CssElementView__uget_value(this)), jr_str("\nTitle: ")), CssElementView__uget_title(this)), jr_str("\nDescription: ")), CssElementView__uget_description(this))), this, jgetf_CONSTRUCTOR(CssElementView__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
             var l_cssElementStyleNodeVector: i64 = DomSearchHelper__s_getAllNodes_2__hSO(jgetf_NAME(CssElementData__s_getInstance_0()), jm_getChildNodes_0(l_node));
             if jexc != 0 { break; }
-            let jcond_N73502: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73503: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N73502) {
-                jm_putF_3__hSOS(CssElementView__uget_logUtil(this), jr_concat(jr_str("Child Css Elements: "), jr_strOfLong(jm_size_0(l_cssElementStyleNodeVector))), this, jr_str("CssElementView()"));
+            if jt(jcond_N73503) {
+                jm_putF_3__hSOS(CssElementView__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Child Css Elements: "), jm_size_0(l_cssElementStyleNodeVector)))), this, jr_str("CssElementView()"));
                 if jexc != 0 { break; }
             }
             CssElementView__uset_cssElementVector(this, CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList(l_cssElementStyleNodeVector));
@@ -124,10 +125,10 @@ recursive fn CssElementView__init_1(this: i64, p_node: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73823: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73825: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73823) {
-                jm_put_4__hSOSO(CssElementView__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Value: ")), CssElementView__uget_value(this)), jr_str("\nTitle: ")), CssElementView__uget_title(this)), jr_str("\nDescription: ")), CssElementView__uget_description(this))), this, jgetf_CONSTRUCTOR(CssElementView__uget_commonStrings(this)), l_e);
+            if jt(jcond_N73825) {
+                jm_put_4__hSOSO(CssElementView__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Value: ")), CssElementView__uget_value(this)), jr_str("\nTitle: ")), CssElementView__uget_title(this)), jr_str("\nDescription: ")), CssElementView__uget_description(this))), this, jgetf_CONSTRUCTOR(CssElementView__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(Exception__new_1(jr_str("CssElementView")));
@@ -167,10 +168,10 @@ recursive fn CssElementView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i6
     var l_document: i64 = p_document;
         var l_hashMap: i64 = jm_toHashMap_0(this);
         if jexc != 0 { return 0; }
-        let jcond_N74576: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N74579: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74576) {
-            jm_putF_3__hSOS(CssElementView__uget_logUtil(this), jr_concat(jr_str("CssView HashMap: "), jm_toString_0(l_hashMap)), this, jr_str("toXmlNode"));
+        if jt(jcond_N74579) {
+            jm_putF_3__hSOS(CssElementView__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "CssView HashMap: "), jm_toString_0(l_hashMap)))), this, jr_str("toXmlNode"));
             if jexc != 0 { return 0; }
         }
         var l_node: i64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(CssElementData__s_getInstance_0()), l_hashMap);
@@ -179,12 +180,12 @@ recursive fn CssElementView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74875 = true;
+            var jfirst_N74879 = true;
             loop {
-                if !jfirst_N74875 {
+                if !jfirst_N74879 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74875 = false;
+                jfirst_N74879 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_cssPropertyDomNodeInterface: i64 = jm_get_1__hI(CssElementView__uget_cssPropertyVector(this), l_index);
             if jexc != 0 { break; }
@@ -197,12 +198,12 @@ recursive fn CssElementView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N75151 = true;
+            var jfirst_N75155 = true;
             loop {
-                if !jfirst_N75151 {
+                if !jfirst_N75155 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N75151 = false;
+                jfirst_N75155 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
             var l_cssElementDomNodeInterface: i64 = jm_get_1__hI(CssElementView__uget_cssElementVector(this), l_index);
             if jexc != 0 { break; }

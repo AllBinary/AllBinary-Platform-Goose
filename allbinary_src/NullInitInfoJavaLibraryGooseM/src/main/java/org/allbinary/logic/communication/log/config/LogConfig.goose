@@ -17,6 +17,7 @@
 
 // jclass LogConfig extends Object
 // jfield LogConfig isEnabled name description path fileName
+// jrefs LogConfig name description path fileName
 var LogConfig__sinit: i64 = 0;
 recursive fn LogConfig__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,10 +17,11 @@
 
 // jclass AngleInfo extends Object
 // jfield AngleInfo angleIncrementInfo angle frameUtil
+// jrefs AngleInfo angleIncrementInfo frameUtil
 var AngleInfo__sinit: i64 = 0;
 var AngleInfo__sv_ANGLE: i64 = 0;
 recursive fn AngleInfo__sget_ANGLE() -> i64 { AngleInfo__clinit(); return AngleInfo__sv_ANGLE; }
-recursive fn AngleInfo__sset_ANGLE(v: i64) -> i64 { AngleInfo__clinit(); if jexc != 0 { return 0; } AngleInfo__sv_ANGLE = v; return v; }
+recursive fn AngleInfo__sset_ANGLE(v: i64) -> i64 { AngleInfo__clinit(); if jexc != 0 { return 0; } AngleInfo__sv_ANGLE = jr_rcSwap(AngleInfo__sv_ANGLE, v); return v; }
 recursive fn AngleInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AngleInfo__sinit == 2 { return jr_noClassDef("AngleInfo"); }
@@ -33,7 +34,7 @@ recursive fn AngleInfo__clinit() -> i64 {
 recursive fn AngleInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    AngleInfo__sv_ANGLE = jr_str("Angle: ");
+    AngleInfo__sv_ANGLE = jr_rcSwap(AngleInfo__sv_ANGLE, jr_str("Angle: "));
     return 0;
 }
 recursive fn AngleInfo__initFields(this: i64) -> i64 {

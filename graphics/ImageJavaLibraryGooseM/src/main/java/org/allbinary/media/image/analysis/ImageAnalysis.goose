@@ -17,10 +17,11 @@
 
 // jclass ImageAnalysis extends Object
 // jfield ImageAnalysis logUtil
+// jrefs ImageAnalysis logUtil
 var ImageAnalysis__sinit: i64 = 0;
 var ImageAnalysis__sv_instance: i64 = 0;
 recursive fn ImageAnalysis__sget_instance() -> i64 { ImageAnalysis__clinit(); return ImageAnalysis__sv_instance; }
-recursive fn ImageAnalysis__sset_instance(v: i64) -> i64 { ImageAnalysis__clinit(); if jexc != 0 { return 0; } ImageAnalysis__sv_instance = v; return v; }
+recursive fn ImageAnalysis__sset_instance(v: i64) -> i64 { ImageAnalysis__clinit(); if jexc != 0 { return 0; } ImageAnalysis__sv_instance = jr_rcSwap(ImageAnalysis__sv_instance, v); return v; }
 recursive fn ImageAnalysis__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImageAnalysis__sinit == 2 { return jr_noClassDef("ImageAnalysis"); }
@@ -33,7 +34,7 @@ recursive fn ImageAnalysis__clinit() -> i64 {
 recursive fn ImageAnalysis__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ImageAnalysis__new_0(); if jexc != 0 { return 0; } ImageAnalysis__sv_instance = jv; }
+    if true { let jv: i64 = ImageAnalysis__new_0(); if jexc != 0 { return 0; } ImageAnalysis__sv_instance = jr_rcSwap(ImageAnalysis__sv_instance, jv); }
     return 0;
 }
 recursive fn ImageAnalysis__initFields(this: i64) -> i64 {
@@ -69,9 +70,9 @@ recursive fn ImageAnalysis__m_process_2__pAO(this: i64, p_bufferedImageArray: i6
     var l_colorRangeInterface: i64 = p_colorRangeInterface;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(ImageAnalysis__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jm_toString_0(l_colorRangeInterface)), this, jgetf_PROCESS(l_commonStrings));
+        jm_putF_3__hSOS(ImageAnalysis__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), jgetf_START(CommonLabels__s_getInstance_0())), jm_toString_0(l_colorRangeInterface))), this, jgetf_PROCESS(l_commonStrings));
         if jexc != 0 { return 0; }
-        var l_imageAnalysisResultsArray: i64 = jr_newArray(jr_alen(l_bufferedImageArray));
+        var l_imageAnalysisResultsArray: i64 = jr_newArrayR(jr_alen(l_bufferedImageArray));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;

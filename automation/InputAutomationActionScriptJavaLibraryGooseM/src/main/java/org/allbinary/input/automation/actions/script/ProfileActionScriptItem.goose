@@ -17,43 +17,44 @@
 
 // jclass ProfileActionScriptItem extends DefaultMutableTreeNode implements ProfileActionScriptItemInterface ActionListener
 // jfield ProfileActionScriptItem logUtil commonStrings jPopupMenu
+// jrefs ProfileActionScriptItem logUtil commonStrings jPopupMenu
 var ProfileActionScriptItem__sinit: i64 = 0;
 var ProfileActionScriptItem__sv_EDIT: i64 = 0;
 recursive fn ProfileActionScriptItem__sget_EDIT() -> i64 { ProfileActionScriptItem__clinit(); return ProfileActionScriptItem__sv_EDIT; }
-recursive fn ProfileActionScriptItem__sset_EDIT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_EDIT = v; return v; }
+recursive fn ProfileActionScriptItem__sset_EDIT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_EDIT = jr_rcSwap(ProfileActionScriptItem__sv_EDIT, v); return v; }
 var ProfileActionScriptItem__sv_DELETE: i64 = 0;
 recursive fn ProfileActionScriptItem__sget_DELETE() -> i64 { ProfileActionScriptItem__clinit(); return ProfileActionScriptItem__sv_DELETE; }
-recursive fn ProfileActionScriptItem__sset_DELETE(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_DELETE = v; return v; }
+recursive fn ProfileActionScriptItem__sset_DELETE(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_DELETE = jr_rcSwap(ProfileActionScriptItem__sv_DELETE, v); return v; }
 var ProfileActionScriptItem__sv_NEW_CONDITION: i64 = 0;
 recursive fn ProfileActionScriptItem__sget_NEW_CONDITION() -> i64 { ProfileActionScriptItem__clinit(); return ProfileActionScriptItem__sv_NEW_CONDITION; }
-recursive fn ProfileActionScriptItem__sset_NEW_CONDITION(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_CONDITION = v; return v; }
+recursive fn ProfileActionScriptItem__sset_NEW_CONDITION(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_CONDITION = jr_rcSwap(ProfileActionScriptItem__sv_NEW_CONDITION, v); return v; }
 var ProfileActionScriptItem__sv_NEW_INPUT: i64 = 0;
 recursive fn ProfileActionScriptItem__sget_NEW_INPUT() -> i64 { ProfileActionScriptItem__clinit(); return ProfileActionScriptItem__sv_NEW_INPUT; }
-recursive fn ProfileActionScriptItem__sset_NEW_INPUT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_INPUT = v; return v; }
+recursive fn ProfileActionScriptItem__sset_NEW_INPUT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_INPUT = jr_rcSwap(ProfileActionScriptItem__sv_NEW_INPUT, v); return v; }
 var ProfileActionScriptItem__sv_NEW_OUTPUT: i64 = 0;
 recursive fn ProfileActionScriptItem__sget_NEW_OUTPUT() -> i64 { ProfileActionScriptItem__clinit(); return ProfileActionScriptItem__sv_NEW_OUTPUT; }
-recursive fn ProfileActionScriptItem__sset_NEW_OUTPUT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_OUTPUT = v; return v; }
+recursive fn ProfileActionScriptItem__sset_NEW_OUTPUT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_OUTPUT = jr_rcSwap(ProfileActionScriptItem__sv_NEW_OUTPUT, v); return v; }
 var ProfileActionScriptItem__sv_NEW_COLOR_AT: i64 = 0;
 recursive fn ProfileActionScriptItem__sget_NEW_COLOR_AT() -> i64 { ProfileActionScriptItem__clinit(); return ProfileActionScriptItem__sv_NEW_COLOR_AT; }
-recursive fn ProfileActionScriptItem__sset_NEW_COLOR_AT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_COLOR_AT = v; return v; }
+recursive fn ProfileActionScriptItem__sset_NEW_COLOR_AT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_COLOR_AT = jr_rcSwap(ProfileActionScriptItem__sv_NEW_COLOR_AT, v); return v; }
 var ProfileActionScriptItem__sv_NEW_TIME_INTERVAL: i64 = 0;
 recursive fn ProfileActionScriptItem__sget_NEW_TIME_INTERVAL() -> i64 { ProfileActionScriptItem__clinit(); return ProfileActionScriptItem__sv_NEW_TIME_INTERVAL; }
-recursive fn ProfileActionScriptItem__sset_NEW_TIME_INTERVAL(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_TIME_INTERVAL = v; return v; }
+recursive fn ProfileActionScriptItem__sset_NEW_TIME_INTERVAL(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_TIME_INTERVAL = jr_rcSwap(ProfileActionScriptItem__sv_NEW_TIME_INTERVAL, v); return v; }
 var ProfileActionScriptItem__sv_NEW_ALWAYS: i64 = 0;
 recursive fn ProfileActionScriptItem__sget_NEW_ALWAYS() -> i64 { ProfileActionScriptItem__clinit(); return ProfileActionScriptItem__sv_NEW_ALWAYS; }
-recursive fn ProfileActionScriptItem__sset_NEW_ALWAYS(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_ALWAYS = v; return v; }
+recursive fn ProfileActionScriptItem__sset_NEW_ALWAYS(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_ALWAYS = jr_rcSwap(ProfileActionScriptItem__sv_NEW_ALWAYS, v); return v; }
 var ProfileActionScriptItem__sv_NEW_KEY_INPUT: i64 = 0;
 recursive fn ProfileActionScriptItem__sget_NEW_KEY_INPUT() -> i64 { ProfileActionScriptItem__clinit(); return ProfileActionScriptItem__sv_NEW_KEY_INPUT; }
-recursive fn ProfileActionScriptItem__sset_NEW_KEY_INPUT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_KEY_INPUT = v; return v; }
+recursive fn ProfileActionScriptItem__sset_NEW_KEY_INPUT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_KEY_INPUT = jr_rcSwap(ProfileActionScriptItem__sv_NEW_KEY_INPUT, v); return v; }
 var ProfileActionScriptItem__sv_NEW_MOUSE_INPUT: i64 = 0;
 recursive fn ProfileActionScriptItem__sget_NEW_MOUSE_INPUT() -> i64 { ProfileActionScriptItem__clinit(); return ProfileActionScriptItem__sv_NEW_MOUSE_INPUT; }
-recursive fn ProfileActionScriptItem__sset_NEW_MOUSE_INPUT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_MOUSE_INPUT = v; return v; }
+recursive fn ProfileActionScriptItem__sset_NEW_MOUSE_INPUT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_MOUSE_INPUT = jr_rcSwap(ProfileActionScriptItem__sv_NEW_MOUSE_INPUT, v); return v; }
 var ProfileActionScriptItem__sv_NEW_JOYSTICK_INPUT: i64 = 0;
 recursive fn ProfileActionScriptItem__sget_NEW_JOYSTICK_INPUT() -> i64 { ProfileActionScriptItem__clinit(); return ProfileActionScriptItem__sv_NEW_JOYSTICK_INPUT; }
-recursive fn ProfileActionScriptItem__sset_NEW_JOYSTICK_INPUT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_JOYSTICK_INPUT = v; return v; }
+recursive fn ProfileActionScriptItem__sset_NEW_JOYSTICK_INPUT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_JOYSTICK_INPUT = jr_rcSwap(ProfileActionScriptItem__sv_NEW_JOYSTICK_INPUT, v); return v; }
 var ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT: i64 = 0;
 recursive fn ProfileActionScriptItem__sget_NEW_IMAGE_OUTPUT() -> i64 { ProfileActionScriptItem__clinit(); return ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT; }
-recursive fn ProfileActionScriptItem__sset_NEW_IMAGE_OUTPUT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT = v; return v; }
+recursive fn ProfileActionScriptItem__sset_NEW_IMAGE_OUTPUT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT = jr_rcSwap(ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT, v); return v; }
 recursive fn ProfileActionScriptItem__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ProfileActionScriptItem__sinit == 2 { return jr_noClassDef("ProfileActionScriptItem"); }
@@ -66,18 +67,18 @@ recursive fn ProfileActionScriptItem__clinit() -> i64 {
 recursive fn ProfileActionScriptItem__clinitBody() -> i64 {
     DefaultMutableTreeNode__clinit();
     if jexc != 0 { return 0; }
-    ProfileActionScriptItem__sv_EDIT = jr_str("Edit");
-    ProfileActionScriptItem__sv_DELETE = jr_str("Delete");
-    ProfileActionScriptItem__sv_NEW_CONDITION = jr_str("New Condition");
-    ProfileActionScriptItem__sv_NEW_INPUT = jr_str("New Input");
-    ProfileActionScriptItem__sv_NEW_OUTPUT = jr_str("New Output");
-    ProfileActionScriptItem__sv_NEW_COLOR_AT = jr_str("Color At");
-    ProfileActionScriptItem__sv_NEW_TIME_INTERVAL = jr_str("Time Interval");
-    ProfileActionScriptItem__sv_NEW_ALWAYS = jr_str("Always On/Off");
-    ProfileActionScriptItem__sv_NEW_KEY_INPUT = jr_str("Key");
-    ProfileActionScriptItem__sv_NEW_MOUSE_INPUT = jr_str("Mouse");
-    ProfileActionScriptItem__sv_NEW_JOYSTICK_INPUT = jr_str("Joystick");
-    ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT = jr_str("Image");
+    ProfileActionScriptItem__sv_EDIT = jr_rcSwap(ProfileActionScriptItem__sv_EDIT, jr_str("Edit"));
+    ProfileActionScriptItem__sv_DELETE = jr_rcSwap(ProfileActionScriptItem__sv_DELETE, jr_str("Delete"));
+    ProfileActionScriptItem__sv_NEW_CONDITION = jr_rcSwap(ProfileActionScriptItem__sv_NEW_CONDITION, jr_str("New Condition"));
+    ProfileActionScriptItem__sv_NEW_INPUT = jr_rcSwap(ProfileActionScriptItem__sv_NEW_INPUT, jr_str("New Input"));
+    ProfileActionScriptItem__sv_NEW_OUTPUT = jr_rcSwap(ProfileActionScriptItem__sv_NEW_OUTPUT, jr_str("New Output"));
+    ProfileActionScriptItem__sv_NEW_COLOR_AT = jr_rcSwap(ProfileActionScriptItem__sv_NEW_COLOR_AT, jr_str("Color At"));
+    ProfileActionScriptItem__sv_NEW_TIME_INTERVAL = jr_rcSwap(ProfileActionScriptItem__sv_NEW_TIME_INTERVAL, jr_str("Time Interval"));
+    ProfileActionScriptItem__sv_NEW_ALWAYS = jr_rcSwap(ProfileActionScriptItem__sv_NEW_ALWAYS, jr_str("Always On/Off"));
+    ProfileActionScriptItem__sv_NEW_KEY_INPUT = jr_rcSwap(ProfileActionScriptItem__sv_NEW_KEY_INPUT, jr_str("Key"));
+    ProfileActionScriptItem__sv_NEW_MOUSE_INPUT = jr_rcSwap(ProfileActionScriptItem__sv_NEW_MOUSE_INPUT, jr_str("Mouse"));
+    ProfileActionScriptItem__sv_NEW_JOYSTICK_INPUT = jr_rcSwap(ProfileActionScriptItem__sv_NEW_JOYSTICK_INPUT, jr_str("Joystick"));
+    ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT = jr_rcSwap(ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT, jr_str("Image"));
     return 0;
 }
 recursive fn ProfileActionScriptItem__initFields(this: i64) -> i64 {
@@ -97,7 +98,7 @@ recursive fn ProfileActionScriptItem__init_2(this: i64, p_label: i64, p_node: i6
         if jexc != 0 { return 0; }
         jm_init_0(this);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(ProfileActionScriptItem__uget_logUtil(this), jr_concat(jr_str("Label: "), l_label), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this)));
+        jm_putF_3__hSOS(ProfileActionScriptItem__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Label: "), l_label))), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -118,7 +119,7 @@ recursive fn ProfileActionScriptItem__init_1(this: i64, p_label: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_init_0(this);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(ProfileActionScriptItem__uget_logUtil(this), jr_concat(jr_str("Label: "), l_label), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this)));
+        jm_putF_3__hSOS(ProfileActionScriptItem__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Label: "), l_label))), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -169,9 +170,9 @@ recursive fn ProfileActionScriptItem__m_showDialog_0(this: i64) -> i64 {
 recursive fn ProfileActionScriptItem__m_actionPerformed_1__pO(this: i64, p_actionEvent: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_actionEvent: i64 = p_actionEvent;
-        let jcond_N70799: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), ProfileActionScriptItem__sget_EDIT()) == 0);
+        let jcond_N70801: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), ProfileActionScriptItem__sget_EDIT()) == 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N70799) {
+        if jt(jcond_N70801) {
             jm_showDialog_0(this);
             if jexc != 0 { return 0; }
         }

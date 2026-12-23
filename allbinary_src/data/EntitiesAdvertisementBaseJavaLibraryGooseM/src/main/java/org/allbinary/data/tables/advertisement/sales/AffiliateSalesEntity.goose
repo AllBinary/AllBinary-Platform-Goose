@@ -17,6 +17,7 @@
 
 // jclass AffiliateSalesEntity extends AbSqlBean implements AffiliateSalesEntityInterface
 // jfield AffiliateSalesEntity logUtil tableName
+// jrefs AffiliateSalesEntity logUtil tableName
 var AffiliateSalesEntity__sinit: i64 = 0;
 recursive fn AffiliateSalesEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }

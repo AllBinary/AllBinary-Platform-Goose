@@ -17,6 +17,7 @@
 
 // jclass StoreFrontsRequestHelperFactory extends TagHelperFactory
 // jfield StoreFrontsRequestHelperFactory logUtil
+// jrefs StoreFrontsRequestHelperFactory logUtil
 var StoreFrontsRequestHelperFactory__sinit: i64 = 0;
 recursive fn StoreFrontsRequestHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

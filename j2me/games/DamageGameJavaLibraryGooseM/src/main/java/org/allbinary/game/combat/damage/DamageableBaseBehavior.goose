@@ -19,7 +19,7 @@
 var DamageableBaseBehavior__sinit: i64 = 0;
 var DamageableBaseBehavior__sv_instance: i64 = 0;
 recursive fn DamageableBaseBehavior__sget_instance() -> i64 { DamageableBaseBehavior__clinit(); return DamageableBaseBehavior__sv_instance; }
-recursive fn DamageableBaseBehavior__sset_instance(v: i64) -> i64 { DamageableBaseBehavior__clinit(); if jexc != 0 { return 0; } DamageableBaseBehavior__sv_instance = v; return v; }
+recursive fn DamageableBaseBehavior__sset_instance(v: i64) -> i64 { DamageableBaseBehavior__clinit(); if jexc != 0 { return 0; } DamageableBaseBehavior__sv_instance = jr_rcSwap(DamageableBaseBehavior__sv_instance, v); return v; }
 recursive fn DamageableBaseBehavior__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if DamageableBaseBehavior__sinit == 2 { return jr_noClassDef("DamageableBaseBehavior"); }
@@ -32,7 +32,7 @@ recursive fn DamageableBaseBehavior__clinit() -> i64 {
 recursive fn DamageableBaseBehavior__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = DamageableBaseBehavior__new_0(); if jexc != 0 { return 0; } DamageableBaseBehavior__sv_instance = jv; }
+    if true { let jv: i64 = DamageableBaseBehavior__new_0(); if jexc != 0 { return 0; } DamageableBaseBehavior__sv_instance = jr_rcSwap(DamageableBaseBehavior__sv_instance, jv); }
     return 0;
 }
 recursive fn DamageableBaseBehavior__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass EndGameInfo extends Object
 // jfield EndGameInfo NORMAL_GAME_OVER_WIN TEASER_DEMO_GAME_END_LAST_LEVEL TEASER_DEMO_GAME_END gameOverStr winStr
+// jrefs EndGameInfo NORMAL_GAME_OVER_WIN TEASER_DEMO_GAME_END_LAST_LEVEL TEASER_DEMO_GAME_END gameOverStr winStr
 var EndGameInfo__sinit: i64 = 0;
 recursive fn EndGameInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }

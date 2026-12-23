@@ -3,10 +3,11 @@
 
 // jclass FileItemUtil extends Object
 // jfield FileItemUtil logUtil DEFAULT_CHARSET
+// jrefs FileItemUtil logUtil DEFAULT_CHARSET
 var FileItemUtil__sinit: i64 = 0;
 var FileItemUtil__sv_instance: i64 = 0;
 recursive fn FileItemUtil__sget_instance() -> i64 { FileItemUtil__clinit(); return FileItemUtil__sv_instance; }
-recursive fn FileItemUtil__sset_instance(v: i64) -> i64 { FileItemUtil__clinit(); if jexc != 0 { return 0; } FileItemUtil__sv_instance = v; return v; }
+recursive fn FileItemUtil__sset_instance(v: i64) -> i64 { FileItemUtil__clinit(); if jexc != 0 { return 0; } FileItemUtil__sv_instance = jr_rcSwap(FileItemUtil__sv_instance, v); return v; }
 recursive fn FileItemUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if FileItemUtil__sinit == 2 { return jr_noClassDef("FileItemUtil"); }
@@ -19,7 +20,7 @@ recursive fn FileItemUtil__clinit() -> i64 {
 recursive fn FileItemUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = FileItemUtil__new_0(); if jexc != 0 { return 0; } FileItemUtil__sv_instance = jv; }
+    if true { let jv: i64 = FileItemUtil__new_0(); if jexc != 0 { return 0; } FileItemUtil__sv_instance = jr_rcSwap(FileItemUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn FileItemUtil__initFields(this: i64) -> i64 {
@@ -77,20 +78,20 @@ recursive fn FileItemUtil__m_getBytes_1__pO(this: i64, p_fileItem: i64) -> i64 {
             let jcond_N70433: i64 = jm_isFormField_0(l_fileItem);
             if jexc != 0 { break; }
             if jt(jcond_N70433) {
-                jm_putF_3__hSOS(FileItemUtil__uget_logUtil(this), /* junknown CONCAT */ jr_concat(jr_str("FileItemStream FieldName: "), jr_strOf(jm_getFieldName_0(l_fileItem))), this, jr_str("write()"));
+                jm_putF_3__hSOS(FileItemUtil__uget_logUtil(this), jr_dropArg(/* junknown CONCAT */ jr_cbE(jr_cbO(jr_cbA(jr_cb(), "FileItemStream FieldName: "), jm_getFieldName_0(l_fileItem)))), this, jr_str("write()"));
                 if jexc != 0 { break; }
             } else {
-                var l_stringBuffer: i64 = StringMaker__new_0();
+                var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jr_str("Uploaded File FieldName: "));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Uploaded File FieldName: "));
                 if jexc != 0 { break; }
-                jm_append_1__hU(l_stringBuffer, jm_getFieldName_0(l_fileItem));
+                jown_stringBuffer = false; jm_append_1__hU(l_stringBuffer, jm_getFieldName_0(l_fileItem));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jr_str(" name = "));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" name = "));
                 if jexc != 0 { break; }
-                jm_append_1__hU(l_stringBuffer, jm_getName_0(l_fileItem));
+                jown_stringBuffer = false; jm_append_1__hU(l_stringBuffer, jm_getName_0(l_fileItem));
                 if jexc != 0 { break; }
-                jm_putF_3__hSOS(FileItemUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("write()"));
+                jown_stringBuffer = false; jm_putF_3__hSOS(FileItemUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("write()"));
                 if jexc != 0 { break; }
             }
             jasg(l_outputStream, jm_get_3__hOOA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384)));

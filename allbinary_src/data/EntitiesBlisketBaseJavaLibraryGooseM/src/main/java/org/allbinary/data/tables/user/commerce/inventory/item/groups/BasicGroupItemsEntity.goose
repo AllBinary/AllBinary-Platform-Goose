@@ -17,6 +17,7 @@
 
 // jclass BasicGroupItemsEntity extends AbSqlBean implements BasicGroupItemsEntityInterface
 // jfield BasicGroupItemsEntity logUtil basicItemData tableName
+// jrefs BasicGroupItemsEntity logUtil basicItemData tableName
 var BasicGroupItemsEntity__sinit: i64 = 0;
 recursive fn BasicGroupItemsEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }

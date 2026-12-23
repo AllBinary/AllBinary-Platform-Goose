@@ -17,6 +17,7 @@
 
 // jclass OpenGLImageCache extends ImageCache
 // jfield OpenGLImageCache imageCache preResourceImageUtil gl lock list renderer
+// jrefs OpenGLImageCache imageCache preResourceImageUtil gl lock list renderer
 var OpenGLImageCache__sinit: i64 = 0;
 recursive fn OpenGLImageCache__clinit() -> i64 {
     if jexc != 0 { return 0; }

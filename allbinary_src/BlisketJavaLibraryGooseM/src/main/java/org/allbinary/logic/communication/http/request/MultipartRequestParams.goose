@@ -17,6 +17,7 @@
 
 // jclass MultipartRequestParams extends RequestParams
 // jfield MultipartRequestParams logUtil special
+// jrefs MultipartRequestParams logUtil
 var MultipartRequestParams__sinit: i64 = 0;
 recursive fn MultipartRequestParams__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -93,7 +94,7 @@ recursive fn MultipartRequestParams__m_processMultipartRequest_1__pO(this: i64, 
                 let jcond_N79088: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
                 if jt(jcond_N79088) {
-                    jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_concat(jr_str("FileItem List Size: "), jr_strOfLong(jm_size_0(l_multipartRequestList))), this, jr_str("processMultipartRequest()"));
+                    jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "FileItem List Size: "), jm_size_0(l_multipartRequestList)))), this, jr_str("processMultipartRequest()"));
                     if jexc != 0 { break; }
                 }
                 var l_fileItemArray: i64 = jm_toArray_0(l_multipartRequestList);
@@ -102,20 +103,20 @@ recursive fn MultipartRequestParams__m_processMultipartRequest_1__pO(this: i64, 
                 if jexc != 0 { break; }
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N79347 = true;
+                    var jfirst_N79348 = true;
                     loop {
-                        if !jfirst_N79347 {
+                        if !jfirst_N79348 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N79347 = false;
+                        jfirst_N79348 = false;
                         if !jt(jb(l_index < l_size)) { break; }
                     var l_fileItem: i64 = jr_aget(l_fileItemArray, l_index);
                     if jexc != 0 { break; }
                     var l_name: i64 = jm_getName_0(l_fileItem);
                     if jexc != 0 { break; }
-                    let jcond_N79479: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_name);
+                    let jcond_N79480: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_name);
                     if jexc != 0 { break; }
-                    if jt(jcond_N79479) {
+                    if jt(jcond_N79480) {
                         jm_put_2__hUU(l_specialRequest, jm_getFieldName_0(l_fileItem), jm_getString_0(l_fileItem));
                         if jexc != 0 { break; }
                     } else {
@@ -125,10 +126,10 @@ recursive fn MultipartRequestParams__m_processMultipartRequest_1__pO(this: i64, 
                     }
                 }
                 if jexc != 0 { break; }
-                let jcond_N79730: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N79731: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N79730) {
-                    jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_concat(jr_str("Special Request Data: "), jm_toString_0(l_specialRequest)), this, jr_str("processMultipartRequest()"));
+                if jt(jcond_N79731) {
+                    jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Special Request Data: "), jm_toString_0(l_specialRequest)))), this, jr_str("processMultipartRequest()"));
                     if jexc != 0 { break; }
                 }
                 jm_setSpecial_0(this);
@@ -140,10 +141,10 @@ recursive fn MultipartRequestParams__m_processMultipartRequest_1__pO(this: i64, 
         }
         if jexc != 0 && (jr_catch(jcid_InvalidContentTypeException)) {
             var l_e: i64 = jexc;
-            jexc = 0;
-            let jcond_N79939: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+            jexc = 0; defer jr_freeCaught(l_e, true);
+            let jcond_N79941: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N79939) {
+            if jt(jcond_N79941) {
                 jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_str("Using Normal RequestParams"), this, jr_str("processMultipartRequest()"));
                 if jexc != 0 { return 0; }
             }
@@ -152,10 +153,10 @@ recursive fn MultipartRequestParams__m_processMultipartRequest_1__pO(this: i64, 
         }
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
-            let jcond_N80123: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUESTERROR(LogConfigTypeFactory__s_getInstance_0()));
+            jexc = 0; defer jr_freeCaught(l_e, true);
+            let jcond_N80126: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUESTERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N80123) {
+            if jt(jcond_N80126) {
                 jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_str("Should Not Occur"), this, jr_str("processMultipartRequest()"));
                 if jexc != 0 { return 0; }
             }

@@ -17,6 +17,7 @@
 
 // jclass SimpleTextPaintable extends Paintable implements UpdateMyFontInterface
 // jfield SimpleTextPaintable displayInfoSingleton updateMyFontProcessor myFontProcessor text basicColor topScoresWidth fontHeight anchor
+// jrefs SimpleTextPaintable displayInfoSingleton updateMyFontProcessor myFontProcessor text basicColor
 var SimpleTextPaintable__sinit: i64 = 0;
 recursive fn SimpleTextPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

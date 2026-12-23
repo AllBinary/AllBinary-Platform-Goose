@@ -17,6 +17,7 @@
 
 // jclass WorkFlowHelper extends BasicTable
 // jfield WorkFlowHelper logUtil hashMap pageContext portion
+// jrefs WorkFlowHelper logUtil hashMap pageContext portion
 var WorkFlowHelper__sinit: i64 = 0;
 recursive fn WorkFlowHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

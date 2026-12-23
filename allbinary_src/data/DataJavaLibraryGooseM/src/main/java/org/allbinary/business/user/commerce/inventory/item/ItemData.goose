@@ -19,7 +19,7 @@
 var ItemData__sinit: i64 = 0;
 var ItemData__sv_ITEM: i64 = 0;
 recursive fn ItemData__sget_ITEM() -> i64 { ItemData__clinit(); return ItemData__sv_ITEM; }
-recursive fn ItemData__sset_ITEM(v: i64) -> i64 { ItemData__clinit(); if jexc != 0 { return 0; } ItemData__sv_ITEM = v; return v; }
+recursive fn ItemData__sset_ITEM(v: i64) -> i64 { ItemData__clinit(); if jexc != 0 { return 0; } ItemData__sv_ITEM = jr_rcSwap(ItemData__sv_ITEM, v); return v; }
 recursive fn ItemData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ItemData__sinit == 2 { return jr_noClassDef("ItemData"); }
@@ -32,7 +32,7 @@ recursive fn ItemData__clinit() -> i64 {
 recursive fn ItemData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    ItemData__sv_ITEM = jr_str("ITEM");
+    ItemData__sv_ITEM = jr_rcSwap(ItemData__sv_ITEM, jr_str("ITEM"));
     return 0;
 }
 recursive fn ItemData__initFields(this: i64) -> i64 {

@@ -17,10 +17,11 @@
 
 // jclass GroupLayerManagerListener extends LayerManagerEventListener
 // jfield GroupLayerManagerListener logUtil list
+// jrefs GroupLayerManagerListener logUtil list
 var GroupLayerManagerListener__sinit: i64 = 0;
 var GroupLayerManagerListener__sv_SINGLETON: i64 = 0;
 recursive fn GroupLayerManagerListener__sget_SINGLETON() -> i64 { GroupLayerManagerListener__clinit(); return GroupLayerManagerListener__sv_SINGLETON; }
-recursive fn GroupLayerManagerListener__sset_SINGLETON(v: i64) -> i64 { GroupLayerManagerListener__clinit(); if jexc != 0 { return 0; } GroupLayerManagerListener__sv_SINGLETON = v; return v; }
+recursive fn GroupLayerManagerListener__sset_SINGLETON(v: i64) -> i64 { GroupLayerManagerListener__clinit(); if jexc != 0 { return 0; } GroupLayerManagerListener__sv_SINGLETON = jr_rcSwap(GroupLayerManagerListener__sv_SINGLETON, v); return v; }
 recursive fn GroupLayerManagerListener__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GroupLayerManagerListener__sinit == 2 { return jr_noClassDef("GroupLayerManagerListener"); }
@@ -33,7 +34,7 @@ recursive fn GroupLayerManagerListener__clinit() -> i64 {
 recursive fn GroupLayerManagerListener__clinitBody() -> i64 {
     LayerManagerEventListener__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GroupLayerManagerListener__new_0(); if jexc != 0 { return 0; } GroupLayerManagerListener__sv_SINGLETON = jv; }
+    if true { let jv: i64 = GroupLayerManagerListener__new_0(); if jexc != 0 { return 0; } GroupLayerManagerListener__sv_SINGLETON = jr_rcSwap(GroupLayerManagerListener__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn GroupLayerManagerListener__initFields(this: i64) -> i64 {
@@ -152,7 +153,7 @@ recursive fn GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(this: i64
                 var l_groupSize: i64 = jm_getGroupSizeById_1__hI(this, l_index);
                 if jexc != 0 { break; }
                 if jt(jb(l_groupSize != 0)) {
-                    jm_putF_3__hSOS(GroupLayerManagerListener__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Group Size: ")), l_groupSize)), this, jr_str("areAllOtherGroupsEmpty"));
+                    jm_putF_3__hSOS(GroupLayerManagerListener__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Group Size: ")), l_groupSize)), this, jr_str("areAllOtherGroupsEmpty"));
                     if jexc != 0 { break; }
                     return 0;
                 }
@@ -174,12 +175,12 @@ recursive fn GroupLayerManagerListener__m_isIdInList_2__pIO(this: i64, p_id: i64
         var l_groupId: i64 = 0;
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N74280 = true;
+            var jfirst_N74281 = true;
             loop {
-                if !jfirst_N74280 {
+                if !jfirst_N74281 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N74280 = false;
+                jfirst_N74281 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jasg(l_groupInterfaceArray, jr_aget(jgetf_objectArray(l_excludeGroupList), l_index));
             if jexc != 0 { break; }
@@ -187,12 +188,12 @@ recursive fn GroupLayerManagerListener__m_isIdInList_2__pIO(this: i64, p_id: i64
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N74419 = true;
+                var jfirst_N74420 = true;
                 loop {
-                    if !jfirst_N74419 {
+                    if !jfirst_N74420 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N74419 = false;
+                    jfirst_N74420 = false;
                     if !jt(jb(l_index2 < l_size2)) { break; }
                 jasg(l_groupInterface, jr_aget(l_groupInterfaceArray, l_index2));
                 if jexc != 0 { break; }
@@ -218,16 +219,16 @@ recursive fn GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(this:
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N74865 = true;
+            var jfirst_N74866 = true;
             loop {
-                if !jfirst_N74865 {
+                if !jfirst_N74866 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N74865 = false;
+                jfirst_N74866 = false;
                 if !jt(jb(l_index >= 0)) { break; }
-            let jcond_N74873: i64 = jnot(jm_isIdInList_2__hIO(this, l_index, l_excludeGroupList));
+            let jcond_N74874: i64 = jnot(jm_isIdInList_2__hIO(this, l_index, l_excludeGroupList));
             if jexc != 0 { break; }
-            if jt(jcond_N74873) {
+            if jt(jcond_N74874) {
                 var l_groupSize: i64 = jm_getGroupSizeById_1__hI(this, l_index);
                 if jexc != 0 { break; }
                 if jt(jb(l_groupSize >= l_maxSize)) {
@@ -244,8 +245,8 @@ recursive fn GroupLayerManagerListener__m_init_1__pI(this: i64, p_total: i64) ->
     if jexc != 0 { return 0; }
     var l_total: i64 = p_total;
         loop {
-            let jcond_N75252: i64 = jb(jm_size_0(GroupLayerManagerListener__uget_list(this)) <= ji(l_total + 1)); if jexc != 0 || !jt(jcond_N75252) { break; }
-            jm_add_1__hO(GroupLayerManagerListener__uget_list(this), BasicArrayListD__new_0());
+            let jcond_N75254: i64 = jb(jm_size_0(GroupLayerManagerListener__uget_list(this)) <= ji(l_total + 1)); if jexc != 0 || !jt(jcond_N75254) { break; }
+            jm_add_1__hO(GroupLayerManagerListener__uget_list(this), jr_dropArg(BasicArrayListD__new_0()));
             if jexc != 0 { break; }
         }
         if jexc != 0 { return 0; }
@@ -271,24 +272,24 @@ recursive fn GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(this: 
         var l_groupList: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N75695 = true;
+            var jfirst_N75697 = true;
             loop {
-                if !jfirst_N75695 {
+                if !jfirst_N75697 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N75695 = false;
+                jfirst_N75697 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_id, jm_getGroupId_0(jr_aget(l_groupInterfaceArray, l_index)));
             if jexc != 0 { break; }
             jasg(l_groupList, jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_id));
             if jexc != 0 { break; }
             if jt(jb(l_groupList == 0)) {
-                jm_putF_3__hSOS(GroupLayerManagerListener__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("id: ")), l_id)), this, jr_str("onCreateLayerManagerEvent"));
+                jm_putF_3__hSOS(GroupLayerManagerListener__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("id: ")), l_id)), this, jr_str("onCreateLayerManagerEvent"));
                 if jexc != 0 { break; }
             }
-            let jcond_N75975: i64 = jnot(jm_contains_1__hO(l_groupList, l_layerInterface));
+            let jcond_N75978: i64 = jnot(jm_contains_1__hO(l_groupList, l_layerInterface));
             if jexc != 0 { break; }
-            if jt(jcond_N75975) {
+            if jt(jcond_N75978) {
                 jm_add_1__hO(l_groupList, l_layerInterface);
                 if jexc != 0 { break; }
             } else {
@@ -311,12 +312,12 @@ recursive fn GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(this: 
         var l_groupList: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N76447 = true;
+            var jfirst_N76450 = true;
             loop {
-                if !jfirst_N76447 {
+                if !jfirst_N76450 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N76447 = false;
+                jfirst_N76450 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_id, jm_getGroupId_0(jr_aget(l_groupInterfaceArray, l_index)));
             if jexc != 0 { break; }
@@ -331,7 +332,7 @@ recursive fn GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(this: 
 }
 recursive fn GroupLayerManagerListener__m_log_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
         var l_GROUP: i64 = jr_str("Group: ");
         var l_SPACE: i64 = jgetf_SPACE(CommonSeps__s_getInstance_0());
@@ -342,31 +343,31 @@ recursive fn GroupLayerManagerListener__m_log_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N77053 = true;
+            var jfirst_N77058 = true;
             loop {
-                if !jfirst_N77053 {
+                if !jfirst_N77058 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N77053 = false;
+                jfirst_N77058 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_groupList: i64 = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_index);
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, l_GROUP);
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_GROUP);
             if jexc != 0 { break; }
-            jm_appendint_1__hI(l_stringBuffer, l_index);
+            jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_index);
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, l_SPACE);
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_SPACE);
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, l_TOTAL_LABEL);
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_TOTAL_LABEL);
             if jexc != 0 { break; }
-            jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_groupList));
+            jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_groupList));
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, l_SPACE);
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_SPACE);
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(GroupLayerManagerListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("log"));
+        jown_stringBuffer = false; jm_putF_3__hSOS(GroupLayerManagerListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("log"));
         if jexc != 0 { return 0; }
     return 0;
 }

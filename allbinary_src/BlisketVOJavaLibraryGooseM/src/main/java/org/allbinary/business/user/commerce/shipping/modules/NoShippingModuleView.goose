@@ -17,6 +17,7 @@
 
 // jclass NoShippingModuleView extends NoShippingModule implements DomNodeInterface
 // jfield NoShippingModuleView logUtil
+// jrefs NoShippingModuleView logUtil
 var NoShippingModuleView__sinit: i64 = 0;
 recursive fn NoShippingModuleView__clinit() -> i64 {
     if jexc != 0 { return 0; }

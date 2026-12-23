@@ -17,13 +17,14 @@
 
 // jclass InGameFeatureChoiceGroups extends Object
 // jfield InGameFeatureChoiceGroups hashtable
+// jrefs InGameFeatureChoiceGroups hashtable
 var InGameFeatureChoiceGroups__sinit: i64 = 0;
 var InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive: i64 = 0;
 recursive fn InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive() -> i64 { InGameFeatureChoiceGroups__clinit(); return InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive; }
-recursive fn InGameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsExclusive(v: i64) -> i64 { InGameFeatureChoiceGroups__clinit(); if jexc != 0 { return 0; } InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = v; return v; }
+recursive fn InGameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsExclusive(v: i64) -> i64 { InGameFeatureChoiceGroups__clinit(); if jexc != 0 { return 0; } InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = jr_rcSwap(InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive, v); return v; }
 var InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple: i64 = 0;
 recursive fn InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple() -> i64 { InGameFeatureChoiceGroups__clinit(); return InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple; }
-recursive fn InGameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsMultiple(v: i64) -> i64 { InGameFeatureChoiceGroups__clinit(); if jexc != 0 { return 0; } InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = v; return v; }
+recursive fn InGameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsMultiple(v: i64) -> i64 { InGameFeatureChoiceGroups__clinit(); if jexc != 0 { return 0; } InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = jr_rcSwap(InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple, v); return v; }
 recursive fn InGameFeatureChoiceGroups__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InGameFeatureChoiceGroups__sinit == 2 { return jr_noClassDef("InGameFeatureChoiceGroups"); }
@@ -36,8 +37,8 @@ recursive fn InGameFeatureChoiceGroups__clinit() -> i64 {
 recursive fn InGameFeatureChoiceGroups__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = InGameFeatureChoiceGroups__new_0(); if jexc != 0 { return 0; } InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = jv; }
-    if true { let jv: i64 = InGameFeatureChoiceGroups__new_0(); if jexc != 0 { return 0; } InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = jv; }
+    if true { let jv: i64 = InGameFeatureChoiceGroups__new_0(); if jexc != 0 { return 0; } InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = jr_rcSwap(InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive, jv); }
+    if true { let jv: i64 = InGameFeatureChoiceGroups__new_0(); if jexc != 0 { return 0; } InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = jr_rcSwap(InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple, jv); }
     return 0;
 }
 recursive fn InGameFeatureChoiceGroups__initFields(this: i64) -> i64 {

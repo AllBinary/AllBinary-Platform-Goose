@@ -17,6 +17,7 @@
 
 // jclass BasicWeblisketSession extends Object
 // jfield BasicWeblisketSession session pageContext
+// jrefs BasicWeblisketSession session pageContext
 var BasicWeblisketSession__sinit: i64 = 0;
 recursive fn BasicWeblisketSession__clinit() -> i64 {
     if jexc != 0 { return 0; }

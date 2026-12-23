@@ -17,10 +17,11 @@
 
 // jclass InputProbability extends Object
 // jfield InputProbability likelyhoodIntegerArray repeatLikelyhoodIntegerArray max timeDelayHelper
+// jrefs InputProbability likelyhoodIntegerArray repeatLikelyhoodIntegerArray timeDelayHelper
 var InputProbability__sinit: i64 = 0;
 var InputProbability__sv_INPUT_PROBABILITY: i64 = 0;
 recursive fn InputProbability__sget_INPUT_PROBABILITY() -> i64 { InputProbability__clinit(); return InputProbability__sv_INPUT_PROBABILITY; }
-recursive fn InputProbability__sset_INPUT_PROBABILITY(v: i64) -> i64 { InputProbability__clinit(); if jexc != 0 { return 0; } InputProbability__sv_INPUT_PROBABILITY = v; return v; }
+recursive fn InputProbability__sset_INPUT_PROBABILITY(v: i64) -> i64 { InputProbability__clinit(); if jexc != 0 { return 0; } InputProbability__sv_INPUT_PROBABILITY = jr_rcSwap(InputProbability__sv_INPUT_PROBABILITY, v); return v; }
 recursive fn InputProbability__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InputProbability__sinit == 2 { return jr_noClassDef("InputProbability"); }
@@ -33,7 +34,7 @@ recursive fn InputProbability__clinit() -> i64 {
 recursive fn InputProbability__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0); if jexc != 0 { return 0; } InputProbability__sv_INPUT_PROBABILITY = jv; }
+    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0); if jexc != 0 { return 0; } InputProbability__sv_INPUT_PROBABILITY = jr_rcSwap(InputProbability__sv_INPUT_PROBABILITY, jv); }
     return 0;
 }
 recursive fn InputProbability__initFields(this: i64) -> i64 {

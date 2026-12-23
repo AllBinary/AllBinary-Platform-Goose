@@ -17,6 +17,7 @@
 
 // jclass RunnableCanvasRefreshHelper extends Processor
 // jfield RunnableCanvasRefreshHelper runnableCanvas
+// jrefs RunnableCanvasRefreshHelper runnableCanvas
 var RunnableCanvasRefreshHelper__sinit: i64 = 0;
 recursive fn RunnableCanvasRefreshHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass UpgradeDowngradeTouchButtonsBuilder extends BaseTouchInput
 // jfield UpgradeDowngradeTouchButtonsBuilder logUtil
+// jrefs UpgradeDowngradeTouchButtonsBuilder logUtil
 var UpgradeDowngradeTouchButtonsBuilder__sinit: i64 = 0;
 recursive fn UpgradeDowngradeTouchButtonsBuilder__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -58,20 +59,20 @@ recursive fn UpgradeDowngradeTouchButtonsBuilder__m_getList_0(this: i64) -> i64 
             if jexc != 0 { break; }
             var l_list: i64 = BasicArrayListD__new_0();
             if jexc != 0 { break; }
-            var l_touchButtonLocationHelper: i64 = TouchButtonLocationHelper__new_0();
+            var l_touchButtonLocationHelper: i64 = TouchButtonLocationHelper__new_0(); var jown_touchButtonLocationHelper: bool = true; defer jr_freeIf(l_touchButtonLocationHelper, jown_touchButtonLocationHelper);
             if jexc != 0 { break; }
             var l_cellPositionFactory: i64 = CellPositionFactory__s_getInstance_0();
             if jexc != 0 { break; }
             var l_basicTouchButtonCellPositionFactory: i64 = BasicTouchButtonCellPositionFactory__new_0();
             if jexc != 0 { break; }
-            let jcond_N69687: i64 = jb(jt(jb(jgetf_SECOND_FROM_TOP_LEFT(l_basicTouchButtonCellPositionFactory) != jgetf_NONE(l_cellPositionFactory))) && jt(jb(jgetf_SECOND_FROM_TOP_RIGHT(l_basicTouchButtonCellPositionFactory) != jgetf_NONE(l_cellPositionFactory))));
+            let jcond_N69689: i64 = jb(jt(jb(jgetf_SECOND_FROM_TOP_LEFT(l_basicTouchButtonCellPositionFactory) != jgetf_NONE(l_cellPositionFactory))) && jt(jb(jgetf_SECOND_FROM_TOP_RIGHT(l_basicTouchButtonCellPositionFactory) != jgetf_NONE(l_cellPositionFactory))));
             if jexc != 0 { break; }
-            if jt(jcond_N69687) {
+            if jt(jcond_N69689) {
                 var l_commonButtons: i64 = CommonButtons__s_getInstance_0();
                 if jexc != 0 { break; }
-                var l_UP: i64 = TouchButton__s_createButton_6__hOOOOII(jgetf_SPECIAL_BUTTON_TWO(BasicTouchInputFactory__s_getInstance_0()), TouchButtonUpgradeResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_SECOND_FROM_TOP_LEFT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
+                jown_touchButtonLocationHelper = false; var l_UP: i64 = TouchButton__s_createButton_6__hOOOOII(jgetf_SPECIAL_BUTTON_TWO(BasicTouchInputFactory__s_getInstance_0()), TouchButtonUpgradeResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_SECOND_FROM_TOP_LEFT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
                 if jexc != 0 { break; }
-                var l_DOWN: i64 = TouchButton__s_createButton_6__hOOOOII(jgetf_SPECIAL_BUTTON_ONE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonDowngradeResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_SECOND_FROM_TOP_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
+                jown_touchButtonLocationHelper = false; var l_DOWN: i64 = TouchButton__s_createButton_6__hOOOOII(jgetf_SPECIAL_BUTTON_ONE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonDowngradeResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_SECOND_FROM_TOP_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
                 if jexc != 0 { break; }
                 jm_add_1__hO(l_list, l_UP);
                 if jexc != 0 { break; }

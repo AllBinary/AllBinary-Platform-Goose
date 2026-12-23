@@ -17,6 +17,7 @@
 
 // jclass CaptionAnimationHelper extends CaptionAnimationHelperBase
 // jfield CaptionAnimationHelper timeHelper textAnimation captionAnimation animation
+// jrefs CaptionAnimationHelper timeHelper textAnimation captionAnimation animation
 var CaptionAnimationHelper__sinit: i64 = 0;
 recursive fn CaptionAnimationHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

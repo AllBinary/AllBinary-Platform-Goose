@@ -17,6 +17,7 @@
 
 // jclass InsertGenericBodyValidationView extends GenericBodyCustomizerView implements ValidationComponentInterface
 // jfield InsertGenericBodyValidationView logUtil
+// jrefs InsertGenericBodyValidationView logUtil
 var InsertGenericBodyValidationView__sinit: i64 = 0;
 recursive fn InsertGenericBodyValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass VerticalFormProcessor extends Processor
 // jfield VerticalFormProcessor scrollCurrentSelectionForm
+// jrefs VerticalFormProcessor scrollCurrentSelectionForm
 var VerticalFormProcessor__sinit: i64 = 0;
 recursive fn VerticalFormProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

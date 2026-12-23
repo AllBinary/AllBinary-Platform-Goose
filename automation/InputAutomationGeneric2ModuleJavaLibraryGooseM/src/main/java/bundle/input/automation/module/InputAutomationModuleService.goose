@@ -17,6 +17,7 @@
 
 // jclass InputAutomationModuleService extends Object implements InputAutomationModuleServiceInterface
 // jfield InputAutomationModuleService inputAutomationModuleInterfaceArray
+// jrefs InputAutomationModuleService inputAutomationModuleInterfaceArray
 var InputAutomationModuleService__sinit: i64 = 0;
 recursive fn InputAutomationModuleService__clinit() -> i64 {
     if jexc != 0 { return 0; }

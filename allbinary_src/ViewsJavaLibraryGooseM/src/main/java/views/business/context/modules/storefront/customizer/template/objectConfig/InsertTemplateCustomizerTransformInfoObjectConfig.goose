@@ -17,6 +17,7 @@
 
 // jclass InsertTemplateCustomizerTransformInfoObjectConfig extends NoTemplateTransformInfoObjectConfig
 // jfield InsertTemplateCustomizerTransformInfoObjectConfig logUtil
+// jrefs InsertTemplateCustomizerTransformInfoObjectConfig logUtil
 var InsertTemplateCustomizerTransformInfoObjectConfig__sinit: i64 = 0;
 recursive fn InsertTemplateCustomizerTransformInfoObjectConfig__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -101,19 +102,19 @@ recursive fn InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS(this
         let jcond_N71343: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N71343) {
-            jm_putF_3__hSOS(InsertTemplateCustomizerTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str("Setting: "), l_aParentViewName), this, jr_str("set()"));
+            jm_putF_3__hSOS(InsertTemplateCustomizerTransformInfoObjectConfig__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Setting: "), l_aParentViewName))), this, jr_str("set()"));
             if jexc != 0 { return 0; }
         }
         var l_document: i64 = jm_toXmlDoc_0(this);
         if jexc != 0 { return 0; }
         var l_parentComponentsNodeList: i64 = jm_getElementsByTagName_1__hS(l_document, jgetf_NAME(TransformInfosData__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        let jcond_N71604: i64 = jb(jt(jb(l_parentComponentsNodeList != 0)) && jt(jb(jm_getLength_0(l_parentComponentsNodeList) > 0)));
+        let jcond_N71605: i64 = jb(jt(jb(l_parentComponentsNodeList != 0)) && jt(jb(jm_getLength_0(l_parentComponentsNodeList) > 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71604) {
-            let jcond_N72123: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        if jt(jcond_N71605) {
+            let jcond_N72124: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72123) {
+            if jt(jcond_N72124) {
                 jm_putF_3__hSOS(InsertTemplateCustomizerTransformInfoObjectConfig__uget_logUtil(this), jr_str("Replacing"), this, jr_str("set()"));
                 if jexc != 0 { return 0; }
             }
@@ -126,9 +127,9 @@ recursive fn InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS(this
             jm_appendChild_1__hO(jm_item_1__hI(l_parentComponentsNodeList, 0), jm_toXmlNode_1__hO(TransformInfoDomNodeView__new_b_1(l_aParentViewName), l_document));
             if jexc != 0 { return 0; }
         } else {
-            let jcond_N71669: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71670: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71669) {
+            if jt(jcond_N71670) {
                 jm_putF_3__hSOS(InsertTemplateCustomizerTransformInfoObjectConfig__uget_logUtil(this), jr_str("Setting"), this, jr_str("set()"));
                 if jexc != 0 { return 0; }
             }

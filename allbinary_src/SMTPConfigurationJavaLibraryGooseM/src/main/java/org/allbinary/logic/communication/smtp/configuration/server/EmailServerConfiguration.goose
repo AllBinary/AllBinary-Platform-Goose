@@ -17,6 +17,7 @@
 
 // jclass EmailServerConfiguration extends Object implements EmailServerConfigurationInterface
 // jfield EmailServerConfiguration logUtil accountName password smtpServer
+// jrefs EmailServerConfiguration logUtil accountName password smtpServer
 var EmailServerConfiguration__sinit: i64 = 0;
 recursive fn EmailServerConfiguration__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -174,9 +175,10 @@ recursive fn EmailServerConfiguration__m_log_0(this: i64) -> i64 {
         }
     return 0;
 }
+// jfreshret EmailServerConfiguration__m_toString_0
 recursive fn EmailServerConfiguration__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        return jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Email Server Configuration:\n"), jr_str("Smtp Server: \n")), jm_getSmtpServer_0(this)), jr_str("\nAccount Name: ")), jm_getAccountName_0(this)), jr_str("\nPassword: ")), jm_getPassword_0(this));
+        return jr_cbE(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cbA(jr_cb(), "Email Server Configuration:\n"), "Smtp Server: \n"), jm_getSmtpServer_0(this)), "\nAccount Name: "), jm_getAccountName_0(this)), "\nPassword: "), jm_getPassword_0(this)));
     return 0;
 }
 

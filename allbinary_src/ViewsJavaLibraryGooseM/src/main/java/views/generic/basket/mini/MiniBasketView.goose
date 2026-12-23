@@ -17,6 +17,7 @@
 
 // jclass MiniBasketView extends HttpStoreComponentView implements DomNodeInterface
 // jfield MiniBasketView logUtil
+// jrefs MiniBasketView logUtil
 var MiniBasketView__sinit: i64 = 0;
 recursive fn MiniBasketView__clinit() -> i64 {
     if jexc != 0 { return 0; }

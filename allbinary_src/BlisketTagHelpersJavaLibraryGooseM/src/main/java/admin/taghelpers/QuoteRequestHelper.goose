@@ -17,6 +17,7 @@
 
 // jclass QuoteRequestHelper extends ModifyTable
 // jfield QuoteRequestHelper logUtil weblisketSession storeFrontInterface quoteRequest
+// jrefs QuoteRequestHelper logUtil weblisketSession storeFrontInterface quoteRequest
 var QuoteRequestHelper__sinit: i64 = 0;
 recursive fn QuoteRequestHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

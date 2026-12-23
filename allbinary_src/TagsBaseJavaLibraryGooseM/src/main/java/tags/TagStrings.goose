@@ -17,10 +17,11 @@
 
 // jclass TagStrings extends Object
 // jfield TagStrings DO_START_TAG
+// jrefs TagStrings DO_START_TAG
 var TagStrings__sinit: i64 = 0;
 var TagStrings__sv_instance: i64 = 0;
 recursive fn TagStrings__sget_instance() -> i64 { TagStrings__clinit(); return TagStrings__sv_instance; }
-recursive fn TagStrings__sset_instance(v: i64) -> i64 { TagStrings__clinit(); if jexc != 0 { return 0; } TagStrings__sv_instance = v; return v; }
+recursive fn TagStrings__sset_instance(v: i64) -> i64 { TagStrings__clinit(); if jexc != 0 { return 0; } TagStrings__sv_instance = jr_rcSwap(TagStrings__sv_instance, v); return v; }
 recursive fn TagStrings__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TagStrings__sinit == 2 { return jr_noClassDef("TagStrings"); }
@@ -33,7 +34,7 @@ recursive fn TagStrings__clinit() -> i64 {
 recursive fn TagStrings__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = TagStrings__new_0(); if jexc != 0 { return 0; } TagStrings__sv_instance = jv; }
+    if true { let jv: i64 = TagStrings__new_0(); if jexc != 0 { return 0; } TagStrings__sv_instance = jr_rcSwap(TagStrings__sv_instance, jv); }
     return 0;
 }
 recursive fn TagStrings__initFields(this: i64) -> i64 {

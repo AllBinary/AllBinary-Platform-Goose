@@ -54,11 +54,11 @@ recursive fn BasicFileFilterUtil__s_getInstance_1__pS(p_extension: i64) -> i64 {
     BasicFileFilterUtil__clinit();
     if jexc != 0 { return 0; }
     var l_extension: i64 = p_extension;
-        var l_vector: i64 = BasicArrayListD__new_0();
+        var l_vector: i64 = BasicArrayListD__new_0(); var jown_vector: bool = true; defer jr_freeIf(l_vector, jown_vector);
         if jexc != 0 { return 0; }
-        jm_add_1__hS(l_vector, l_extension);
+        jown_vector = false; jm_add_1__hS(l_vector, l_extension);
         if jexc != 0 { return 0; }
-        var l_includeFileExtensionsBooleanFileVisitor: i64 = IncludeFileExtensionsBooleanFileVisitor__new_1(l_vector);
+        jown_vector = false; var l_includeFileExtensionsBooleanFileVisitor: i64 = IncludeFileExtensionsBooleanFileVisitor__new_1(l_vector);
         if jexc != 0 { return 0; }
         return VisitorFileFilter__new_1(l_includeFileExtensionsBooleanFileVisitor);
     return 0;

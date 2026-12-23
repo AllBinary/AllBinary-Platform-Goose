@@ -17,6 +17,7 @@
 
 // jclass DownloadableItemValidation extends Validation
 // jfield DownloadableItemValidation logUtil downloadableItem
+// jrefs DownloadableItemValidation logUtil downloadableItem
 var DownloadableItemValidation__sinit: i64 = 0;
 recursive fn DownloadableItemValidation__clinit() -> i64 {
     if jexc != 0 { return 0; }

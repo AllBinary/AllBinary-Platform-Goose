@@ -17,6 +17,7 @@
 
 // jclass InputAutomationRobotInterfaceWrapper extends Object
 // jfield InputAutomationRobotInterfaceWrapper inputRobotInterface
+// jrefs InputAutomationRobotInterfaceWrapper inputRobotInterface
 var InputAutomationRobotInterfaceWrapper__sinit: i64 = 0;
 recursive fn InputAutomationRobotInterfaceWrapper__clinit() -> i64 {
     if jexc != 0 { return 0; }

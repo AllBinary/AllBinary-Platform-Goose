@@ -17,6 +17,7 @@
 
 // jclass IndependentVectorExplosionRotationAnimationFactory extends Object implements ProceduralAnimationInterfaceFactoryInterface
 // jfield IndependentVectorExplosionRotationAnimationFactory framePoints vectorInfo basicColor vectorAnimationFactoryInterface vectorExplosionGenerator
+// jrefs IndependentVectorExplosionRotationAnimationFactory framePoints vectorInfo basicColor vectorAnimationFactoryInterface vectorExplosionGenerator
 var IndependentVectorExplosionRotationAnimationFactory__sinit: i64 = 0;
 recursive fn IndependentVectorExplosionRotationAnimationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

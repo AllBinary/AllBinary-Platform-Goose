@@ -17,10 +17,11 @@
 
 // jclass BuildingInfoHudPaintable extends SelectionHudPaintable
 // jfield BuildingInfoHudPaintable logUtil HEALTH productivityHud efficiencyHud healthHud maxHealthHud rtsLayer currentHealth
+// jrefs BuildingInfoHudPaintable logUtil HEALTH productivityHud efficiencyHud healthHud maxHealthHud rtsLayer
 var BuildingInfoHudPaintable__sinit: i64 = 0;
 var BuildingInfoHudPaintable__sv_instance: i64 = 0;
 recursive fn BuildingInfoHudPaintable__sget_instance() -> i64 { BuildingInfoHudPaintable__clinit(); return BuildingInfoHudPaintable__sv_instance; }
-recursive fn BuildingInfoHudPaintable__sset_instance(v: i64) -> i64 { BuildingInfoHudPaintable__clinit(); if jexc != 0 { return 0; } BuildingInfoHudPaintable__sv_instance = v; return v; }
+recursive fn BuildingInfoHudPaintable__sset_instance(v: i64) -> i64 { BuildingInfoHudPaintable__clinit(); if jexc != 0 { return 0; } BuildingInfoHudPaintable__sv_instance = jr_rcSwap(BuildingInfoHudPaintable__sv_instance, v); return v; }
 recursive fn BuildingInfoHudPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BuildingInfoHudPaintable__sinit == 2 { return jr_noClassDef("BuildingInfoHudPaintable"); }
@@ -33,7 +34,7 @@ recursive fn BuildingInfoHudPaintable__clinit() -> i64 {
 recursive fn BuildingInfoHudPaintable__clinitBody() -> i64 {
     SelectionHudPaintable__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BuildingInfoHudPaintable__new_0(); if jexc != 0 { return 0; } BuildingInfoHudPaintable__sv_instance = jv; }
+    if true { let jv: i64 = BuildingInfoHudPaintable__new_0(); if jexc != 0 { return 0; } BuildingInfoHudPaintable__sv_instance = jr_rcSwap(BuildingInfoHudPaintable__sv_instance, jv); }
     return 0;
 }
 recursive fn BuildingInfoHudPaintable__initFields(this: i64) -> i64 {

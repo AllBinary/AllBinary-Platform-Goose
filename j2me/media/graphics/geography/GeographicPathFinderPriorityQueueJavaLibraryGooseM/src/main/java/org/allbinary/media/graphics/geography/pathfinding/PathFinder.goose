@@ -17,6 +17,7 @@
 
 // jclass PathFinder extends GeographicPathFinderBase
 // jfield PathFinder logUtil basicArrayListUtil mathUtil openPriorityQueue closedSet geographicMapInterface costArray
+// jrefs PathFinder logUtil basicArrayListUtil mathUtil openPriorityQueue closedSet geographicMapInterface costArray
 var PathFinder__sinit: i64 = 0;
 recursive fn PathFinder__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -69,7 +70,7 @@ recursive fn PathFinder__m_init_1__pO(this: i64, p_geographicMapInterface: i64) 
         PathFinder__uset_geographicMapInterface(this, l_geographicMapInterface);
         var l_tiledLayer: i64 = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface);
         if jexc != 0 { return 0; }
-        PathFinder__uset_costArray(this, jr_newArray2(jm_getColumns_0(l_tiledLayer), jm_getRows_0(l_tiledLayer)));
+        PathFinder__uset_costArray(this, jr_newArray2R(jm_getColumns_0(l_tiledLayer), jm_getRows_0(l_tiledLayer)));
         if jexc != 0 { return 0; }
         var l_basicGeographicMapCellPositionFactory: i64 = jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface);
         if jexc != 0 { return 0; }

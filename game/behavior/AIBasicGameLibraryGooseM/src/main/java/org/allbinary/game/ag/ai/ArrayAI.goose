@@ -17,6 +17,7 @@
 
 // jclass ArrayAI extends BasicAI
 // jfield ArrayAI artificialIntelligenceInterfaceArray
+// jrefs ArrayAI artificialIntelligenceInterfaceArray
 var ArrayAI__sinit: i64 = 0;
 recursive fn ArrayAI__clinit() -> i64 {
     if jexc != 0 { return 0; }

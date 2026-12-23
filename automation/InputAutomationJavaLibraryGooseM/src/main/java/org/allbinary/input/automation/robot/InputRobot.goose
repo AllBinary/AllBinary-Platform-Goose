@@ -17,10 +17,11 @@
 
 // jclass InputRobot extends Object implements InputRobotInterface
 // jfield InputRobot logUtil robot
+// jrefs InputRobot logUtil robot
 var InputRobot__sinit: i64 = 0;
 var InputRobot__sv_NAME: i64 = 0;
 recursive fn InputRobot__sget_NAME() -> i64 { InputRobot__clinit(); return InputRobot__sv_NAME; }
-recursive fn InputRobot__sset_NAME(v: i64) -> i64 { InputRobot__clinit(); if jexc != 0 { return 0; } InputRobot__sv_NAME = v; return v; }
+recursive fn InputRobot__sset_NAME(v: i64) -> i64 { InputRobot__clinit(); if jexc != 0 { return 0; } InputRobot__sv_NAME = jr_rcSwap(InputRobot__sv_NAME, v); return v; }
 recursive fn InputRobot__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InputRobot__sinit == 2 { return jr_noClassDef("InputRobot"); }
@@ -33,7 +34,7 @@ recursive fn InputRobot__clinit() -> i64 {
 recursive fn InputRobot__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    InputRobot__sv_NAME = jr_str("Java Robot");
+    InputRobot__sv_NAME = jr_rcSwap(InputRobot__sv_NAME, jr_str("Java Robot"));
     return 0;
 }
 recursive fn InputRobot__initFields(this: i64) -> i64 {
@@ -205,6 +206,7 @@ recursive fn InputRobot__m_setAutoWaitForIdle_1__pZ(this: i64, p_isOn: i64) -> i
         if jexc != 0 { return 0; }
     return 0;
 }
+// jnothis InputRobot__m_toString_0
 recursive fn InputRobot__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return jm_toString_0(InputRobot__uget_robot(this));

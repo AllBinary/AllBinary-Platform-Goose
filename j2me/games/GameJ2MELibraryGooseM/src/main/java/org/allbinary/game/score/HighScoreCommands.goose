@@ -17,10 +17,11 @@
 
 // jclass HighScoreCommands extends Object
 // jfield HighScoreCommands DISPLAY PERSONAL WORLD
+// jrefs HighScoreCommands DISPLAY PERSONAL WORLD
 var HighScoreCommands__sinit: i64 = 0;
 var HighScoreCommands__sv_instance: i64 = 0;
 recursive fn HighScoreCommands__sget_instance() -> i64 { HighScoreCommands__clinit(); return HighScoreCommands__sv_instance; }
-recursive fn HighScoreCommands__sset_instance(v: i64) -> i64 { HighScoreCommands__clinit(); if jexc != 0 { return 0; } HighScoreCommands__sv_instance = v; return v; }
+recursive fn HighScoreCommands__sset_instance(v: i64) -> i64 { HighScoreCommands__clinit(); if jexc != 0 { return 0; } HighScoreCommands__sv_instance = jr_rcSwap(HighScoreCommands__sv_instance, v); return v; }
 recursive fn HighScoreCommands__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if HighScoreCommands__sinit == 2 { return jr_noClassDef("HighScoreCommands"); }
@@ -33,7 +34,7 @@ recursive fn HighScoreCommands__clinit() -> i64 {
 recursive fn HighScoreCommands__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = HighScoreCommands__new_0(); if jexc != 0 { return 0; } HighScoreCommands__sv_instance = jv; }
+    if true { let jv: i64 = HighScoreCommands__new_0(); if jexc != 0 { return 0; } HighScoreCommands__sv_instance = jr_rcSwap(HighScoreCommands__sv_instance, jv); }
     return 0;
 }
 recursive fn HighScoreCommands__initFields(this: i64) -> i64 {

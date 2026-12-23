@@ -17,6 +17,7 @@
 
 // jclass CustomMapGenerator extends CustomMapGeneratorBase
 // jfield CustomMapGenerator customMapArray raceTrackGeographicMap geographicMapCellTypeFactory dropCellPositionHistory
+// jrefs CustomMapGenerator customMapArray raceTrackGeographicMap geographicMapCellTypeFactory dropCellPositionHistory
 var CustomMapGenerator__sinit: i64 = 0;
 recursive fn CustomMapGenerator__clinit() -> i64 {
     if jexc != 0 { return 0; }

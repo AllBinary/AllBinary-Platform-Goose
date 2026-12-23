@@ -3,10 +3,11 @@
 
 // jclass OpenGLUtil extends Object
 // jfield OpenGLUtil logUtil commonStrings renderStrings canvasStrings displayInfoSingleton preResourceImageUtil lockObject anyType list runnableList created surfaceCreatedAndInitialized
+// jrefs OpenGLUtil logUtil commonStrings renderStrings canvasStrings displayInfoSingleton preResourceImageUtil lockObject anyType list runnableList
 var OpenGLUtil__sinit: i64 = 0;
 var OpenGLUtil__sv_instance: i64 = 0;
 recursive fn OpenGLUtil__sget_instance() -> i64 { OpenGLUtil__clinit(); return OpenGLUtil__sv_instance; }
-recursive fn OpenGLUtil__sset_instance(v: i64) -> i64 { OpenGLUtil__clinit(); if jexc != 0 { return 0; } OpenGLUtil__sv_instance = v; return v; }
+recursive fn OpenGLUtil__sset_instance(v: i64) -> i64 { OpenGLUtil__clinit(); if jexc != 0 { return 0; } OpenGLUtil__sv_instance = jr_rcSwap(OpenGLUtil__sv_instance, v); return v; }
 recursive fn OpenGLUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if OpenGLUtil__sinit == 2 { return jr_noClassDef("OpenGLUtil"); }
@@ -19,7 +20,7 @@ recursive fn OpenGLUtil__clinit() -> i64 {
 recursive fn OpenGLUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = OpenGLUtil__new_0(); if jexc != 0 { return 0; } OpenGLUtil__sv_instance = jv; }
+    if true { let jv: i64 = OpenGLUtil__new_0(); if jexc != 0 { return 0; } OpenGLUtil__sv_instance = jr_rcSwap(OpenGLUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn OpenGLUtil__initFields(this: i64) -> i64 {
@@ -73,7 +74,7 @@ recursive fn OpenGLUtil__m_onSurfaceCreated_1__pO(this: i64, p_gl: i64) -> i64 {
         loop {
             if jt(jnot(OpenGLUtil__uget_created(this))) {
                 OpenGLUtil__uset_created(this, 1);
-                PreLogUtil__s_put_3__hSOS(jr_concat(jgetf_START_LABEL(CommonLabels__s_getInstance_0()), jm_toString_0(OpenGLCapabilities__s_getInstance_0())), this, jgetf_ON_SURFACE_CREATED(OpenGLUtil__uget_renderStrings(this)));
+                PreLogUtil__s_put_3__hSOS(jr_cbE(jr_cbS(jr_cbS(jr_cb(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(OpenGLCapabilities__s_getInstance_0()))), this, jgetf_ON_SURFACE_CREATED(OpenGLUtil__uget_renderStrings(this)));
                 if jexc != 0 { break; }
             }
             break;

@@ -17,6 +17,7 @@
 
 // jclass GeologicalGeographicMapCellPosition extends GeographicMapCellPosition
 // jfield GeologicalGeographicMapCellPosition geologicalResource
+// jrefs GeologicalGeographicMapCellPosition geologicalResource
 var GeologicalGeographicMapCellPosition__sinit: i64 = 0;
 recursive fn GeologicalGeographicMapCellPosition__clinit() -> i64 {
     if jexc != 0 { return 0; }

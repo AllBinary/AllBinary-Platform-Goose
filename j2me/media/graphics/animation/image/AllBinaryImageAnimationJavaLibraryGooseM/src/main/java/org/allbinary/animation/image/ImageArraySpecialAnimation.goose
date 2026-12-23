@@ -17,6 +17,7 @@
 
 // jclass ImageArraySpecialAnimation extends ImageArrayAnimation implements SpecialAnimationInterface
 // jfield ImageArraySpecialAnimation timeDelayHelper loopCount loopCountTotal
+// jrefs ImageArraySpecialAnimation timeDelayHelper
 var ImageArraySpecialAnimation__sinit: i64 = 0;
 recursive fn ImageArraySpecialAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

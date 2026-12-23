@@ -17,6 +17,7 @@
 
 // jclass TimeIntervalActionScriptConditionJPanel extends JPanel
 // jfield TimeIntervalActionScriptConditionJPanel logUtil commonStrings timeIntervalActionScriptConditionInterface jLabel1 jLabel2 okJButton timeIntervalActionJButton timeIntervalActionJDialog timeIntervalJTextField titleJLabel
+// jrefs TimeIntervalActionScriptConditionJPanel logUtil commonStrings timeIntervalActionScriptConditionInterface jLabel1 jLabel2 okJButton timeIntervalActionJButton timeIntervalActionJDialog timeIntervalJTextField titleJLabel
 var TimeIntervalActionScriptConditionJPanel__sinit: i64 = 0;
 recursive fn TimeIntervalActionScriptConditionJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -172,6 +173,7 @@ recursive fn TimeIntervalActionScriptConditionJPanel__m_timeIntervalActionJButto
 
 // jclass TimeIntervalActionScriptConditionJPanel_1 extends ActionListener
 // jfield TimeIntervalActionScriptConditionJPanel_1 jouter
+// jrefs TimeIntervalActionScriptConditionJPanel_1 jouter
 // jouter TimeIntervalActionScriptConditionJPanel_1 TimeIntervalActionScriptConditionJPanel
 fn TimeIntervalActionScriptConditionJPanel_1__clinit() -> i64 { return 0; }
 recursive fn TimeIntervalActionScriptConditionJPanel_1__initFields(this: i64) -> i64 {
@@ -197,6 +199,7 @@ recursive fn TimeIntervalActionScriptConditionJPanel_1__m_actionPerformed_1__pO(
 
 // jclass TimeIntervalActionScriptConditionJPanel_2 extends ActionListener
 // jfield TimeIntervalActionScriptConditionJPanel_2 jouter
+// jrefs TimeIntervalActionScriptConditionJPanel_2 jouter
 // jouter TimeIntervalActionScriptConditionJPanel_2 TimeIntervalActionScriptConditionJPanel
 fn TimeIntervalActionScriptConditionJPanel_2__clinit() -> i64 { return 0; }
 recursive fn TimeIntervalActionScriptConditionJPanel_2__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass BasketRequestHelper extends TagHelper
 // jfield BasketRequestHelper logUtil basicItemData weblisketSession storeFrontInterface propertiesHashMap pageContext request id num MAX
+// jrefs BasketRequestHelper logUtil basicItemData weblisketSession storeFrontInterface propertiesHashMap pageContext request id num
 var BasketRequestHelper__sinit: i64 = 0;
 recursive fn BasketRequestHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

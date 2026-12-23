@@ -19,7 +19,7 @@
 var FallingPickupLayer__sinit: i64 = 0;
 var FallingPickupLayer__sv_NAME: i64 = 0;
 recursive fn FallingPickupLayer__sget_NAME() -> i64 { FallingPickupLayer__clinit(); return FallingPickupLayer__sv_NAME; }
-recursive fn FallingPickupLayer__sset_NAME(v: i64) -> i64 { FallingPickupLayer__clinit(); if jexc != 0 { return 0; } FallingPickupLayer__sv_NAME = v; return v; }
+recursive fn FallingPickupLayer__sset_NAME(v: i64) -> i64 { FallingPickupLayer__clinit(); if jexc != 0 { return 0; } FallingPickupLayer__sv_NAME = jr_rcSwap(FallingPickupLayer__sv_NAME, v); return v; }
 recursive fn FallingPickupLayer__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if FallingPickupLayer__sinit == 2 { return jr_noClassDef("FallingPickupLayer"); }
@@ -32,7 +32,7 @@ recursive fn FallingPickupLayer__clinit() -> i64 {
 recursive fn FallingPickupLayer__clinitBody() -> i64 {
     PickupLayer__clinit();
     if jexc != 0 { return 0; }
-    FallingPickupLayer__sv_NAME = jr_str("FallingPickupLayer");
+    FallingPickupLayer__sv_NAME = jr_rcSwap(FallingPickupLayer__sv_NAME, jr_str("FallingPickupLayer"));
     return 0;
 }
 recursive fn FallingPickupLayer__initFields(this: i64) -> i64 {
@@ -41,7 +41,7 @@ recursive fn FallingPickupLayer__initFields(this: i64) -> i64 {
 recursive fn FallingPickupLayer__init_1(this: i64, p_remoteInfo: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_remoteInfo: i64 = p_remoteInfo;
-        PickupLayer__init_7(this, FallingPickupLayer__sget_NAME(), l_remoteInfo, 0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(), jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0());
+        PickupLayer__init_7(this, FallingPickupLayer__sget_NAME(), l_remoteInfo, 0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(), jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), jr_dropArg(ViewPosition__s_getInstanceD_0()));
         if jexc != 0 { return 0; }
         FallingPickupLayer__initFields(this);
         if jexc != 0 { return 0; }

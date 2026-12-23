@@ -17,6 +17,7 @@
 
 // jclass BasicWeightShippingModule extends Object implements ShippingInterface
 // jfield BasicWeightShippingModule commonStrings name description
+// jrefs BasicWeightShippingModule commonStrings name description
 var BasicWeightShippingModule__sinit: i64 = 0;
 recursive fn BasicWeightShippingModule__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass AdvertisementArea extends Object implements AdvertisementAreaInterface
 // jfield AdvertisementArea name storeName description advertisementAreaConstraintsInterface campaign
+// jrefs AdvertisementArea name storeName description advertisementAreaConstraintsInterface campaign
 var AdvertisementArea__sinit: i64 = 0;
 recursive fn AdvertisementArea__clinit() -> i64 {
     if jexc != 0 { return 0; }

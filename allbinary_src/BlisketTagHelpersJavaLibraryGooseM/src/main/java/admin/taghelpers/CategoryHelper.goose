@@ -17,6 +17,7 @@
 
 // jclass CategoryHelper extends BasicTable
 // jfield CategoryHelper logUtil portion
+// jrefs CategoryHelper logUtil portion
 var CategoryHelper__sinit: i64 = 0;
 recursive fn CategoryHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass ColorChangeEvent extends AllBinaryEventObject
 // jfield ColorChangeEvent basicColor
+// jrefs ColorChangeEvent basicColor
 var ColorChangeEvent__sinit: i64 = 0;
 recursive fn ColorChangeEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

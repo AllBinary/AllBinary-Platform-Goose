@@ -17,6 +17,7 @@
 
 // jclass HighScoreRunnable extends ARunnable
 // jfield HighScoreRunnable highScoresCanvas
+// jrefs HighScoreRunnable highScoresCanvas
 var HighScoreRunnable__sinit: i64 = 0;
 recursive fn HighScoreRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -71,25 +72,25 @@ recursive fn HighScoreRunnable__m_run_0(this: i64) -> i64 {
                 jsetf_hasPainted(l_highScoresCanvas, 0);
                 if jexc != 0 { break; }
             }
-            var l_stringMaker: i64 = StringMaker__new_0();
+            var l_stringMaker: i64 = StringMaker__new_0(); var jown_stringMaker: bool = true; defer jr_freeIf(l_stringMaker, jown_stringMaker);
             if jexc != 0 { break; }
             var l_systemWrapper: i64 = ABSystemWrapper__s_getInstance_0();
             if jexc != 0 { break; }
             var l_currentTimeMillis: i64 = jm_currentTimeMillis_0(l_systemWrapper);
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str("HighScoresCanvas - Request repaint to be sure: ")), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings));
+            jown_stringMaker = false; jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str("HighScoresCanvas - Request repaint to be sure: ")), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings));
             if jexc != 0 { break; }
             jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas);
             if jexc != 0 { break; }
             if jt(jnot(l_isHTML)) {
                 loop {
-                    let jcond_N79461: i64 = jnot(jgetf_hasPainted(l_highScoresCanvas)); if jexc != 0 || !jt(jcond_N79461) { break; }
+                    let jcond_N79464: i64 = jnot(jgetf_hasPainted(l_highScoresCanvas)); if jexc != 0 || !jt(jcond_N79464) { break; }
                 }
                 if jexc != 0 { break; }
             }
-            jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
+            jown_stringMaker = false; jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str("HighScoresCanvas - Now that the canvas has completed repaint go ahead and fetch the scores: ")), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings));
+            jown_stringMaker = false; jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str("HighScoresCanvas - Now that the canvas has completed repaint go ahead and fetch the scores: ")), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings));
             if jexc != 0 { break; }
             jm_executeUpdate_0(l_highScoresCanvas);
             if jexc != 0 { break; }

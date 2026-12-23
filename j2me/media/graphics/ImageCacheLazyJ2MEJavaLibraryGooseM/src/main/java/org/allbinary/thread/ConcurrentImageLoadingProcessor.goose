@@ -17,6 +17,7 @@
 
 // jclass ConcurrentImageLoadingProcessor extends BaseImageLoadingProcessor
 // jfield ConcurrentImageLoadingProcessor logUtil runnable
+// jrefs ConcurrentImageLoadingProcessor logUtil runnable
 var ConcurrentImageLoadingProcessor__sinit: i64 = 0;
 recursive fn ConcurrentImageLoadingProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -69,6 +70,7 @@ recursive fn ConcurrentImageLoadingProcessor__m_runTask_0(this: i64) -> i64 {
 
 // jclass ImageCacheRunnable extends ABRunnable
 // jfield ImageCacheRunnable jouter imageCache
+// jrefs ImageCacheRunnable jouter imageCache
 // jouter ImageCacheRunnable ConcurrentImageLoadingProcessor
 var ImageCacheRunnable__sinit: i64 = 0;
 recursive fn ImageCacheRunnable__clinit() -> i64 {

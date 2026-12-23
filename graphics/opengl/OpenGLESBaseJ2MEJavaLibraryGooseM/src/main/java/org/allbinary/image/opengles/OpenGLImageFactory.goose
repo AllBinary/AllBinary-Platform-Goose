@@ -19,7 +19,7 @@
 var OpenGLImageFactory__sinit: i64 = 0;
 var OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY: i64 = 0;
 recursive fn OpenGLImageFactory__sget_NULL_OPENGL_IMAGE_FACTORY() -> i64 { OpenGLImageFactory__clinit(); return OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY; }
-recursive fn OpenGLImageFactory__sset_NULL_OPENGL_IMAGE_FACTORY(v: i64) -> i64 { OpenGLImageFactory__clinit(); if jexc != 0 { return 0; } OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY = v; return v; }
+recursive fn OpenGLImageFactory__sset_NULL_OPENGL_IMAGE_FACTORY(v: i64) -> i64 { OpenGLImageFactory__clinit(); if jexc != 0 { return 0; } OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY = jr_rcSwap(OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY, v); return v; }
 recursive fn OpenGLImageFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if OpenGLImageFactory__sinit == 2 { return jr_noClassDef("OpenGLImageFactory"); }
@@ -32,7 +32,7 @@ recursive fn OpenGLImageFactory__clinit() -> i64 {
 recursive fn OpenGLImageFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = OpenGLImageFactory__new_0(); if jexc != 0 { return 0; } OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY = jv; }
+    if true { let jv: i64 = OpenGLImageFactory__new_0(); if jexc != 0 { return 0; } OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY = jr_rcSwap(OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY, jv); }
     return 0;
 }
 recursive fn OpenGLImageFactory__initFields(this: i64) -> i64 {

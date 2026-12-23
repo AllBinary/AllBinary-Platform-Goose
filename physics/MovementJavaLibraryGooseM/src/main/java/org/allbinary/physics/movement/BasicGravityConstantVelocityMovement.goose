@@ -17,6 +17,7 @@
 
 // jclass BasicGravityConstantVelocityMovement extends BasicConstantVelocityMovement
 // jfield BasicGravityConstantVelocityMovement gravityUtil
+// jrefs BasicGravityConstantVelocityMovement gravityUtil
 var BasicGravityConstantVelocityMovement__sinit: i64 = 0;
 recursive fn BasicGravityConstantVelocityMovement__clinit() -> i64 {
     if jexc != 0 { return 0; }

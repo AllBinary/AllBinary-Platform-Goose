@@ -17,6 +17,7 @@
 
 // jclass GlobalsView extends HttpStoreComponentView implements DomNodeInterface
 // jfield GlobalsView logUtil globalsValidation
+// jrefs GlobalsView logUtil globalsValidation
 var GlobalsView__sinit: i64 = 0;
 recursive fn GlobalsView__clinit() -> i64 {
     if jexc != 0 { return 0; }

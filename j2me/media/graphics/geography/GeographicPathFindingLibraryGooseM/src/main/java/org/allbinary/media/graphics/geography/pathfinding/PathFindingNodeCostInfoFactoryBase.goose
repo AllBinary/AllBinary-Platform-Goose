@@ -19,7 +19,7 @@
 var PathFindingNodeCostInfoFactoryBase__sinit: i64 = 0;
 var PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE: i64 = 0;
 recursive fn PathFindingNodeCostInfoFactoryBase__sget_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE() -> i64 { PathFindingNodeCostInfoFactoryBase__clinit(); return PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE; }
-recursive fn PathFindingNodeCostInfoFactoryBase__sset_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE(v: i64) -> i64 { PathFindingNodeCostInfoFactoryBase__clinit(); if jexc != 0 { return 0; } PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE = v; return v; }
+recursive fn PathFindingNodeCostInfoFactoryBase__sset_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE(v: i64) -> i64 { PathFindingNodeCostInfoFactoryBase__clinit(); if jexc != 0 { return 0; } PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE = jr_rcSwap(PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE, v); return v; }
 recursive fn PathFindingNodeCostInfoFactoryBase__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PathFindingNodeCostInfoFactoryBase__sinit == 2 { return jr_noClassDef("PathFindingNodeCostInfoFactoryBase"); }
@@ -32,7 +32,7 @@ recursive fn PathFindingNodeCostInfoFactoryBase__clinit() -> i64 {
 recursive fn PathFindingNodeCostInfoFactoryBase__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PathFindingNodeCostInfoFactoryBase__new_0(); if jexc != 0 { return 0; } PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE = jv; }
+    if true { let jv: i64 = PathFindingNodeCostInfoFactoryBase__new_0(); if jexc != 0 { return 0; } PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE = jr_rcSwap(PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE, jv); }
     return 0;
 }
 recursive fn PathFindingNodeCostInfoFactoryBase__initFields(this: i64) -> i64 {

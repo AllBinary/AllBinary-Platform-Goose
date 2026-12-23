@@ -17,6 +17,7 @@
 
 // jclass ShippingAddressHelper extends BasicTable
 // jfield ShippingAddressHelper logUtil stringUtil weblisketSession request userName streetAddress portion
+// jrefs ShippingAddressHelper logUtil stringUtil weblisketSession request userName streetAddress portion
 var ShippingAddressHelper__sinit: i64 = 0;
 recursive fn ShippingAddressHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

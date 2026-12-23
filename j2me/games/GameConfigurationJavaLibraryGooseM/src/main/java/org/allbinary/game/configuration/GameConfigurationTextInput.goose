@@ -17,16 +17,17 @@
 
 // jclass GameConfigurationTextInput extends Object
 // jfield GameConfigurationTextInput label text
+// jrefs GameConfigurationTextInput label text
 var GameConfigurationTextInput__sinit: i64 = 0;
 var GameConfigurationTextInput__sv_hashtable: i64 = 0;
 recursive fn GameConfigurationTextInput__sget_hashtable() -> i64 { GameConfigurationTextInput__clinit(); return GameConfigurationTextInput__sv_hashtable; }
-recursive fn GameConfigurationTextInput__sset_hashtable(v: i64) -> i64 { GameConfigurationTextInput__clinit(); if jexc != 0 { return 0; } GameConfigurationTextInput__sv_hashtable = v; return v; }
+recursive fn GameConfigurationTextInput__sset_hashtable(v: i64) -> i64 { GameConfigurationTextInput__clinit(); if jexc != 0 { return 0; } GameConfigurationTextInput__sv_hashtable = jr_rcSwap(GameConfigurationTextInput__sv_hashtable, v); return v; }
 var GameConfigurationTextInput__sv_SIMULATOR_IP: i64 = 0;
 recursive fn GameConfigurationTextInput__sget_SIMULATOR_IP() -> i64 { GameConfigurationTextInput__clinit(); return GameConfigurationTextInput__sv_SIMULATOR_IP; }
-recursive fn GameConfigurationTextInput__sset_SIMULATOR_IP(v: i64) -> i64 { GameConfigurationTextInput__clinit(); if jexc != 0 { return 0; } GameConfigurationTextInput__sv_SIMULATOR_IP = v; return v; }
+recursive fn GameConfigurationTextInput__sset_SIMULATOR_IP(v: i64) -> i64 { GameConfigurationTextInput__clinit(); if jexc != 0 { return 0; } GameConfigurationTextInput__sv_SIMULATOR_IP = jr_rcSwap(GameConfigurationTextInput__sv_SIMULATOR_IP, v); return v; }
 var GameConfigurationTextInput__sv_SIMULATOR_PORT: i64 = 0;
 recursive fn GameConfigurationTextInput__sget_SIMULATOR_PORT() -> i64 { GameConfigurationTextInput__clinit(); return GameConfigurationTextInput__sv_SIMULATOR_PORT; }
-recursive fn GameConfigurationTextInput__sset_SIMULATOR_PORT(v: i64) -> i64 { GameConfigurationTextInput__clinit(); if jexc != 0 { return 0; } GameConfigurationTextInput__sv_SIMULATOR_PORT = v; return v; }
+recursive fn GameConfigurationTextInput__sset_SIMULATOR_PORT(v: i64) -> i64 { GameConfigurationTextInput__clinit(); if jexc != 0 { return 0; } GameConfigurationTextInput__sv_SIMULATOR_PORT = jr_rcSwap(GameConfigurationTextInput__sv_SIMULATOR_PORT, v); return v; }
 recursive fn GameConfigurationTextInput__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameConfigurationTextInput__sinit == 2 { return jr_noClassDef("GameConfigurationTextInput"); }
@@ -39,9 +40,9 @@ recursive fn GameConfigurationTextInput__clinit() -> i64 {
 recursive fn GameConfigurationTextInput__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jm_createHashtable_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameConfigurationTextInput__sv_hashtable = jv; }
-    if true { let jv: i64 = GameConfigurationTextInput__new_2(jr_str("IP: "), jr_str("192.168.1.3")); if jexc != 0 { return 0; } GameConfigurationTextInput__sv_SIMULATOR_IP = jv; }
-    if true { let jv: i64 = GameConfigurationTextInput__new_2(jr_str("Port: "), jr_str("8010")); if jexc != 0 { return 0; } GameConfigurationTextInput__sv_SIMULATOR_PORT = jv; }
+    if true { let jv: i64 = jm_createHashtable_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameConfigurationTextInput__sv_hashtable = jr_rcSwap(GameConfigurationTextInput__sv_hashtable, jv); }
+    if true { let jv: i64 = GameConfigurationTextInput__new_2(jr_str("IP: "), jr_str("192.168.1.3")); if jexc != 0 { return 0; } GameConfigurationTextInput__sv_SIMULATOR_IP = jr_rcSwap(GameConfigurationTextInput__sv_SIMULATOR_IP, jv); }
+    if true { let jv: i64 = GameConfigurationTextInput__new_2(jr_str("Port: "), jr_str("8010")); if jexc != 0 { return 0; } GameConfigurationTextInput__sv_SIMULATOR_PORT = jr_rcSwap(GameConfigurationTextInput__sv_SIMULATOR_PORT, jv); }
     return 0;
 }
 recursive fn GameConfigurationTextInput__initFields(this: i64) -> i64 {

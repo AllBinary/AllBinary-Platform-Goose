@@ -17,6 +17,7 @@
 
 // jclass ToolJPanel extends JPanel
 // jfield ToolJPanel arcJButton charJButton colorJList colorJPanel dottedArcJButton dottedFillArcJButton dottedFillRectJButton dottedFillRountRectJButton dottedLineJButton dottedRectButton fillArcJButton fillRectJButton fillRoundRectJButton imageJButton lineJButton rectJButton roundRectJButton stringJButton
+// jrefs ToolJPanel arcJButton charJButton colorJList colorJPanel dottedArcJButton dottedFillArcJButton dottedFillRectJButton dottedFillRountRectJButton dottedLineJButton dottedRectButton fillArcJButton fillRectJButton fillRoundRectJButton imageJButton lineJButton rectJButton roundRectJButton stringJButton
 var ToolJPanel__sinit: i64 = 0;
 recursive fn ToolJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -91,7 +92,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         ToolJPanel__uset_colorJList(this, JList__new_0());
         if jexc != 0 { return 0; }
-        jm_setLayout_1__hO(this, GridLayout__new_2(17, 1));
+        jm_setLayout_1__hO(this, jr_dropArg(GridLayout__new_2(17, 1)));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(ToolJPanel__uget_lineJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -221,7 +222,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_dottedFillRountRectJButton(this));
         if jexc != 0 { return 0; }
-        jm_setLayout_1__hO(ToolJPanel__uget_colorJPanel(this), GridLayout__new_2(1, 1));
+        jm_setLayout_1__hO(ToolJPanel__uget_colorJPanel(this), jr_dropArg(GridLayout__new_2(1, 1)));
         if jexc != 0 { return 0; }
         jm_add_1__hO__xComponent(ToolJPanel__uget_colorJPanel(this), ToolJPanel__uget_colorJList(this));
         if jexc != 0 { return 0; }
@@ -344,6 +345,7 @@ recursive fn ToolJPanel__m_lineJButtonMouseClicked_1__pO(this: i64, p_evt: i64) 
 
 // jclass ToolJPanel_1 extends MouseAdapter
 // jfield ToolJPanel_1 jouter
+// jrefs ToolJPanel_1 jouter
 // jouter ToolJPanel_1 ToolJPanel
 fn ToolJPanel_1__clinit() -> i64 { return 0; }
 recursive fn ToolJPanel_1__initFields(this: i64) -> i64 {
@@ -369,6 +371,7 @@ recursive fn ToolJPanel_1__m_mouseClicked_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass ToolJPanel_2 extends MouseAdapter
 // jfield ToolJPanel_2 jouter
+// jrefs ToolJPanel_2 jouter
 // jouter ToolJPanel_2 ToolJPanel
 fn ToolJPanel_2__clinit() -> i64 { return 0; }
 recursive fn ToolJPanel_2__initFields(this: i64) -> i64 {
@@ -394,6 +397,7 @@ recursive fn ToolJPanel_2__m_mouseClicked_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass ToolJPanel_3 extends MouseAdapter
 // jfield ToolJPanel_3 jouter
+// jrefs ToolJPanel_3 jouter
 // jouter ToolJPanel_3 ToolJPanel
 fn ToolJPanel_3__clinit() -> i64 { return 0; }
 recursive fn ToolJPanel_3__initFields(this: i64) -> i64 {
@@ -419,6 +423,7 @@ recursive fn ToolJPanel_3__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass ToolJPanel_4 extends MouseAdapter
 // jfield ToolJPanel_4 jouter
+// jrefs ToolJPanel_4 jouter
 // jouter ToolJPanel_4 ToolJPanel
 fn ToolJPanel_4__clinit() -> i64 { return 0; }
 recursive fn ToolJPanel_4__initFields(this: i64) -> i64 {
@@ -444,6 +449,7 @@ recursive fn ToolJPanel_4__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass ToolJPanel_5 extends MouseAdapter
 // jfield ToolJPanel_5 jouter
+// jrefs ToolJPanel_5 jouter
 // jouter ToolJPanel_5 ToolJPanel
 fn ToolJPanel_5__clinit() -> i64 { return 0; }
 recursive fn ToolJPanel_5__initFields(this: i64) -> i64 {
@@ -469,6 +475,7 @@ recursive fn ToolJPanel_5__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass ToolJPanel_6 extends MouseAdapter
 // jfield ToolJPanel_6 jouter
+// jrefs ToolJPanel_6 jouter
 // jouter ToolJPanel_6 ToolJPanel
 fn ToolJPanel_6__clinit() -> i64 { return 0; }
 recursive fn ToolJPanel_6__initFields(this: i64) -> i64 {
@@ -494,6 +501,7 @@ recursive fn ToolJPanel_6__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass ToolJPanel_7 extends MouseAdapter
 // jfield ToolJPanel_7 jouter
+// jrefs ToolJPanel_7 jouter
 // jouter ToolJPanel_7 ToolJPanel
 fn ToolJPanel_7__clinit() -> i64 { return 0; }
 recursive fn ToolJPanel_7__initFields(this: i64) -> i64 {
@@ -519,6 +527,7 @@ recursive fn ToolJPanel_7__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass ToolJPanel_8 extends MouseAdapter
 // jfield ToolJPanel_8 jouter
+// jrefs ToolJPanel_8 jouter
 // jouter ToolJPanel_8 ToolJPanel
 fn ToolJPanel_8__clinit() -> i64 { return 0; }
 recursive fn ToolJPanel_8__initFields(this: i64) -> i64 {
@@ -544,6 +553,7 @@ recursive fn ToolJPanel_8__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass ToolJPanel_9 extends MouseAdapter
 // jfield ToolJPanel_9 jouter
+// jrefs ToolJPanel_9 jouter
 // jouter ToolJPanel_9 ToolJPanel
 fn ToolJPanel_9__clinit() -> i64 { return 0; }
 recursive fn ToolJPanel_9__initFields(this: i64) -> i64 {
@@ -569,6 +579,7 @@ recursive fn ToolJPanel_9__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass ToolJPanel_10 extends MouseAdapter
 // jfield ToolJPanel_10 jouter
+// jrefs ToolJPanel_10 jouter
 // jouter ToolJPanel_10 ToolJPanel
 fn ToolJPanel_10__clinit() -> i64 { return 0; }
 recursive fn ToolJPanel_10__initFields(this: i64) -> i64 {
@@ -594,6 +605,7 @@ recursive fn ToolJPanel_10__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass ToolJPanel_11 extends MouseAdapter
 // jfield ToolJPanel_11 jouter
+// jrefs ToolJPanel_11 jouter
 // jouter ToolJPanel_11 ToolJPanel
 fn ToolJPanel_11__clinit() -> i64 { return 0; }
 recursive fn ToolJPanel_11__initFields(this: i64) -> i64 {
@@ -619,6 +631,7 @@ recursive fn ToolJPanel_11__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass ToolJPanel_12 extends MouseAdapter
 // jfield ToolJPanel_12 jouter
+// jrefs ToolJPanel_12 jouter
 // jouter ToolJPanel_12 ToolJPanel
 fn ToolJPanel_12__clinit() -> i64 { return 0; }
 recursive fn ToolJPanel_12__initFields(this: i64) -> i64 {
@@ -644,6 +657,7 @@ recursive fn ToolJPanel_12__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass ToolJPanel_13 extends MouseAdapter
 // jfield ToolJPanel_13 jouter
+// jrefs ToolJPanel_13 jouter
 // jouter ToolJPanel_13 ToolJPanel
 fn ToolJPanel_13__clinit() -> i64 { return 0; }
 recursive fn ToolJPanel_13__initFields(this: i64) -> i64 {
@@ -669,6 +683,7 @@ recursive fn ToolJPanel_13__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass ToolJPanel_14 extends MouseAdapter
 // jfield ToolJPanel_14 jouter
+// jrefs ToolJPanel_14 jouter
 // jouter ToolJPanel_14 ToolJPanel
 fn ToolJPanel_14__clinit() -> i64 { return 0; }
 recursive fn ToolJPanel_14__initFields(this: i64) -> i64 {
@@ -694,6 +709,7 @@ recursive fn ToolJPanel_14__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass ToolJPanel_15 extends MouseAdapter
 // jfield ToolJPanel_15 jouter
+// jrefs ToolJPanel_15 jouter
 // jouter ToolJPanel_15 ToolJPanel
 fn ToolJPanel_15__clinit() -> i64 { return 0; }
 recursive fn ToolJPanel_15__initFields(this: i64) -> i64 {
@@ -719,6 +735,7 @@ recursive fn ToolJPanel_15__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass ToolJPanel_16 extends MouseAdapter
 // jfield ToolJPanel_16 jouter
+// jrefs ToolJPanel_16 jouter
 // jouter ToolJPanel_16 ToolJPanel
 fn ToolJPanel_16__clinit() -> i64 { return 0; }
 recursive fn ToolJPanel_16__initFields(this: i64) -> i64 {

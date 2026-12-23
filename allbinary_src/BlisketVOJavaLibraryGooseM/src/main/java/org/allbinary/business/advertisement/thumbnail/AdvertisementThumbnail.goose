@@ -17,6 +17,7 @@
 
 // jclass AdvertisementThumbnail extends Object implements AdvertisementThumbnailInterface
 // jfield AdvertisementThumbnail imageFileName imageUrl constraint
+// jrefs AdvertisementThumbnail imageFileName imageUrl constraint
 var AdvertisementThumbnail__sinit: i64 = 0;
 recursive fn AdvertisementThumbnail__clinit() -> i64 {
     if jexc != 0 { return 0; }

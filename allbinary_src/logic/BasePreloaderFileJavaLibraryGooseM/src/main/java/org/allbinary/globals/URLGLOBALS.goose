@@ -19,7 +19,7 @@
 var URLGLOBALS__sinit: i64 = 0;
 var URLGLOBALS__sv_urlGlobalsInterface: i64 = 0;
 recursive fn URLGLOBALS__sget_urlGlobalsInterface() -> i64 { URLGLOBALS__clinit(); return URLGLOBALS__sv_urlGlobalsInterface; }
-recursive fn URLGLOBALS__sset_urlGlobalsInterface(v: i64) -> i64 { URLGLOBALS__clinit(); if jexc != 0 { return 0; } URLGLOBALS__sv_urlGlobalsInterface = v; return v; }
+recursive fn URLGLOBALS__sset_urlGlobalsInterface(v: i64) -> i64 { URLGLOBALS__clinit(); if jexc != 0 { return 0; } URLGLOBALS__sv_urlGlobalsInterface = jr_rcSwap(URLGLOBALS__sv_urlGlobalsInterface, v); return v; }
 recursive fn URLGLOBALS__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if URLGLOBALS__sinit == 2 { return jr_noClassDef("URLGLOBALS"); }
@@ -32,7 +32,7 @@ recursive fn URLGLOBALS__clinit() -> i64 {
 recursive fn URLGLOBALS__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AppUrlGlobals__sget_NULL_APP_URL_GLOBALS(); if jexc != 0 { return 0; } URLGLOBALS__sv_urlGlobalsInterface = jv; }
+    if true { let jv: i64 = AppUrlGlobals__sget_NULL_APP_URL_GLOBALS(); if jexc != 0 { return 0; } URLGLOBALS__sv_urlGlobalsInterface = jr_rcSwap(URLGLOBALS__sv_urlGlobalsInterface, jv); }
     return 0;
 }
 recursive fn URLGLOBALS__initFields(this: i64) -> i64 {

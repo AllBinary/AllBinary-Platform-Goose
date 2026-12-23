@@ -17,10 +17,11 @@
 
 // jclass FileData extends Object
 // jfield FileData NAME ISFILE ISDIRECTORY ISHIDDEN ISABSOLUTE ROOT_NAME PATH ABSOLUTE_PATH CANONICAL_PATH PARENT MINLEN MAXLEN MAXIMAGEFILESIZE MINIMAGEFILESIZE MAXDOWNLOADABLEFILESIZE MINDOWNLOADABLEFILESIZE
+// jrefs FileData NAME ISFILE ISDIRECTORY ISHIDDEN ISABSOLUTE ROOT_NAME PATH ABSOLUTE_PATH CANONICAL_PATH PARENT
 var FileData__sinit: i64 = 0;
 var FileData__sv_instance: i64 = 0;
 recursive fn FileData__sget_instance() -> i64 { FileData__clinit(); return FileData__sv_instance; }
-recursive fn FileData__sset_instance(v: i64) -> i64 { FileData__clinit(); if jexc != 0 { return 0; } FileData__sv_instance = v; return v; }
+recursive fn FileData__sset_instance(v: i64) -> i64 { FileData__clinit(); if jexc != 0 { return 0; } FileData__sv_instance = jr_rcSwap(FileData__sv_instance, v); return v; }
 recursive fn FileData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if FileData__sinit == 2 { return jr_noClassDef("FileData"); }
@@ -33,7 +34,7 @@ recursive fn FileData__clinit() -> i64 {
 recursive fn FileData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = FileData__new_0(); if jexc != 0 { return 0; } FileData__sv_instance = jv; }
+    if true { let jv: i64 = FileData__new_0(); if jexc != 0 { return 0; } FileData__sv_instance = jr_rcSwap(FileData__sv_instance, jv); }
     return 0;
 }
 recursive fn FileData__initFields(this: i64) -> i64 {

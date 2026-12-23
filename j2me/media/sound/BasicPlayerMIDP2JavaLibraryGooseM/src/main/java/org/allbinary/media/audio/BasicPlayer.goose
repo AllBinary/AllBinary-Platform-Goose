@@ -17,10 +17,11 @@
 
 // jclass BasicPlayer extends Object implements Player TimeBaseInterface Controllable2
 // jfield BasicPlayer listenersList timeBase stateP loopCountP
+// jrefs BasicPlayer listenersList timeBase
 var BasicPlayer__sinit: i64 = 0;
 var BasicPlayer__sv_CONTROL_TYPE: i64 = 0;
 recursive fn BasicPlayer__sget_CONTROL_TYPE() -> i64 { BasicPlayer__clinit(); return BasicPlayer__sv_CONTROL_TYPE; }
-recursive fn BasicPlayer__sset_CONTROL_TYPE(v: i64) -> i64 { BasicPlayer__clinit(); if jexc != 0 { return 0; } BasicPlayer__sv_CONTROL_TYPE = v; return v; }
+recursive fn BasicPlayer__sset_CONTROL_TYPE(v: i64) -> i64 { BasicPlayer__clinit(); if jexc != 0 { return 0; } BasicPlayer__sv_CONTROL_TYPE = jr_rcSwap(BasicPlayer__sv_CONTROL_TYPE, v); return v; }
 recursive fn BasicPlayer__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicPlayer__sinit == 2 { return jr_noClassDef("BasicPlayer"); }
@@ -33,7 +34,7 @@ recursive fn BasicPlayer__clinit() -> i64 {
 recursive fn BasicPlayer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    BasicPlayer__sv_CONTROL_TYPE = jr_str("ToneControl");
+    BasicPlayer__sv_CONTROL_TYPE = jr_rcSwap(BasicPlayer__sv_CONTROL_TYPE, jr_str("ToneControl"));
     return 0;
 }
 recursive fn BasicPlayer__initFields(this: i64) -> i64 {
@@ -74,7 +75,7 @@ recursive fn BasicPlayer__m_getControl_1__pS(this: i64, p_controlType: i64) -> i
 }
 recursive fn BasicPlayer__m_getControls_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        return jr_newArray(0);
+        return jr_newArrayR(0);
     return 0;
 }
 recursive fn BasicPlayer__m_close_0(this: i64) -> i64 {

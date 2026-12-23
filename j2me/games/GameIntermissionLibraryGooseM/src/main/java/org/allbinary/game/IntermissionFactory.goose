@@ -17,10 +17,11 @@
 
 // jclass IntermissionFactory extends Object
 // jfield IntermissionFactory START_LEVEL_INTERMISSION_GAME_STATE WAIT_LEVEL_INTERMISSION_GAME_STATE SHOW_RESULTS_LEVEL_INTERMISSION_GAME_STATE SHOW_HIGH_SCORE_LEVEL_INTERMISSION_GAME_STATE
+// jrefs IntermissionFactory START_LEVEL_INTERMISSION_GAME_STATE WAIT_LEVEL_INTERMISSION_GAME_STATE SHOW_RESULTS_LEVEL_INTERMISSION_GAME_STATE SHOW_HIGH_SCORE_LEVEL_INTERMISSION_GAME_STATE
 var IntermissionFactory__sinit: i64 = 0;
 var IntermissionFactory__sv_instance: i64 = 0;
 recursive fn IntermissionFactory__sget_instance() -> i64 { IntermissionFactory__clinit(); return IntermissionFactory__sv_instance; }
-recursive fn IntermissionFactory__sset_instance(v: i64) -> i64 { IntermissionFactory__clinit(); if jexc != 0 { return 0; } IntermissionFactory__sv_instance = v; return v; }
+recursive fn IntermissionFactory__sset_instance(v: i64) -> i64 { IntermissionFactory__clinit(); if jexc != 0 { return 0; } IntermissionFactory__sv_instance = jr_rcSwap(IntermissionFactory__sv_instance, v); return v; }
 recursive fn IntermissionFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if IntermissionFactory__sinit == 2 { return jr_noClassDef("IntermissionFactory"); }
@@ -33,7 +34,7 @@ recursive fn IntermissionFactory__clinit() -> i64 {
 recursive fn IntermissionFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = IntermissionFactory__new_0(); if jexc != 0 { return 0; } IntermissionFactory__sv_instance = jv; }
+    if true { let jv: i64 = IntermissionFactory__new_0(); if jexc != 0 { return 0; } IntermissionFactory__sv_instance = jr_rcSwap(IntermissionFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn IntermissionFactory__initFields(this: i64) -> i64 {

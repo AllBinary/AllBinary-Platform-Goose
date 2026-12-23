@@ -19,7 +19,7 @@
 var TouchButtonStrafeRightResource__sinit: i64 = 0;
 var TouchButtonStrafeRightResource__sv_instance: i64 = 0;
 recursive fn TouchButtonStrafeRightResource__sget_instance() -> i64 { TouchButtonStrafeRightResource__clinit(); return TouchButtonStrafeRightResource__sv_instance; }
-recursive fn TouchButtonStrafeRightResource__sset_instance(v: i64) -> i64 { TouchButtonStrafeRightResource__clinit(); if jexc != 0 { return 0; } TouchButtonStrafeRightResource__sv_instance = v; return v; }
+recursive fn TouchButtonStrafeRightResource__sset_instance(v: i64) -> i64 { TouchButtonStrafeRightResource__clinit(); if jexc != 0 { return 0; } TouchButtonStrafeRightResource__sv_instance = jr_rcSwap(TouchButtonStrafeRightResource__sv_instance, v); return v; }
 recursive fn TouchButtonStrafeRightResource__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TouchButtonStrafeRightResource__sinit == 2 { return jr_noClassDef("TouchButtonStrafeRightResource"); }
@@ -32,7 +32,7 @@ recursive fn TouchButtonStrafeRightResource__clinit() -> i64 {
 recursive fn TouchButtonStrafeRightResource__clinitBody() -> i64 {
     TouchButtonResource__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = TouchButtonStrafeRightResource__new_0(); if jexc != 0 { return 0; } TouchButtonStrafeRightResource__sv_instance = jv; }
+    if true { let jv: i64 = TouchButtonStrafeRightResource__new_0(); if jexc != 0 { return 0; } TouchButtonStrafeRightResource__sv_instance = jr_rcSwap(TouchButtonStrafeRightResource__sv_instance, jv); }
     return 0;
 }
 recursive fn TouchButtonStrafeRightResource__initFields(this: i64) -> i64 {

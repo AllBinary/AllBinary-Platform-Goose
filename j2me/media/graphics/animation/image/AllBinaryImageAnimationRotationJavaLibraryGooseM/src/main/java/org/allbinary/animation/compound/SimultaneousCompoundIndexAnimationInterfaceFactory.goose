@@ -17,6 +17,7 @@
 
 // jclass SimultaneousCompoundIndexAnimationInterfaceFactory extends Object implements AnimationInterfaceFactoryInterface
 // jfield SimultaneousCompoundIndexAnimationInterfaceFactory basicAnimationInterfaceFactoryInterfaceArray animationBehaviorFactory
+// jrefs SimultaneousCompoundIndexAnimationInterfaceFactory basicAnimationInterfaceFactoryInterfaceArray animationBehaviorFactory
 var SimultaneousCompoundIndexAnimationInterfaceFactory__sinit: i64 = 0;
 recursive fn SimultaneousCompoundIndexAnimationInterfaceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -60,7 +61,7 @@ recursive fn SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1
     var l_instanceId: i64 = p_instanceId;
         var l_size: i64 = jr_alen(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this));
         if jexc != 0 { return 0; }
-        var l_animationInterfaceArray: i64 = jr_newArray(l_size);
+        var l_animationInterfaceArray: i64 = jr_newArrayR(l_size);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;

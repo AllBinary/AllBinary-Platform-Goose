@@ -17,6 +17,7 @@
 
 // jclass InputAutomationRobotService extends Object implements InputAutomationRobotServiceInterface
 // jfield InputAutomationRobotService inputRobotInterfaceArray
+// jrefs InputAutomationRobotService inputRobotInterfaceArray
 var InputAutomationRobotService__sinit: i64 = 0;
 recursive fn InputAutomationRobotService__clinit() -> i64 {
     if jexc != 0 { return 0; }

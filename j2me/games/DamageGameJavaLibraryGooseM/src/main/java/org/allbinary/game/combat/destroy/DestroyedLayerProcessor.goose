@@ -19,7 +19,7 @@
 var DestroyedLayerProcessor__sinit: i64 = 0;
 var DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR: i64 = 0;
 recursive fn DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR() -> i64 { DestroyedLayerProcessor__clinit(); return DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR; }
-recursive fn DestroyedLayerProcessor__sset_DESTROYED_LAYER_PROCESSOR(v: i64) -> i64 { DestroyedLayerProcessor__clinit(); if jexc != 0 { return 0; } DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = v; return v; }
+recursive fn DestroyedLayerProcessor__sset_DESTROYED_LAYER_PROCESSOR(v: i64) -> i64 { DestroyedLayerProcessor__clinit(); if jexc != 0 { return 0; } DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = jr_rcSwap(DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR, v); return v; }
 recursive fn DestroyedLayerProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if DestroyedLayerProcessor__sinit == 2 { return jr_noClassDef("DestroyedLayerProcessor"); }
@@ -32,7 +32,7 @@ recursive fn DestroyedLayerProcessor__clinit() -> i64 {
 recursive fn DestroyedLayerProcessor__clinitBody() -> i64 {
     BasicLayerProcessor__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicLayerProcessor__sget_NULL_LAYER_PROCESSOR(); if jexc != 0 { return 0; } DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = jv; }
+    if true { let jv: i64 = BasicLayerProcessor__sget_NULL_LAYER_PROCESSOR(); if jexc != 0 { return 0; } DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = jr_rcSwap(DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR, jv); }
     return 0;
 }
 recursive fn DestroyedLayerProcessor__initFields(this: i64) -> i64 {

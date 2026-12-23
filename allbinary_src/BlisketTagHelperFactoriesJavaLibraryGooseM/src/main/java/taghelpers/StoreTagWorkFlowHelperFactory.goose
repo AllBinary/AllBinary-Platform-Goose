@@ -17,6 +17,7 @@
 
 // jclass StoreTagWorkFlowHelperFactory extends TagHelperFactory
 // jfield StoreTagWorkFlowHelperFactory logUtil
+// jrefs StoreTagWorkFlowHelperFactory logUtil
 var StoreTagWorkFlowHelperFactory__sinit: i64 = 0;
 recursive fn StoreTagWorkFlowHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

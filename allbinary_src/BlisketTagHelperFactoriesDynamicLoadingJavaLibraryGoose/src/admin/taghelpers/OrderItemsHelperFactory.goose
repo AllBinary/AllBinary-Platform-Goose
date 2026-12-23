@@ -19,10 +19,10 @@
 var OrderItemsHelperFactory__sinit: i64 = 0;
 var OrderItemsHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn OrderItemsHelperFactory__sget_CLASSNAME() -> i64 { OrderItemsHelperFactory__clinit(); return OrderItemsHelperFactory__sv_CLASSNAME; }
-recursive fn OrderItemsHelperFactory__sset_CLASSNAME(v: i64) -> i64 { OrderItemsHelperFactory__clinit(); if jexc != 0 { return 0; } OrderItemsHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn OrderItemsHelperFactory__sset_CLASSNAME(v: i64) -> i64 { OrderItemsHelperFactory__clinit(); if jexc != 0 { return 0; } OrderItemsHelperFactory__sv_CLASSNAME = jr_rcSwap(OrderItemsHelperFactory__sv_CLASSNAME, v); return v; }
 var OrderItemsHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn OrderItemsHelperFactory__sget_FACTORYNAME() -> i64 { OrderItemsHelperFactory__clinit(); return OrderItemsHelperFactory__sv_FACTORYNAME; }
-recursive fn OrderItemsHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { OrderItemsHelperFactory__clinit(); if jexc != 0 { return 0; } OrderItemsHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn OrderItemsHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { OrderItemsHelperFactory__clinit(); if jexc != 0 { return 0; } OrderItemsHelperFactory__sv_FACTORYNAME = jr_rcSwap(OrderItemsHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn OrderItemsHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if OrderItemsHelperFactory__sinit == 2 { return jr_noClassDef("OrderItemsHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn OrderItemsHelperFactory__clinit() -> i64 {
 recursive fn OrderItemsHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    OrderItemsHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.OrderItemsHelper");
-    OrderItemsHelperFactory__sv_FACTORYNAME = jr_str("OrderItemsHelperFactory");
+    OrderItemsHelperFactory__sv_CLASSNAME = jr_rcSwap(OrderItemsHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.OrderItemsHelper"));
+    OrderItemsHelperFactory__sv_FACTORYNAME = jr_rcSwap(OrderItemsHelperFactory__sv_FACTORYNAME, jr_str("OrderItemsHelperFactory"));
     return 0;
 }
 recursive fn OrderItemsHelperFactory__initFields(this: i64) -> i64 {

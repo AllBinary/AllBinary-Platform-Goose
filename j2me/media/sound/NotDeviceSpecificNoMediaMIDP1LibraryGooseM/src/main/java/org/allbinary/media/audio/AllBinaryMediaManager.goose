@@ -19,7 +19,7 @@
 var AllBinaryMediaManager__sinit: i64 = 0;
 var AllBinaryMediaManager__sv_THIS: i64 = 0;
 recursive fn AllBinaryMediaManager__sget_THIS() -> i64 { AllBinaryMediaManager__clinit(); return AllBinaryMediaManager__sv_THIS; }
-recursive fn AllBinaryMediaManager__sset_THIS(v: i64) -> i64 { AllBinaryMediaManager__clinit(); if jexc != 0 { return 0; } AllBinaryMediaManager__sv_THIS = v; return v; }
+recursive fn AllBinaryMediaManager__sset_THIS(v: i64) -> i64 { AllBinaryMediaManager__clinit(); if jexc != 0 { return 0; } AllBinaryMediaManager__sv_THIS = jr_rcSwap(AllBinaryMediaManager__sv_THIS, v); return v; }
 recursive fn AllBinaryMediaManager__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AllBinaryMediaManager__sinit == 2 { return jr_noClassDef("AllBinaryMediaManager"); }
@@ -32,7 +32,7 @@ recursive fn AllBinaryMediaManager__clinit() -> i64 {
 recursive fn AllBinaryMediaManager__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    AllBinaryMediaManager__sv_THIS = jr_str("AllBinaryMediaManagerNoMediaMIDP1");
+    AllBinaryMediaManager__sv_THIS = jr_rcSwap(AllBinaryMediaManager__sv_THIS, jr_str("AllBinaryMediaManagerNoMediaMIDP1"));
     return 0;
 }
 recursive fn AllBinaryMediaManager__initFields(this: i64) -> i64 {
@@ -84,7 +84,7 @@ recursive fn AllBinaryMediaManager__s_init_1__pO(p_soundsFactoryInterface: i64) 
         if jexc != 0 { return 0; }
         jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str("Media Manager"));
         if jexc != 0 { return 0; }
-        jm_init_0(Sounds__new_1(l_soundsFactoryInterface));
+        jm_init_0(jr_dropArg(Sounds__new_1(l_soundsFactoryInterface)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -92,9 +92,9 @@ recursive fn AllBinaryMediaManager__s_shutdown_1__pO(p_soundsFactoryInterface: i
     AllBinaryMediaManager__clinit();
     if jexc != 0 { return 0; }
     var l_soundsFactoryInterface: i64 = p_soundsFactoryInterface;
-        jm_stopAll_0(Sounds__new_1(l_soundsFactoryInterface));
+        jm_stopAll_0(jr_dropArg(Sounds__new_1(l_soundsFactoryInterface)));
         if jexc != 0 { return 0; }
-        jm_closeAll_0(Sounds__new_1(l_soundsFactoryInterface));
+        jm_closeAll_0(jr_dropArg(Sounds__new_1(l_soundsFactoryInterface)));
         if jexc != 0 { return 0; }
         jm_gc_0(TsUtil__s_getInstance_0());
         if jexc != 0 { return 0; }

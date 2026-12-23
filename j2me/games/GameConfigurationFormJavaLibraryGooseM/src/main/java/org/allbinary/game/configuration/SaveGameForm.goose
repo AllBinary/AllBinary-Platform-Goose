@@ -17,10 +17,11 @@
 
 // jclass SaveGameForm extends CommandForm
 // jfield SaveGameForm meUtil
+// jrefs SaveGameForm meUtil
 var SaveGameForm__sinit: i64 = 0;
 var SaveGameForm__sv_FORM: i64 = 0;
 recursive fn SaveGameForm__sget_FORM() -> i64 { SaveGameForm__clinit(); return SaveGameForm__sv_FORM; }
-recursive fn SaveGameForm__sset_FORM(v: i64) -> i64 { SaveGameForm__clinit(); if jexc != 0 { return 0; } SaveGameForm__sv_FORM = v; return v; }
+recursive fn SaveGameForm__sset_FORM(v: i64) -> i64 { SaveGameForm__clinit(); if jexc != 0 { return 0; } SaveGameForm__sv_FORM = jr_rcSwap(SaveGameForm__sv_FORM, v); return v; }
 recursive fn SaveGameForm__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if SaveGameForm__sinit == 2 { return jr_noClassDef("SaveGameForm"); }
@@ -33,7 +34,7 @@ recursive fn SaveGameForm__clinit() -> i64 {
 recursive fn SaveGameForm__clinitBody() -> i64 {
     CommandForm__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CommandForm__s_getNullCommandForm_0(); if jexc != 0 { return 0; } SaveGameForm__sv_FORM = jv; }
+    if true { let jv: i64 = CommandForm__s_getNullCommandForm_0(); if jexc != 0 { return 0; } SaveGameForm__sv_FORM = jr_rcSwap(SaveGameForm__sv_FORM, jv); }
     return 0;
 }
 recursive fn SaveGameForm__initFields(this: i64) -> i64 {

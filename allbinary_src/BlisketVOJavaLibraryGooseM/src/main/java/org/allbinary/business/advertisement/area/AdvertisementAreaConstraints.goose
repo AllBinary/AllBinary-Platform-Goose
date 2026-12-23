@@ -17,6 +17,7 @@
 
 // jclass AdvertisementAreaConstraints extends Object implements AdvertisementAreaConstraintsInterface
 // jfield AdvertisementAreaConstraints displayInBrowserContraintsInterface twoDimensionConstraintsInterface
+// jrefs AdvertisementAreaConstraints displayInBrowserContraintsInterface twoDimensionConstraintsInterface
 var AdvertisementAreaConstraints__sinit: i64 = 0;
 recursive fn AdvertisementAreaConstraints__clinit() -> i64 {
     if jexc != 0 { return 0; }

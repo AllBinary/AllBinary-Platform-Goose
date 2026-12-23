@@ -17,6 +17,7 @@
 
 // jclass DestroyedEvent extends AllBinaryEventObject
 // jfield DestroyedEvent allBinaryGameCanvas allBinaryLayerInterface
+// jrefs DestroyedEvent allBinaryGameCanvas allBinaryLayerInterface
 var DestroyedEvent__sinit: i64 = 0;
 recursive fn DestroyedEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

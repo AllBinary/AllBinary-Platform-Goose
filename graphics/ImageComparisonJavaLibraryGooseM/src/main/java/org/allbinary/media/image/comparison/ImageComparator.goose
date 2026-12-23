@@ -17,6 +17,7 @@
 
 // jclass ImageComparator extends Object
 // jfield ImageComparator imageComparatorConstraintsInterface
+// jrefs ImageComparator imageComparatorConstraintsInterface
 var ImageComparator__sinit: i64 = 0;
 recursive fn ImageComparator__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass StoreFrontUsersStatistics extends Object implements StoreFrontUsersStatisticsInterface
 // jfield StoreFrontUsersStatistics totalNumberOfUsers totalUsersByRoleHashMap
+// jrefs StoreFrontUsersStatistics totalNumberOfUsers totalUsersByRoleHashMap
 var StoreFrontUsersStatistics__sinit: i64 = 0;
 recursive fn StoreFrontUsersStatistics__clinit() -> i64 {
     if jexc != 0 { return 0; }

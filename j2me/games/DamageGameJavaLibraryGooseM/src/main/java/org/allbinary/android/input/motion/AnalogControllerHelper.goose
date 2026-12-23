@@ -17,6 +17,7 @@
 
 // jclass AnalogControllerHelper extends Object
 // jfield AnalogControllerHelper reduceTimeFactor SCALE_VALUE rightTimeElapsedHelper leftTimeElapsedHelper downTimeElapsedHelper upTimeElapsedHelper
+// jrefs AnalogControllerHelper rightTimeElapsedHelper leftTimeElapsedHelper downTimeElapsedHelper upTimeElapsedHelper
 var AnalogControllerHelper__sinit: i64 = 0;
 recursive fn AnalogControllerHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

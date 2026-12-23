@@ -17,10 +17,11 @@
 
 // jclass ImageToolJFrame extends JFrame implements FileJDialogListenerInterface
 // jfield ImageToolJFrame logUtil commonStrings fileJDialog imageProcessorInput analysisActionJDialog analyzeJMenuItem blueJLabel colorRangeJLabel createStripImageJMenuItem fileJMenu generateSpriteSplitterMenuItem generateRotationMenuItem generateMirrorSpriteMenuItem generateRotationSpriteJMenuItem greenJLabel jPanel1 mainJMenuBar maxBlueJTextField maxGreenJTextField maxJLabel maxRedJTextField minBlueJTextField minGreenJTextField minJLabel minRedJTextField mirrorJMenuItem okJButton openImageJMenuItem processingJMenu redJLabel scaleImagesJMenuItem canvasImagesJMenuItem createIconImagesJMenuItem titleJLabel
+// jrefs ImageToolJFrame logUtil commonStrings fileJDialog imageProcessorInput analysisActionJDialog analyzeJMenuItem blueJLabel colorRangeJLabel createStripImageJMenuItem fileJMenu generateSpriteSplitterMenuItem generateRotationMenuItem generateMirrorSpriteMenuItem generateRotationSpriteJMenuItem greenJLabel jPanel1 mainJMenuBar maxBlueJTextField maxGreenJTextField maxJLabel maxRedJTextField minBlueJTextField minGreenJTextField minJLabel minRedJTextField mirrorJMenuItem okJButton openImageJMenuItem processingJMenu redJLabel scaleImagesJMenuItem canvasImagesJMenuItem createIconImagesJMenuItem titleJLabel
 var ImageToolJFrame__sinit: i64 = 0;
 var ImageToolJFrame__sv_imageProcessorInputCompositeInterface: i64 = 0;
 recursive fn ImageToolJFrame__sget_imageProcessorInputCompositeInterface() -> i64 { ImageToolJFrame__clinit(); return ImageToolJFrame__sv_imageProcessorInputCompositeInterface; }
-recursive fn ImageToolJFrame__sset_imageProcessorInputCompositeInterface(v: i64) -> i64 { ImageToolJFrame__clinit(); if jexc != 0 { return 0; } ImageToolJFrame__sv_imageProcessorInputCompositeInterface = v; return v; }
+recursive fn ImageToolJFrame__sset_imageProcessorInputCompositeInterface(v: i64) -> i64 { ImageToolJFrame__clinit(); if jexc != 0 { return 0; } ImageToolJFrame__sv_imageProcessorInputCompositeInterface = jr_rcSwap(ImageToolJFrame__sv_imageProcessorInputCompositeInterface, v); return v; }
 recursive fn ImageToolJFrame__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImageToolJFrame__sinit == 2 { return jr_noClassDef("ImageToolJFrame"); }
@@ -172,9 +173,9 @@ recursive fn ImageToolJFrame__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         ImageToolJFrame__u_setDefaultCloseOperation_1__hI(this, WindowConstants__sget_EXIT_ON_CLOSE());
         if jexc != 0 { return 0; }
-        jm_setLayout_1__hO(ImageToolJFrame__u_getContentPane_0(this), GridLayout__new_2(1, 0));
+        jm_setLayout_1__hO(ImageToolJFrame__u_getContentPane_0(this), jr_dropArg(GridLayout__new_2(1, 0)));
         if jexc != 0 { return 0; }
-        jm_setLayout_1__hO(ImageToolJFrame__uget_jPanel1(this), GridLayout__new_2(1, 0));
+        jm_setLayout_1__hO(ImageToolJFrame__uget_jPanel1(this), jr_dropArg(GridLayout__new_2(1, 0)));
         if jexc != 0 { return 0; }
         jm_add_1__hO__xComponent(ImageToolJFrame__u_getContentPane_0(this), ImageToolJFrame__uget_jPanel1(this));
         if jexc != 0 { return 0; }
@@ -344,39 +345,39 @@ recursive fn ImageToolJFrame__m_onFiles_1__pA(this: i64, p_files: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_files: i64 = p_files;
         loop {
-            jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_concat(jr_concat(jr_str("Reading "), jr_strOfLong(jr_alen(l_files))), jr_str(" files.")), this, jr_str("onFiles"));
+            jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbA(jr_cbL(jr_cbA(jr_cb(), "Reading "), jr_alen(l_files)), " files."))), this, jr_str("onFiles"));
             if jexc != 0 { break; }
             Arrays__s_sort_2__hAO(l_files, ImageToolJFrame_15__new_1(this));
             if jexc != 0 { break; }
-            var l_bufferedImageArray: i64 = jr_newArray(jr_alen(l_files));
+            var l_bufferedImageArray: i64 = jr_newArrayR(jr_alen(l_files)); var jown_bufferedImageArray: bool = true; defer jr_freeIf(l_bufferedImageArray, jown_bufferedImageArray);
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N81978 = true;
+                var jfirst_N81984 = true;
                 loop {
-                    if !jfirst_N81978 {
+                    if !jfirst_N81984 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N81978 = false;
-                    let jcond_N82188: i64 = jb(l_index < jr_alen(l_files)); if jexc != 0 || !jt(jcond_N82188) { break; }
+                    jfirst_N81984 = false;
+                    let jcond_N82194: i64 = jb(l_index < jr_alen(l_files)); if jexc != 0 || !jt(jcond_N82194) { break; }
                 jr_aset(l_bufferedImageArray, l_index, ImageIO__s_read_1__hO__xFile(jr_aget(l_files, l_index)));
                 if jexc != 0 { break; }
-                let jcond_N82070: i64 = jb(jr_aget(l_bufferedImageArray, l_index) == 0);
+                let jcond_N82076: i64 = jb(jr_aget(l_bufferedImageArray, l_index) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N82070) {
-                    jthrow(Exception__new_1(jr_concat(jr_str("Unable to read file: "), jm_getPath_0(jr_aget(l_files, l_index)))));
+                if jt(jcond_N82076) {
+                    jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Unable to read file: "), jm_getPath_0(jr_aget(l_files, l_index))))));
                     if jexc != 0 { break; }
                 }
                 }
             }
             if jexc != 0 { break; }
-            ImageToolJFrame__uset_imageProcessorInput(this, ImageProcessorInput__new_2(l_files, l_bufferedImageArray));
+            jown_bufferedImageArray = false; ImageToolJFrame__uset_imageProcessorInput(this, ImageProcessorInput__new_2(l_files, l_bufferedImageArray));
             if jexc != 0 { break; }
             jm_setVisible_1__hZ(ImageToolJFrame__uget_fileJDialog(this), 0);
             if jexc != 0 { break; }
-            let jcond_N82367: i64 = jb(ImageToolJFrame__sget_imageProcessorInputCompositeInterface() != 0);
+            let jcond_N82374: i64 = jb(ImageToolJFrame__sget_imageProcessorInputCompositeInterface() != 0);
             if jexc != 0 { break; }
-            if jt(jcond_N82367) {
+            if jt(jcond_N82374) {
                 jm_setImageProcessorInput_1__hO(ImageToolJFrame__sget_imageProcessorInputCompositeInterface(), ImageToolJFrame__uget_imageProcessorInput(this));
                 if jexc != 0 { break; }
             }
@@ -719,6 +720,7 @@ recursive fn ImageToolJFrame__m_setMinRedJTextField_1__pO(this: i64, p_minRedJTe
 
 // jclass ImageToolJFrame_1 extends ActionListener
 // jfield ImageToolJFrame_1 jouter
+// jrefs ImageToolJFrame_1 jouter
 // jouter ImageToolJFrame_1 ImageToolJFrame
 fn ImageToolJFrame_1__clinit() -> i64 { return 0; }
 recursive fn ImageToolJFrame_1__initFields(this: i64) -> i64 {
@@ -744,6 +746,7 @@ recursive fn ImageToolJFrame_1__m_actionPerformed_1__pO(this: i64, p_evt: i64) -
 
 // jclass ImageToolJFrame_2 extends ActionListener
 // jfield ImageToolJFrame_2 jouter
+// jrefs ImageToolJFrame_2 jouter
 // jouter ImageToolJFrame_2 ImageToolJFrame
 fn ImageToolJFrame_2__clinit() -> i64 { return 0; }
 recursive fn ImageToolJFrame_2__initFields(this: i64) -> i64 {
@@ -769,6 +772,7 @@ recursive fn ImageToolJFrame_2__m_actionPerformed_1__pO(this: i64, p_evt: i64) -
 
 // jclass ImageToolJFrame_3 extends ActionListener
 // jfield ImageToolJFrame_3 jouter
+// jrefs ImageToolJFrame_3 jouter
 // jouter ImageToolJFrame_3 ImageToolJFrame
 fn ImageToolJFrame_3__clinit() -> i64 { return 0; }
 recursive fn ImageToolJFrame_3__initFields(this: i64) -> i64 {
@@ -794,6 +798,7 @@ recursive fn ImageToolJFrame_3__m_actionPerformed_1__pO(this: i64, p_evt: i64) -
 
 // jclass ImageToolJFrame_4 extends ActionListener
 // jfield ImageToolJFrame_4 jouter
+// jrefs ImageToolJFrame_4 jouter
 // jouter ImageToolJFrame_4 ImageToolJFrame
 fn ImageToolJFrame_4__clinit() -> i64 { return 0; }
 recursive fn ImageToolJFrame_4__initFields(this: i64) -> i64 {
@@ -819,6 +824,7 @@ recursive fn ImageToolJFrame_4__m_actionPerformed_1__pO(this: i64, p_evt: i64) -
 
 // jclass ImageToolJFrame_5 extends ActionListener
 // jfield ImageToolJFrame_5 jouter
+// jrefs ImageToolJFrame_5 jouter
 // jouter ImageToolJFrame_5 ImageToolJFrame
 fn ImageToolJFrame_5__clinit() -> i64 { return 0; }
 recursive fn ImageToolJFrame_5__initFields(this: i64) -> i64 {
@@ -844,6 +850,7 @@ recursive fn ImageToolJFrame_5__m_actionPerformed_1__pO(this: i64, p_evt: i64) -
 
 // jclass ImageToolJFrame_6 extends ActionListener
 // jfield ImageToolJFrame_6 jouter
+// jrefs ImageToolJFrame_6 jouter
 // jouter ImageToolJFrame_6 ImageToolJFrame
 fn ImageToolJFrame_6__clinit() -> i64 { return 0; }
 recursive fn ImageToolJFrame_6__initFields(this: i64) -> i64 {
@@ -869,6 +876,7 @@ recursive fn ImageToolJFrame_6__m_actionPerformed_1__pO(this: i64, p_evt: i64) -
 
 // jclass ImageToolJFrame_7 extends ActionListener
 // jfield ImageToolJFrame_7 jouter
+// jrefs ImageToolJFrame_7 jouter
 // jouter ImageToolJFrame_7 ImageToolJFrame
 fn ImageToolJFrame_7__clinit() -> i64 { return 0; }
 recursive fn ImageToolJFrame_7__initFields(this: i64) -> i64 {
@@ -894,6 +902,7 @@ recursive fn ImageToolJFrame_7__m_actionPerformed_1__pO(this: i64, p_evt: i64) -
 
 // jclass ImageToolJFrame_8 extends ActionListener
 // jfield ImageToolJFrame_8 jouter
+// jrefs ImageToolJFrame_8 jouter
 // jouter ImageToolJFrame_8 ImageToolJFrame
 fn ImageToolJFrame_8__clinit() -> i64 { return 0; }
 recursive fn ImageToolJFrame_8__initFields(this: i64) -> i64 {
@@ -919,6 +928,7 @@ recursive fn ImageToolJFrame_8__m_actionPerformed_1__pO(this: i64, p_evt: i64) -
 
 // jclass ImageToolJFrame_9 extends ActionListener
 // jfield ImageToolJFrame_9 jouter
+// jrefs ImageToolJFrame_9 jouter
 // jouter ImageToolJFrame_9 ImageToolJFrame
 fn ImageToolJFrame_9__clinit() -> i64 { return 0; }
 recursive fn ImageToolJFrame_9__initFields(this: i64) -> i64 {
@@ -944,6 +954,7 @@ recursive fn ImageToolJFrame_9__m_actionPerformed_1__pO(this: i64, p_evt: i64) -
 
 // jclass ImageToolJFrame_10 extends ActionListener
 // jfield ImageToolJFrame_10 jouter
+// jrefs ImageToolJFrame_10 jouter
 // jouter ImageToolJFrame_10 ImageToolJFrame
 fn ImageToolJFrame_10__clinit() -> i64 { return 0; }
 recursive fn ImageToolJFrame_10__initFields(this: i64) -> i64 {
@@ -969,6 +980,7 @@ recursive fn ImageToolJFrame_10__m_actionPerformed_1__pO(this: i64, p_evt: i64) 
 
 // jclass ImageToolJFrame_11 extends ActionListener
 // jfield ImageToolJFrame_11 jouter
+// jrefs ImageToolJFrame_11 jouter
 // jouter ImageToolJFrame_11 ImageToolJFrame
 fn ImageToolJFrame_11__clinit() -> i64 { return 0; }
 recursive fn ImageToolJFrame_11__initFields(this: i64) -> i64 {
@@ -994,6 +1006,7 @@ recursive fn ImageToolJFrame_11__m_actionPerformed_1__pO(this: i64, p_evt: i64) 
 
 // jclass ImageToolJFrame_12 extends ActionListener
 // jfield ImageToolJFrame_12 jouter
+// jrefs ImageToolJFrame_12 jouter
 // jouter ImageToolJFrame_12 ImageToolJFrame
 fn ImageToolJFrame_12__clinit() -> i64 { return 0; }
 recursive fn ImageToolJFrame_12__initFields(this: i64) -> i64 {
@@ -1019,6 +1032,7 @@ recursive fn ImageToolJFrame_12__m_actionPerformed_1__pO(this: i64, p_evt: i64) 
 
 // jclass ImageToolJFrame_13 extends ActionListener
 // jfield ImageToolJFrame_13 jouter
+// jrefs ImageToolJFrame_13 jouter
 // jouter ImageToolJFrame_13 ImageToolJFrame
 fn ImageToolJFrame_13__clinit() -> i64 { return 0; }
 recursive fn ImageToolJFrame_13__initFields(this: i64) -> i64 {
@@ -1044,6 +1058,7 @@ recursive fn ImageToolJFrame_13__m_actionPerformed_1__pO(this: i64, p_evt: i64) 
 
 // jclass ImageToolJFrame_14 extends ActionListener
 // jfield ImageToolJFrame_14 jouter
+// jrefs ImageToolJFrame_14 jouter
 // jouter ImageToolJFrame_14 ImageToolJFrame
 fn ImageToolJFrame_14__clinit() -> i64 { return 0; }
 recursive fn ImageToolJFrame_14__initFields(this: i64) -> i64 {
@@ -1069,6 +1084,7 @@ recursive fn ImageToolJFrame_14__m_actionPerformed_1__pO(this: i64, p_evt: i64) 
 
 // jclass ImageToolJFrame_15 extends Comparator
 // jfield ImageToolJFrame_15 jouter
+// jrefs ImageToolJFrame_15 jouter
 // jouter ImageToolJFrame_15 ImageToolJFrame
 fn ImageToolJFrame_15__clinit() -> i64 { return 0; }
 recursive fn ImageToolJFrame_15__initFields(this: i64) -> i64 {

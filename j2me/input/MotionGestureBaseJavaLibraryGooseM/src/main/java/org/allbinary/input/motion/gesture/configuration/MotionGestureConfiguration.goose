@@ -17,6 +17,7 @@
 
 // jclass MotionGestureConfiguration extends Object
 // jfield MotionGestureConfiguration diagonalMotionGestureAllowed diagonalTolerance minimumMotionGesture button color executingActions mouseButtonMask activeCommands
+// jrefs MotionGestureConfiguration button color activeCommands
 var MotionGestureConfiguration__sinit: i64 = 0;
 recursive fn MotionGestureConfiguration__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -66,7 +67,7 @@ recursive fn MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(this: i
     if jexc != 0 { return 0; }
     var l_list: i64 = p_list;
     var l_commandAction: i64 = p_commandAction;
-        jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction));
+        jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this), jr_dropArg(MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction)));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -17,28 +17,29 @@
 
 // jclass LinesGraphicItem extends Object implements GraphicItemInterface
 // jfield LinesGraphicItem logUtil commonStrings gameInputStrings treeNode pointTreeNodeVector currentMousePoint fulcrumPoint active theta color points
+// jrefs LinesGraphicItem logUtil commonStrings gameInputStrings treeNode pointTreeNodeVector currentMousePoint fulcrumPoint color points
 var LinesGraphicItem__sinit: i64 = 0;
 var LinesGraphicItem__sv_RECT: i64 = 0;
 recursive fn LinesGraphicItem__sget_RECT() -> i64 { LinesGraphicItem__clinit(); return LinesGraphicItem__sv_RECT; }
-recursive fn LinesGraphicItem__sset_RECT(v: i64) -> i64 { LinesGraphicItem__clinit(); if jexc != 0 { return 0; } LinesGraphicItem__sv_RECT = v; return v; }
+recursive fn LinesGraphicItem__sset_RECT(v: i64) -> i64 { LinesGraphicItem__clinit(); if jexc != 0 { return 0; } LinesGraphicItem__sv_RECT = jr_rcSwap(LinesGraphicItem__sv_RECT, v); return v; }
 var LinesGraphicItem__sv_ARC: i64 = 0;
 recursive fn LinesGraphicItem__sget_ARC() -> i64 { LinesGraphicItem__clinit(); return LinesGraphicItem__sv_ARC; }
-recursive fn LinesGraphicItem__sset_ARC(v: i64) -> i64 { LinesGraphicItem__clinit(); if jexc != 0 { return 0; } LinesGraphicItem__sv_ARC = v; return v; }
+recursive fn LinesGraphicItem__sset_ARC(v: i64) -> i64 { LinesGraphicItem__clinit(); if jexc != 0 { return 0; } LinesGraphicItem__sv_ARC = jr_rcSwap(LinesGraphicItem__sv_ARC, v); return v; }
 var LinesGraphicItem__sv_STRING: i64 = 0;
 recursive fn LinesGraphicItem__sget_STRING() -> i64 { LinesGraphicItem__clinit(); return LinesGraphicItem__sv_STRING; }
-recursive fn LinesGraphicItem__sset_STRING(v: i64) -> i64 { LinesGraphicItem__clinit(); if jexc != 0 { return 0; } LinesGraphicItem__sv_STRING = v; return v; }
+recursive fn LinesGraphicItem__sset_STRING(v: i64) -> i64 { LinesGraphicItem__clinit(); if jexc != 0 { return 0; } LinesGraphicItem__sv_STRING = jr_rcSwap(LinesGraphicItem__sv_STRING, v); return v; }
 var LinesGraphicItem__sv_CHAR: i64 = 0;
 recursive fn LinesGraphicItem__sget_CHAR() -> i64 { LinesGraphicItem__clinit(); return LinesGraphicItem__sv_CHAR; }
-recursive fn LinesGraphicItem__sset_CHAR(v: i64) -> i64 { LinesGraphicItem__clinit(); if jexc != 0 { return 0; } LinesGraphicItem__sv_CHAR = v; return v; }
+recursive fn LinesGraphicItem__sset_CHAR(v: i64) -> i64 { LinesGraphicItem__clinit(); if jexc != 0 { return 0; } LinesGraphicItem__sv_CHAR = jr_rcSwap(LinesGraphicItem__sv_CHAR, v); return v; }
 var LinesGraphicItem__sv_IMAGE: i64 = 0;
 recursive fn LinesGraphicItem__sget_IMAGE() -> i64 { LinesGraphicItem__clinit(); return LinesGraphicItem__sv_IMAGE; }
-recursive fn LinesGraphicItem__sset_IMAGE(v: i64) -> i64 { LinesGraphicItem__clinit(); if jexc != 0 { return 0; } LinesGraphicItem__sv_IMAGE = v; return v; }
+recursive fn LinesGraphicItem__sset_IMAGE(v: i64) -> i64 { LinesGraphicItem__clinit(); if jexc != 0 { return 0; } LinesGraphicItem__sv_IMAGE = jr_rcSwap(LinesGraphicItem__sv_IMAGE, v); return v; }
 var LinesGraphicItem__sv_item: i64 = 0;
 recursive fn LinesGraphicItem__sget_item() -> i64 { LinesGraphicItem__clinit(); return LinesGraphicItem__sv_item; }
 recursive fn LinesGraphicItem__sset_item(v: i64) -> i64 { LinesGraphicItem__clinit(); if jexc != 0 { return 0; } LinesGraphicItem__sv_item = v; return v; }
 var LinesGraphicItem__sv_NAME: i64 = 0;
 recursive fn LinesGraphicItem__sget_NAME() -> i64 { LinesGraphicItem__clinit(); return LinesGraphicItem__sv_NAME; }
-recursive fn LinesGraphicItem__sset_NAME(v: i64) -> i64 { LinesGraphicItem__clinit(); if jexc != 0 { return 0; } LinesGraphicItem__sv_NAME = v; return v; }
+recursive fn LinesGraphicItem__sset_NAME(v: i64) -> i64 { LinesGraphicItem__clinit(); if jexc != 0 { return 0; } LinesGraphicItem__sv_NAME = jr_rcSwap(LinesGraphicItem__sv_NAME, v); return v; }
 recursive fn LinesGraphicItem__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LinesGraphicItem__sinit == 2 { return jr_noClassDef("LinesGraphicItem"); }
@@ -51,13 +52,13 @@ recursive fn LinesGraphicItem__clinit() -> i64 {
 recursive fn LinesGraphicItem__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    LinesGraphicItem__sv_RECT = jr_str("rect");
-    LinesGraphicItem__sv_ARC = jr_str("arc");
-    LinesGraphicItem__sv_STRING = jr_str("string");
-    LinesGraphicItem__sv_CHAR = jr_str("char");
-    LinesGraphicItem__sv_IMAGE = jr_str("image");
+    LinesGraphicItem__sv_RECT = jr_rcSwap(LinesGraphicItem__sv_RECT, jr_str("rect"));
+    LinesGraphicItem__sv_ARC = jr_rcSwap(LinesGraphicItem__sv_ARC, jr_str("arc"));
+    LinesGraphicItem__sv_STRING = jr_rcSwap(LinesGraphicItem__sv_STRING, jr_str("string"));
+    LinesGraphicItem__sv_CHAR = jr_rcSwap(LinesGraphicItem__sv_CHAR, jr_str("char"));
+    LinesGraphicItem__sv_IMAGE = jr_rcSwap(LinesGraphicItem__sv_IMAGE, jr_str("image"));
     LinesGraphicItem__sv_item = 0;
-    LinesGraphicItem__sv_NAME = jr_str("Line Tool");
+    LinesGraphicItem__sv_NAME = jr_rcSwap(LinesGraphicItem__sv_NAME, jr_str("Line Tool"));
     return 0;
 }
 recursive fn LinesGraphicItem__initFields(this: i64) -> i64 {
@@ -162,7 +163,7 @@ recursive fn LinesGraphicItem__new_1(p_linesNode: i64) -> i64 {
 }
 recursive fn LinesGraphicItem__m_init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        LinesGraphicItem__uset_treeNode(this, DefaultMutableTreeNode__new_1(jr_concat(jgetf_LINES(PointsDomUtil__s_getInstance_0()), jr_strOfLong(LinesGraphicItem__sget_item()))));
+        LinesGraphicItem__uset_treeNode(this, DefaultMutableTreeNode__new_1(jr_cbE(jr_cbL(jr_cbS(jr_cb(), jgetf_LINES(PointsDomUtil__s_getInstance_0())), LinesGraphicItem__sget_item()))));
         if jexc != 0 { return 0; }
         LinesGraphicItem__sset_item(ji(LinesGraphicItem__sget_item() + 1));
         if jexc != 0 { return 0; }
@@ -178,15 +179,15 @@ recursive fn LinesGraphicItem__m_translate_2__pII(this: i64, p_x: i64, p_y: i64)
     if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jr_str("Translating: "), jr_strOf(jm_getPoints_0(LinesGraphicItem__uget_points(this)))));
+        jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Translating: "), jm_getPoints_0(LinesGraphicItem__uget_points(this))))));
         if jexc != 0 { return 0; }
-        var l_basicGraphicsPipeline: i64 = BasicGraphicsPipeline__new_1(jm_getPoints_0(LinesGraphicItem__uget_points(this)));
+        var l_basicGraphicsPipeline: i64 = BasicGraphicsPipeline__new_1(jm_getPoints_0(LinesGraphicItem__uget_points(this))); var jown_basicGraphicsPipeline: bool = true; defer jr_freeIf(l_basicGraphicsPipeline, jown_basicGraphicsPipeline);
         if jexc != 0 { return 0; }
-        jm_translate_2__hII(l_basicGraphicsPipeline, l_x, l_y);
+        jown_basicGraphicsPipeline = false; jm_translate_2__hII(l_basicGraphicsPipeline, l_x, l_y);
         if jexc != 0 { return 0; }
         LinesGraphicItem__uset_points(this, Points__new_0());
         if jexc != 0 { return 0; }
-        jm_addPoints_1__hO(LinesGraphicItem__uget_points(this), jm_getMatrix_0(l_basicGraphicsPipeline));
+        jown_basicGraphicsPipeline = false; jm_addPoints_1__hO(LinesGraphicItem__uget_points(this), jm_getMatrix_0(l_basicGraphicsPipeline));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -278,9 +279,9 @@ recursive fn LinesGraphicItem__m_addPoint_1__pO__xGPoint(this: i64, p_point: i64
 recursive fn LinesGraphicItem__m_removePoint_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_point: i64 = 0;
-        let jcond_N82137: i64 = jb(jm_getSize_0(LinesGraphicItem__uget_points(this)) > 0);
+        let jcond_N82142: i64 = jb(jm_getSize_0(LinesGraphicItem__uget_points(this)) > 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N82137) {
+        if jt(jcond_N82142) {
             var l_lastPoint: i64 = ji(jm_getSize_0(LinesGraphicItem__uget_points(this)) - 1);
             if jexc != 0 { return 0; }
             jasg(l_point, jm_removeAt_1__hI(jm_getPoints_0(LinesGraphicItem__uget_points(this)), l_lastPoint));
@@ -319,12 +320,12 @@ recursive fn LinesGraphicItem__m_duplicatePoints_1__pO(this: i64, p_list: i64) -
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N82781 = true;
+            var jfirst_N82786 = true;
             loop {
-                if !jfirst_N82781 {
+                if !jfirst_N82786 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N82781 = false;
+                jfirst_N82786 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_point: i64 = jm_get_1__hI(l_list, l_index);
             if jexc != 0 { break; }
@@ -376,17 +377,17 @@ recursive fn LinesGraphicItem__m_paint_5__pOOOII(this: i64, p_g: i64, p_canvasAn
             if jexc != 0 { break; }
             jm_setStroke_1__hO(l_graphics, BasicStroke__new_1(jd2f(jl2d(l_x))));
             if jexc != 0 { break; }
-            let jcond_N83772: i64 = jb(jt(jm_isActive_0(this)) && jt(jb(LinesGraphicItem__uget_currentMousePoint(this) != 0)));
+            let jcond_N83777: i64 = jb(jt(jm_isActive_0(this)) && jt(jb(LinesGraphicItem__uget_currentMousePoint(this) != 0)));
             if jexc != 0 { break; }
-            if jt(jcond_N83772) {
+            if jt(jcond_N83777) {
                 jm_add_1__hO(jm_getPoints_0(LinesGraphicItem__uget_points(this)), LinesGraphicItem__uget_currentMousePoint(this));
                 if jexc != 0 { break; }
             }
             var l_tempPointVector: i64 = jm_doTransforms_3__hOOO(PointsUtil__s_getInstance_0(), jm_getPoints_0(LinesGraphicItem__uget_points(this)), l_canvasAngle, jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getWidth_0(l_dimension), jm_getHeight_0(l_dimension)));
             if jexc != 0 { break; }
-            let jcond_N84045: i64 = jb(jt(jm_isActive_0(this)) && jt(jb(LinesGraphicItem__uget_currentMousePoint(this) != 0)));
+            let jcond_N84050: i64 = jb(jt(jm_isActive_0(this)) && jt(jb(LinesGraphicItem__uget_currentMousePoint(this) != 0)));
             if jexc != 0 { break; }
-            if jt(jcond_N84045) {
+            if jt(jcond_N84050) {
                 LinesGraphicItem__uset_currentMousePoint(this, jm_removeAt_1__hI(jm_getPoints_0(LinesGraphicItem__uget_points(this)), ji(jm_getSize_0(LinesGraphicItem__uget_points(this)) - 1)));
                 if jexc != 0 { break; }
             }
@@ -399,12 +400,12 @@ recursive fn LinesGraphicItem__m_paint_5__pOOOII(this: i64, p_g: i64, p_canvasAn
             }
             if true {
                 var l_index: i64 = 1;
-                var jfirst_N84380 = true;
+                var jfirst_N84385 = true;
                 loop {
-                    if !jfirst_N84380 {
+                    if !jfirst_N84385 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N84380 = false;
+                    jfirst_N84385 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_secondPoint: i64 = jm_get_1__hI(l_tempPointVector, l_index);
                 if jexc != 0 { break; }
@@ -466,19 +467,19 @@ recursive fn LinesGraphicItem__m_mouseClicked_3__pOII(this: i64, p_mouseEvent: i
         loop {
             var l_mousePoint: i64 = jm_createXY_2__hII(PointFactory__s_getInstance_0(), jgetf_x(jm_getPoint_0(l_mouseEvent)), jgetf_y(jm_getPoint_0(l_mouseEvent)));
             if jexc != 0 { break; }
-            let jcond_N85662: i64 = jb(((jm_getModifiers_0(l_mouseEvent) & jgetf_BUTTON1_MASK(l_mouseEvent))) == jgetf_BUTTON1_MASK(l_mouseEvent));
+            let jcond_N85667: i64 = jb(((jm_getModifiers_0(l_mouseEvent) & jgetf_BUTTON1_MASK(l_mouseEvent))) == jgetf_BUTTON1_MASK(l_mouseEvent));
             if jexc != 0 { break; }
-            if jt(jcond_N85662) {
+            if jt(jcond_N85667) {
                 var l_point: i64 = jm_createXY_2__hII(PointFactory__s_getInstance_0(), jidiv(jm_getX_0(l_mousePoint), l_x), jidiv(jm_getY_0(l_mousePoint), l_y));
                 if jexc != 0 { break; }
-                jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jr_str("Line Point Added: "), jm_toString_0(l_point)));
+                jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Line Point Added: "), jm_toString_0(l_point)))));
                 if jexc != 0 { break; }
                 jm_addPoint_1__hO__xGPoint(this, l_point);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N85742: i64 = jb(((jm_getModifiers_0(l_mouseEvent) & jgetf_BUTTON3_MASK(l_mouseEvent))) == jgetf_BUTTON3_MASK(l_mouseEvent));
+            let jcond_N85747: i64 = jb(((jm_getModifiers_0(l_mouseEvent) & jgetf_BUTTON3_MASK(l_mouseEvent))) == jgetf_BUTTON3_MASK(l_mouseEvent));
             if jexc != 0 { break; }
-            if jt(jcond_N85742) {
+            if jt(jcond_N85747) {
                 jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str("Line Point Removed"));
                 if jexc != 0 { break; }
                 jm_removePoint_0(this);
@@ -556,35 +557,35 @@ recursive fn LinesGraphicItem__m_keyPressed_1__pO(this: i64, p_keyEvent: i64) ->
         loop {
             var l_keyCode: i64 = jm_getKeyCode_0(l_keyEvent);
             if jexc != 0 { break; }
-            let jcond_N87148: i64 = jb(l_keyCode == jgetf_VK_ESCAPE(l_keyEvent));
+            let jcond_N87154: i64 = jb(l_keyCode == jgetf_VK_ESCAPE(l_keyEvent));
             if jexc != 0 { break; }
-            if jt(jcond_N87148) {
+            if jt(jcond_N87154) {
                 jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str("Deactivated"));
                 if jexc != 0 { break; }
                 jm_deactivate_0(this);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N87186: i64 = jb(l_keyCode == jgetf_VK_UP(l_keyEvent));
+            let jcond_N87192: i64 = jb(l_keyCode == jgetf_VK_UP(l_keyEvent));
             if jexc != 0 { break; }
-            if jt(jcond_N87186) {
+            if jt(jcond_N87192) {
                 jm_translate_2__hII(this, 0, (-1));
                 if jexc != 0 { break; }
             } else {
-            let jcond_N87224: i64 = jb(l_keyCode == jgetf_VK_DOWN(l_keyEvent));
+            let jcond_N87230: i64 = jb(l_keyCode == jgetf_VK_DOWN(l_keyEvent));
             if jexc != 0 { break; }
-            if jt(jcond_N87224) {
+            if jt(jcond_N87230) {
                 jm_translate_2__hII(this, 0, 1);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N87262: i64 = jb(l_keyCode == jgetf_VK_LEFT(l_keyEvent));
+            let jcond_N87268: i64 = jb(l_keyCode == jgetf_VK_LEFT(l_keyEvent));
             if jexc != 0 { break; }
-            if jt(jcond_N87262) {
+            if jt(jcond_N87268) {
                 jm_translate_2__hII(this, (-1), 0);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N87300: i64 = jb(l_keyCode == jgetf_VK_RIGHT(l_keyEvent));
+            let jcond_N87306: i64 = jb(l_keyCode == jgetf_VK_RIGHT(l_keyEvent));
             if jexc != 0 { break; }
-            if jt(jcond_N87300) {
+            if jt(jcond_N87306) {
                 jm_translate_2__hII(this, 1, 0);
                 if jexc != 0 { break; }
             }

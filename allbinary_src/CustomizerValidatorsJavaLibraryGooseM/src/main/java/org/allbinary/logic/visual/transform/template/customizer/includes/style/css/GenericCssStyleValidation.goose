@@ -17,6 +17,7 @@
 
 // jclass GenericCssStyleValidation extends Validation implements DomNodeInterface
 // jfield GenericCssStyleValidation logUtil
+// jrefs GenericCssStyleValidation logUtil
 var GenericCssStyleValidation__sinit: i64 = 0;
 recursive fn GenericCssStyleValidation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -109,7 +110,7 @@ recursive fn GenericCssStyleValidation__m_isValid_0(this: i64) -> i64 {
             let jcond_N71193: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
             if jt(jcond_N71193) {
-                jm_putF_3__hSOS(GenericCssStyleValidation__uget_logUtil(this), jr_concat(jr_str("End: "), jr_strOf(l_isValid)), this, jgetf_IS_VALID(GenericCssStyleValidation__uget_commonStrings(this)));
+                jm_putF_3__hSOS(GenericCssStyleValidation__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "End: "), l_isValid))), this, jgetf_IS_VALID(GenericCssStyleValidation__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
             return l_isValid;
@@ -118,9 +119,9 @@ recursive fn GenericCssStyleValidation__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71373: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71374: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71373) {
+            if jt(jcond_N71374) {
                 jm_put_4__hSOSO(GenericCssStyleValidation__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(GenericCssStyleValidation__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -140,9 +141,9 @@ recursive fn GenericCssStyleValidation__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71683: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71684: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71683) {
+            if jt(jcond_N71684) {
                 jm_put_4__hSOSO(GenericCssStyleValidation__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }

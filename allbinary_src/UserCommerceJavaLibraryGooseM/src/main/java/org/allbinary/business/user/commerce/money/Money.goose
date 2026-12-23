@@ -17,6 +17,7 @@
 
 // jclass Money extends Object
 // jfield Money units DEFAULT_CURRENCY
+// jrefs Money units DEFAULT_CURRENCY
 var Money__sinit: i64 = 0;
 recursive fn Money__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -226,6 +227,7 @@ recursive fn Money__m_getUnitsLong_0(this: i64) -> i64 {
         return Money__uget_units(this);
     return 0;
 }
+// jnothis Money__m_toString_0
 recursive fn Money__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return jr_newString1(Money__u_convertUnitsTo_1__hS(this, Money__uget_DEFAULT_CURRENCY(this)));

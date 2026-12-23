@@ -17,6 +17,7 @@
 
 // jclass NoBuildingSelectedTouchButtonsBuilder extends BaseTouchInput
 // jfield NoBuildingSelectedTouchButtonsBuilder logUtil
+// jrefs NoBuildingSelectedTouchButtonsBuilder logUtil
 var NoBuildingSelectedTouchButtonsBuilder__sinit: i64 = 0;
 recursive fn NoBuildingSelectedTouchButtonsBuilder__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -58,9 +59,9 @@ recursive fn NoBuildingSelectedTouchButtonsBuilder__m_getList_0(this: i64) -> i6
             if jexc != 0 { break; }
             var l_list: i64 = BasicArrayListD__new_0();
             if jexc != 0 { break; }
-            jm_addAllList_1__hO(l_list, jm_getList_0(BasicTouchButtonsBuilder__new_0()));
+            jm_addAllList_1__hO(l_list, jm_getList_0(jr_dropArg(BasicTouchButtonsBuilder__new_0())));
             if jexc != 0 { break; }
-            jm_addAllList_1__hO(l_list, jm_getList_0(BuildingScrollTouchButtonsBuilder__new_0()));
+            jm_addAllList_1__hO(l_list, jm_getList_0(jr_dropArg(BuildingScrollTouchButtonsBuilder__new_0())));
             if jexc != 0 { break; }
             return l_list;
             break;

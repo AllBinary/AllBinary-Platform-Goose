@@ -17,6 +17,7 @@
 
 // jclass NewUserView extends UserView implements ValidationComponentInterface
 // jfield NewUserView logUtil
+// jrefs NewUserView logUtil
 var NewUserView__sinit: i64 = 0;
 recursive fn NewUserView__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass WaypointBehaviorBase extends Object implements TickableInterface
 // jfield WaypointBehaviorBase ownedWaypointList waypointOverridesAttacking waypoint steeringVisitorList
+// jrefs WaypointBehaviorBase ownedWaypointList waypoint steeringVisitorList
 var WaypointBehaviorBase__sinit: i64 = 0;
 recursive fn WaypointBehaviorBase__clinit() -> i64 {
     if jexc != 0 { return 0; }

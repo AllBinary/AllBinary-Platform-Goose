@@ -17,6 +17,7 @@
 
 // jclass ReleaseHelper extends Object
 // jfield ReleaseHelper touchButtonRecognizer
+// jrefs ReleaseHelper touchButtonRecognizer
 var ReleaseHelper__sinit: i64 = 0;
 recursive fn ReleaseHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

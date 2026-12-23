@@ -17,6 +17,7 @@
 
 // jclass StoreFrontViewFactory extends Object
 // jfield StoreFrontViewFactory logUtil
+// jrefs StoreFrontViewFactory logUtil
 var StoreFrontViewFactory__sinit: i64 = 0;
 recursive fn StoreFrontViewFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

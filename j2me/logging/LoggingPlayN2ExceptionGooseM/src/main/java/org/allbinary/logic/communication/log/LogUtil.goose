@@ -17,10 +17,11 @@
 
 // jclass LogUtil extends Object
 // jfield LogUtil logFormatUtil LOG_SUCCESS
+// jrefs LogUtil logFormatUtil LOG_SUCCESS
 var LogUtil__sinit: i64 = 0;
 var LogUtil__sv_instance: i64 = 0;
 recursive fn LogUtil__sget_instance() -> i64 { LogUtil__clinit(); return LogUtil__sv_instance; }
-recursive fn LogUtil__sset_instance(v: i64) -> i64 { LogUtil__clinit(); if jexc != 0 { return 0; } LogUtil__sv_instance = v; return v; }
+recursive fn LogUtil__sset_instance(v: i64) -> i64 { LogUtil__clinit(); if jexc != 0 { return 0; } LogUtil__sv_instance = jr_rcSwap(LogUtil__sv_instance, v); return v; }
 recursive fn LogUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LogUtil__sinit == 2 { return jr_noClassDef("LogUtil"); }
@@ -33,7 +34,7 @@ recursive fn LogUtil__clinit() -> i64 {
 recursive fn LogUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = LogUtil__new_0(); if jexc != 0 { return 0; } LogUtil__sv_instance = jv; }
+    if true { let jv: i64 = LogUtil__new_0(); if jexc != 0 { return 0; } LogUtil__sv_instance = jr_rcSwap(LogUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn LogUtil__initFields(this: i64) -> i64 {
@@ -97,7 +98,7 @@ recursive fn LogUtil__m_putF_3__pSOS(this: i64, p_specialMessage: i64, p_anyType
         if jexc != 0 { return 0; }
         var l_playN: i64 = PlayN__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_debug_1__hS(jm_log_0(l_playN), jr_concat(LogUtil__uget_LOG_SUCCESS(this), l_message));
+        jm_debug_1__hS(jm_log_0(l_playN), jr_cbE(jr_cbS(jr_cbS(jr_cb(), LogUtil__uget_LOG_SUCCESS(this)), l_message)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -110,7 +111,7 @@ recursive fn LogUtil__m_putFS_3__pSSS(this: i64, p_specialMessage: i64, p_classN
         if jexc != 0 { return 0; }
         var l_playN: i64 = PlayN__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_debug_1__hS(jm_log_0(l_playN), jr_concat(LogUtil__uget_LOG_SUCCESS(this), l_message));
+        jm_debug_1__hS(jm_log_0(l_playN), jr_cbE(jr_cbS(jr_cbS(jr_cb(), LogUtil__uget_LOG_SUCCESS(this)), l_message)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -131,10 +132,10 @@ recursive fn LogUtil__m_put_4__pSOSO(this: i64, p_specialMessage: i64, p_anyType
         var l_playN: i64 = PlayN__s_getInstance_0();
         if jexc != 0 { return 0; }
         if jt(jb(l_exception != 0)) {
-            jm_error_2__hSO(jm_log_0(l_playN), jr_concat(LogUtil__uget_LOG_SUCCESS(this), l_message), l_exception);
+            jm_error_2__hSO(jm_log_0(l_playN), jr_cbE(jr_cbS(jr_cbS(jr_cb(), LogUtil__uget_LOG_SUCCESS(this)), l_message)), l_exception);
             if jexc != 0 { return 0; }
         } else {
-            jm_debug_1__hS(jm_log_0(l_playN), jr_concat(LogUtil__uget_LOG_SUCCESS(this), l_message));
+            jm_debug_1__hS(jm_log_0(l_playN), jr_cbE(jr_cbS(jr_cbS(jr_cb(), LogUtil__uget_LOG_SUCCESS(this)), l_message)));
             if jexc != 0 { return 0; }
         }
     return 0;

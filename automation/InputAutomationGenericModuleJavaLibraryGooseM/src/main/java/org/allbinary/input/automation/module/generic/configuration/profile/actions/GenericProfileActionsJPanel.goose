@@ -17,6 +17,7 @@
 
 // jclass GenericProfileActionsJPanel extends JPanel
 // jfield GenericProfileActionsJPanel logUtil commonStrings genericProfileActions genericProfileActionJPanel blankGenericProfileActionJPanel deleteActionJButton genericProfileActionsJList genericProfileActionsJPanel genericProfileActionsJScrollPane newActionJButton newProfileActionJDialog newProfileActionJLabel newProfileActionJTextField okNewProfileActionJButton saveJButton
+// jrefs GenericProfileActionsJPanel logUtil commonStrings genericProfileActions genericProfileActionJPanel blankGenericProfileActionJPanel deleteActionJButton genericProfileActionsJList genericProfileActionsJPanel genericProfileActionsJScrollPane newActionJButton newProfileActionJDialog newProfileActionJLabel newProfileActionJTextField okNewProfileActionJButton saveJButton
 var GenericProfileActionsJPanel__sinit: i64 = 0;
 recursive fn GenericProfileActionsJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -331,6 +332,7 @@ recursive fn GenericProfileActionsJPanel__m_newActionJButtonActionPerformed_1__p
 
 // jclass GenericProfileActionsJPanel_1 extends ActionListener
 // jfield GenericProfileActionsJPanel_1 jouter
+// jrefs GenericProfileActionsJPanel_1 jouter
 // jouter GenericProfileActionsJPanel_1 GenericProfileActionsJPanel
 fn GenericProfileActionsJPanel_1__clinit() -> i64 { return 0; }
 recursive fn GenericProfileActionsJPanel_1__initFields(this: i64) -> i64 {
@@ -356,6 +358,7 @@ recursive fn GenericProfileActionsJPanel_1__m_actionPerformed_1__pO(this: i64, p
 
 // jclass GenericProfileActionsJPanel_2 extends ListSelectionListener
 // jfield GenericProfileActionsJPanel_2 jouter
+// jrefs GenericProfileActionsJPanel_2 jouter
 // jouter GenericProfileActionsJPanel_2 GenericProfileActionsJPanel
 fn GenericProfileActionsJPanel_2__clinit() -> i64 { return 0; }
 recursive fn GenericProfileActionsJPanel_2__initFields(this: i64) -> i64 {
@@ -381,6 +384,7 @@ recursive fn GenericProfileActionsJPanel_2__m_valueChanged_1__pO(this: i64, p_ev
 
 // jclass GenericProfileActionsJPanel_3 extends ActionListener
 // jfield GenericProfileActionsJPanel_3 jouter
+// jrefs GenericProfileActionsJPanel_3 jouter
 // jouter GenericProfileActionsJPanel_3 GenericProfileActionsJPanel
 fn GenericProfileActionsJPanel_3__clinit() -> i64 { return 0; }
 recursive fn GenericProfileActionsJPanel_3__initFields(this: i64) -> i64 {
@@ -406,6 +410,7 @@ recursive fn GenericProfileActionsJPanel_3__m_actionPerformed_1__pO(this: i64, p
 
 // jclass GenericProfileActionsJPanel_4 extends ActionListener
 // jfield GenericProfileActionsJPanel_4 jouter
+// jrefs GenericProfileActionsJPanel_4 jouter
 // jouter GenericProfileActionsJPanel_4 GenericProfileActionsJPanel
 fn GenericProfileActionsJPanel_4__clinit() -> i64 { return 0; }
 recursive fn GenericProfileActionsJPanel_4__initFields(this: i64) -> i64 {
@@ -431,6 +436,7 @@ recursive fn GenericProfileActionsJPanel_4__m_actionPerformed_1__pO(this: i64, p
 
 // jclass GenericProfileActionsJPanel_5 extends ActionListener
 // jfield GenericProfileActionsJPanel_5 jouter
+// jrefs GenericProfileActionsJPanel_5 jouter
 // jouter GenericProfileActionsJPanel_5 GenericProfileActionsJPanel
 fn GenericProfileActionsJPanel_5__clinit() -> i64 { return 0; }
 recursive fn GenericProfileActionsJPanel_5__initFields(this: i64) -> i64 {

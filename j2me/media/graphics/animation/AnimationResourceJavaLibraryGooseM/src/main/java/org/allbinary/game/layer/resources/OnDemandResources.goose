@@ -17,10 +17,11 @@
 
 // jclass OnDemandResources extends Object
 // jfield OnDemandResources logUtil
+// jrefs OnDemandResources logUtil
 var OnDemandResources__sinit: i64 = 0;
 var OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES: i64 = 0;
 recursive fn OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES() -> i64 { OnDemandResources__clinit(); return OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES; }
-recursive fn OnDemandResources__sset_NULL_ON_DEMAND_RESOURCES(v: i64) -> i64 { OnDemandResources__clinit(); if jexc != 0 { return 0; } OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES = v; return v; }
+recursive fn OnDemandResources__sset_NULL_ON_DEMAND_RESOURCES(v: i64) -> i64 { OnDemandResources__clinit(); if jexc != 0 { return 0; } OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES = jr_rcSwap(OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES, v); return v; }
 recursive fn OnDemandResources__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if OnDemandResources__sinit == 2 { return jr_noClassDef("OnDemandResources"); }
@@ -33,7 +34,7 @@ recursive fn OnDemandResources__clinit() -> i64 {
 recursive fn OnDemandResources__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = OnDemandResources__new_0(); if jexc != 0 { return 0; } OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES = jv; }
+    if true { let jv: i64 = OnDemandResources__new_0(); if jexc != 0 { return 0; } OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES = jr_rcSwap(OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES, jv); }
     return 0;
 }
 recursive fn OnDemandResources__initFields(this: i64) -> i64 {

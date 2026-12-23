@@ -33,7 +33,7 @@ recursive fn NullRotationAnimation__s_createQuarter_1__pO(p_animationBehavior: i
     NullRotationAnimation__clinit();
     if jexc != 0 { return 0; }
     var l_animationBehavior: i64 = p_animationBehavior;
-        return NullRotationAnimation__new_3(AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), l_animationBehavior);
+        return NullRotationAnimation__new_3(jr_dropArg(AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0()))), CircularIndexUtil__s_createInstance_1__hI(4), l_animationBehavior);
     return 0;
 }
 recursive fn NullRotationAnimation__init_3(this: i64, p_angleInfo: i64, p_circularIndexUtil: i64, p_animationBehavior: i64) -> i64 {

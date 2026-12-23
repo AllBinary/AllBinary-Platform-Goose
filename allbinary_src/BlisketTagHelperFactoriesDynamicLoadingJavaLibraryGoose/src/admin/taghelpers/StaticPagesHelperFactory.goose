@@ -19,10 +19,10 @@
 var StaticPagesHelperFactory__sinit: i64 = 0;
 var StaticPagesHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn StaticPagesHelperFactory__sget_CLASSNAME() -> i64 { StaticPagesHelperFactory__clinit(); return StaticPagesHelperFactory__sv_CLASSNAME; }
-recursive fn StaticPagesHelperFactory__sset_CLASSNAME(v: i64) -> i64 { StaticPagesHelperFactory__clinit(); if jexc != 0 { return 0; } StaticPagesHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn StaticPagesHelperFactory__sset_CLASSNAME(v: i64) -> i64 { StaticPagesHelperFactory__clinit(); if jexc != 0 { return 0; } StaticPagesHelperFactory__sv_CLASSNAME = jr_rcSwap(StaticPagesHelperFactory__sv_CLASSNAME, v); return v; }
 var StaticPagesHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn StaticPagesHelperFactory__sget_FACTORYNAME() -> i64 { StaticPagesHelperFactory__clinit(); return StaticPagesHelperFactory__sv_FACTORYNAME; }
-recursive fn StaticPagesHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { StaticPagesHelperFactory__clinit(); if jexc != 0 { return 0; } StaticPagesHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn StaticPagesHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { StaticPagesHelperFactory__clinit(); if jexc != 0 { return 0; } StaticPagesHelperFactory__sv_FACTORYNAME = jr_rcSwap(StaticPagesHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn StaticPagesHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if StaticPagesHelperFactory__sinit == 2 { return jr_noClassDef("StaticPagesHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn StaticPagesHelperFactory__clinit() -> i64 {
 recursive fn StaticPagesHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    StaticPagesHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.StaticPagesHelper");
-    StaticPagesHelperFactory__sv_FACTORYNAME = jr_str("StaticPagesHelperFactory");
+    StaticPagesHelperFactory__sv_CLASSNAME = jr_rcSwap(StaticPagesHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.StaticPagesHelper"));
+    StaticPagesHelperFactory__sv_FACTORYNAME = jr_rcSwap(StaticPagesHelperFactory__sv_FACTORYNAME, jr_str("StaticPagesHelperFactory"));
     return 0;
 }
 recursive fn StaticPagesHelperFactory__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass PreviewGeneratorStoreFrontContextView extends GeneratorStoreFrontContextView
 // jfield PreviewGeneratorStoreFrontContextView logUtil
+// jrefs PreviewGeneratorStoreFrontContextView logUtil
 var PreviewGeneratorStoreFrontContextView__sinit: i64 = 0;
 recursive fn PreviewGeneratorStoreFrontContextView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -59,7 +60,7 @@ recursive fn PreviewGeneratorStoreFrontContextView__m_view_0(this: i64) -> i64 {
         loop {
             var l_httpTransformInfoInterface: i64 = jm_getTransformInfoInterface_0(this);
             if jexc != 0 { break; }
-            jm_put_2__hSS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0()), jr_concat(jgetf_SPACE(CommonSeps__s_getInstance_0()), jgetf_PREVIEW(TransformInfosData__s_getInstance_0())));
+            jm_put_2__hSS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0()), jr_cbE(jr_cbS(jr_cbS(jr_cb(), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_PREVIEW(TransformInfosData__s_getInstance_0()))));
             if jexc != 0 { break; }
             if true { let jrv: i64 = jm_view_1__hS(this, jgetf_PREVIEW(TransformInfosData__s_getInstance_0())); if jexc != 0 { break; } return jrv; }
             break;

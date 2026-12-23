@@ -17,10 +17,11 @@
 
 // jclass ThreadPool extends Object
 // jfield ThreadPool logUtil commonStrings NULL_RUNNABLE threadPoolStrings threadObjectUtil poolName priority isAlive taskQueue threadID numThreads runningTask
+// jrefs ThreadPool logUtil commonStrings NULL_RUNNABLE threadPoolStrings threadObjectUtil poolName taskQueue
 var ThreadPool__sinit: i64 = 0;
 var ThreadPool__sv_ROOT_NAME: i64 = 0;
 recursive fn ThreadPool__sget_ROOT_NAME() -> i64 { ThreadPool__clinit(); return ThreadPool__sv_ROOT_NAME; }
-recursive fn ThreadPool__sset_ROOT_NAME(v: i64) -> i64 { ThreadPool__clinit(); if jexc != 0 { return 0; } ThreadPool__sv_ROOT_NAME = v; return v; }
+recursive fn ThreadPool__sset_ROOT_NAME(v: i64) -> i64 { ThreadPool__clinit(); if jexc != 0 { return 0; } ThreadPool__sv_ROOT_NAME = jr_rcSwap(ThreadPool__sv_ROOT_NAME, v); return v; }
 var ThreadPool__sv_NORMAL_PRIORITY: i64 = 0;
 recursive fn ThreadPool__sget_NORMAL_PRIORITY() -> i64 { ThreadPool__clinit(); return ThreadPool__sv_NORMAL_PRIORITY; }
 recursive fn ThreadPool__sset_NORMAL_PRIORITY(v: i64) -> i64 { ThreadPool__clinit(); if jexc != 0 { return 0; } ThreadPool__sv_NORMAL_PRIORITY = v; return v; }
@@ -36,7 +37,7 @@ recursive fn ThreadPool__clinit() -> i64 {
 recursive fn ThreadPool__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    ThreadPool__sv_ROOT_NAME = jr_str("-PooledThread-");
+    ThreadPool__sv_ROOT_NAME = jr_rcSwap(ThreadPool__sv_ROOT_NAME, jr_str("-PooledThread-"));
     ThreadPool__sv_NORMAL_PRIORITY = Thread__sget_NORM_PRIORITY();
     return 0;
 }

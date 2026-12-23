@@ -17,6 +17,7 @@
 
 // jclass InputAutomationModuleConfiguration extends Object
 // jfield InputAutomationModuleConfiguration logUtil commonStrings className name inputAutomationModuleInterface
+// jrefs InputAutomationModuleConfiguration logUtil commonStrings className name inputAutomationModuleInterface
 var InputAutomationModuleConfiguration__sinit: i64 = 0;
 recursive fn InputAutomationModuleConfiguration__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -140,7 +141,7 @@ recursive fn InputAutomationModuleConfiguration__m_init_2__pOO(this: i64, p_abeC
                 if jexc != 0 { return 0; }
             }
         } else {
-            jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(InputAutomationData__sget_NAME(), jr_str(" Node Has No Children")), this, jr_str("Contructor"));
+            jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), InputAutomationData__sget_NAME()), " Node Has No Children"))), this, jr_str("Contructor"));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -149,9 +150,9 @@ recursive fn InputAutomationModuleConfiguration__m_init_1__pO(this: i64, p_abeCl
     if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
         loop {
-            jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str("Name: "), InputAutomationModuleConfiguration__u_getName_0(this)), this, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this)));
+            jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Name: "), InputAutomationModuleConfiguration__u_getName_0(this)))), this, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this)));
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str("ClassName: "), InputAutomationModuleConfiguration__uget_className(this)), this, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this)));
+            jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "ClassName: "), InputAutomationModuleConfiguration__uget_className(this)))), this, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this)));
             if jexc != 0 { break; }
             jm_setInputAutomationModuleInterface_1__hO(this, jm_getInstance_2__hOS(jm_getInstance_0(AbeFactory__s_getInstance_0()), l_abeClientInformation, InputAutomationModuleConfiguration__u_getClassName_0(this)));
             if jexc != 0 { break; }
@@ -188,7 +189,7 @@ recursive fn InputAutomationModuleConfiguration__m_getName_0(this: i64) -> i64 {
 recursive fn InputAutomationModuleConfiguration__m_setName_1__pS(this: i64, p_name: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
-        jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str("Name: "), l_name), this, jr_str("setName"));
+        jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Name: "), l_name))), this, jr_str("setName"));
         if jexc != 0 { return 0; }
         InputAutomationModuleConfiguration__uset_name(this, l_name);
     return 0;
@@ -201,7 +202,7 @@ recursive fn InputAutomationModuleConfiguration__m_getClassName_0(this: i64) -> 
 recursive fn InputAutomationModuleConfiguration__m_setClassName_1__pS(this: i64, p_className: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_className: i64 = p_className;
-        jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str("ClassName : "), l_className), this, jr_str("setClassName"));
+        jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "ClassName : "), l_className))), this, jr_str("setClassName"));
         if jexc != 0 { return 0; }
         InputAutomationModuleConfiguration__uset_className(this, l_className);
     return 0;
@@ -214,7 +215,7 @@ recursive fn InputAutomationModuleConfiguration__m_getInputAutomationModuleInter
 recursive fn InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO(this: i64, p_inputAutomationModuleInterface: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_inputAutomationModuleInterface: i64 = p_inputAutomationModuleInterface;
-        jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str("InputAutomationModuleFactoryInterface : "), jr_strOf(l_inputAutomationModuleInterface)), this, jr_str("setInputAutomationModuleInterface"));
+        jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "InputAutomationModuleFactoryInterface : "), l_inputAutomationModuleInterface))), this, jr_str("setInputAutomationModuleInterface"));
         if jexc != 0 { return 0; }
         InputAutomationModuleConfiguration__uset_inputAutomationModuleInterface(this, l_inputAutomationModuleInterface);
         jm_setName_1__hS(this, jm_getName_0(InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface(this)));

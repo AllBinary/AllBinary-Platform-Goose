@@ -17,6 +17,7 @@
 
 // jclass HealthBarAnimation extends Animation
 // jfield HealthBarAnimation basicColorFactory x2 thickness location allbinaryLayer
+// jrefs HealthBarAnimation basicColorFactory allbinaryLayer
 var HealthBarAnimation__sinit: i64 = 0;
 recursive fn HealthBarAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

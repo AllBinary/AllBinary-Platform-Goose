@@ -17,6 +17,7 @@
 
 // jclass ThrustAIVisitor extends Visitor
 // jfield ThrustAIVisitor logUtil TRUE
+// jrefs ThrustAIVisitor logUtil TRUE
 var ThrustAIVisitor__sinit: i64 = 0;
 recursive fn ThrustAIVisitor__clinit() -> i64 {
     if jexc != 0 { return 0; }

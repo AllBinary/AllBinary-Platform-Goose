@@ -17,6 +17,7 @@
 
 // jclass NewCssValidationView extends CssCustomizerView implements ValidationComponentInterface
 // jfield NewCssValidationView logUtil
+// jrefs NewCssValidationView logUtil
 var NewCssValidationView__sinit: i64 = 0;
 recursive fn NewCssValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

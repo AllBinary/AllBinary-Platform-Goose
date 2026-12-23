@@ -17,6 +17,7 @@
 
 // jclass CheckType extends Object
 // jfield CheckType types
+// jrefs CheckType types
 var CheckType__sinit: i64 = 0;
 recursive fn CheckType__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -33,7 +34,7 @@ recursive fn CheckType__clinitBody() -> i64 {
     return 0;
 }
 recursive fn CheckType__initFields(this: i64) -> i64 {
-    CheckType__uset_types(this, jr_arrayOf([jr_str("Check"), jr_str("Money Order"), jr_str("Cashiers Check")]));
+    CheckType__uset_types(this, jr_arrayOfR([jr_str("Check"), jr_str("Money Order"), jr_str("Cashiers Check")]));
     return 0;
 }
 recursive fn CheckType__init_0(this: i64) -> i64 {

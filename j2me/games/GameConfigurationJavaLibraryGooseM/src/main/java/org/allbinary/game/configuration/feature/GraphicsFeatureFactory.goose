@@ -17,10 +17,11 @@
 
 // jclass GraphicsFeatureFactory extends Object
 // jfield GraphicsFeatureFactory NONE TRANSPARENT_IMAGE_CREATION IMAGE_GRAPHICS IMAGE_ROTATION_ON_THE_FLY IMAGE_TO_ARRAY_GRAPHICS SPRITE_QUARTER_ROTATION_GRAPHICS SPRITE_FULL_GRAPHICS VECTOR_GRAPHICS VECTOR_TO_IMAGE_GRAPHICS
+// jrefs GraphicsFeatureFactory NONE TRANSPARENT_IMAGE_CREATION IMAGE_GRAPHICS IMAGE_ROTATION_ON_THE_FLY IMAGE_TO_ARRAY_GRAPHICS SPRITE_QUARTER_ROTATION_GRAPHICS SPRITE_FULL_GRAPHICS VECTOR_GRAPHICS VECTOR_TO_IMAGE_GRAPHICS
 var GraphicsFeatureFactory__sinit: i64 = 0;
 var GraphicsFeatureFactory__sv_instance: i64 = 0;
 recursive fn GraphicsFeatureFactory__sget_instance() -> i64 { GraphicsFeatureFactory__clinit(); return GraphicsFeatureFactory__sv_instance; }
-recursive fn GraphicsFeatureFactory__sset_instance(v: i64) -> i64 { GraphicsFeatureFactory__clinit(); if jexc != 0 { return 0; } GraphicsFeatureFactory__sv_instance = v; return v; }
+recursive fn GraphicsFeatureFactory__sset_instance(v: i64) -> i64 { GraphicsFeatureFactory__clinit(); if jexc != 0 { return 0; } GraphicsFeatureFactory__sv_instance = jr_rcSwap(GraphicsFeatureFactory__sv_instance, v); return v; }
 recursive fn GraphicsFeatureFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GraphicsFeatureFactory__sinit == 2 { return jr_noClassDef("GraphicsFeatureFactory"); }
@@ -33,7 +34,7 @@ recursive fn GraphicsFeatureFactory__clinit() -> i64 {
 recursive fn GraphicsFeatureFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GraphicsFeatureFactory__new_0(); if jexc != 0 { return 0; } GraphicsFeatureFactory__sv_instance = jv; }
+    if true { let jv: i64 = GraphicsFeatureFactory__new_0(); if jexc != 0 { return 0; } GraphicsFeatureFactory__sv_instance = jr_rcSwap(GraphicsFeatureFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn GraphicsFeatureFactory__initFields(this: i64) -> i64 {

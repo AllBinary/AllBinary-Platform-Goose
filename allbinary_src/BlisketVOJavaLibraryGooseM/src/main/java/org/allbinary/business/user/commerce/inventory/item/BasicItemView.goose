@@ -17,6 +17,7 @@
 
 // jclass BasicItemView extends Object implements DomNodeInterface
 // jfield BasicItemView logUtil commonStrings basicItemData itemInterface vector
+// jrefs BasicItemView logUtil commonStrings basicItemData itemInterface vector
 var BasicItemView__sinit: i64 = 0;
 recursive fn BasicItemView__clinit() -> i64 {
     if jexc != 0 { return 0; }

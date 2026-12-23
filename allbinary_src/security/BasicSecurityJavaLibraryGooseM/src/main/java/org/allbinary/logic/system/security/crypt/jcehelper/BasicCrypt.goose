@@ -17,6 +17,7 @@
 
 // jclass BasicCrypt extends Object implements CryptInterface
 // jfield BasicCrypt byteUtil key
+// jrefs BasicCrypt byteUtil key
 var BasicCrypt__sinit: i64 = 0;
 recursive fn BasicCrypt__clinit() -> i64 {
     if jexc != 0 { return 0; }

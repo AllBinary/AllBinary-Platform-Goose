@@ -17,6 +17,7 @@
 
 // jclass CategoriesView extends Object implements DomNodeInterface
 // jfield CategoriesView categoryInterface
+// jrefs CategoriesView categoryInterface
 var CategoriesView__sinit: i64 = 0;
 recursive fn CategoriesView__clinit() -> i64 {
     if jexc != 0 { return 0; }

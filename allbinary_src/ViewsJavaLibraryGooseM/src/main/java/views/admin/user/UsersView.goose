@@ -17,6 +17,7 @@
 
 // jclass UsersView extends HttpContextView implements DomNodeInterface
 // jfield UsersView logUtil userVector
+// jrefs UsersView logUtil userVector
 var UsersView__sinit: i64 = 0;
 recursive fn UsersView__clinit() -> i64 {
     if jexc != 0 { return 0; }

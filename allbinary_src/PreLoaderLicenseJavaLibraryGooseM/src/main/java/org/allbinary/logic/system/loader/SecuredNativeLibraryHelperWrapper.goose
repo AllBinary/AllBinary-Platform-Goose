@@ -17,6 +17,7 @@
 
 // jclass SecuredNativeLibraryHelperWrapper extends NativeLibraryHelperWrapper
 // jfield SecuredNativeLibraryHelperWrapper securedNativeLibraryInterface
+// jrefs SecuredNativeLibraryHelperWrapper securedNativeLibraryInterface
 var SecuredNativeLibraryHelperWrapper__sinit: i64 = 0;
 recursive fn SecuredNativeLibraryHelperWrapper__clinit() -> i64 {
     if jexc != 0 { return 0; }

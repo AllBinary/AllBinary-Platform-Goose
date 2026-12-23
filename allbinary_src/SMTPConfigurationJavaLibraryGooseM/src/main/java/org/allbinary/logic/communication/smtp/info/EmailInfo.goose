@@ -17,6 +17,7 @@
 
 // jclass EmailInfo extends Object
 // jfield EmailInfo logUtil basicEmailInfo htmlAttachment contentBase
+// jrefs EmailInfo logUtil basicEmailInfo htmlAttachment contentBase
 var EmailInfo__sinit: i64 = 0;
 recursive fn EmailInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -118,9 +119,10 @@ recursive fn EmailInfo__m_getContentBase_0(this: i64) -> i64 {
         return EmailInfo__uget_contentBase(this);
     return 0;
 }
+// jfreshret EmailInfo__m_toString_0
 recursive fn EmailInfo__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        return jr_concat(jr_str("Email Info: \n "), jm_toString_0(jm_getBasicEmailInfo_0(this)));
+        return jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Email Info: \n "), jm_toString_0(jm_getBasicEmailInfo_0(this))));
     return 0;
 }
 

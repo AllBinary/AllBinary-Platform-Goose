@@ -63,7 +63,7 @@ recursive fn HealthBarFactory__m_getInstance_4__pOOII(this: i64, p_layerInterfac
             if jexc != 0 { return 0; }
             return HealthBar__new_4(l_layerInterface, l_healthInterface, jm_getInstanceByLocation_2__hOI(l_healthBarAnimationInterfaceFactory, l_layerInterface, l_location), l_direction);
         } else {
-            return HealthBar__new_4(l_layerInterface, l_healthInterface, HealthBarTwodAnimation__new_2(l_layerInterface, l_location), l_direction);
+            return HealthBar__new_4(l_layerInterface, l_healthInterface, jr_dropArg(HealthBarTwodAnimation__new_2(l_layerInterface, l_location)), l_direction);
         }
     return 0;
 }

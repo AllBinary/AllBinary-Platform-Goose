@@ -17,6 +17,7 @@
 
 // jclass ReverseVelocityBoundsVisitor extends Object implements BoundsVisitorInterface
 // jfield ReverseVelocityBoundsVisitor logUtil velocityInterface layerInterface
+// jrefs ReverseVelocityBoundsVisitor logUtil velocityInterface layerInterface
 var ReverseVelocityBoundsVisitor__sinit: i64 = 0;
 recursive fn ReverseVelocityBoundsVisitor__clinit() -> i64 {
     if jexc != 0 { return 0; }

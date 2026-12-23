@@ -17,10 +17,11 @@
 
 // jclass AbSqlTableUtil extends Object
 // jfield AbSqlTableUtil TABLE_LABEL stringUtil commonStrings commonSeps sqlStrings
+// jrefs AbSqlTableUtil TABLE_LABEL stringUtil commonStrings commonSeps sqlStrings
 var AbSqlTableUtil__sinit: i64 = 0;
 var AbSqlTableUtil__sv_instance: i64 = 0;
 recursive fn AbSqlTableUtil__sget_instance() -> i64 { AbSqlTableUtil__clinit(); return AbSqlTableUtil__sv_instance; }
-recursive fn AbSqlTableUtil__sset_instance(v: i64) -> i64 { AbSqlTableUtil__clinit(); if jexc != 0 { return 0; } AbSqlTableUtil__sv_instance = v; return v; }
+recursive fn AbSqlTableUtil__sset_instance(v: i64) -> i64 { AbSqlTableUtil__clinit(); if jexc != 0 { return 0; } AbSqlTableUtil__sv_instance = jr_rcSwap(AbSqlTableUtil__sv_instance, v); return v; }
 recursive fn AbSqlTableUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AbSqlTableUtil__sinit == 2 { return jr_noClassDef("AbSqlTableUtil"); }
@@ -33,7 +34,7 @@ recursive fn AbSqlTableUtil__clinit() -> i64 {
 recursive fn AbSqlTableUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AbSqlTableUtil__new_0(); if jexc != 0 { return 0; } AbSqlTableUtil__sv_instance = jv; }
+    if true { let jv: i64 = AbSqlTableUtil__new_0(); if jexc != 0 { return 0; } AbSqlTableUtil__sv_instance = jr_rcSwap(AbSqlTableUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn AbSqlTableUtil__initFields(this: i64) -> i64 {
@@ -73,7 +74,7 @@ recursive fn AbSqlTableUtil__m_backupTable_1__pO(this: i64, p_abSqlTable: i64) -
     var l_abSqlTable: i64 = p_abSqlTable;
         var l_tableName: i64 = jm_getTableName_0(l_abSqlTable);
         if jexc != 0 { return 0; }
-        return jr_concat(jr_concat(AbSqlTableUtil__uget_TABLE_LABEL(this), l_tableName), jr_str(" Backup Failed"));
+        return jr_cbE(jr_cbA(jr_cbS(jr_cbS(jr_cb(), AbSqlTableUtil__uget_TABLE_LABEL(this)), l_tableName), " Backup Failed"));
     return 0;
 }
 recursive fn AbSqlTableUtil__m_restoreTable_2__pOO(this: i64, p_abSqlTable: i64, p_portion: i64) -> i64 {

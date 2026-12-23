@@ -17,6 +17,7 @@
 
 // jclass InventoryView extends HttpStoreComponentView implements DomNodeInterface
 // jfield InventoryView logUtil
+// jrefs InventoryView logUtil
 var InventoryView__sinit: i64 = 0;
 recursive fn InventoryView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -86,7 +87,7 @@ recursive fn InventoryView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
                 var l_itemInterface: i64 = jm_get_1__hI(l_itemVector, l_index);
                 if jexc != 0 { break; }
                 if jt(jb(l_itemInterface != 0)) {
-                    var l_node: i64 = jm_toXmlNode_1__hO(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), l_document);
+                    var l_node: i64 = jm_toXmlNode_1__hO(BasicItemView__new_2(l_itemInterface, jr_dropArg(BasicArrayListD__new_0())), l_document);
                     if jexc != 0 { break; }
                     jm_appendChild_1__hO(l_inventoryNode, l_node);
                     if jexc != 0 { break; }
@@ -103,9 +104,9 @@ recursive fn InventoryView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77596: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77597: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77596) {
+            if jt(jcond_N77597) {
                 jm_put_4__hSOSO(InventoryView__uget_logUtil(this), jgetf_FAILURE(InventoryView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -133,9 +134,9 @@ recursive fn InventoryView__m_view_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to view Inventory");
-            let jcond_N77987: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77988: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77987) {
+            if jt(jcond_N77988) {
                 jm_put_4__hSOSO(InventoryView__uget_logUtil(this), jgetf_EXCEPTION(InventoryView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

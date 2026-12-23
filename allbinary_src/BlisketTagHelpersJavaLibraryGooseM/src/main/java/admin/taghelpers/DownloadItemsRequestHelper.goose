@@ -17,6 +17,7 @@
 
 // jclass DownloadItemsRequestHelper extends ModifyTable
 // jfield DownloadItemsRequestHelper logUtil downloadableItem
+// jrefs DownloadItemsRequestHelper logUtil downloadableItem
 var DownloadItemsRequestHelper__sinit: i64 = 0;
 recursive fn DownloadItemsRequestHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -70,7 +71,7 @@ recursive fn DownloadItemsRequestHelper__m_insert_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_insert_1__hO(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_vector);
             if jexc != 0 { break; }
-            var l_success: i64 = jr_concat(jr_concat(jr_str("Successfully inserted "), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this))), jr_str(" into downloaditems table"));
+            var l_success: i64 = jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Successfully inserted "), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this))), " into downloaditems table"));
             if jexc != 0 { break; }
             let jcond_N72165: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
@@ -84,7 +85,7 @@ recursive fn DownloadItemsRequestHelper__m_insert_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            var l_error: i64 = jr_concat(jr_concat(jr_str("Failed to insert "), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this))), jr_str(" into downloaditems table"));
+            var l_error: i64 = jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Failed to insert "), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this))), " into downloaditems table"));
             if jexc != 0 { return 0; }
             let jcond_N72387: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
@@ -138,7 +139,7 @@ recursive fn DownloadItemsRequestHelper__m_update_0(this: i64) -> i64 {
             let jcond_N73239: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
             if jt(jcond_N73239) {
-                jm_putF_3__hSOS(DownloadItemsRequestHelper__uget_logUtil(this), jr_concat(jr_concat(jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success), this, jr_str("update()"));
+                jm_putF_3__hSOS(DownloadItemsRequestHelper__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cbS(jr_cb(), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this))), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success)), this, jr_str("update()"));
                 if jexc != 0 { break; }
             }
             return l_success;
@@ -147,7 +148,7 @@ recursive fn DownloadItemsRequestHelper__m_update_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            var l_error: i64 = jr_concat(jr_str("Failed to update: "), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this)));
+            var l_error: i64 = jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Failed to update: "), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this))));
             if jexc != 0 { return 0; }
             let jcond_N73515: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass NativeLibraryClassLoader extends ClassLoader
 // jfield NativeLibraryClassLoader message
+// jrefs NativeLibraryClassLoader message
 var NativeLibraryClassLoader__sinit: i64 = 0;
 recursive fn NativeLibraryClassLoader__clinit() -> i64 {
     if jexc != 0 { return 0; }

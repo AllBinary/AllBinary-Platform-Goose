@@ -17,6 +17,7 @@
 
 // jclass QuoteRequestTag extends TableTag
 // jfield QuoteRequestTag logUtil storeName
+// jrefs QuoteRequestTag logUtil storeName
 var QuoteRequestTag__sinit: i64 = 0;
 recursive fn QuoteRequestTag__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -43,9 +44,9 @@ recursive fn QuoteRequestTag__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     QuoteRequestTag__initFields(this);
     if jexc != 0 { return 0; }
-        jm_setTagHelperFactory_1__hO(this, QuoteHelperFactory__new_0());
+        jm_setTagHelperFactory_1__hO(this, jr_dropArg(QuoteHelperFactory__new_0()));
         if jexc != 0 { return 0; }
-        jm_setTagRequestHelperFactory_1__hO(this, QuoteRequestHelperFactory__new_0());
+        jm_setTagRequestHelperFactory_1__hO(this, jr_dropArg(QuoteRequestHelperFactory__new_0()));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -87,9 +88,9 @@ recursive fn QuoteRequestTag__m_email_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to send QuoteRequest emails");
-            let jcond_N70592: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70594: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70592) {
+            if jt(jcond_N70594) {
                 jm_put_4__hSOSO(QuoteRequestTag__uget_logUtil(this), jgetf_EXCEPTION(QuoteRequestTag__uget_commonStrings(this)), this, jr_str("sendEmail()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -101,14 +102,14 @@ recursive fn QuoteRequestTag__m_email_0(this: i64) -> i64 {
 recursive fn QuoteRequestTag__m_doStartTag_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N70819: i64 = jb(jm_getCommand_0(this) != 0);
+            let jcond_N70821: i64 = jb(jm_getCommand_0(this) != 0);
             if jexc != 0 { break; }
-            if jt(jcond_N70819) {
+            if jt(jcond_N70821) {
                 jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), QuoteRequestTag__uget_storeName(this));
                 if jexc != 0 { break; }
-                let jcond_N70925: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jr_str("EMAIL")) == 0);
+                let jcond_N70927: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jr_str("EMAIL")) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N70925) {
+                if jt(jcond_N70927) {
                     jm_email_0(this);
                     if jexc != 0 { break; }
                     return /* junknown CONVERT */ QuoteRequestTag__uget_EVAL_BODY_INCLUDE(this);

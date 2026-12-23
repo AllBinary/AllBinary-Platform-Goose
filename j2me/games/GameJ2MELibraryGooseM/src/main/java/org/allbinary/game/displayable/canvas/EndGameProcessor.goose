@@ -17,6 +17,7 @@
 
 // jclass EndGameProcessor extends Processor
 // jfield EndGameProcessor gameStateFactory gameCanvas WAIT
+// jrefs EndGameProcessor gameStateFactory gameCanvas
 var EndGameProcessor__sinit: i64 = 0;
 recursive fn EndGameProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass SetAndRemoveProcessor extends Processor
 // jfield SetAndRemoveProcessor updateMeasurementProcessor
+// jrefs SetAndRemoveProcessor updateMeasurementProcessor
 var SetAndRemoveProcessor__sinit: i64 = 0;
 recursive fn SetAndRemoveProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

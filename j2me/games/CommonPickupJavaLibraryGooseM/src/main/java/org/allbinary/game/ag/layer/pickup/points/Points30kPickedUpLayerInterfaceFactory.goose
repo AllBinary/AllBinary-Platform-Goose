@@ -17,10 +17,11 @@
 
 // jclass Points30kPickedUpLayerInterfaceFactory extends PickedUpLayerInterfaceFactory implements PickupProcessorInterface
 // jfield Points30kPickedUpLayerInterfaceFactory pool
+// jrefs Points30kPickedUpLayerInterfaceFactory pool
 var Points30kPickedUpLayerInterfaceFactory__sinit: i64 = 0;
 var Points30kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface: i64 = 0;
 recursive fn Points30kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface() -> i64 { Points30kPickedUpLayerInterfaceFactory__clinit(); return Points30kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface; }
-recursive fn Points30kPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(v: i64) -> i64 { Points30kPickedUpLayerInterfaceFactory__clinit(); if jexc != 0 { return 0; } Points30kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = v; return v; }
+recursive fn Points30kPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(v: i64) -> i64 { Points30kPickedUpLayerInterfaceFactory__clinit(); if jexc != 0 { return 0; } Points30kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = jr_rcSwap(Points30kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface, v); return v; }
 recursive fn Points30kPickedUpLayerInterfaceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if Points30kPickedUpLayerInterfaceFactory__sinit == 2 { return jr_noClassDef("Points30kPickedUpLayerInterfaceFactory"); }
@@ -33,7 +34,7 @@ recursive fn Points30kPickedUpLayerInterfaceFactory__clinit() -> i64 {
 recursive fn Points30kPickedUpLayerInterfaceFactory__clinitBody() -> i64 {
     PickedUpLayerInterfaceFactory__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(); if jexc != 0 { return 0; } Points30kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = jv; }
+    if true { let jv: i64 = CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(); if jexc != 0 { return 0; } Points30kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = jr_rcSwap(Points30kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface, jv); }
     return 0;
 }
 recursive fn Points30kPickedUpLayerInterfaceFactory__initFields(this: i64) -> i64 {

@@ -17,10 +17,11 @@
 
 // jclass AndroidOperatingSystemFactory extends Object
 // jfield AndroidOperatingSystemFactory logUtil tsUtil
+// jrefs AndroidOperatingSystemFactory logUtil tsUtil
 var AndroidOperatingSystemFactory__sinit: i64 = 0;
 var AndroidOperatingSystemFactory__sv_instance: i64 = 0;
 recursive fn AndroidOperatingSystemFactory__sget_instance() -> i64 { AndroidOperatingSystemFactory__clinit(); return AndroidOperatingSystemFactory__sv_instance; }
-recursive fn AndroidOperatingSystemFactory__sset_instance(v: i64) -> i64 { AndroidOperatingSystemFactory__clinit(); if jexc != 0 { return 0; } AndroidOperatingSystemFactory__sv_instance = v; return v; }
+recursive fn AndroidOperatingSystemFactory__sset_instance(v: i64) -> i64 { AndroidOperatingSystemFactory__clinit(); if jexc != 0 { return 0; } AndroidOperatingSystemFactory__sv_instance = jr_rcSwap(AndroidOperatingSystemFactory__sv_instance, v); return v; }
 recursive fn AndroidOperatingSystemFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AndroidOperatingSystemFactory__sinit == 2 { return jr_noClassDef("AndroidOperatingSystemFactory"); }
@@ -33,7 +34,7 @@ recursive fn AndroidOperatingSystemFactory__clinit() -> i64 {
 recursive fn AndroidOperatingSystemFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AndroidOperatingSystemFactory__new_0(); if jexc != 0 { return 0; } AndroidOperatingSystemFactory__sv_instance = jv; }
+    if true { let jv: i64 = AndroidOperatingSystemFactory__new_0(); if jexc != 0 { return 0; } AndroidOperatingSystemFactory__sv_instance = jr_rcSwap(AndroidOperatingSystemFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn AndroidOperatingSystemFactory__initFields(this: i64) -> i64 {
@@ -85,7 +86,7 @@ recursive fn AndroidOperatingSystemFactory__m_getOperatingSystemInstance_0(this:
                     jasg(l_GenericOperatingSystem, AndroidOS__new_0());
                     if jexc != 0 { break; }
                 } else {
-                    jthrow(Exception__new_1(jr_concat(jr_str("Specific Android OS Not Supported: "), l_osName)));
+                    jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Specific Android OS Not Supported: "), l_osName))));
                     if jexc != 0 { break; }
                 }
             }

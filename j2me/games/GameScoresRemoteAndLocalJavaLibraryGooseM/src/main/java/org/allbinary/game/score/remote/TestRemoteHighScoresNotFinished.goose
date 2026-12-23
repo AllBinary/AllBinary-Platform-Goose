@@ -19,7 +19,7 @@
 var TestRemoteHighScoresNotFinished__sinit: i64 = 0;
 var TestRemoteHighScoresNotFinished__sv_PATH: i64 = 0;
 recursive fn TestRemoteHighScoresNotFinished__sget_PATH() -> i64 { TestRemoteHighScoresNotFinished__clinit(); return TestRemoteHighScoresNotFinished__sv_PATH; }
-recursive fn TestRemoteHighScoresNotFinished__sset_PATH(v: i64) -> i64 { TestRemoteHighScoresNotFinished__clinit(); if jexc != 0 { return 0; } TestRemoteHighScoresNotFinished__sv_PATH = v; return v; }
+recursive fn TestRemoteHighScoresNotFinished__sset_PATH(v: i64) -> i64 { TestRemoteHighScoresNotFinished__clinit(); if jexc != 0 { return 0; } TestRemoteHighScoresNotFinished__sv_PATH = jr_rcSwap(TestRemoteHighScoresNotFinished__sv_PATH, v); return v; }
 recursive fn TestRemoteHighScoresNotFinished__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TestRemoteHighScoresNotFinished__sinit == 2 { return jr_noClassDef("TestRemoteHighScoresNotFinished"); }
@@ -32,7 +32,7 @@ recursive fn TestRemoteHighScoresNotFinished__clinit() -> i64 {
 recursive fn TestRemoteHighScoresNotFinished__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    TestRemoteHighScoresNotFinished__sv_PATH = jr_str("G:\\mnt\\bc\\mydev\\work\\allbinary_src\\licensing\\data\\");
+    TestRemoteHighScoresNotFinished__sv_PATH = jr_rcSwap(TestRemoteHighScoresNotFinished__sv_PATH, jr_str("G:\\mnt\\bc\\mydev\\work\\allbinary_src\\licensing\\data\\"));
     return 0;
 }
 recursive fn TestRemoteHighScoresNotFinished__initFields(this: i64) -> i64 {

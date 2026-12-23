@@ -17,10 +17,11 @@
 
 // jclass TitleBodyCustomizerView extends HttpStoreComponentView implements DomNodeInterface
 // jfield TitleBodyCustomizerView logUtil titleBody
+// jrefs TitleBodyCustomizerView logUtil titleBody
 var TitleBodyCustomizerView__sinit: i64 = 0;
 var TitleBodyCustomizerView__sv_NAME: i64 = 0;
 recursive fn TitleBodyCustomizerView__sget_NAME() -> i64 { TitleBodyCustomizerView__clinit(); return TitleBodyCustomizerView__sv_NAME; }
-recursive fn TitleBodyCustomizerView__sset_NAME(v: i64) -> i64 { TitleBodyCustomizerView__clinit(); if jexc != 0 { return 0; } TitleBodyCustomizerView__sv_NAME = v; return v; }
+recursive fn TitleBodyCustomizerView__sset_NAME(v: i64) -> i64 { TitleBodyCustomizerView__clinit(); if jexc != 0 { return 0; } TitleBodyCustomizerView__sv_NAME = jr_rcSwap(TitleBodyCustomizerView__sv_NAME, v); return v; }
 recursive fn TitleBodyCustomizerView__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TitleBodyCustomizerView__sinit == 2 { return jr_noClassDef("TitleBodyCustomizerView"); }
@@ -33,7 +34,7 @@ recursive fn TitleBodyCustomizerView__clinit() -> i64 {
 recursive fn TitleBodyCustomizerView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
-    TitleBodyCustomizerView__sv_NAME = jr_str("None");
+    TitleBodyCustomizerView__sv_NAME = jr_rcSwap(TitleBodyCustomizerView__sv_NAME, jr_str("None"));
     return 0;
 }
 recursive fn TitleBodyCustomizerView__initFields(this: i64) -> i64 {

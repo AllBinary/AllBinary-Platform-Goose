@@ -17,6 +17,7 @@
 
 // jclass HitPointGameObject extends MeteredGameObject implements HitPointGameObjectInterface
 // jfield HitPointGameObject damaged closeDeath HP_LABEL IS_DAMAGED_LABEL IS_CLOSE_DEATH_LABEL
+// jrefs HitPointGameObject HP_LABEL IS_DAMAGED_LABEL IS_CLOSE_DEATH_LABEL
 var HitPointGameObject__sinit: i64 = 0;
 recursive fn HitPointGameObject__clinit() -> i64 {
     if jexc != 0 { return 0; }

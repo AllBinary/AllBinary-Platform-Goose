@@ -17,6 +17,7 @@
 
 // jclass SimultaneousCompoundIndexedAnimation extends IndexedAnimation
 // jfield SimultaneousCompoundIndexedAnimation animationInterfaceArray
+// jrefs SimultaneousCompoundIndexedAnimation animationInterfaceArray
 var SimultaneousCompoundIndexedAnimation__sinit: i64 = 0;
 recursive fn SimultaneousCompoundIndexedAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass BasicLayerPlacement extends Object
 // jfield BasicLayerPlacement layerType width height
+// jrefs BasicLayerPlacement layerType
 var BasicLayerPlacement__sinit: i64 = 0;
 recursive fn BasicLayerPlacement__clinit() -> i64 {
     if jexc != 0 { return 0; }

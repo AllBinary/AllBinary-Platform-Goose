@@ -17,10 +17,11 @@
 
 // jclass CollidableWeaponBehavior extends CollidableDestroyableDamageableBehavior
 // jfield CollidableWeaponBehavior collided collisionHelper
+// jrefs CollidableWeaponBehavior collisionHelper
 var CollidableWeaponBehavior__sinit: i64 = 0;
 var CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR: i64 = 0;
 recursive fn CollidableWeaponBehavior__sget_NULL_COLLIDABLE_WEAPON_BEHAVIOR() -> i64 { CollidableWeaponBehavior__clinit(); return CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR; }
-recursive fn CollidableWeaponBehavior__sset_NULL_COLLIDABLE_WEAPON_BEHAVIOR(v: i64) -> i64 { CollidableWeaponBehavior__clinit(); if jexc != 0 { return 0; } CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR = v; return v; }
+recursive fn CollidableWeaponBehavior__sset_NULL_COLLIDABLE_WEAPON_BEHAVIOR(v: i64) -> i64 { CollidableWeaponBehavior__clinit(); if jexc != 0 { return 0; } CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR = jr_rcSwap(CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR, v); return v; }
 recursive fn CollidableWeaponBehavior__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CollidableWeaponBehavior__sinit == 2 { return jr_noClassDef("CollidableWeaponBehavior"); }
@@ -33,7 +34,7 @@ recursive fn CollidableWeaponBehavior__clinit() -> i64 {
 recursive fn CollidableWeaponBehavior__clinitBody() -> i64 {
     CollidableDestroyableDamageableBehavior__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR = jr_rcSwap(CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR, jv); }
     return 0;
 }
 recursive fn CollidableWeaponBehavior__initFields(this: i64) -> i64 {

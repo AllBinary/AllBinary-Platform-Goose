@@ -17,6 +17,7 @@
 
 // jclass ValidatedViewHelperFactory extends TagHelperFactory
 // jfield ValidatedViewHelperFactory logUtil
+// jrefs ValidatedViewHelperFactory logUtil
 var ValidatedViewHelperFactory__sinit: i64 = 0;
 recursive fn ValidatedViewHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

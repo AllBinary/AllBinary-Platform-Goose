@@ -17,6 +17,7 @@
 
 // jclass OrderHistoryHelper extends TagHelper
 // jfield OrderHistoryHelper logUtil weblisketSession storeFrontInterface propertiesHashMap pageContext request streetAddress id groupId status newStatus
+// jrefs OrderHistoryHelper logUtil weblisketSession storeFrontInterface propertiesHashMap pageContext request streetAddress id groupId status newStatus
 var OrderHistoryHelper__sinit: i64 = 0;
 recursive fn OrderHistoryHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -84,47 +85,47 @@ recursive fn OrderHistoryHelper__m_getFormData_0(this: i64) -> i64 {
 recursive fn OrderHistoryHelper__m_setOrderStatus_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            var l_success: i64 = jr_concat(jr_str("Status successfully set to: "), OrderHistoryHelper__uget_status(this));
+            var l_success: i64 = jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Status successfully set to: "), OrderHistoryHelper__uget_status(this))); defer jr_drop(l_success);
             var l_orderReviewInterface: i64 = OrderHistoryFactory__s_getInstance_1__hS(OrderHistoryHelper__uget_id(this));
             if jexc != 0 { break; }
             var l_status: i64 = jm_getStatus_0(l_orderReviewInterface);
             if jexc != 0 { break; }
-            let jcond_N74890: i64 = jb(jm_compareTo_1__hS__xString(l_status, OrderHistoryData__sget_CANCELLED()) == 0);
+            let jcond_N74891: i64 = jb(jm_compareTo_1__hS__xString(l_status, OrderHistoryData__sget_CANCELLED()) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N74890) {
-                return jr_concat(jr_concat(jr_str("Order "), OrderHistoryHelper__uget_id(this)), jr_str(" Already Cancelled<br/>"));
+            if jt(jcond_N74891) {
+                return jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Order "), OrderHistoryHelper__uget_id(this)), " Already Cancelled<br/>"));
             } else {
-            let jcond_N74945: i64 = jb(jm_compareTo_1__hS__xString(l_status, OrderHistoryData__sget_SHIPPED()) == 0);
+            let jcond_N74946: i64 = jb(jm_compareTo_1__hS__xString(l_status, OrderHistoryData__sget_SHIPPED()) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N74945) {
-                return jr_concat(jr_concat(jr_str("Order "), OrderHistoryHelper__uget_id(this)), jr_str(" Already Shipped. You can't cancel a shipped order.<br/>"));
+            if jt(jcond_N74946) {
+                return jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Order "), OrderHistoryHelper__uget_id(this)), " Already Shipped. You can't cancel a shipped order.<br/>"));
             } else {
-            let jcond_N75000: i64 = jb(jm_compareTo_1__hS__xString(l_status, OrderHistoryData__sget_PREPROCESSING()) == 0);
+            let jcond_N75001: i64 = jb(jm_compareTo_1__hS__xString(l_status, OrderHistoryData__sget_PREPROCESSING()) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N75000) {
-                return jr_concat(jr_concat(jr_str("Order "), OrderHistoryHelper__uget_id(this)), jr_str(" has been cancelled.<br/>"));
+            if jt(jcond_N75001) {
+                return jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Order "), OrderHistoryHelper__uget_id(this)), " has been cancelled.<br/>"));
             } else {
-            let jcond_N75055: i64 = jb(jm_compareTo_1__hS__xString(l_status, OrderHistoryData__sget_PARTIALLYSHIPPED()) == 0);
+            let jcond_N75056: i64 = jb(jm_compareTo_1__hS__xString(l_status, OrderHistoryData__sget_PARTIALLYSHIPPED()) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N75055) {
-                return jr_concat(jr_concat(jr_str("Order "), OrderHistoryHelper__uget_id(this)), jr_str(" Partially Shipped. You can cancel unshipped items, but not the whole order.<br/>"));
+            if jt(jcond_N75056) {
+                return jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Order "), OrderHistoryHelper__uget_id(this)), " Partially Shipped. You can cancel unshipped items, but not the whole order.<br/>"));
             } else {
-            let jcond_N75110: i64 = jb(jm_compareTo_1__hS__xString(l_status, OrderHistoryData__sget_PROCESSING()) == 0);
+            let jcond_N75111: i64 = jb(jm_compareTo_1__hS__xString(l_status, OrderHistoryData__sget_PROCESSING()) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N75110) {
+            if jt(jcond_N75111) {
                 var l_orderHistoryEntityInterface: i64 = OrderHistoryEntityFactory__s_getInstance_0();
                 if jexc != 0 { break; }
                 jm_setStatus_2__hSS(l_orderHistoryEntityInterface, OrderHistoryHelper__uget_id(this), OrderHistoryHelper__uget_newStatus(this));
                 if jexc != 0 { break; }
-                return jr_concat(jr_concat(jr_str("Order "), OrderHistoryHelper__uget_id(this)), jr_str(" has been cancelled.<br/>"));
+                return jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Order "), OrderHistoryHelper__uget_id(this)), " has been cancelled.<br/>"));
             }
             }
             }
             }
             }
-            let jcond_N75501: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75502: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N75501) {
+            if jt(jcond_N75502) {
                 jm_putF_3__hSOS(OrderHistoryHelper__uget_logUtil(this), l_success, this, jr_str("setOrderStatus()"));
                 if jexc != 0 { break; }
             }
@@ -134,14 +135,14 @@ recursive fn OrderHistoryHelper__m_setOrderStatus_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            var l_error: i64 = jr_str("Failed to set order status");
-            let jcond_N75674: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            var l_error: i64 = jr_str("Failed to set order status"); defer jr_free(l_error);
+            let jcond_N75676: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75674) {
+            if jt(jcond_N75676) {
                 jm_put_4__hSOSO(OrderHistoryHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderHistoryHelper__uget_commonStrings(this)), this, jr_str("setOrderStatus()"), l_e);
                 if jexc != 0 { return 0; }
             }
-            return jr_concat(jr_concat(jr_concat(jr_concat(l_error, jr_str("<br/>")), jr_str("Exception: ")), jr_strOf(l_e)), jr_str("<br/>"));
+            return jr_cbE(jr_cbA(jr_cbO(jr_cbA(jr_cbA(jr_cbS(jr_cb(), l_error), "<br/>"), "Exception: "), l_e), "<br/>"));
         }
         if jexc != 0 { return 0; }
     return 0;

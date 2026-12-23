@@ -17,10 +17,11 @@
 
 // jclass ConstrainedMotionRectangles extends MotionRectangles
 // jfield ConstrainedMotionRectangles logUtil motionRectangleConstraintsInterface
+// jrefs ConstrainedMotionRectangles logUtil motionRectangleConstraintsInterface
 var ConstrainedMotionRectangles__sinit: i64 = 0;
 var ConstrainedMotionRectangles__sv_NAME: i64 = 0;
 recursive fn ConstrainedMotionRectangles__sget_NAME() -> i64 { ConstrainedMotionRectangles__clinit(); return ConstrainedMotionRectangles__sv_NAME; }
-recursive fn ConstrainedMotionRectangles__sset_NAME(v: i64) -> i64 { ConstrainedMotionRectangles__clinit(); if jexc != 0 { return 0; } ConstrainedMotionRectangles__sv_NAME = v; return v; }
+recursive fn ConstrainedMotionRectangles__sset_NAME(v: i64) -> i64 { ConstrainedMotionRectangles__clinit(); if jexc != 0 { return 0; } ConstrainedMotionRectangles__sv_NAME = jr_rcSwap(ConstrainedMotionRectangles__sv_NAME, v); return v; }
 recursive fn ConstrainedMotionRectangles__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ConstrainedMotionRectangles__sinit == 2 { return jr_noClassDef("ConstrainedMotionRectangles"); }
@@ -33,7 +34,7 @@ recursive fn ConstrainedMotionRectangles__clinit() -> i64 {
 recursive fn ConstrainedMotionRectangles__clinitBody() -> i64 {
     MotionRectangles__clinit();
     if jexc != 0 { return 0; }
-    ConstrainedMotionRectangles__sv_NAME = jr_str("constrainedMotionRectangles_");
+    ConstrainedMotionRectangles__sv_NAME = jr_rcSwap(ConstrainedMotionRectangles__sv_NAME, jr_str("constrainedMotionRectangles_"));
     return 0;
 }
 recursive fn ConstrainedMotionRectangles__initFields(this: i64) -> i64 {
@@ -64,13 +65,13 @@ recursive fn ConstrainedMotionRectangles__new_2(p_motionRectangleConstraintsInte
 recursive fn ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO(this: i64, p_motionRectangles: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_motionRectangles: i64 = p_motionRectangles;
-        jm_putF_3__hSOS(ConstrainedMotionRectangles__uget_logUtil(this), jr_concat(jr_str("Start - Size Before: "), jr_strOfLong(jm_size_0(jm_getVector_0(l_motionRectangles)))), this, jr_str("applyMotionRectangleConstraints"));
+        jm_putF_3__hSOS(ConstrainedMotionRectangles__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Start - Size Before: "), jm_size_0(jm_getVector_0(l_motionRectangles))))), this, jr_str("applyMotionRectangleConstraints"));
         if jexc != 0 { return 0; }
         var l_bufferedImageArray: i64 = jm_getBufferedImages_0(jm_getImageComparisonResult_0(l_motionRectangles));
         if jexc != 0 { return 0; }
         var l_bufferedImage: i64 = jr_aget(l_bufferedImageArray, 1);
         if jexc != 0 { return 0; }
-        var l_vector: i64 = BasicArrayListD__new_0();
+        var l_vector: i64 = BasicArrayListD__new_0(); var jown_vector: bool = true; defer jr_freeIf(l_vector, jown_vector);
         if jexc != 0 { return 0; }
         var l_vector2: i64 = jm_getVector_0(l_motionRectangles);
         if jexc != 0 { return 0; }
@@ -78,12 +79,12 @@ recursive fn ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__p
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69695 = true;
+            var jfirst_N69698 = true;
             loop {
-                if !jfirst_N69695 {
+                if !jfirst_N69698 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69695 = false;
+                jfirst_N69698 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_motionRectangle: i64 = jm_get_1__hI(l_vector2, l_index);
             if jexc != 0 { break; }
@@ -110,13 +111,13 @@ recursive fn ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__p
                 continue;
             }
             if jt(jb(((jt(jnot(l_isTooSmall)) && jt(jnot(l_isAreaTooSmall))) && jt(jnot(l_isTooBig))) && jt(l_isValid))) {
-                jm_add_1__hO(l_vector, l_motionRectangle);
+                jown_vector = false; jm_add_1__hO(l_vector, l_motionRectangle);
             if jexc != 0 { break; }
             }
             }
         }
         if jexc != 0 { return 0; }
-        jm_setVector_1__hO(this, l_vector);
+        jown_vector = false; jm_setVector_1__hO(this, l_vector);
         if jexc != 0 { return 0; }
     return 0;
 }

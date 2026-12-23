@@ -17,6 +17,7 @@
 
 // jclass CommandTag extends CustomTagSupport
 // jfield CommandTag tagStrings command
+// jrefs CommandTag tagStrings command
 var CommandTag__sinit: i64 = 0;
 recursive fn CommandTag__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass LicenseInitInfo extends Object
 // jfield LicenseInitInfo id serverList
+// jrefs LicenseInitInfo id serverList
 var LicenseInitInfo__sinit: i64 = 0;
 recursive fn LicenseInitInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }

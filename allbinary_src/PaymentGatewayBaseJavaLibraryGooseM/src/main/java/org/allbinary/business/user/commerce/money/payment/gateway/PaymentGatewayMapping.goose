@@ -17,6 +17,7 @@
 
 // jclass PaymentGatewayMapping extends Object implements TableMappingInterface
 // jfield PaymentGatewayMapping paymentGatewayInterface
+// jrefs PaymentGatewayMapping paymentGatewayInterface
 var PaymentGatewayMapping__sinit: i64 = 0;
 recursive fn PaymentGatewayMapping__clinit() -> i64 {
     if jexc != 0 { return 0; }

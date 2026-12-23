@@ -17,6 +17,7 @@
 
 // jclass StoreFrontTag extends CustomTagSupport
 // jfield StoreFrontTag logUtil command storeName propertiesHashMap
+// jrefs StoreFrontTag logUtil command storeName propertiesHashMap
 var StoreFrontTag__sinit: i64 = 0;
 recursive fn StoreFrontTag__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -19,7 +19,7 @@
 var GyroSensorFactory__sinit: i64 = 0;
 var GyroSensorFactory__sv_allBinaryGyroSensor: i64 = 0;
 recursive fn GyroSensorFactory__sget_allBinaryGyroSensor() -> i64 { GyroSensorFactory__clinit(); return GyroSensorFactory__sv_allBinaryGyroSensor; }
-recursive fn GyroSensorFactory__sset_allBinaryGyroSensor(v: i64) -> i64 { GyroSensorFactory__clinit(); if jexc != 0 { return 0; } GyroSensorFactory__sv_allBinaryGyroSensor = v; return v; }
+recursive fn GyroSensorFactory__sset_allBinaryGyroSensor(v: i64) -> i64 { GyroSensorFactory__clinit(); if jexc != 0 { return 0; } GyroSensorFactory__sv_allBinaryGyroSensor = jr_rcSwap(GyroSensorFactory__sv_allBinaryGyroSensor, v); return v; }
 recursive fn GyroSensorFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GyroSensorFactory__sinit == 2 { return jr_noClassDef("GyroSensorFactory"); }

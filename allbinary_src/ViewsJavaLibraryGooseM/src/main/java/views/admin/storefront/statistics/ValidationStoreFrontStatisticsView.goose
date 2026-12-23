@@ -17,6 +17,7 @@
 
 // jclass ValidationStoreFrontStatisticsView extends StoreFrontStatisticsComponent implements ValidationComponentInterface
 // jfield ValidationStoreFrontStatisticsView logUtil newStoreFrontInterface
+// jrefs ValidationStoreFrontStatisticsView logUtil newStoreFrontInterface
 var ValidationStoreFrontStatisticsView__sinit: i64 = 0;
 recursive fn ValidationStoreFrontStatisticsView__clinit() -> i64 {
     if jexc != 0 { return 0; }

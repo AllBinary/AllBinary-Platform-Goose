@@ -17,6 +17,7 @@
 
 // jclass UspsShippingModule extends Object implements ShippingInterface
 // jfield UspsShippingModule name description
+// jrefs UspsShippingModule name description
 var UspsShippingModule__sinit: i64 = 0;
 recursive fn UspsShippingModule__clinit() -> i64 {
     if jexc != 0 { return 0; }

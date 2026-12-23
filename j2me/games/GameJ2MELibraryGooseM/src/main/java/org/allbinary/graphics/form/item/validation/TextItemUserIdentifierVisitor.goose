@@ -17,6 +17,7 @@
 
 // jclass TextItemUserIdentifierVisitor extends Visitor
 // jfield TextItemUserIdentifierVisitor logUtil
+// jrefs TextItemUserIdentifierVisitor logUtil
 var TextItemUserIdentifierVisitor__sinit: i64 = 0;
 recursive fn TextItemUserIdentifierVisitor__clinit() -> i64 {
     if jexc != 0 { return 0; }

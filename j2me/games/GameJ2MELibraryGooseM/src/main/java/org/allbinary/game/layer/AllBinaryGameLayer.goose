@@ -17,6 +17,7 @@
 
 // jclass AllBinaryGameLayer extends AllBinaryLayer implements ViewPositionEventListenerInterface OpenGLSurfaceChangedInterface
 // jfield AllBinaryGameLayer commonStrings basicSetColorUtil RED paintable gameKeyEventList
+// jrefs AllBinaryGameLayer commonStrings basicSetColorUtil RED paintable gameKeyEventList
 var AllBinaryGameLayer__sinit: i64 = 0;
 recursive fn AllBinaryGameLayer__clinit() -> i64 {
     if jexc != 0 { return 0; }

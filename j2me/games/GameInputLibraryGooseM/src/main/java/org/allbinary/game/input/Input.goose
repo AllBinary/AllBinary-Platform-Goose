@@ -17,6 +17,7 @@
 
 // jclass Input extends Object
 // jfield Input id name
+// jrefs Input name
 var Input__sinit: i64 = 0;
 recursive fn Input__clinit() -> i64 {
     if jexc != 0 { return 0; }

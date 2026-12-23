@@ -17,6 +17,7 @@
 
 // jclass ImageUnifierJPanel extends JPanel implements ImageProcessorInputCompositeInterface
 // jfield ImageUnifierJPanel logUtil commonStrings imageStrings imagesRatioUtil imageProcessorInput icon imageUnifierProperties result isImageFillIn avgRatioJTextField cellHeightJTextField cellRatioJTextField cellWidthJTextField columnsJTextField downJButton fudgeItJButton imageJList jButton1 jButton2 jButtonOrder jLabel1 jLabel2 jLabel3 jLabel4 jLabel5 jLabel6 jPanel1 jScrollPane1 jScrollPane2 rowsJTextField upJButton
+// jrefs ImageUnifierJPanel logUtil commonStrings imageStrings imagesRatioUtil imageProcessorInput icon imageUnifierProperties result avgRatioJTextField cellHeightJTextField cellRatioJTextField cellWidthJTextField columnsJTextField downJButton fudgeItJButton imageJList jButton1 jButton2 jButtonOrder jLabel1 jLabel2 jLabel3 jLabel4 jLabel5 jLabel6 jPanel1 jScrollPane1 jScrollPane2 rowsJTextField upJButton
 var ImageUnifierJPanel__sinit: i64 = 0;
 recursive fn ImageUnifierJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -72,7 +73,7 @@ recursive fn ImageUnifierJPanel__m_init_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_bufferedImageArray: i64 = jm_getBufferedImageArray_0(l_imageProcessorInput);
             if jexc != 0 { break; }
-            ImageUnifierJPanel__uset_icon(this, jr_newArray(jr_alen(l_bufferedImageArray)));
+            ImageUnifierJPanel__uset_icon(this, jr_newArrayR(jr_alen(l_bufferedImageArray)));
             if jexc != 0 { break; }
             var l_defaultListModel: i64 = DefaultListModel__new_0();
             if jexc != 0 { break; }
@@ -121,7 +122,7 @@ recursive fn ImageUnifierJPanel__m_updateImage_0(this: i64) -> i64 {
         loop {
             var l_bufferedImageArray: i64 = jm_getBufferedImageArray_0(jm_getImageProcessorInput_0(this));
             if jexc != 0 { break; }
-            var l_tempBufferedImageArray: i64 = jr_newArray(jr_alen(l_bufferedImageArray));
+            var l_tempBufferedImageArray: i64 = jr_newArrayR(jr_alen(l_bufferedImageArray));
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
@@ -183,17 +184,17 @@ recursive fn ImageUnifierJPanel__m_updateImageWithFudgedImages_0(this: i64) -> i
         loop {
             var l_bufferedImageArray: i64 = jm_getBufferedImageArray_0(jm_getImageProcessorInput_0(this));
             if jexc != 0 { break; }
-            var l_tempBufferedImageArray: i64 = jr_newArray(jr_alen(l_bufferedImageArray));
+            var l_tempBufferedImageArray: i64 = jr_newArrayR(jr_alen(l_bufferedImageArray)); var jown_tempBufferedImageArray: bool = true; defer jr_freeIf(l_tempBufferedImageArray, jown_tempBufferedImageArray);
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N75035 = true;
+                var jfirst_N75038 = true;
                 loop {
-                    if !jfirst_N75035 {
+                    if !jfirst_N75038 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N75035 = false;
-                    let jcond_N75365: i64 = jb(l_index < jr_alen(l_bufferedImageArray)); if jexc != 0 || !jt(jcond_N75365) { break; }
+                    jfirst_N75038 = false;
+                    let jcond_N75368: i64 = jb(l_index < jr_alen(l_bufferedImageArray)); if jexc != 0 || !jt(jcond_N75368) { break; }
                 var l_indexedImageIcon: i64 = jm_getElementAt_1__hI(jm_getModel_0(ImageUnifierJPanel__uget_imageJList(this)), l_index);
                 if jexc != 0 { break; }
                 var l_bufferedImage: i64 = jm_createBufferedImage_4__hOIIZ(ImageUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, jm_getId_0(l_indexedImageIcon)), jm_intValue_0(jm_getWidth_0(jm_getImageUnifierCell_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), jm_intValue_0(jm_getHeight_0(jm_getImageUnifierCell_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), 0);
@@ -205,9 +206,9 @@ recursive fn ImageUnifierJPanel__m_updateImageWithFudgedImages_0(this: i64) -> i
             if jexc != 0 { break; }
             var l_totalImages: i64 = ji(jm_intValue_0(jm_getRows_0(ImageUnifierJPanel__uget_imageUnifierProperties(this))) * jm_intValue_0(jm_getColumns_0(ImageUnifierJPanel__uget_imageUnifierProperties(this))));
             if jexc != 0 { break; }
-            var l_averageRatio: i64 = jm_getAverage_2__hAI(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages);
+            jown_tempBufferedImageArray = false; var l_averageRatio: i64 = jm_getAverage_2__hAI(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages);
             if jexc != 0 { break; }
-            var l_fudgedBufferedImageArray: i64 = jm_fudge_3__hAID(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages, l_averageRatio);
+            jown_tempBufferedImageArray = false; var l_fudgedBufferedImageArray: i64 = jm_fudge_3__hAID(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages, l_averageRatio);
             if jexc != 0 { break; }
             jm_updateImage_1__hA(this, l_fudgedBufferedImageArray);
             if jexc != 0 { break; }
@@ -239,9 +240,9 @@ recursive fn ImageUnifierJPanel__m_updateImage_1__pA(this: i64, p_tempBufferedIm
 }
 recursive fn ImageUnifierJPanel__m_updateOnPropertiesChange_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N76207: i64 = jb(((jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_rowsJTextField(this))) > 0)) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_columnsJTextField(this))) > 0))) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_cellWidthJTextField(this))) > 0))) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_cellHeightJTextField(this))) > 0)));
+        let jcond_N76212: i64 = jb(((jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_rowsJTextField(this))) > 0)) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_columnsJTextField(this))) > 0))) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_cellWidthJTextField(this))) > 0))) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_cellHeightJTextField(this))) > 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76207) {
+        if jt(jcond_N76212) {
             ImageUnifierJPanel__uset_imageUnifierProperties(this, ImageUnifierProperties__new_0());
             if jexc != 0 { return 0; }
             jm_setRows_1__hO(ImageUnifierJPanel__uget_imageUnifierProperties(this), Integer__new_1(jm_getText_0(ImageUnifierJPanel__uget_rowsJTextField(this))));
@@ -256,9 +257,9 @@ recursive fn ImageUnifierJPanel__m_updateOnPropertiesChange_0(this: i64) -> i64 
             if jexc != 0 { return 0; }
             var l_cellRatioString: i64 = jm_toString_0(Double__new_1(l_cellRatio));
             if jexc != 0 { return 0; }
-            let jcond_N76940: i64 = jb(jm_length_0(l_cellRatioString) > 4);
+            let jcond_N76945: i64 = jb(jm_length_0(l_cellRatioString) > 4);
             if jexc != 0 { return 0; }
-            if jt(jcond_N76940) {
+            if jt(jcond_N76945) {
                 jasg(l_cellRatioString, jm_substring_2__hII(l_cellRatioString, 0, 4));
                 if jexc != 0 { return 0; }
             }
@@ -474,7 +475,7 @@ recursive fn ImageUnifierJPanel__m_jButton1ActionPerformed_1__pO(this: i64, p_ev
             if jexc != 0 { break; }
             jasg(l_filePath, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_intValue_0(jm_getColumns_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), jr_str("_By_")), jm_intValue_0(jm_getRows_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), jr_str("_Unified")), jgetf_PNG_EXTENSION(ImageUnifierJPanel__uget_imageStrings(this)))));
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(ImageUnifierJPanel__uget_logUtil(this), jr_concat(jr_str("New File Path: "), l_filePath), this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+            jm_putF_3__hSOS(ImageUnifierJPanel__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "New File Path: "), l_filePath))), this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
             if jexc != 0 { break; }
             var l_outputFile: i64 = File__new_1(l_filePath);
             if jexc != 0 { break; }
@@ -498,9 +499,9 @@ recursive fn ImageUnifierJPanel__m_downJButtonActionPerformed_1__pO(this: i64, p
         if jexc != 0 { return 0; }
         var l_defaultListModel: i64 = jm_getModel_0(ImageUnifierJPanel__uget_imageJList(this));
         if jexc != 0 { return 0; }
-        let jcond_N86730: i64 = jb(jt(jb(l_index >= 0)) && jt(jb(ji(l_index + 1) < jm_size_0(l_defaultListModel))));
+        let jcond_N86736: i64 = jb(jt(jb(l_index >= 0)) && jt(jb(ji(l_index + 1) < jm_size_0(l_defaultListModel))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N86730) {
+        if jt(jcond_N86736) {
             var l_indexedImageIcon: i64 = jm_removeAt_1(l_defaultListModel, l_index);
             if jexc != 0 { return 0; }
             jm_insertElementAt_2__hOI(l_defaultListModel, l_indexedImageIcon, ji(l_index + 1));
@@ -541,12 +542,12 @@ recursive fn ImageUnifierJPanel__m_jButtonOrderActionPerformed_1__pO(this: i64, 
         var l_last: i64 = ji(l_size - 1);
         if true {
             var l_index: i64 = l_last;
-            var jfirst_N87653 = true;
+            var jfirst_N87659 = true;
             loop {
-                if !jfirst_N87653 {
+                if !jfirst_N87659 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N87653 = false;
+                jfirst_N87659 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_indexedImageIcon: i64 = jm_removeAt_1(l_defaultListModel, l_last);
             if jexc != 0 { break; }
@@ -579,6 +580,7 @@ recursive fn ImageUnifierJPanel__m_setImageProcessorInput_1__pO(this: i64, p_ima
 
 // jclass ImageUnifierJPanel_1 extends ActionListener
 // jfield ImageUnifierJPanel_1 jouter
+// jrefs ImageUnifierJPanel_1 jouter
 // jouter ImageUnifierJPanel_1 ImageUnifierJPanel
 fn ImageUnifierJPanel_1__clinit() -> i64 { return 0; }
 recursive fn ImageUnifierJPanel_1__initFields(this: i64) -> i64 {
@@ -604,6 +606,7 @@ recursive fn ImageUnifierJPanel_1__m_actionPerformed_1__pO(this: i64, p_evt: i64
 
 // jclass ImageUnifierJPanel_2 extends ActionListener
 // jfield ImageUnifierJPanel_2 jouter
+// jrefs ImageUnifierJPanel_2 jouter
 // jouter ImageUnifierJPanel_2 ImageUnifierJPanel
 fn ImageUnifierJPanel_2__clinit() -> i64 { return 0; }
 recursive fn ImageUnifierJPanel_2__initFields(this: i64) -> i64 {
@@ -629,6 +632,7 @@ recursive fn ImageUnifierJPanel_2__m_actionPerformed_1__pO(this: i64, p_evt: i64
 
 // jclass ImageUnifierJPanel_3 extends ActionListener
 // jfield ImageUnifierJPanel_3 jouter
+// jrefs ImageUnifierJPanel_3 jouter
 // jouter ImageUnifierJPanel_3 ImageUnifierJPanel
 fn ImageUnifierJPanel_3__clinit() -> i64 { return 0; }
 recursive fn ImageUnifierJPanel_3__initFields(this: i64) -> i64 {
@@ -654,6 +658,7 @@ recursive fn ImageUnifierJPanel_3__m_actionPerformed_1__pO(this: i64, p_evt: i64
 
 // jclass ImageUnifierJPanel_4 extends ActionListener
 // jfield ImageUnifierJPanel_4 jouter
+// jrefs ImageUnifierJPanel_4 jouter
 // jouter ImageUnifierJPanel_4 ImageUnifierJPanel
 fn ImageUnifierJPanel_4__clinit() -> i64 { return 0; }
 recursive fn ImageUnifierJPanel_4__initFields(this: i64) -> i64 {
@@ -679,6 +684,7 @@ recursive fn ImageUnifierJPanel_4__m_actionPerformed_1__pO(this: i64, p_evt: i64
 
 // jclass ImageUnifierJPanel_5 extends ActionListener
 // jfield ImageUnifierJPanel_5 jouter
+// jrefs ImageUnifierJPanel_5 jouter
 // jouter ImageUnifierJPanel_5 ImageUnifierJPanel
 fn ImageUnifierJPanel_5__clinit() -> i64 { return 0; }
 recursive fn ImageUnifierJPanel_5__initFields(this: i64) -> i64 {
@@ -704,6 +710,7 @@ recursive fn ImageUnifierJPanel_5__m_actionPerformed_1__pO(this: i64, p_evt: i64
 
 // jclass ImageUnifierJPanel_6 extends PropertyChangeListener
 // jfield ImageUnifierJPanel_6 jouter
+// jrefs ImageUnifierJPanel_6 jouter
 // jouter ImageUnifierJPanel_6 ImageUnifierJPanel
 fn ImageUnifierJPanel_6__clinit() -> i64 { return 0; }
 recursive fn ImageUnifierJPanel_6__initFields(this: i64) -> i64 {
@@ -729,6 +736,7 @@ recursive fn ImageUnifierJPanel_6__m_propertyChange_1__pO(this: i64, p_evt: i64)
 
 // jclass ImageUnifierJPanel_7 extends KeyAdapter
 // jfield ImageUnifierJPanel_7 jouter
+// jrefs ImageUnifierJPanel_7 jouter
 // jouter ImageUnifierJPanel_7 ImageUnifierJPanel
 fn ImageUnifierJPanel_7__clinit() -> i64 { return 0; }
 recursive fn ImageUnifierJPanel_7__initFields(this: i64) -> i64 {
@@ -761,6 +769,7 @@ recursive fn ImageUnifierJPanel_7__m_keyTyped_1__pO(this: i64, p_evt: i64) -> i6
 
 // jclass ImageUnifierJPanel_8 extends ActionListener
 // jfield ImageUnifierJPanel_8 jouter
+// jrefs ImageUnifierJPanel_8 jouter
 // jouter ImageUnifierJPanel_8 ImageUnifierJPanel
 fn ImageUnifierJPanel_8__clinit() -> i64 { return 0; }
 recursive fn ImageUnifierJPanel_8__initFields(this: i64) -> i64 {
@@ -786,6 +795,7 @@ recursive fn ImageUnifierJPanel_8__m_actionPerformed_1__pO(this: i64, p_evt: i64
 
 // jclass ImageUnifierJPanel_9 extends ActionListener
 // jfield ImageUnifierJPanel_9 jouter
+// jrefs ImageUnifierJPanel_9 jouter
 // jouter ImageUnifierJPanel_9 ImageUnifierJPanel
 fn ImageUnifierJPanel_9__clinit() -> i64 { return 0; }
 recursive fn ImageUnifierJPanel_9__initFields(this: i64) -> i64 {
@@ -811,6 +821,7 @@ recursive fn ImageUnifierJPanel_9__m_actionPerformed_1__pO(this: i64, p_evt: i64
 
 // jclass ImageUnifierJPanel_10 extends ActionListener
 // jfield ImageUnifierJPanel_10 jouter
+// jrefs ImageUnifierJPanel_10 jouter
 // jouter ImageUnifierJPanel_10 ImageUnifierJPanel
 fn ImageUnifierJPanel_10__clinit() -> i64 { return 0; }
 recursive fn ImageUnifierJPanel_10__initFields(this: i64) -> i64 {
@@ -836,6 +847,7 @@ recursive fn ImageUnifierJPanel_10__m_actionPerformed_1__pO(this: i64, p_evt: i6
 
 // jclass ImageUnifierJPanel_11 extends ActionListener
 // jfield ImageUnifierJPanel_11 jouter
+// jrefs ImageUnifierJPanel_11 jouter
 // jouter ImageUnifierJPanel_11 ImageUnifierJPanel
 fn ImageUnifierJPanel_11__clinit() -> i64 { return 0; }
 recursive fn ImageUnifierJPanel_11__initFields(this: i64) -> i64 {
@@ -861,6 +873,7 @@ recursive fn ImageUnifierJPanel_11__m_actionPerformed_1__pO(this: i64, p_evt: i6
 
 // jclass ImageUnifierJPanel_12 extends ActionListener
 // jfield ImageUnifierJPanel_12 jouter
+// jrefs ImageUnifierJPanel_12 jouter
 // jouter ImageUnifierJPanel_12 ImageUnifierJPanel
 fn ImageUnifierJPanel_12__clinit() -> i64 { return 0; }
 recursive fn ImageUnifierJPanel_12__initFields(this: i64) -> i64 {

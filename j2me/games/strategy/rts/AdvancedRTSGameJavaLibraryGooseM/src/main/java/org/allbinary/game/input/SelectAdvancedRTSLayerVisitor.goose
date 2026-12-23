@@ -17,6 +17,7 @@
 
 // jclass SelectAdvancedRTSLayerVisitor extends Visitor
 // jfield SelectAdvancedRTSLayerVisitor selectedRTSLayersPlayerGameInput
+// jrefs SelectAdvancedRTSLayerVisitor selectedRTSLayersPlayerGameInput
 var SelectAdvancedRTSLayerVisitor__sinit: i64 = 0;
 recursive fn SelectAdvancedRTSLayerVisitor__clinit() -> i64 {
     if jexc != 0 { return 0; }

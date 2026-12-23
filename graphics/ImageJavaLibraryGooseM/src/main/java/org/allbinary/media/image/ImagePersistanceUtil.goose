@@ -9,10 +9,11 @@
 
 // jclass ImagePersistanceUtil extends Object
 // jfield ImagePersistanceUtil logUtil commonStrings
+// jrefs ImagePersistanceUtil logUtil commonStrings
 var ImagePersistanceUtil__sinit: i64 = 0;
 var ImagePersistanceUtil__sv_instance: i64 = 0;
 recursive fn ImagePersistanceUtil__sget_instance() -> i64 { ImagePersistanceUtil__clinit(); return ImagePersistanceUtil__sv_instance; }
-recursive fn ImagePersistanceUtil__sset_instance(v: i64) -> i64 { ImagePersistanceUtil__clinit(); if jexc != 0 { return 0; } ImagePersistanceUtil__sv_instance = v; return v; }
+recursive fn ImagePersistanceUtil__sset_instance(v: i64) -> i64 { ImagePersistanceUtil__clinit(); if jexc != 0 { return 0; } ImagePersistanceUtil__sv_instance = jr_rcSwap(ImagePersistanceUtil__sv_instance, v); return v; }
 recursive fn ImagePersistanceUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImagePersistanceUtil__sinit == 2 { return jr_noClassDef("ImagePersistanceUtil"); }
@@ -25,7 +26,7 @@ recursive fn ImagePersistanceUtil__clinit() -> i64 {
 recursive fn ImagePersistanceUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ImagePersistanceUtil__new_0(); if jexc != 0 { return 0; } ImagePersistanceUtil__sv_instance = jv; }
+    if true { let jv: i64 = ImagePersistanceUtil__new_0(); if jexc != 0 { return 0; } ImagePersistanceUtil__sv_instance = jr_rcSwap(ImagePersistanceUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn ImagePersistanceUtil__initFields(this: i64) -> i64 {
@@ -78,7 +79,7 @@ recursive fn ImagePersistanceUtil__m_saveWithBatik_2__pOO(this: i64, p_file: i64
             if jexc == 0 { jexc = jsave_N69374; }
         }
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(ImagePersistanceUtil__uget_logUtil(this), jr_concat(jr_str("Wrote Image: "), jm_getAbsolutePath_0(l_file)), this, jgetf_SAVE(ImagePersistanceUtil__uget_commonStrings(this)));
+        jm_putF_3__hSOS(ImagePersistanceUtil__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Wrote Image: "), jm_getAbsolutePath_0(l_file)))), this, jgetf_SAVE(ImagePersistanceUtil__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -101,9 +102,9 @@ recursive fn ImagePersistanceUtil__m_saveWithImageIO_2__pOO(this: i64, p_file: i
         loop {
             var l_iter: i64 = ImageIO__s_getImageWritersByFormatName_1__hS(jr_str("jpeg"));
             if jexc != 0 { break; }
-            let jcond_N70470: i64 = jnot(jm_hasNext_0(l_iter));
+            let jcond_N70471: i64 = jnot(jm_hasNext_0(l_iter));
             if jexc != 0 { break; }
-            if jt(jcond_N70470) {
+            if jt(jcond_N70471) {
                 jm_putF_3__hSOS(ImagePersistanceUtil__uget_logUtil(this), jr_str("Unable to save image to jpeg file type."), this, jgetf_SAVE(ImagePersistanceUtil__uget_commonStrings(this)));
                 if jexc != 0 { break; }
                 if true { let jrv: i64 = 0; jretv = jrv; jret = true; break; }
@@ -122,7 +123,7 @@ recursive fn ImagePersistanceUtil__m_saveWithImageIO_2__pOO(this: i64, p_file: i
             if jexc != 0 { break; }
             jm_write_3__hNOO(l_writer, 0, IIOImage__new_3(l_bufferedImage, 0, 0), l_iwp);
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(ImagePersistanceUtil__uget_logUtil(this), jr_concat(jr_str("Wrote Image: "), jm_getAbsolutePath_0(l_file)), this, jgetf_SAVE(ImagePersistanceUtil__uget_commonStrings(this)));
+            jm_putF_3__hSOS(ImagePersistanceUtil__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Wrote Image: "), jm_getAbsolutePath_0(l_file)))), this, jgetf_SAVE(ImagePersistanceUtil__uget_commonStrings(this)));
             if jexc != 0 { break; }
             break;
         }
@@ -136,8 +137,8 @@ recursive fn ImagePersistanceUtil__m_saveWithImageIO_2__pOO(this: i64, p_file: i
         break;
         }
         if true {
-            let jsave_N69881 = jexc;
-            jexc = 0; let jsaveret_N69881 = jret; jret = false;
+            let jsave_N69882 = jexc;
+            jexc = 0; let jsaveret_N69882 = jret; jret = false;
             loop {
                 if jt(jb(l_ios != 0)) {
                     jm_flush_0(l_ios);
@@ -172,7 +173,7 @@ recursive fn ImagePersistanceUtil__m_saveWithImageIO_2__pOO(this: i64, p_file: i
                 if jexc != 0 { return jretv; }
             }
             if jexc != 0 { return jretv; }
-            if jexc == 0 && !jret { jexc = jsave_N69881; jret = jsaveret_N69881; }
+            if jexc == 0 && !jret { jexc = jsave_N69882; jret = jsaveret_N69882; }
         }
         if jexc != 0 || jret { return jretv; }
     return 0;

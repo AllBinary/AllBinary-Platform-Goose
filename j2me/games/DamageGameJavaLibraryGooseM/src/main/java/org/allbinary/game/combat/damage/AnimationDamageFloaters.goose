@@ -17,6 +17,7 @@
 
 // jclass AnimationDamageFloaters extends DamageFloaters
 // jfield AnimationDamageFloaters logUtil layerInterface animationInterfaceArray circularIndexUtil dx dy
+// jrefs AnimationDamageFloaters logUtil layerInterface animationInterfaceArray circularIndexUtil
 var AnimationDamageFloaters__sinit: i64 = 0;
 recursive fn AnimationDamageFloaters__clinit() -> i64 {
     if jexc != 0 { return 0; }

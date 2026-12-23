@@ -17,10 +17,11 @@
 
 // jclass RemoteHighScores extends HighScores
 // jfield RemoteHighScores logUtil enumerationUtil abeClientInformation softwareInformation ascending ASCENDING
+// jrefs RemoteHighScores logUtil enumerationUtil abeClientInformation softwareInformation ascending ASCENDING
 var RemoteHighScores__sinit: i64 = 0;
 var RemoteHighScores__sv_hashTable: i64 = 0;
 recursive fn RemoteHighScores__sget_hashTable() -> i64 { RemoteHighScores__clinit(); return RemoteHighScores__sv_hashTable; }
-recursive fn RemoteHighScores__sset_hashTable(v: i64) -> i64 { RemoteHighScores__clinit(); if jexc != 0 { return 0; } RemoteHighScores__sv_hashTable = v; return v; }
+recursive fn RemoteHighScores__sset_hashTable(v: i64) -> i64 { RemoteHighScores__clinit(); if jexc != 0 { return 0; } RemoteHighScores__sv_hashTable = jr_rcSwap(RemoteHighScores__sv_hashTable, v); return v; }
 recursive fn RemoteHighScores__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if RemoteHighScores__sinit == 2 { return jr_noClassDef("RemoteHighScores"); }
@@ -33,7 +34,7 @@ recursive fn RemoteHighScores__clinit() -> i64 {
 recursive fn RemoteHighScores__clinitBody() -> i64 {
     HighScores__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jm_createHashtable_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } RemoteHighScores__sv_hashTable = jv; }
+    if true { let jv: i64 = jm_createHashtable_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } RemoteHighScores__sv_hashTable = jr_rcSwap(RemoteHighScores__sv_hashTable, jv); }
     return 0;
 }
 recursive fn RemoteHighScores__initFields(this: i64) -> i64 {
@@ -157,9 +158,9 @@ recursive fn RemoteHighScores__m_update_1__pO(this: i64, p_hashtable: i64) -> i6
                 if jexc != 0 { break; }
                 var l_longScore: i64 = Long__s_parseLong_1__hS(l_score);
                 if jexc != 0 { break; }
-                var l_highScore: i64 = HighScore__new_4((-1), l_displayName, 0, l_longScore);
+                var l_highScore: i64 = HighScore__new_4((-1), l_displayName, 0, l_longScore); var jown_highScore: bool = true; defer jr_freeIf(l_highScore, jown_highScore);
                 if jexc != 0 { break; }
-                jm_add_1__hO(jm_getList_0(this), l_highScore);
+                jown_highScore = false; jm_add_1__hO(jm_getList_0(this), l_highScore);
                 if jexc != 0 { break; }
                 }
             }
@@ -176,7 +177,7 @@ recursive fn RemoteHighScores__m_update_1__pO(this: i64, p_hashtable: i64) -> i6
                 let jcond_N72995: i64 = jm_hasMoreElements_1__hO(RemoteHighScores__uget_enumerationUtil(this), l_enumeration); if jexc != 0 || !jt(jcond_N72995) { break; }
                 jasg(l_nextElement, jm_nextElement_1__hO(RemoteHighScores__uget_enumerationUtil(this), l_enumeration));
                 if jexc != 0 { break; }
-                jm_putF_3__hSOS(RemoteHighScores__uget_logUtil(this), jr_concat(l_NEXT_ELEMENT, jr_strOf(l_nextElement)), this, jgetf_PROCESS(l_commonStrings));
+                jm_putF_3__hSOS(RemoteHighScores__uget_logUtil(this), jr_cbE(jr_cbO(jr_cbS(jr_cb(), l_NEXT_ELEMENT), l_nextElement)), this, jgetf_PROCESS(l_commonStrings));
                 if jexc != 0 { break; }
             }
             if jexc != 0 { return 0; }

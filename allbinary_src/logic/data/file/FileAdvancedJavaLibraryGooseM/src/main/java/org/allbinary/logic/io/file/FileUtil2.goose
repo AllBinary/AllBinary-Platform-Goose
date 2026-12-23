@@ -17,10 +17,11 @@
 
 // jclass FileUtil2 extends Object
 // jfield FileUtil2 logUtil commonStrings streamUtil
+// jrefs FileUtil2 logUtil commonStrings streamUtil
 var FileUtil2__sinit: i64 = 0;
 var FileUtil2__sv_instance: i64 = 0;
 recursive fn FileUtil2__sget_instance() -> i64 { FileUtil2__clinit(); return FileUtil2__sv_instance; }
-recursive fn FileUtil2__sset_instance(v: i64) -> i64 { FileUtil2__clinit(); if jexc != 0 { return 0; } FileUtil2__sv_instance = v; return v; }
+recursive fn FileUtil2__sset_instance(v: i64) -> i64 { FileUtil2__clinit(); if jexc != 0 { return 0; } FileUtil2__sv_instance = jr_rcSwap(FileUtil2__sv_instance, v); return v; }
 recursive fn FileUtil2__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if FileUtil2__sinit == 2 { return jr_noClassDef("FileUtil2"); }
@@ -33,7 +34,7 @@ recursive fn FileUtil2__clinit() -> i64 {
 recursive fn FileUtil2__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = FileUtil2__new_0(); if jexc != 0 { return 0; } FileUtil2__sv_instance = jv; }
+    if true { let jv: i64 = FileUtil2__new_0(); if jexc != 0 { return 0; } FileUtil2__sv_instance = jr_rcSwap(FileUtil2__sv_instance, jv); }
     return 0;
 }
 recursive fn FileUtil2__initFields(this: i64) -> i64 {

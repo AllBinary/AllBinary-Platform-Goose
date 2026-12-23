@@ -17,10 +17,11 @@
 
 // jclass AngleIncrementInfo extends Object
 // jfield AngleIncrementInfo angleIncrement DOWN_FRAME UP_FRAME LEFT_FRAME RIGHT_FRAME frameUtil
+// jrefs AngleIncrementInfo DOWN_FRAME UP_FRAME LEFT_FRAME RIGHT_FRAME frameUtil
 var AngleIncrementInfo__sinit: i64 = 0;
 var AngleIncrementInfo__sv_INCREMENT: i64 = 0;
 recursive fn AngleIncrementInfo__sget_INCREMENT() -> i64 { AngleIncrementInfo__clinit(); return AngleIncrementInfo__sv_INCREMENT; }
-recursive fn AngleIncrementInfo__sset_INCREMENT(v: i64) -> i64 { AngleIncrementInfo__clinit(); if jexc != 0 { return 0; } AngleIncrementInfo__sv_INCREMENT = v; return v; }
+recursive fn AngleIncrementInfo__sset_INCREMENT(v: i64) -> i64 { AngleIncrementInfo__clinit(); if jexc != 0 { return 0; } AngleIncrementInfo__sv_INCREMENT = jr_rcSwap(AngleIncrementInfo__sv_INCREMENT, v); return v; }
 recursive fn AngleIncrementInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AngleIncrementInfo__sinit == 2 { return jr_noClassDef("AngleIncrementInfo"); }
@@ -33,7 +34,7 @@ recursive fn AngleIncrementInfo__clinit() -> i64 {
 recursive fn AngleIncrementInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    AngleIncrementInfo__sv_INCREMENT = jr_str("Inc: ");
+    AngleIncrementInfo__sv_INCREMENT = jr_rcSwap(AngleIncrementInfo__sv_INCREMENT, jr_str("Inc: "));
     return 0;
 }
 recursive fn AngleIncrementInfo__initFields(this: i64) -> i64 {
@@ -82,6 +83,7 @@ recursive fn AngleIncrementInfo__m_getAngleIncrement_0(this: i64) -> i64 {
         return AngleIncrementInfo__uget_angleIncrement(this);
     return 0;
 }
+// jnothis AngleIncrementInfo__m_toString_0
 recursive fn AngleIncrementInfo__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return jm_toString_0(jm_appendshort_1__hI(jm_append_1__hS(StringMaker__new_0(), AngleIncrementInfo__sget_INCREMENT()), AngleIncrementInfo__uget_angleIncrement(this)));
@@ -92,24 +94,24 @@ recursive fn AngleIncrementInfo__m_getClosestGeneralDirection_1__pI(this: i64, p
     var l_angle: i64 = p_angle;
         var l_closestDirection: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 360);
         if jexc != 0 { return 0; }
-        let jcond_N67956: i64 = jb(ji(jm_intValue_0(AngleIncrementInfo__uget_UP_FRAME(this)) - l_angle) < ji(jm_intValue_0(l_closestDirection) - l_angle));
+        let jcond_N67957: i64 = jb(ji(jm_intValue_0(AngleIncrementInfo__uget_UP_FRAME(this)) - l_angle) < ji(jm_intValue_0(l_closestDirection) - l_angle));
         if jexc != 0 { return 0; }
-        if jt(jcond_N67956) {
+        if jt(jcond_N67957) {
             l_closestDirection = AngleIncrementInfo__uget_UP_FRAME(this);
         }
-        let jcond_N68080: i64 = jb(ji(jm_intValue_0(AngleIncrementInfo__uget_DOWN_FRAME(this)) - l_angle) < ji(jm_intValue_0(l_closestDirection) - l_angle));
+        let jcond_N68081: i64 = jb(ji(jm_intValue_0(AngleIncrementInfo__uget_DOWN_FRAME(this)) - l_angle) < ji(jm_intValue_0(l_closestDirection) - l_angle));
         if jexc != 0 { return 0; }
-        if jt(jcond_N68080) {
+        if jt(jcond_N68081) {
             l_closestDirection = AngleIncrementInfo__uget_DOWN_FRAME(this);
         }
-        let jcond_N68204: i64 = jb(ji(jm_intValue_0(AngleIncrementInfo__uget_LEFT_FRAME(this)) - l_angle) < ji(jm_intValue_0(l_closestDirection) - l_angle));
+        let jcond_N68205: i64 = jb(ji(jm_intValue_0(AngleIncrementInfo__uget_LEFT_FRAME(this)) - l_angle) < ji(jm_intValue_0(l_closestDirection) - l_angle));
         if jexc != 0 { return 0; }
-        if jt(jcond_N68204) {
+        if jt(jcond_N68205) {
             l_closestDirection = AngleIncrementInfo__uget_LEFT_FRAME(this);
         }
-        let jcond_N68328: i64 = jb(ji(jm_intValue_0(AngleIncrementInfo__uget_RIGHT_FRAME(this)) - l_angle) < ji(jm_intValue_0(l_closestDirection) - l_angle));
+        let jcond_N68329: i64 = jb(ji(jm_intValue_0(AngleIncrementInfo__uget_RIGHT_FRAME(this)) - l_angle) < ji(jm_intValue_0(l_closestDirection) - l_angle));
         if jexc != 0 { return 0; }
-        if jt(jcond_N68328) {
+        if jt(jcond_N68329) {
             l_closestDirection = AngleIncrementInfo__uget_RIGHT_FRAME(this);
         }
         return jm_intValue_0(l_closestDirection);

@@ -17,6 +17,7 @@
 
 // jclass NativeLibraryHelper extends Object
 // jfield NativeLibraryHelper library
+// jrefs NativeLibraryHelper library
 var NativeLibraryHelper__sinit: i64 = 0;
 recursive fn NativeLibraryHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

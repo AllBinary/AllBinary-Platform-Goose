@@ -17,6 +17,7 @@
 
 // jclass PropertiesJPanel extends JPanel
 // jfield PropertiesJPanel rotateJButton copyVerticalJButton leftJButton rotateJPanel angleJTextField workAreaPropertiesJPanel modifierJPanel upJButton jPanel8 downJButton jPanel7 rightJButton copyHorizontalJButton
+// jrefs PropertiesJPanel rotateJButton copyVerticalJButton leftJButton rotateJPanel angleJTextField workAreaPropertiesJPanel modifierJPanel upJButton jPanel8 downJButton jPanel7 rightJButton copyHorizontalJButton
 var PropertiesJPanel__sinit: i64 = 0;
 recursive fn PropertiesJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -90,13 +91,13 @@ recursive fn PropertiesJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         PropertiesJPanel__uset_rightJButton(this, JButton__new_0());
         if jexc != 0 { return 0; }
-        PropertiesJPanel__u_setLayout_1__hO(this, GridLayout__new_2(2, 1));
+        PropertiesJPanel__u_setLayout_1__hO(this, jr_dropArg(GridLayout__new_2(2, 1)));
         if jexc != 0 { return 0; }
-        jm_setLayout_1__hO(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), GridLayout__new_0());
+        jm_setLayout_1__hO(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), jr_dropArg(GridLayout__new_0()));
         if jexc != 0 { return 0; }
         PropertiesJPanel__u_add_1__hO__xComponent(this, PropertiesJPanel__uget_workAreaPropertiesJPanel(this));
         if jexc != 0 { return 0; }
-        jm_setLayout_1__hO(PropertiesJPanel__uget_modifierJPanel(this), GridLayout__new_2(6, 0));
+        jm_setLayout_1__hO(PropertiesJPanel__uget_modifierJPanel(this), jr_dropArg(GridLayout__new_2(6, 0)));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(PropertiesJPanel__uget_copyVerticalJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -110,7 +111,7 @@ recursive fn PropertiesJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_add_1__hO__xComponent(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_copyHorizontalJButton(this));
         if jexc != 0 { return 0; }
-        jm_setLayout_1__hO(PropertiesJPanel__uget_rotateJPanel(this), GridLayout__new_2(1, 2));
+        jm_setLayout_1__hO(PropertiesJPanel__uget_rotateJPanel(this), jr_dropArg(GridLayout__new_2(1, 2)));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(PropertiesJPanel__uget_rotateJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -124,7 +125,7 @@ recursive fn PropertiesJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_add_1__hO__xComponent(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_rotateJPanel(this));
         if jexc != 0 { return 0; }
-        jm_setLayout_1__hO(PropertiesJPanel__uget_jPanel7(this), GridLayout__new_2(1, 2));
+        jm_setLayout_1__hO(PropertiesJPanel__uget_jPanel7(this), jr_dropArg(GridLayout__new_2(1, 2)));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(PropertiesJPanel__uget_upJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -140,7 +141,7 @@ recursive fn PropertiesJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_add_1__hO__xComponent(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_jPanel7(this));
         if jexc != 0 { return 0; }
-        jm_setLayout_1__hO(PropertiesJPanel__uget_jPanel8(this), GridLayout__new_2(1, 2));
+        jm_setLayout_1__hO(PropertiesJPanel__uget_jPanel8(this), jr_dropArg(GridLayout__new_2(1, 2)));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(PropertiesJPanel__uget_leftJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }

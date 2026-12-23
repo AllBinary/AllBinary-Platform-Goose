@@ -17,6 +17,7 @@
 
 // jclass BasicVelocityProperties extends Object implements BasicVelocityInterface
 // jfield BasicVelocityProperties logUtil velocityXBasicDecimal velocityYBasicDecimal velocityZBasicDecimal axisMathVectorUtil directionUtil
+// jrefs BasicVelocityProperties logUtil velocityXBasicDecimal velocityYBasicDecimal velocityZBasicDecimal axisMathVectorUtil directionUtil
 var BasicVelocityProperties__sinit: i64 = 0;
 recursive fn BasicVelocityProperties__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -218,6 +219,7 @@ recursive fn BasicVelocityProperties__m_addVelocityi_3__pLII(this: i64, p_magnit
         if jexc != 0 { return 0; }
     return 0;
 }
+// jnothis BasicVelocityProperties__m_toString_0
 recursive fn BasicVelocityProperties__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();

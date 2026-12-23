@@ -17,6 +17,7 @@
 
 // jclass TransformInfoBasic extends AbContext implements TransformInfoHttpInterface
 // jfield TransformInfoBasic storeFrontInterface
+// jrefs TransformInfoBasic storeFrontInterface
 var TransformInfoBasic__sinit: i64 = 0;
 recursive fn TransformInfoBasic__clinit() -> i64 {
     if jexc != 0 { return 0; }

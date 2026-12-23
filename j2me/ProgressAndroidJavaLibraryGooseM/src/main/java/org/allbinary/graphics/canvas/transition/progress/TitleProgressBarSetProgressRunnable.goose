@@ -17,6 +17,7 @@
 
 // jclass TitleProgressBarSetProgressRunnable extends ProgressRunnable
 // jfield TitleProgressBarSetProgressRunnable logUtil
+// jrefs TitleProgressBarSetProgressRunnable logUtil
 var TitleProgressBarSetProgressRunnable__sinit: i64 = 0;
 recursive fn TitleProgressBarSetProgressRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,10 +17,11 @@
 
 // jclass BasicGroupItemsEntityFactory extends Object
 // jfield BasicGroupItemsEntityFactory logUtil
+// jrefs BasicGroupItemsEntityFactory logUtil
 var BasicGroupItemsEntityFactory__sinit: i64 = 0;
 var BasicGroupItemsEntityFactory__sv_instance: i64 = 0;
 recursive fn BasicGroupItemsEntityFactory__sget_instance() -> i64 { BasicGroupItemsEntityFactory__clinit(); return BasicGroupItemsEntityFactory__sv_instance; }
-recursive fn BasicGroupItemsEntityFactory__sset_instance(v: i64) -> i64 { BasicGroupItemsEntityFactory__clinit(); if jexc != 0 { return 0; } BasicGroupItemsEntityFactory__sv_instance = v; return v; }
+recursive fn BasicGroupItemsEntityFactory__sset_instance(v: i64) -> i64 { BasicGroupItemsEntityFactory__clinit(); if jexc != 0 { return 0; } BasicGroupItemsEntityFactory__sv_instance = jr_rcSwap(BasicGroupItemsEntityFactory__sv_instance, v); return v; }
 recursive fn BasicGroupItemsEntityFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicGroupItemsEntityFactory__sinit == 2 { return jr_noClassDef("BasicGroupItemsEntityFactory"); }
@@ -33,7 +34,7 @@ recursive fn BasicGroupItemsEntityFactory__clinit() -> i64 {
 recursive fn BasicGroupItemsEntityFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicGroupItemsEntityFactory__new_0(); if jexc != 0 { return 0; } BasicGroupItemsEntityFactory__sv_instance = jv; }
+    if true { let jv: i64 = BasicGroupItemsEntityFactory__new_0(); if jexc != 0 { return 0; } BasicGroupItemsEntityFactory__sv_instance = jr_rcSwap(BasicGroupItemsEntityFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn BasicGroupItemsEntityFactory__initFields(this: i64) -> i64 {

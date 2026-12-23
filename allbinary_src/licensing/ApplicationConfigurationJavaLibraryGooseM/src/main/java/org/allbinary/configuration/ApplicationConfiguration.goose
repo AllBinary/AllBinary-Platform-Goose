@@ -3,10 +3,11 @@
 
 // jclass ApplicationConfiguration extends Object
 // jfield ApplicationConfiguration logUtil fullscreen showTitleBar progressBarView FILE
+// jrefs ApplicationConfiguration logUtil FILE
 var ApplicationConfiguration__sinit: i64 = 0;
 var ApplicationConfiguration__sv_instance: i64 = 0;
 recursive fn ApplicationConfiguration__sget_instance() -> i64 { ApplicationConfiguration__clinit(); return ApplicationConfiguration__sv_instance; }
-recursive fn ApplicationConfiguration__sset_instance(v: i64) -> i64 { ApplicationConfiguration__clinit(); if jexc != 0 { return 0; } ApplicationConfiguration__sv_instance = v; return v; }
+recursive fn ApplicationConfiguration__sset_instance(v: i64) -> i64 { ApplicationConfiguration__clinit(); if jexc != 0 { return 0; } ApplicationConfiguration__sv_instance = jr_rcSwap(ApplicationConfiguration__sv_instance, v); return v; }
 recursive fn ApplicationConfiguration__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ApplicationConfiguration__sinit == 2 { return jr_noClassDef("ApplicationConfiguration"); }
@@ -19,7 +20,7 @@ recursive fn ApplicationConfiguration__clinit() -> i64 {
 recursive fn ApplicationConfiguration__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } ApplicationConfiguration__sv_instance = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } ApplicationConfiguration__sv_instance = jr_rcSwap(ApplicationConfiguration__sv_instance, jv); }
     return 0;
 }
 recursive fn ApplicationConfiguration__initFields(this: i64) -> i64 {
@@ -124,7 +125,7 @@ recursive fn ApplicationConfiguration__m_read_0(this: i64) -> i64 {
             jthrow(Exception__new_1(jr_str("Invalid ShowTitleBar ActivityConfiguration")));
             if jexc != 0 { return 0; }
         }
-        jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str("Read Configuration: "), jm_toString_0(this)), this, jr_str("read"));
+        jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Read Configuration: "), jm_toString_0(this)))), this, jr_str("read"));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -133,7 +134,7 @@ recursive fn ApplicationConfiguration__m_write_0(this: i64) -> i64 {
         var l_closeable: i64 = NullCloseable__sget_NULL_CLOSEABLE();
         if jexc != 0 { return 0; }
         loop {
-            jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str("Write Configuration: "), jm_toString_0(this)), this, jr_str("write"));
+            jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Write Configuration: "), jm_toString_0(this)))), this, jr_str("write"));
             if jexc != 0 { break; }
             var l_fileInputStreamFactory: i64 = FileStreamFactory__s_getInstance_0();
             if jexc != 0 { break; }
@@ -142,27 +143,27 @@ recursive fn ApplicationConfiguration__m_write_0(this: i64) -> i64 {
             var l_dataOutputStream: i64 = AbDataOutputStream__new_1(l_fileOutputStream);
             if jexc != 0 { break; }
             l_closeable = l_dataOutputStream;
-            let jcond_N73756: i64 = jm_isFullscreen_0(this);
+            let jcond_N73758: i64 = jm_isFullscreen_0(this);
             if jexc != 0 { break; }
-            if jt(jcond_N73756) {
+            if jt(jcond_N73758) {
                 jm_writeInt_1__hI(l_dataOutputStream, 1);
                 if jexc != 0 { break; }
             } else {
                 jm_writeInt_1__hI(l_dataOutputStream, 0);
                 if jexc != 0 { break; }
             }
-            let jcond_N73850: i64 = jm_isProgressBarView_0(this);
+            let jcond_N73852: i64 = jm_isProgressBarView_0(this);
             if jexc != 0 { break; }
-            if jt(jcond_N73850) {
+            if jt(jcond_N73852) {
                 jm_writeInt_1__hI(l_dataOutputStream, 1);
                 if jexc != 0 { break; }
             } else {
                 jm_writeInt_1__hI(l_dataOutputStream, 0);
                 if jexc != 0 { break; }
             }
-            let jcond_N73944: i64 = jm_isShowTitleBar_0(this);
+            let jcond_N73946: i64 = jm_isShowTitleBar_0(this);
             if jexc != 0 { break; }
-            if jt(jcond_N73944) {
+            if jt(jcond_N73946) {
                 jm_writeInt_1__hI(l_dataOutputStream, 1);
                 if jexc != 0 { break; }
             } else {
@@ -183,11 +184,11 @@ recursive fn ApplicationConfiguration__m_write_0(this: i64) -> i64 {
         break;
         }
         if true {
-            let jsave_N73377 = jexc;
+            let jsave_N73378 = jexc;
             jexc = 0;
             jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable);
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N73377; }
+            if jexc == 0 { jexc = jsave_N73378; }
         }
         if jexc != 0 { return 0; }
     return 0;
@@ -195,26 +196,26 @@ recursive fn ApplicationConfiguration__m_write_0(this: i64) -> i64 {
 recursive fn ApplicationConfiguration__m_update_1__pO(this: i64, p_gameFeature: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_gameFeature: i64 = p_gameFeature;
-        let jcond_N74144: i64 = jb(l_gameFeature == jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()));
+        let jcond_N74146: i64 = jb(l_gameFeature == jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74144) {
+        if jt(jcond_N74146) {
             var l_features: i64 = Features__s_getInstance_0();
             if jexc != 0 { return 0; }
-            let jcond_N74252: i64 = jm_isFeature_1__hO(l_features, l_gameFeature);
+            let jcond_N74254: i64 = jm_isFeature_1__hO(l_features, l_gameFeature);
             if jexc != 0 { return 0; }
-            if jt(jcond_N74252) {
-                let jcond_N74367: i64 = jnot(jm_isFullscreen_0(this));
+            if jt(jcond_N74254) {
+                let jcond_N74369: i64 = jnot(jm_isFullscreen_0(this));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N74367) {
+                if jt(jcond_N74369) {
                     jm_setFullscreen_1__hZ(this, 1);
                     if jexc != 0 { return 0; }
                     jm_write_0(this);
                     if jexc != 0 { return 0; }
                 }
             } else {
-                let jcond_N74291: i64 = jm_isFullscreen_0(this);
+                let jcond_N74293: i64 = jm_isFullscreen_0(this);
                 if jexc != 0 { return 0; }
-                if jt(jcond_N74291) {
+                if jt(jcond_N74293) {
                     jm_setFullscreen_1__hZ(this, 0);
                     if jexc != 0 { return 0; }
                     jm_write_0(this);

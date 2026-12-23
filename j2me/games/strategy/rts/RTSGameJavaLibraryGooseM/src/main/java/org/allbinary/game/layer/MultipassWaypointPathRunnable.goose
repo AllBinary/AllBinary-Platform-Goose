@@ -17,6 +17,7 @@
 
 // jclass MultipassWaypointPathRunnable extends WaypointPathRunnableBase
 // jfield MultipassWaypointPathRunnable logUtil basicArrayListUtil multipassState done list pathFindingInfo FIRST_RUNNABLE SECOND_RUNNABLE END_RUNNABLE ALREADY_ENDED_RUNNABLE currentPassRunnable
+// jrefs MultipassWaypointPathRunnable logUtil basicArrayListUtil multipassState list pathFindingInfo FIRST_RUNNABLE SECOND_RUNNABLE END_RUNNABLE ALREADY_ENDED_RUNNABLE currentPassRunnable
 var MultipassWaypointPathRunnable__sinit: i64 = 0;
 recursive fn MultipassWaypointPathRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -240,6 +241,7 @@ recursive fn MultipassWaypointPathRunnable__m_processEndRunnable_0(this: i64) ->
 
 // jclass FirstRunnable extends ARunnable
 // jfield FirstRunnable jouter multipassWaypointPathRunnable
+// jrefs FirstRunnable jouter multipassWaypointPathRunnable
 // jouter FirstRunnable MultipassWaypointPathRunnable
 var FirstRunnable__sinit: i64 = 0;
 recursive fn FirstRunnable__clinit() -> i64 {
@@ -287,6 +289,7 @@ recursive fn FirstRunnable__m_run_0(this: i64) -> i64 {
 
 // jclass SecondRunnable extends ARunnable
 // jfield SecondRunnable jouter multipassWaypointPathRunnable
+// jrefs SecondRunnable jouter multipassWaypointPathRunnable
 // jouter SecondRunnable MultipassWaypointPathRunnable
 var SecondRunnable__sinit: i64 = 0;
 recursive fn SecondRunnable__clinit() -> i64 {
@@ -334,6 +337,7 @@ recursive fn SecondRunnable__m_run_0(this: i64) -> i64 {
 
 // jclass EndRunnable extends ARunnable
 // jfield EndRunnable jouter multipassWaypointPathRunnable
+// jrefs EndRunnable jouter multipassWaypointPathRunnable
 // jouter EndRunnable MultipassWaypointPathRunnable
 var EndRunnable__sinit: i64 = 0;
 recursive fn EndRunnable__clinit() -> i64 {
@@ -381,6 +385,7 @@ recursive fn EndRunnable__m_run_0(this: i64) -> i64 {
 
 // jclass MultipassWaypointPathRunnable_1 extends ARunnable
 // jfield MultipassWaypointPathRunnable_1 jouter
+// jrefs MultipassWaypointPathRunnable_1 jouter
 // jouter MultipassWaypointPathRunnable_1 MultipassWaypointPathRunnable
 fn MultipassWaypointPathRunnable_1__clinit() -> i64 { return 0; }
 recursive fn MultipassWaypointPathRunnable_1__initFields(this: i64) -> i64 {

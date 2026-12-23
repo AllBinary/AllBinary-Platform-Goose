@@ -17,6 +17,7 @@
 
 // jclass InitInfoDocument extends Object
 // jfield InitInfoDocument initInfoDocument
+// jrefs InitInfoDocument initInfoDocument
 var InitInfoDocument__sinit: i64 = 0;
 recursive fn InitInfoDocument__clinit() -> i64 {
     if jexc != 0 { return 0; }

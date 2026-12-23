@@ -17,10 +17,11 @@
 
 // jclass BasicUserRoleFactory extends Object
 // jfield BasicUserRoleFactory INACTIVITYTIMEOUT CUSTOMERTIMEOUT CUSTOMERMAXSESSIONTIME MAXSESSIONTIME INSTALLER ADMINISTRATOR CUSTOMER SUBSCRIBERCUSTOMER WHOLESALECUSTOMER STOREMANAGER PRODUCTMANAGER CUSTOMERMANAGER PAYMENTMANAGER ORDERMANAGER WEBMANAGER REVIEWER SHIPPING ADJUSTER WORKFLOWEDITOR WIZARD VIEWEDITOR
+// jrefs BasicUserRoleFactory INSTALLER ADMINISTRATOR CUSTOMER SUBSCRIBERCUSTOMER WHOLESALECUSTOMER STOREMANAGER PRODUCTMANAGER CUSTOMERMANAGER PAYMENTMANAGER ORDERMANAGER WEBMANAGER REVIEWER SHIPPING ADJUSTER WORKFLOWEDITOR WIZARD VIEWEDITOR
 var BasicUserRoleFactory__sinit: i64 = 0;
 var BasicUserRoleFactory__sv_instance: i64 = 0;
 recursive fn BasicUserRoleFactory__sget_instance() -> i64 { BasicUserRoleFactory__clinit(); return BasicUserRoleFactory__sv_instance; }
-recursive fn BasicUserRoleFactory__sset_instance(v: i64) -> i64 { BasicUserRoleFactory__clinit(); if jexc != 0 { return 0; } BasicUserRoleFactory__sv_instance = v; return v; }
+recursive fn BasicUserRoleFactory__sset_instance(v: i64) -> i64 { BasicUserRoleFactory__clinit(); if jexc != 0 { return 0; } BasicUserRoleFactory__sv_instance = jr_rcSwap(BasicUserRoleFactory__sv_instance, v); return v; }
 recursive fn BasicUserRoleFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicUserRoleFactory__sinit == 2 { return jr_noClassDef("BasicUserRoleFactory"); }
@@ -33,7 +34,7 @@ recursive fn BasicUserRoleFactory__clinit() -> i64 {
 recursive fn BasicUserRoleFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicUserRoleFactory__new_0(); if jexc != 0 { return 0; } BasicUserRoleFactory__sv_instance = jv; }
+    if true { let jv: i64 = BasicUserRoleFactory__new_0(); if jexc != 0 { return 0; } BasicUserRoleFactory__sv_instance = jr_rcSwap(BasicUserRoleFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn BasicUserRoleFactory__initFields(this: i64) -> i64 {

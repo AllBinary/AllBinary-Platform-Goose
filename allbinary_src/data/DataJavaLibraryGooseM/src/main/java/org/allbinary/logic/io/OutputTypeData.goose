@@ -17,10 +17,11 @@
 
 // jclass OutputTypeData extends Object
 // jfield OutputTypeData NAME
+// jrefs OutputTypeData NAME
 var OutputTypeData__sinit: i64 = 0;
 var OutputTypeData__sv_instance: i64 = 0;
 recursive fn OutputTypeData__sget_instance() -> i64 { OutputTypeData__clinit(); return OutputTypeData__sv_instance; }
-recursive fn OutputTypeData__sset_instance(v: i64) -> i64 { OutputTypeData__clinit(); if jexc != 0 { return 0; } OutputTypeData__sv_instance = v; return v; }
+recursive fn OutputTypeData__sset_instance(v: i64) -> i64 { OutputTypeData__clinit(); if jexc != 0 { return 0; } OutputTypeData__sv_instance = jr_rcSwap(OutputTypeData__sv_instance, v); return v; }
 recursive fn OutputTypeData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if OutputTypeData__sinit == 2 { return jr_noClassDef("OutputTypeData"); }
@@ -33,7 +34,7 @@ recursive fn OutputTypeData__clinit() -> i64 {
 recursive fn OutputTypeData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = OutputTypeData__new_0(); if jexc != 0 { return 0; } OutputTypeData__sv_instance = jv; }
+    if true { let jv: i64 = OutputTypeData__new_0(); if jexc != 0 { return 0; } OutputTypeData__sv_instance = jr_rcSwap(OutputTypeData__sv_instance, jv); }
     return 0;
 }
 recursive fn OutputTypeData__initFields(this: i64) -> i64 {

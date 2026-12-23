@@ -17,6 +17,7 @@
 
 // jclass RunnableCanvasSingleThreadStartRunnable extends GameRunnable
 // jfield RunnableCanvasSingleThreadStartRunnable logUtil runnableCanvas
+// jrefs RunnableCanvasSingleThreadStartRunnable logUtil runnableCanvas
 var RunnableCanvasSingleThreadStartRunnable__sinit: i64 = 0;
 recursive fn RunnableCanvasSingleThreadStartRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }

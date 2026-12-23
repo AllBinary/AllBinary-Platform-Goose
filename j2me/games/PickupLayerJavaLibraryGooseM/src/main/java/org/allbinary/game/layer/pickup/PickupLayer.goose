@@ -17,6 +17,7 @@
 
 // jclass PickupLayer extends MultiPlayerGameLayer implements PickedUpLayerInterface PickupableInterface
 // jfield PickupLayer pickedUpLayerInterfaceFactoryInterface destroyed animationInterface
+// jrefs PickupLayer pickedUpLayerInterfaceFactoryInterface animationInterface
 var PickupLayer__sinit: i64 = 0;
 recursive fn PickupLayer__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,10 +17,11 @@
 
 // jclass PathCacheFactory extends Object
 // jfield PathCacheFactory basicArrayListUtil hashtable
+// jrefs PathCacheFactory basicArrayListUtil hashtable
 var PathCacheFactory__sinit: i64 = 0;
 var PathCacheFactory__sv_pathFactory: i64 = 0;
 recursive fn PathCacheFactory__sget_pathFactory() -> i64 { PathCacheFactory__clinit(); return PathCacheFactory__sv_pathFactory; }
-recursive fn PathCacheFactory__sset_pathFactory(v: i64) -> i64 { PathCacheFactory__clinit(); if jexc != 0 { return 0; } PathCacheFactory__sv_pathFactory = v; return v; }
+recursive fn PathCacheFactory__sset_pathFactory(v: i64) -> i64 { PathCacheFactory__clinit(); if jexc != 0 { return 0; } PathCacheFactory__sv_pathFactory = jr_rcSwap(PathCacheFactory__sv_pathFactory, v); return v; }
 recursive fn PathCacheFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PathCacheFactory__sinit == 2 { return jr_noClassDef("PathCacheFactory"); }
@@ -33,7 +34,7 @@ recursive fn PathCacheFactory__clinit() -> i64 {
 recursive fn PathCacheFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PathCacheFactory__new_0(); if jexc != 0 { return 0; } PathCacheFactory__sv_pathFactory = jv; }
+    if true { let jv: i64 = PathCacheFactory__new_0(); if jexc != 0 { return 0; } PathCacheFactory__sv_pathFactory = jr_rcSwap(PathCacheFactory__sv_pathFactory, jv); }
     return 0;
 }
 recursive fn PathCacheFactory__initFields(this: i64) -> i64 {

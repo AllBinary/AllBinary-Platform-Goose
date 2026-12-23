@@ -17,6 +17,7 @@
 
 // jclass OrderHistoryFactory extends Object
 // jfield OrderHistoryFactory logUtil
+// jrefs OrderHistoryFactory logUtil
 var OrderHistoryFactory__sinit: i64 = 0;
 recursive fn OrderHistoryFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,10 +17,11 @@
 
 // jclass GenericProfileActionScript extends DefaultMutableTreeNode implements ProfileActionScriptNodeInterface
 // jfield GenericProfileActionScript logUtil commonStrings genericProfileActionJPanel profileActionConditionInterfaceVector
+// jrefs GenericProfileActionScript logUtil commonStrings genericProfileActionJPanel profileActionConditionInterfaceVector
 var GenericProfileActionScript__sinit: i64 = 0;
 var GenericProfileActionScript__sv_NAME: i64 = 0;
 recursive fn GenericProfileActionScript__sget_NAME() -> i64 { GenericProfileActionScript__clinit(); return GenericProfileActionScript__sv_NAME; }
-recursive fn GenericProfileActionScript__sset_NAME(v: i64) -> i64 { GenericProfileActionScript__clinit(); if jexc != 0 { return 0; } GenericProfileActionScript__sv_NAME = v; return v; }
+recursive fn GenericProfileActionScript__sset_NAME(v: i64) -> i64 { GenericProfileActionScript__clinit(); if jexc != 0 { return 0; } GenericProfileActionScript__sv_NAME = jr_rcSwap(GenericProfileActionScript__sv_NAME, v); return v; }
 recursive fn GenericProfileActionScript__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GenericProfileActionScript__sinit == 2 { return jr_noClassDef("GenericProfileActionScript"); }
@@ -33,7 +34,7 @@ recursive fn GenericProfileActionScript__clinit() -> i64 {
 recursive fn GenericProfileActionScript__clinitBody() -> i64 {
     DefaultMutableTreeNode__clinit();
     if jexc != 0 { return 0; }
-    GenericProfileActionScript__sv_NAME = jr_str("Root");
+    GenericProfileActionScript__sv_NAME = jr_rcSwap(GenericProfileActionScript__sv_NAME, jr_str("Root"));
     return 0;
 }
 recursive fn GenericProfileActionScript__initFields(this: i64) -> i64 {
@@ -52,7 +53,7 @@ recursive fn GenericProfileActionScript__init_2(this: i64, p_genericProfileActio
         GenericProfileActionScript__initFields(this);
         if jexc != 0 { return 0; }
         GenericProfileActionScript__uset_genericProfileActionJPanel(this, l_genericProfileActionJPanel);
-        jm_setProfileActionConditionInterfaceVector_1__hO(this, BasicArrayListD__new_0());
+        jm_setProfileActionConditionInterfaceVector_1__hO(this, jr_dropArg(BasicArrayListD__new_0()));
         if jexc != 0 { return 0; }
         var l_actionScriptNode: i64 = DomSearchHelper__s_getNode_2__hSO(GenericProfileActionData__sget_SCRIPT(), jm_getChildNodes_0(l_node));
         if jexc != 0 { return 0; }
@@ -61,18 +62,18 @@ recursive fn GenericProfileActionScript__init_2(this: i64, p_genericProfileActio
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N71786 = true;
+                var jfirst_N71787 = true;
                 loop {
-                    if !jfirst_N71786 {
+                    if !jfirst_N71787 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71786 = false;
-                    let jcond_N71964: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N71964) { break; }
+                    jfirst_N71787 = false;
+                    let jcond_N71965: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N71965) { break; }
                 var l_actionConditionNode: i64 = jm_item_1__hI(l_nodeList, l_index);
                 if jexc != 0 { break; }
-                let jcond_N71856: i64 = jb(jm_getNodeType_0(l_actionConditionNode) == Node__sget_ELEMENT_NODE());
+                let jcond_N71857: i64 = jb(jm_getNodeType_0(l_actionConditionNode) == Node__sget_ELEMENT_NODE());
                 if jexc != 0 { break; }
-                if jt(jcond_N71856) {
+                if jt(jcond_N71857) {
                     jm_addCondition_1__hO(this, ProfileActionScriptConditionFactory__s_getInstance_1__hO(l_actionConditionNode));
                     if jexc != 0 { break; }
                 }
@@ -101,7 +102,7 @@ recursive fn GenericProfileActionScript__init_1(this: i64, p_genericProfileActio
     GenericProfileActionScript__initFields(this);
     if jexc != 0 { return 0; }
         GenericProfileActionScript__uset_genericProfileActionJPanel(this, l_genericProfileActionJPanel);
-        jm_setProfileActionConditionInterfaceVector_1__hO(this, BasicArrayListD__new_0());
+        jm_setProfileActionConditionInterfaceVector_1__hO(this, jr_dropArg(BasicArrayListD__new_0()));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -139,7 +140,7 @@ recursive fn GenericProfileActionScript__m_toHashMap_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(GenericProfileActionScript__uget_logUtil(this), jr_concat(jr_str("HashMap: "), jm_toString_0(l_hashMap)), this, jr_str("toHashMap()"));
+        jm_putF_3__hSOS(GenericProfileActionScript__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "HashMap: "), jm_toString_0(l_hashMap)))), this, jr_str("toHashMap()"));
         if jexc != 0 { return 0; }
         return l_hashMap;
     return 0;
@@ -166,12 +167,12 @@ recursive fn GenericProfileActionScript__m_toXmlNode_1__pO(this: i64, p_document
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73071 = true;
+            var jfirst_N73074 = true;
             loop {
-                if !jfirst_N73071 {
+                if !jfirst_N73074 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73071 = false;
+                jfirst_N73074 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_profileActionConditionInterface: i64 = jm_get_1__hI(l_vector, l_index);
             if jexc != 0 { break; }

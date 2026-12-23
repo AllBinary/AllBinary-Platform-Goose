@@ -19,7 +19,7 @@
 var FeaturedAnimationInterfaceFactoryInterfaceFactory__sinit: i64 = 0;
 var FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE: i64 = 0;
 recursive fn FeaturedAnimationInterfaceFactoryInterfaceFactory__sget_INSTANCE() -> i64 { FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit(); return FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE; }
-recursive fn FeaturedAnimationInterfaceFactoryInterfaceFactory__sset_INSTANCE(v: i64) -> i64 { FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit(); if jexc != 0 { return 0; } FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE = v; return v; }
+recursive fn FeaturedAnimationInterfaceFactoryInterfaceFactory__sset_INSTANCE(v: i64) -> i64 { FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit(); if jexc != 0 { return 0; } FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE = jr_rcSwap(FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE, v); return v; }
 recursive fn FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if FeaturedAnimationInterfaceFactoryInterfaceFactory__sinit == 2 { return jr_noClassDef("FeaturedAnimationInterfaceFactoryInterfaceFactory"); }
@@ -32,7 +32,7 @@ recursive fn FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit() -> i64 
 recursive fn FeaturedAnimationInterfaceFactoryInterfaceFactory__clinitBody() -> i64 {
     FeaturedResourceFactory__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = FeaturedAnimationInterfaceFactoryInterfaceFactory__new_0(); if jexc != 0 { return 0; } FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE = jv; }
+    if true { let jv: i64 = FeaturedAnimationInterfaceFactoryInterfaceFactory__new_0(); if jexc != 0 { return 0; } FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE = jr_rcSwap(FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE, jv); }
     return 0;
 }
 recursive fn FeaturedAnimationInterfaceFactoryInterfaceFactory__initFields(this: i64) -> i64 {
@@ -104,7 +104,7 @@ recursive fn FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY
             }
         }
         if jexc != 0 { return 0; }
-        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("No rectangle available for current feature selection or Resource: ")), l_resource))));
+        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("No rectangle available for current feature selection or Resource: ")), l_resource))));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -133,34 +133,34 @@ recursive fn FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimat
         var l_animationInterfaceFactoryInterface: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70351 = true;
+            var jfirst_N70352 = true;
             loop {
-                if !jfirst_N70351 {
+                if !jfirst_N70352 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70351 = false;
+                jfirst_N70352 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_featureInterface, jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }
-            let jcond_N70428: i64 = jm_isFeature_0(l_featureInterface);
+            let jcond_N70429: i64 = jm_isFeature_0(l_featureInterface);
             if jexc != 0 { break; }
-            if jt(jcond_N70428) {
+            if jt(jcond_N70429) {
                 jm_add_1__hO(l_resourceTypeAvailableList, l_featureInterface);
                 if jexc != 0 { break; }
                 jasg(l_animationInterfaceFactoryInterface, jm_getBasicAnimationInterfaceFactoryInstance_1__hS(l_featureInterface, l_resource));
                 if jexc != 0 { break; }
-                let jcond_N70541: i64 = jb(l_animationInterfaceFactoryInterface != NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY());
+                let jcond_N70542: i64 = jb(l_animationInterfaceFactoryInterface != NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY());
                 if jexc != 0 { break; }
-                if jt(jcond_N70541) {
+                if jt(jcond_N70542) {
                     return l_animationInterfaceFactoryInterface;
                 }
             }
             }
         }
         if jexc != 0 { return 0; }
-        let jcond_N70675: i64 = jb(jm_size_0(l_resourceTypeAvailableList) > 0);
+        let jcond_N70676: i64 = jb(jm_size_0(l_resourceTypeAvailableList) > 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N70675) {
+        if jt(jcond_N70676) {
             var l_NO_ANIMATION_AVAILABLE_FROM: i64 = jr_str("No animation available from: ");
             var l_FOR_FACTORIES: i64 = jr_str(" factories: ");
             var l_FOR_RESOURCE: i64 = jr_str(" for Resource: ");
@@ -182,12 +182,12 @@ recursive fn FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimat
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N71764 = true;
+                var jfirst_N71765 = true;
                 loop {
-                    if !jfirst_N71764 {
+                    if !jfirst_N71765 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71764 = false;
+                    jfirst_N71765 = false;
                     if !jt(jb(l_index < l_size2)) { break; }
                 jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_get_1__hI(l_resourceTypeAvailableList, l_index)));
                 if jexc != 0 { break; }
@@ -202,20 +202,20 @@ recursive fn FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimat
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N72038 = true;
+                var jfirst_N72039 = true;
                 loop {
-                    if !jfirst_N72038 {
+                    if !jfirst_N72039 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N72038 = false;
+                    jfirst_N72039 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
                 if jexc != 0 { break; }
                 jasg(l_featureInterface, jr_aget(jgetf_objectArray(l_list), l_index));
                 if jexc != 0 { break; }
-                let jcond_N72170: i64 = jm_isFeature_0(l_featureInterface);
+                let jcond_N72171: i64 = jm_isFeature_0(l_featureInterface);
                 if jexc != 0 { break; }
-                if jt(jcond_N72170) {
+                if jt(jcond_N72171) {
                     jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_featureInterface));
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, l_HAS_KEY);
@@ -235,12 +235,12 @@ recursive fn FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimat
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N70766 = true;
+                var jfirst_N70767 = true;
                 loop {
-                    if !jfirst_N70766 {
+                    if !jfirst_N70767 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N70766 = false;
+                    jfirst_N70767 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jasg(l_featureInterface, jr_aget(jgetf_objectArray(l_list), l_index));
                 if jexc != 0 { break; }

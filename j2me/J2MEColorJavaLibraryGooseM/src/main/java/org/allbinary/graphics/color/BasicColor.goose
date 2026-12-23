@@ -17,6 +17,7 @@
 
 // jclass BasicColor extends Object
 // jfield BasicColor name value redComponent greenComponent blueComponent alphaComponent red green blue alpha
+// jrefs BasicColor name
 var BasicColor__sinit: i64 = 0;
 recursive fn BasicColor__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -94,6 +95,7 @@ recursive fn BasicColor__m_toInt_0(this: i64) -> i64 {
         return BasicColor__uget_value(this);
     return 0;
 }
+// jnothis BasicColor__m_toString_0
 recursive fn BasicColor__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();

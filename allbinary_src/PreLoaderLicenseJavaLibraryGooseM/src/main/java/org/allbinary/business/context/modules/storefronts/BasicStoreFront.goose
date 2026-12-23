@@ -17,6 +17,7 @@
 
 // jclass BasicStoreFront extends Object implements BasicStoreFrontInterface
 // jfield BasicStoreFront name userName basketName homeHostName homeHostNamePath hostName hostNamePath testHomeHostName testHomeHostNamePath testHostName testHostNamePath imagePath staticPath categoryPath inventoryControl subStores tagLocation packageLocation ftp ftpPath ftpUserName ftpPassword testFtp testFtpPath testFtpUserName testFtpPassword timeCreated lastModified
+// jrefs BasicStoreFront name userName basketName homeHostName homeHostNamePath hostName hostNamePath testHomeHostName testHomeHostNamePath testHostName testHostNamePath imagePath staticPath categoryPath inventoryControl subStores tagLocation packageLocation ftp ftpPath ftpUserName ftpPassword testFtp testFtpPath testFtpUserName testFtpPassword timeCreated lastModified
 var BasicStoreFront__sinit: i64 = 0;
 recursive fn BasicStoreFront__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -128,7 +129,7 @@ recursive fn BasicStoreFront__new_1(p_storeHashMap: i64) -> i64 {
 }
 recursive fn BasicStoreFront__m_getTestHtmlPath_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        return jr_concat(URLGLOBALS__s_getTestHtmlPath_0(), jm_getCurrentHostNamePath_0(this));
+        return jr_cbE(jr_cbS(jr_cbS(jr_cb(), URLGLOBALS__s_getTestHtmlPath_0()), jm_getCurrentHostNamePath_0(this)));
     return 0;
 }
 recursive fn BasicStoreFront__m_getCurrentHostName_0(this: i64) -> i64 {
@@ -264,9 +265,9 @@ recursive fn BasicStoreFront__m_getInventoryControl_0(this: i64) -> i64 {
 recursive fn BasicStoreFront__m_getSubStores_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            var l_tokenizer: i64 = Tokenizer__new_1(jgetf_SEMICOLON(CommonSeps__s_getInstance_0()));
+            var l_tokenizer: i64 = Tokenizer__new_1(jgetf_SEMICOLON(CommonSeps__s_getInstance_0())); var jown_tokenizer: bool = true; defer jr_freeIf(l_tokenizer, jown_tokenizer);
             if jexc != 0 { break; }
-            var l_subStoreVector: i64 = jm_getTokensFromString_2__hSO(l_tokenizer, BasicStoreFront__uget_subStores(this), BasicArrayListD__new_0());
+            jown_tokenizer = false; var l_subStoreVector: i64 = jm_getTokensFromString_2__hSO(l_tokenizer, BasicStoreFront__uget_subStores(this), BasicArrayListD__new_0());
             if jexc != 0 { break; }
             return l_subStoreVector;
             break;

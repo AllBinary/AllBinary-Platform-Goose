@@ -17,6 +17,7 @@
 
 // jclass AdminConfigurationRequestHelper extends ModifyTable
 // jfield AdminConfigurationRequestHelper logUtil request
+// jrefs AdminConfigurationRequestHelper logUtil request
 var AdminConfigurationRequestHelper__sinit: i64 = 0;
 recursive fn AdminConfigurationRequestHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

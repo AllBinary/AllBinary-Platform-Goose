@@ -17,6 +17,7 @@
 
 // jclass PreGameSelectorPaintable extends InitUpdatePaintable
 // jfield PreGameSelectorPaintable title canvasDrawLineString preGameScrollSelectionForm
+// jrefs PreGameSelectorPaintable title canvasDrawLineString preGameScrollSelectionForm
 var PreGameSelectorPaintable__sinit: i64 = 0;
 recursive fn PreGameSelectorPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

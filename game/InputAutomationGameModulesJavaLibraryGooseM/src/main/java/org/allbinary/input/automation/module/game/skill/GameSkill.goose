@@ -17,10 +17,11 @@
 
 // jclass GameSkill extends Object
 // jfield GameSkill gameSkillType extra time vector GAME_SKILL_LABEL EXTRA_LABEL TIME_LABEL
+// jrefs GameSkill gameSkillType extra vector GAME_SKILL_LABEL EXTRA_LABEL TIME_LABEL
 var GameSkill__sinit: i64 = 0;
 var GameSkill__sv_hashMap: i64 = 0;
 recursive fn GameSkill__sget_hashMap() -> i64 { GameSkill__clinit(); return GameSkill__sv_hashMap; }
-recursive fn GameSkill__sset_hashMap(v: i64) -> i64 { GameSkill__clinit(); if jexc != 0 { return 0; } GameSkill__sv_hashMap = v; return v; }
+recursive fn GameSkill__sset_hashMap(v: i64) -> i64 { GameSkill__clinit(); if jexc != 0 { return 0; } GameSkill__sv_hashMap = jr_rcSwap(GameSkill__sv_hashMap, v); return v; }
 recursive fn GameSkill__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameSkill__sinit == 2 { return jr_noClassDef("GameSkill"); }
@@ -33,7 +34,7 @@ recursive fn GameSkill__clinit() -> i64 {
 recursive fn GameSkill__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameSkill__sv_hashMap = jv; }
+    if true { let jv: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameSkill__sv_hashMap = jr_rcSwap(GameSkill__sv_hashMap, jv); }
     return 0;
 }
 recursive fn GameSkill__initFields(this: i64) -> i64 {
@@ -59,7 +60,7 @@ recursive fn GameSkill__init_3(this: i64, p_gameSkillType: i64, p_extra: i64, p_
         if jexc != 0 { return 0; }
         GameSkill__uset_vector(this, BasicArrayListD__new_0());
         if jexc != 0 { return 0; }
-        jm_put_2__hSO(GameSkill__sget_hashMap(), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jm_getGameSkillType_0(this))), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_extra)), this);
+        jm_put_2__hSO(GameSkill__sget_hashMap(), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jm_getName_0(jm_getGameSkillType_0(this))), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_extra)), this);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -121,7 +122,7 @@ recursive fn GameSkill__s_getInstance_2__pOS(p_gameSkillType: i64, p_extra: i64)
     if jexc != 0 { return 0; }
     var l_gameSkillType: i64 = p_gameSkillType;
     var l_extra: i64 = p_extra;
-        return jm_get_1__hS(GameSkill__sget_hashMap(), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_gameSkillType)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_extra)));
+        return jm_get_1__hS(GameSkill__sget_hashMap(), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jm_getName_0(l_gameSkillType)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_extra)));
     return 0;
 }
 recursive fn GameSkill__m_toString_0(this: i64) -> i64 {

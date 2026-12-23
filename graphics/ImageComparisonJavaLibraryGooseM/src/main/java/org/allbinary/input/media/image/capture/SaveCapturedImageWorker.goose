@@ -17,6 +17,7 @@
 
 // jclass SaveCapturedImageWorker extends BasicEventHandler implements CapturedImageWorkerResultsListener
 // jfield SaveCapturedImageWorker logUtil commonStrings running capturedImageWorkerResultsEventVector
+// jrefs SaveCapturedImageWorker logUtil commonStrings capturedImageWorkerResultsEventVector
 var SaveCapturedImageWorker__sinit: i64 = 0;
 recursive fn SaveCapturedImageWorker__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -99,11 +100,11 @@ recursive fn SaveCapturedImageWorker__m_run_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_screenBufferedImage: i64 = jm_getBufferedImage_0(l_capturedImageWorkerResultsEvent);
             if jexc != 0 { break; }
-            jm_save_2__hOO(CapturedImageInputOutput__new_0(), l_screenBufferedImage, jm_getFrame_0(l_capturedImageWorkerResultsEvent));
+            jm_save_2__hOO(jr_dropArg(CapturedImageInputOutput__new_0()), l_screenBufferedImage, jm_getFrame_0(l_capturedImageWorkerResultsEvent));
             if jexc != 0 { break; }
             jm_remove_1__hO(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageWorkerResultsEvent);
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(SaveCapturedImageWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(SaveCapturedImageWorker__uget_commonStrings(this)));
+            jm_putF_3__hSOS(SaveCapturedImageWorker__uget_logUtil(this), jr_cbE(jr_cbL(jr_cbS(jr_cb(), jgetf_ELAPSED(CommonLabels__s_getInstance_0())), jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(SaveCapturedImageWorker__uget_commonStrings(this)));
             if jexc != 0 { break; }
             jm_setRunning_1__hZ(this, 0);
             if jexc != 0 { break; }

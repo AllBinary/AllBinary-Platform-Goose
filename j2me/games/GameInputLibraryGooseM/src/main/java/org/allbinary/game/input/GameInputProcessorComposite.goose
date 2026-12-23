@@ -17,6 +17,7 @@
 
 // jclass GameInputProcessorComposite extends PlayerGameInput
 // jfield GameInputProcessorComposite name gameInputProcessorInterface NAME_LABEL
+// jrefs GameInputProcessorComposite name gameInputProcessorInterface NAME_LABEL
 var GameInputProcessorComposite__sinit: i64 = 0;
 recursive fn GameInputProcessorComposite__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -40,7 +41,7 @@ recursive fn GameInputProcessorComposite__init_2(this: i64, p_name: i64, p_gameI
     if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
     var l_gameInputProcessorInterface: i64 = p_gameInputProcessorInterface;
-        PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), (-1));
+        PlayerGameInput__init_3(this, jr_dropArg(BasicArrayListD__new_0()), jr_dropArg(BasicArrayListD__new_0()), (-1));
         if jexc != 0 { return 0; }
         GameInputProcessorComposite__initFields(this);
         if jexc != 0 { return 0; }

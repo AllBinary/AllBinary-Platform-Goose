@@ -17,6 +17,7 @@
 
 // jclass TestInputAutomationCaptureWorker extends AbstractInputAutomationWorker
 // jfield TestInputAutomationCaptureWorker logUtil genericProfileActions MESSAGE PROCESS_DATA_WORKER_RESULTS IMAGE_AVAILABLE_SO_PROCESSING IMAGE_NOT_AVAILABLE
+// jrefs TestInputAutomationCaptureWorker logUtil genericProfileActions MESSAGE PROCESS_DATA_WORKER_RESULTS IMAGE_AVAILABLE_SO_PROCESSING IMAGE_NOT_AVAILABLE
 var TestInputAutomationCaptureWorker__sinit: i64 = 0;
 recursive fn TestInputAutomationCaptureWorker__clinit() -> i64 {
     if jexc != 0 { return 0; }

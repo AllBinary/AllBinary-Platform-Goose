@@ -17,6 +17,7 @@
 
 // jclass GameCanvasNonBotPaintable extends Paintable
 // jfield GameCanvasNonBotPaintable gameCanvas
+// jrefs GameCanvasNonBotPaintable gameCanvas
 var GameCanvasNonBotPaintable__sinit: i64 = 0;
 recursive fn GameCanvasNonBotPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

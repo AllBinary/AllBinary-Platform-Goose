@@ -17,6 +17,7 @@
 
 // jclass PermissionItemsHelperFactory extends TagHelperFactory
 // jfield PermissionItemsHelperFactory logUtil
+// jrefs PermissionItemsHelperFactory logUtil
 var PermissionItemsHelperFactory__sinit: i64 = 0;
 recursive fn PermissionItemsHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

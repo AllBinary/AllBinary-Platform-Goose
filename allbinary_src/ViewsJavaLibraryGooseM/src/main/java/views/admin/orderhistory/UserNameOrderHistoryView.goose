@@ -17,6 +17,7 @@
 
 // jclass UserNameOrderHistoryView extends HttpStoreComponentView implements ValidationComponentInterface DomNodeInterface
 // jfield UserNameOrderHistoryView logUtil request userName shipped partiallyShipped processing preprocessing cancelled ON
+// jrefs UserNameOrderHistoryView logUtil request userName shipped partiallyShipped processing preprocessing cancelled ON
 var UserNameOrderHistoryView__sinit: i64 = 0;
 recursive fn UserNameOrderHistoryView__clinit() -> i64 {
     if jexc != 0 { return 0; }

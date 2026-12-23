@@ -17,10 +17,11 @@
 
 // jclass ImageActionScriptOutput extends BasicProfileActionScriptOutput implements ImageActionScriptOutputInterface
 // jfield ImageActionScriptOutput logUtil saved display imageTypes actionScriptOutputJPanel
+// jrefs ImageActionScriptOutput logUtil imageTypes actionScriptOutputJPanel
 var ImageActionScriptOutput__sinit: i64 = 0;
 var ImageActionScriptOutput__sv_NAME: i64 = 0;
 recursive fn ImageActionScriptOutput__sget_NAME() -> i64 { ImageActionScriptOutput__clinit(); return ImageActionScriptOutput__sv_NAME; }
-recursive fn ImageActionScriptOutput__sset_NAME(v: i64) -> i64 { ImageActionScriptOutput__clinit(); if jexc != 0 { return 0; } ImageActionScriptOutput__sv_NAME = v; return v; }
+recursive fn ImageActionScriptOutput__sset_NAME(v: i64) -> i64 { ImageActionScriptOutput__clinit(); if jexc != 0 { return 0; } ImageActionScriptOutput__sv_NAME = jr_rcSwap(ImageActionScriptOutput__sv_NAME, v); return v; }
 recursive fn ImageActionScriptOutput__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImageActionScriptOutput__sinit == 2 { return jr_noClassDef("ImageActionScriptOutput"); }
@@ -33,7 +34,7 @@ recursive fn ImageActionScriptOutput__clinit() -> i64 {
 recursive fn ImageActionScriptOutput__clinitBody() -> i64 {
     BasicProfileActionScriptOutput__clinit();
     if jexc != 0 { return 0; }
-    ImageActionScriptOutput__sv_NAME = jr_str("Captures");
+    ImageActionScriptOutput__sv_NAME = jr_rcSwap(ImageActionScriptOutput__sv_NAME, jr_str("Captures"));
     return 0;
 }
 recursive fn ImageActionScriptOutput__initFields(this: i64) -> i64 {
@@ -151,7 +152,7 @@ recursive fn ImageActionScriptOutput__m_toHashMap_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, ImageActionScriptOutputData__sget_SAVE(), jr_strOfBool(jm_isSaved_0(this)));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(ImageActionScriptOutput__uget_logUtil(this), jr_concat(jr_str("HashMap: "), jm_toString_0(l_hashMap)), this, jr_str("toHashMap()"));
+        jm_putF_3__hSOS(ImageActionScriptOutput__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "HashMap: "), jm_toString_0(l_hashMap)))), this, jr_str("toHashMap()"));
         if jexc != 0 { return 0; }
         return l_hashMap;
     return 0;

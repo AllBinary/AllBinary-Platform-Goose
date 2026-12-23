@@ -19,13 +19,13 @@
 var UserConfigurationData__sinit: i64 = 0;
 var UserConfigurationData__sv_NAME: i64 = 0;
 recursive fn UserConfigurationData__sget_NAME() -> i64 { UserConfigurationData__clinit(); return UserConfigurationData__sv_NAME; }
-recursive fn UserConfigurationData__sset_NAME(v: i64) -> i64 { UserConfigurationData__clinit(); if jexc != 0 { return 0; } UserConfigurationData__sv_NAME = v; return v; }
+recursive fn UserConfigurationData__sset_NAME(v: i64) -> i64 { UserConfigurationData__clinit(); if jexc != 0 { return 0; } UserConfigurationData__sv_NAME = jr_rcSwap(UserConfigurationData__sv_NAME, v); return v; }
 var UserConfigurationData__sv_UNCRYPTED_EXTENSION: i64 = 0;
 recursive fn UserConfigurationData__sget_UNCRYPTED_EXTENSION() -> i64 { UserConfigurationData__clinit(); return UserConfigurationData__sv_UNCRYPTED_EXTENSION; }
-recursive fn UserConfigurationData__sset_UNCRYPTED_EXTENSION(v: i64) -> i64 { UserConfigurationData__clinit(); if jexc != 0 { return 0; } UserConfigurationData__sv_UNCRYPTED_EXTENSION = v; return v; }
+recursive fn UserConfigurationData__sset_UNCRYPTED_EXTENSION(v: i64) -> i64 { UserConfigurationData__clinit(); if jexc != 0 { return 0; } UserConfigurationData__sv_UNCRYPTED_EXTENSION = jr_rcSwap(UserConfigurationData__sv_UNCRYPTED_EXTENSION, v); return v; }
 var UserConfigurationData__sv_ENCRYPTED_EXTENSION: i64 = 0;
 recursive fn UserConfigurationData__sget_ENCRYPTED_EXTENSION() -> i64 { UserConfigurationData__clinit(); return UserConfigurationData__sv_ENCRYPTED_EXTENSION; }
-recursive fn UserConfigurationData__sset_ENCRYPTED_EXTENSION(v: i64) -> i64 { UserConfigurationData__clinit(); if jexc != 0 { return 0; } UserConfigurationData__sv_ENCRYPTED_EXTENSION = v; return v; }
+recursive fn UserConfigurationData__sset_ENCRYPTED_EXTENSION(v: i64) -> i64 { UserConfigurationData__clinit(); if jexc != 0 { return 0; } UserConfigurationData__sv_ENCRYPTED_EXTENSION = jr_rcSwap(UserConfigurationData__sv_ENCRYPTED_EXTENSION, v); return v; }
 recursive fn UserConfigurationData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UserConfigurationData__sinit == 2 { return jr_noClassDef("UserConfigurationData"); }
@@ -38,9 +38,9 @@ recursive fn UserConfigurationData__clinit() -> i64 {
 recursive fn UserConfigurationData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    UserConfigurationData__sv_NAME = jr_str("USER_CONFIGURATION_NAME");
-    if true { let jv: i64 = jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()); if jexc != 0 { return 0; } UserConfigurationData__sv_UNCRYPTED_EXTENSION = jv; }
-    if true { let jv: i64 = jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()); if jexc != 0 { return 0; } UserConfigurationData__sv_ENCRYPTED_EXTENSION = jv; }
+    UserConfigurationData__sv_NAME = jr_rcSwap(UserConfigurationData__sv_NAME, jr_str("USER_CONFIGURATION_NAME"));
+    if true { let jv: i64 = jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()); if jexc != 0 { return 0; } UserConfigurationData__sv_UNCRYPTED_EXTENSION = jr_rcSwap(UserConfigurationData__sv_UNCRYPTED_EXTENSION, jv); }
+    if true { let jv: i64 = jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()); if jexc != 0 { return 0; } UserConfigurationData__sv_ENCRYPTED_EXTENSION = jr_rcSwap(UserConfigurationData__sv_ENCRYPTED_EXTENSION, jv); }
     return 0;
 }
 recursive fn UserConfigurationData__initFields(this: i64) -> i64 {

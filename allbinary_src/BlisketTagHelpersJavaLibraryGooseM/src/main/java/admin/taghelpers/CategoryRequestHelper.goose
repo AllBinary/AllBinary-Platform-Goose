@@ -17,10 +17,11 @@
 
 // jclass CategoryRequestHelper extends ModifyTable
 // jfield CategoryRequestHelper logUtil pageContext hashMap request categoryLoaderInterface categoryInterface childCategoryInterface transformInfoInterface
+// jrefs CategoryRequestHelper logUtil pageContext hashMap request categoryLoaderInterface categoryInterface childCategoryInterface transformInfoInterface
 var CategoryRequestHelper__sinit: i64 = 0;
 var CategoryRequestHelper__sv_categoryRequest: i64 = 0;
 recursive fn CategoryRequestHelper__sget_categoryRequest() -> i64 { CategoryRequestHelper__clinit(); return CategoryRequestHelper__sv_categoryRequest; }
-recursive fn CategoryRequestHelper__sset_categoryRequest(v: i64) -> i64 { CategoryRequestHelper__clinit(); if jexc != 0 { return 0; } CategoryRequestHelper__sv_categoryRequest = v; return v; }
+recursive fn CategoryRequestHelper__sset_categoryRequest(v: i64) -> i64 { CategoryRequestHelper__clinit(); if jexc != 0 { return 0; } CategoryRequestHelper__sv_categoryRequest = jr_rcSwap(CategoryRequestHelper__sv_categoryRequest, v); return v; }
 recursive fn CategoryRequestHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CategoryRequestHelper__sinit == 2 { return jr_noClassDef("CategoryRequestHelper"); }
@@ -33,7 +34,7 @@ recursive fn CategoryRequestHelper__clinit() -> i64 {
 recursive fn CategoryRequestHelper__clinitBody() -> i64 {
     ModifyTable__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("<")), jgetf_REQUEST(CategoryData__s_getInstance_0())), jr_str(">"))); if jexc != 0 { return 0; } CategoryRequestHelper__sv_categoryRequest = jv; }
+    if true { let jv: i64 = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("<")), jgetf_REQUEST(CategoryData__s_getInstance_0())), jr_str(">"))); if jexc != 0 { return 0; } CategoryRequestHelper__sv_categoryRequest = jr_rcSwap(CategoryRequestHelper__sv_categoryRequest, jv); }
     return 0;
 }
 recursive fn CategoryRequestHelper__initFields(this: i64) -> i64 {
@@ -201,7 +202,7 @@ recursive fn CategoryRequestHelper__m_setCategoryLoader_1__pO(this: i64, p_reque
                 CategoryRequestHelper__uset_categoryLoaderInterface(this, CategoryLoaderFactory__s_getInstance_1__hO(l_storeCategoryFactory));
                 if jexc != 0 { return 0; }
             } else {
-                jthrow(Exception__new_1(jr_concat(jr_str("Store Name Error: "), l_storeName)));
+                jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Store Name Error: "), l_storeName))));
                 if jexc != 0 { return 0; }
             }
         }
@@ -246,7 +247,7 @@ recursive fn CategoryRequestHelper__m_insert_0(this: i64) -> i64 {
 recursive fn CategoryRequestHelper__m_delete_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            var l_success: i64 = jr_concat(jr_concat(jr_concat(jr_str("Successfully Removed "), jgetf_NAME(CategoryData__s_getInstance_0())), jr_str("=")), jr_strOf(jm_getPath_0(CategoryRequestHelper__uget_childCategoryInterface(this))));
+            var l_success: i64 = jr_cbE(jr_cbO(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Successfully Removed "), jgetf_NAME(CategoryData__s_getInstance_0())), "="), jm_getPath_0(CategoryRequestHelper__uget_childCategoryInterface(this))));
             if jexc != 0 { break; }
             let jcond_N78627: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
@@ -269,7 +270,7 @@ recursive fn CategoryRequestHelper__m_delete_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             loop {
-                var l_error: i64 = jr_concat(jr_str("Failed to remove category: "), jr_strOf(jm_getPath_0(CategoryRequestHelper__uget_childCategoryInterface(this))));
+                var l_error: i64 = jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Failed to remove category: "), jm_getPath_0(CategoryRequestHelper__uget_childCategoryInterface(this))));
                 if jexc != 0 { break; }
                 let jcond_N79016: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }

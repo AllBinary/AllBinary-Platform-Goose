@@ -17,6 +17,7 @@
 
 // jclass InterfaceCastProxy extends Object implements InvocationHandler
 // jfield InterfaceCastProxy anyType
+// jrefs InterfaceCastProxy anyType
 var InterfaceCastProxy__sinit: i64 = 0;
 recursive fn InterfaceCastProxy__clinit() -> i64 {
     if jexc != 0 { return 0; }

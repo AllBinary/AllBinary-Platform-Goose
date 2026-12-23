@@ -19,7 +19,7 @@
 var SimpleGeographicMapCellPositionFactory__sinit: i64 = 0;
 var SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION: i64 = 0;
 recursive fn SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION() -> i64 { SimpleGeographicMapCellPositionFactory__clinit(); return SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION; }
-recursive fn SimpleGeographicMapCellPositionFactory__sset_NULL_GEOGRAPHIC_MAP_CELL_POSITION(v: i64) -> i64 { SimpleGeographicMapCellPositionFactory__clinit(); if jexc != 0 { return 0; } SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = v; return v; }
+recursive fn SimpleGeographicMapCellPositionFactory__sset_NULL_GEOGRAPHIC_MAP_CELL_POSITION(v: i64) -> i64 { SimpleGeographicMapCellPositionFactory__clinit(); if jexc != 0 { return 0; } SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = jr_rcSwap(SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION, v); return v; }
 recursive fn SimpleGeographicMapCellPositionFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if SimpleGeographicMapCellPositionFactory__sinit == 2 { return jr_noClassDef("SimpleGeographicMapCellPositionFactory"); }
@@ -32,7 +32,7 @@ recursive fn SimpleGeographicMapCellPositionFactory__clinit() -> i64 {
 recursive fn SimpleGeographicMapCellPositionFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GeographicMapCellPosition__new_6((-1), (-1), (-1), (-1), (-1), (-1)); if jexc != 0 { return 0; } SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = jv; }
+    if true { let jv: i64 = GeographicMapCellPosition__new_6((-1), (-1), (-1), (-1), (-1), (-1)); if jexc != 0 { return 0; } SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = jr_rcSwap(SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION, jv); }
     return 0;
 }
 recursive fn SimpleGeographicMapCellPositionFactory__initFields(this: i64) -> i64 {

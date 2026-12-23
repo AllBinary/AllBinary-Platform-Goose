@@ -17,6 +17,7 @@
 
 // jclass HtmlRow extends HtmlTag
 // jfield HtmlRow END START ENDTAG numberOfColumns before after htmlCellsVector
+// jrefs HtmlRow END START ENDTAG before after htmlCellsVector
 var HtmlRow__sinit: i64 = 0;
 recursive fn HtmlRow__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -76,6 +77,7 @@ recursive fn HtmlRow__m_getNumberOfColumns_0(this: i64) -> i64 {
         return HtmlRow__uget_numberOfColumns(this);
     return 0;
 }
+// jnothis HtmlRow__m_toString_0
 recursive fn HtmlRow__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
@@ -89,50 +91,50 @@ recursive fn HtmlRow__m_toString_0(this: i64) -> i64 {
         var l_cellSize: i64 = jm_size_0(HtmlRow__uget_htmlCellsVector(this));
         if jexc != 0 { return 0; }
         l_result = HtmlRow__uget_before(this);
-        l_result = jr_concat(l_result, HtmlRow__uget_START(this));
-        l_result = jr_concat(l_result, jr_str(" "));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlRow__uget_START(this)));
+        l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), " "));
         if true {
             var l_i: i64 = 0;
-            var jfirst_N68608 = true;
+            var jfirst_N68609 = true;
             loop {
-                if !jfirst_N68608 {
+                if !jfirst_N68609 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N68608 = false;
+                jfirst_N68609 = false;
                 if !jt(jb(l_i < l_attributeSize)) { break; }
             var l_key: i64 = jr_aget(l_attributeKeys, l_i);
             if jexc != 0 { break; }
             var l_value: i64 = jm_get_1__hS(HtmlRow__uget_otherAttributes(this), l_key);
             if jexc != 0 { break; }
-            let jcond_N68762: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
+            let jcond_N68763: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
             if jexc != 0 { break; }
-            if jt(jcond_N68762) {
-                l_result = jr_concat(l_result, l_key);
-                l_result = jr_concat(l_result, jr_str("=\""));
-                l_result = jr_concat(l_result, l_value);
-                l_result = jr_concat(l_result, jr_str("\" "));
+            if jt(jcond_N68763) {
+                l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), l_key));
+                l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), "=\""));
+                l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), l_value));
+                l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), "\" "));
             }
             }
         }
         if jexc != 0 { return 0; }
-        l_result = jr_concat(l_result, HtmlRow__uget_END(this));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlRow__uget_END(this)));
         if true {
             var l_i: i64 = 0;
-            var jfirst_N69063 = true;
+            var jfirst_N69064 = true;
             loop {
-                if !jfirst_N69063 {
+                if !jfirst_N69064 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N69063 = false;
+                jfirst_N69064 = false;
                 if !jt(jb(l_i < l_cellSize)) { break; }
-            jasg(l_result, jr_concat(l_result, jm_toString_0(jm_get_1__hI(HtmlRow__uget_htmlCellsVector(this), l_i))));
+            jasg(l_result, jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), jm_toString_0(jm_get_1__hI(HtmlRow__uget_htmlCellsVector(this), l_i)))));
             if jexc != 0 { break; }
-            l_result = jr_concat(l_result, jr_str(" "));
+            l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), " "));
             }
         }
         if jexc != 0 { return 0; }
-        l_result = jr_concat(l_result, HtmlRow__uget_ENDTAG(this));
-        l_result = jr_concat(l_result, HtmlRow__uget_after(this));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlRow__uget_ENDTAG(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlRow__uget_after(this)));
         return l_result;
     return 0;
 }

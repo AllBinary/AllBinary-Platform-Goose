@@ -17,6 +17,7 @@
 
 // jclass StaticPathGenerator extends Object implements PathGeneratorInterface
 // jfield StaticPathGenerator logUtil basicArrayListUtil
+// jrefs StaticPathGenerator logUtil basicArrayListUtil
 var StaticPathGenerator__sinit: i64 = 0;
 recursive fn StaticPathGenerator__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -146,7 +147,7 @@ recursive fn StaticPathGenerator__m_createList_4__pOOOI(this: i64, p_geographicM
                 jm_remove_1__hO(l_pathCacheFactory, jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
                 if jexc != 0 { break; }
             }
-            jm_putF_3__hSOS(StaticPathGenerator__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Using Cached Path(s): ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_list))), this, jgetf_GET_INSTANCE(l_commonStrings));
+            jm_putF_3__hSOS(StaticPathGenerator__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Using Cached Path(s): ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_list))), this, jgetf_GET_INSTANCE(l_commonStrings));
             if jexc != 0 { break; }
             return l_list;
             break;

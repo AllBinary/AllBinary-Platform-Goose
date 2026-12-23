@@ -17,6 +17,7 @@
 
 // jclass StartIntermissionProcessor extends Processor
 // jfield StartIntermissionProcessor logUtil commonStrings gameCanvas WAIT
+// jrefs StartIntermissionProcessor logUtil commonStrings gameCanvas
 var StartIntermissionProcessor__sinit: i64 = 0;
 recursive fn StartIntermissionProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

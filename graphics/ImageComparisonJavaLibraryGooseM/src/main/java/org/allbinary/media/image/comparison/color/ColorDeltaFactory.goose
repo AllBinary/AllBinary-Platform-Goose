@@ -17,10 +17,11 @@
 
 // jclass ColorDeltaFactory extends Object
 // jfield ColorDeltaFactory logUtil
+// jrefs ColorDeltaFactory logUtil
 var ColorDeltaFactory__sinit: i64 = 0;
 var ColorDeltaFactory__sv_cacheInterface: i64 = 0;
 recursive fn ColorDeltaFactory__sget_cacheInterface() -> i64 { ColorDeltaFactory__clinit(); return ColorDeltaFactory__sv_cacheInterface; }
-recursive fn ColorDeltaFactory__sset_cacheInterface(v: i64) -> i64 { ColorDeltaFactory__clinit(); if jexc != 0 { return 0; } ColorDeltaFactory__sv_cacheInterface = v; return v; }
+recursive fn ColorDeltaFactory__sset_cacheInterface(v: i64) -> i64 { ColorDeltaFactory__clinit(); if jexc != 0 { return 0; } ColorDeltaFactory__sv_cacheInterface = jr_rcSwap(ColorDeltaFactory__sv_cacheInterface, v); return v; }
 recursive fn ColorDeltaFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ColorDeltaFactory__sinit == 2 { return jr_noClassDef("ColorDeltaFactory"); }
@@ -33,7 +34,7 @@ recursive fn ColorDeltaFactory__clinit() -> i64 {
 recursive fn ColorDeltaFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    ColorDeltaFactory__sv_cacheInterface = 0;
+    ColorDeltaFactory__sv_cacheInterface = jr_rcSwap(ColorDeltaFactory__sv_cacheInterface, 0);
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();

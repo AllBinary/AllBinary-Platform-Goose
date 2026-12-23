@@ -17,6 +17,7 @@
 
 // jclass ImageComparisonResult extends Object
 // jfield ImageComparisonResult logUtil commonStrings bufferedImages name isSameHeight isSameWidth imageHeight imageWidth nonMatchingPixelVector frameOne frameTwo pixelsThatMatch pixelsIgnored tolerance matchingPercent
+// jrefs ImageComparisonResult logUtil commonStrings bufferedImages name nonMatchingPixelVector frameOne frameTwo
 var ImageComparisonResult__sinit: i64 = 0;
 recursive fn ImageComparisonResult__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -37,7 +38,7 @@ recursive fn ImageComparisonResult__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     ImageComparisonResult__uset_commonStrings(this, CommonStrings__s_getInstance_0());
     if jexc != 0 { return 0; }
-    ImageComparisonResult__uset_bufferedImages(this, jr_newArray(2));
+    ImageComparisonResult__uset_bufferedImages(this, jr_newArrayR(2));
     if jexc != 0 { return 0; }
     ImageComparisonResult__uset_matchingPercent(this, jd2f(jl2d((-1))));
     return 0;
@@ -102,9 +103,9 @@ recursive fn ImageComparisonResult__init_6(this: i64, p_name: i64, p_bufferedIma
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this), jr_str("Images were not the same size? Most likely a resolution change."), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this), jr_concat(jr_str("1: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this)));
+            jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "1: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage)))), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this), jr_concat(jr_str("2: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage2)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this)));
+            jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "2: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage2)))), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
     return 0;

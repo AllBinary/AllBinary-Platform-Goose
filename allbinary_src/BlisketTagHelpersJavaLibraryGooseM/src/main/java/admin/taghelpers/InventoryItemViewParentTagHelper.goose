@@ -19,7 +19,7 @@
 var InventoryItemViewParentTagHelper__sinit: i64 = 0;
 var InventoryItemViewParentTagHelper__sv_instance: i64 = 0;
 recursive fn InventoryItemViewParentTagHelper__sget_instance() -> i64 { InventoryItemViewParentTagHelper__clinit(); return InventoryItemViewParentTagHelper__sv_instance; }
-recursive fn InventoryItemViewParentTagHelper__sset_instance(v: i64) -> i64 { InventoryItemViewParentTagHelper__clinit(); if jexc != 0 { return 0; } InventoryItemViewParentTagHelper__sv_instance = v; return v; }
+recursive fn InventoryItemViewParentTagHelper__sset_instance(v: i64) -> i64 { InventoryItemViewParentTagHelper__clinit(); if jexc != 0 { return 0; } InventoryItemViewParentTagHelper__sv_instance = jr_rcSwap(InventoryItemViewParentTagHelper__sv_instance, v); return v; }
 recursive fn InventoryItemViewParentTagHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InventoryItemViewParentTagHelper__sinit == 2 { return jr_noClassDef("InventoryItemViewParentTagHelper"); }
@@ -32,7 +32,7 @@ recursive fn InventoryItemViewParentTagHelper__clinit() -> i64 {
 recursive fn InventoryItemViewParentTagHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = InventoryItemViewParentTagHelper__new_0(); if jexc != 0 { return 0; } InventoryItemViewParentTagHelper__sv_instance = jv; }
+    if true { let jv: i64 = InventoryItemViewParentTagHelper__new_0(); if jexc != 0 { return 0; } InventoryItemViewParentTagHelper__sv_instance = jr_rcSwap(InventoryItemViewParentTagHelper__sv_instance, jv); }
     return 0;
 }
 recursive fn InventoryItemViewParentTagHelper__initFields(this: i64) -> i64 {
@@ -71,7 +71,7 @@ recursive fn InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO(this
             let jcond_N69797: i64 = jb(jm_getTypeId_0(l_viewObject) != InventoryItemView__sget_TYPE_ID());
             if jexc != 0 { return 0; }
             if jt(jcond_N69797) {
-                var l_stringBuffer: i64 = StringMaker__new_0();
+                var l_stringBuffer: i64 = StringMaker__new_0(); defer jr_drop(l_stringBuffer);
                 if jexc != 0 { return 0; }
                 jm_append_1__hS(l_stringBuffer, jr_str("Must have "));
                 if jexc != 0 { return 0; }
@@ -99,10 +99,10 @@ recursive fn InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemVie
             if jexc != 0 { return 0; }
             var l_viewObject: i64 = jm_getViewObject_0(l_validationViewHelper);
             if jexc != 0 { return 0; }
-            let jcond_N70379: i64 = jb(jm_getTypeId_0(l_viewObject) != DownloadableInventoryItemView__sget_TYPE_ID());
+            let jcond_N70380: i64 = jb(jm_getTypeId_0(l_viewObject) != DownloadableInventoryItemView__sget_TYPE_ID());
             if jexc != 0 { return 0; }
-            if jt(jcond_N70379) {
-                var l_stringBuffer: i64 = StringMaker__new_0();
+            if jt(jcond_N70380) {
+                var l_stringBuffer: i64 = StringMaker__new_0(); defer jr_drop(l_stringBuffer);
                 if jexc != 0 { return 0; }
                 jm_append_1__hS(l_stringBuffer, jr_str("Must have "));
                 if jexc != 0 { return 0; }
@@ -130,10 +130,10 @@ recursive fn InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO(th
             if jexc != 0 { return 0; }
             var l_viewObject: i64 = jm_getViewObject_0(l_validationViewHelper);
             if jexc != 0 { return 0; }
-            let jcond_N70961: i64 = jb(jt(jb(jm_getTypeId_0(l_viewObject) != InventoryItemView__sget_TYPE_ID())) && jt(jb(jm_getTypeId_0(l_viewObject) != DownloadableInventoryItemView__sget_TYPE_ID())));
+            let jcond_N70963: i64 = jb(jt(jb(jm_getTypeId_0(l_viewObject) != InventoryItemView__sget_TYPE_ID())) && jt(jb(jm_getTypeId_0(l_viewObject) != DownloadableInventoryItemView__sget_TYPE_ID())));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70961) {
-                var l_stringBuffer: i64 = StringMaker__new_0();
+            if jt(jcond_N70963) {
+                var l_stringBuffer: i64 = StringMaker__new_0(); defer jr_drop(l_stringBuffer);
                 if jexc != 0 { return 0; }
                 jm_append_1__hS(l_stringBuffer, jr_str("Must have "));
                 if jexc != 0 { return 0; }
@@ -155,7 +155,7 @@ recursive fn InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1_
     if jexc != 0 { return 0; }
     var l_helperObject: i64 = p_helperObject;
         if jt(jnot((jb(jisa(jclass(l_helperObject), jcid_ValidationViewHelper))))) {
-            var l_stringBuffer: i64 = StringMaker__new_0();
+            var l_stringBuffer: i64 = StringMaker__new_0(); defer jr_drop(l_stringBuffer);
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("Must have "));
             if jexc != 0 { return 0; }

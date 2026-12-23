@@ -17,13 +17,14 @@
 
 // jclass WeblisketFinder extends Object
 // jfield WeblisketFinder logUtil commonStrings subDirectory
+// jrefs WeblisketFinder logUtil commonStrings subDirectory
 var WeblisketFinder__sinit: i64 = 0;
 var WeblisketFinder__sv_instance: i64 = 0;
 recursive fn WeblisketFinder__sget_instance() -> i64 { WeblisketFinder__clinit(); return WeblisketFinder__sv_instance; }
-recursive fn WeblisketFinder__sset_instance(v: i64) -> i64 { WeblisketFinder__clinit(); if jexc != 0 { return 0; } WeblisketFinder__sv_instance = v; return v; }
+recursive fn WeblisketFinder__sset_instance(v: i64) -> i64 { WeblisketFinder__clinit(); if jexc != 0 { return 0; } WeblisketFinder__sv_instance = jr_rcSwap(WeblisketFinder__sv_instance, v); return v; }
 var WeblisketFinder__sv_KEY: i64 = 0;
 recursive fn WeblisketFinder__sget_KEY() -> i64 { WeblisketFinder__clinit(); return WeblisketFinder__sv_KEY; }
-recursive fn WeblisketFinder__sset_KEY(v: i64) -> i64 { WeblisketFinder__clinit(); if jexc != 0 { return 0; } WeblisketFinder__sv_KEY = v; return v; }
+recursive fn WeblisketFinder__sset_KEY(v: i64) -> i64 { WeblisketFinder__clinit(); if jexc != 0 { return 0; } WeblisketFinder__sv_KEY = jr_rcSwap(WeblisketFinder__sv_KEY, v); return v; }
 recursive fn WeblisketFinder__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if WeblisketFinder__sinit == 2 { return jr_noClassDef("WeblisketFinder"); }
@@ -36,8 +37,8 @@ recursive fn WeblisketFinder__clinit() -> i64 {
 recursive fn WeblisketFinder__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = WeblisketFinder__new_0(); if jexc != 0 { return 0; } WeblisketFinder__sv_instance = jv; }
-    WeblisketFinder__sv_KEY = jr_str("installerdata.dat");
+    if true { let jv: i64 = WeblisketFinder__new_0(); if jexc != 0 { return 0; } WeblisketFinder__sv_instance = jr_rcSwap(WeblisketFinder__sv_instance, jv); }
+    WeblisketFinder__sv_KEY = jr_rcSwap(WeblisketFinder__sv_KEY, jr_str("installerdata.dat"));
     return 0;
 }
 recursive fn WeblisketFinder__initFields(this: i64) -> i64 {

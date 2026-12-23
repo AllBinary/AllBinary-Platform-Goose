@@ -17,6 +17,7 @@
 
 // jclass PathFindingNode extends Object
 // jfield PathFindingNode parent geographicMapCellPosition
+// jrefs PathFindingNode parent geographicMapCellPosition
 var PathFindingNode__sinit: i64 = 0;
 recursive fn PathFindingNode__clinit() -> i64 {
     if jexc != 0 { return 0; }

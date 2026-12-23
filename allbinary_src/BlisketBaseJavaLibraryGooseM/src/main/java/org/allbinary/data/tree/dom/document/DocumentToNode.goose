@@ -19,22 +19,22 @@
 var DocumentToNode__sinit: i64 = 0;
 var DocumentToNode__sv_XMLROOT: i64 = 0;
 recursive fn DocumentToNode__sget_XMLROOT() -> i64 { DocumentToNode__clinit(); return DocumentToNode__sv_XMLROOT; }
-recursive fn DocumentToNode__sset_XMLROOT(v: i64) -> i64 { DocumentToNode__clinit(); if jexc != 0 { return 0; } DocumentToNode__sv_XMLROOT = v; return v; }
+recursive fn DocumentToNode__sset_XMLROOT(v: i64) -> i64 { DocumentToNode__clinit(); if jexc != 0 { return 0; } DocumentToNode__sv_XMLROOT = jr_rcSwap(DocumentToNode__sv_XMLROOT, v); return v; }
 var DocumentToNode__sv_XMLROOTSTART: i64 = 0;
 recursive fn DocumentToNode__sget_XMLROOTSTART() -> i64 { DocumentToNode__clinit(); return DocumentToNode__sv_XMLROOTSTART; }
-recursive fn DocumentToNode__sset_XMLROOTSTART(v: i64) -> i64 { DocumentToNode__clinit(); if jexc != 0 { return 0; } DocumentToNode__sv_XMLROOTSTART = v; return v; }
+recursive fn DocumentToNode__sset_XMLROOTSTART(v: i64) -> i64 { DocumentToNode__clinit(); if jexc != 0 { return 0; } DocumentToNode__sv_XMLROOTSTART = jr_rcSwap(DocumentToNode__sv_XMLROOTSTART, v); return v; }
 var DocumentToNode__sv_XMLROOTEND: i64 = 0;
 recursive fn DocumentToNode__sget_XMLROOTEND() -> i64 { DocumentToNode__clinit(); return DocumentToNode__sv_XMLROOTEND; }
-recursive fn DocumentToNode__sset_XMLROOTEND(v: i64) -> i64 { DocumentToNode__clinit(); if jexc != 0 { return 0; } DocumentToNode__sv_XMLROOTEND = v; return v; }
+recursive fn DocumentToNode__sset_XMLROOTEND(v: i64) -> i64 { DocumentToNode__clinit(); if jexc != 0 { return 0; } DocumentToNode__sv_XMLROOTEND = jr_rcSwap(DocumentToNode__sv_XMLROOTEND, v); return v; }
 var DocumentToNode__sv_XMLJSPROOTSTART: i64 = 0;
 recursive fn DocumentToNode__sget_XMLJSPROOTSTART() -> i64 { DocumentToNode__clinit(); return DocumentToNode__sv_XMLJSPROOTSTART; }
-recursive fn DocumentToNode__sset_XMLJSPROOTSTART(v: i64) -> i64 { DocumentToNode__clinit(); if jexc != 0 { return 0; } DocumentToNode__sv_XMLJSPROOTSTART = v; return v; }
+recursive fn DocumentToNode__sset_XMLJSPROOTSTART(v: i64) -> i64 { DocumentToNode__clinit(); if jexc != 0 { return 0; } DocumentToNode__sv_XMLJSPROOTSTART = jr_rcSwap(DocumentToNode__sv_XMLJSPROOTSTART, v); return v; }
 var DocumentToNode__sv_XMLEND: i64 = 0;
 recursive fn DocumentToNode__sget_XMLEND() -> i64 { DocumentToNode__clinit(); return DocumentToNode__sv_XMLEND; }
-recursive fn DocumentToNode__sset_XMLEND(v: i64) -> i64 { DocumentToNode__clinit(); if jexc != 0 { return 0; } DocumentToNode__sv_XMLEND = v; return v; }
+recursive fn DocumentToNode__sset_XMLEND(v: i64) -> i64 { DocumentToNode__clinit(); if jexc != 0 { return 0; } DocumentToNode__sv_XMLEND = jr_rcSwap(DocumentToNode__sv_XMLEND, v); return v; }
 var DocumentToNode__sv_XMLJSPROOTENDSTART: i64 = 0;
 recursive fn DocumentToNode__sget_XMLJSPROOTENDSTART() -> i64 { DocumentToNode__clinit(); return DocumentToNode__sv_XMLJSPROOTENDSTART; }
-recursive fn DocumentToNode__sset_XMLJSPROOTENDSTART(v: i64) -> i64 { DocumentToNode__clinit(); if jexc != 0 { return 0; } DocumentToNode__sv_XMLJSPROOTENDSTART = v; return v; }
+recursive fn DocumentToNode__sset_XMLJSPROOTENDSTART(v: i64) -> i64 { DocumentToNode__clinit(); if jexc != 0 { return 0; } DocumentToNode__sv_XMLJSPROOTENDSTART = jr_rcSwap(DocumentToNode__sv_XMLJSPROOTENDSTART, v); return v; }
 recursive fn DocumentToNode__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if DocumentToNode__sinit == 2 { return jr_noClassDef("DocumentToNode"); }
@@ -47,12 +47,12 @@ recursive fn DocumentToNode__clinit() -> i64 {
 recursive fn DocumentToNode__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    DocumentToNode__sv_XMLROOT = jr_str("<?xml version=\"1.0\" encoding=\"UTF-8\"?>");
-    DocumentToNode__sv_XMLROOTSTART = jr_str("<?xml");
-    DocumentToNode__sv_XMLROOTEND = jr_str("?>");
-    DocumentToNode__sv_XMLJSPROOTSTART = jr_str("<jsp:root");
-    DocumentToNode__sv_XMLEND = jr_str(">");
-    DocumentToNode__sv_XMLJSPROOTENDSTART = jr_str("</jsp:root");
+    DocumentToNode__sv_XMLROOT = jr_rcSwap(DocumentToNode__sv_XMLROOT, jr_str("<?xml version=\"1.0\" encoding=\"UTF-8\"?>"));
+    DocumentToNode__sv_XMLROOTSTART = jr_rcSwap(DocumentToNode__sv_XMLROOTSTART, jr_str("<?xml"));
+    DocumentToNode__sv_XMLROOTEND = jr_rcSwap(DocumentToNode__sv_XMLROOTEND, jr_str("?>"));
+    DocumentToNode__sv_XMLJSPROOTSTART = jr_rcSwap(DocumentToNode__sv_XMLJSPROOTSTART, jr_str("<jsp:root"));
+    DocumentToNode__sv_XMLEND = jr_rcSwap(DocumentToNode__sv_XMLEND, jr_str(">"));
+    DocumentToNode__sv_XMLJSPROOTENDSTART = jr_rcSwap(DocumentToNode__sv_XMLJSPROOTENDSTART, jr_str("</jsp:root"));
     return 0;
 }
 recursive fn DocumentToNode__initFields(this: i64) -> i64 {
@@ -111,7 +111,7 @@ recursive fn DocumentToNode__s_remove_3__pSSS(p_documentString: i64, p_start: i6
                     if jexc != 0 { break; }
                     var l_resultString: i64 = jm_substring_1__hI(l_documentString, ji(l_endIndex + 1));
                     if jexc != 0 { break; }
-                    return jr_concat(l_startString, l_resultString);
+                    return jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_startString), l_resultString));
                 }
             }
         }

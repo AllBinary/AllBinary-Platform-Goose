@@ -17,6 +17,7 @@
 
 // jclass DefaultGameInitializationListener extends Object implements GameInitializedListenerInterface
 // jfield DefaultGameInitializationListener logUtil swtJOGLProcessor firstTime
+// jrefs DefaultGameInitializationListener logUtil swtJOGLProcessor
 var DefaultGameInitializationListener__sinit: i64 = 0;
 recursive fn DefaultGameInitializationListener__clinit() -> i64 {
     if jexc != 0 { return 0; }

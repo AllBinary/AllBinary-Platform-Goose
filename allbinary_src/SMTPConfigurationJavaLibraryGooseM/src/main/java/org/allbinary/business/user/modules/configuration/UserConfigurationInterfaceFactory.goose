@@ -19,7 +19,7 @@
 var UserConfigurationInterfaceFactory__sinit: i64 = 0;
 var UserConfigurationInterfaceFactory__sv_configurationName: i64 = 0;
 recursive fn UserConfigurationInterfaceFactory__sget_configurationName() -> i64 { UserConfigurationInterfaceFactory__clinit(); return UserConfigurationInterfaceFactory__sv_configurationName; }
-recursive fn UserConfigurationInterfaceFactory__sset_configurationName(v: i64) -> i64 { UserConfigurationInterfaceFactory__clinit(); if jexc != 0 { return 0; } UserConfigurationInterfaceFactory__sv_configurationName = v; return v; }
+recursive fn UserConfigurationInterfaceFactory__sset_configurationName(v: i64) -> i64 { UserConfigurationInterfaceFactory__clinit(); if jexc != 0 { return 0; } UserConfigurationInterfaceFactory__sv_configurationName = jr_rcSwap(UserConfigurationInterfaceFactory__sv_configurationName, v); return v; }
 recursive fn UserConfigurationInterfaceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UserConfigurationInterfaceFactory__sinit == 2 { return jr_noClassDef("UserConfigurationInterfaceFactory"); }
@@ -32,7 +32,7 @@ recursive fn UserConfigurationInterfaceFactory__clinit() -> i64 {
 recursive fn UserConfigurationInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    UserConfigurationInterfaceFactory__sv_configurationName = jr_str("DefaultUserConfiguration");
+    UserConfigurationInterfaceFactory__sv_configurationName = jr_rcSwap(UserConfigurationInterfaceFactory__sv_configurationName, jr_str("DefaultUserConfiguration"));
     return 0;
 }
 recursive fn UserConfigurationInterfaceFactory__initFields(this: i64) -> i64 {
@@ -67,7 +67,7 @@ recursive fn UserConfigurationInterfaceFactory__s_getInstance_1__pO__xUserRole(p
     UserConfigurationInterfaceFactory__clinit();
     if jexc != 0 { return 0; }
     var l_userRole: i64 = p_userRole;
-        var l_abPath: i64 = AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_USERCONFIGURATIONPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jr_concat(jr_concat(jr_concat(UserConfigurationInterfaceFactory__sget_configurationName(), jm_toString_0(l_userRole)), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), UserConfigurationData__sget_UNCRYPTED_EXTENSION()));
+        var l_abPath: i64 = AbPath__new_2(jr_cbE(jr_cbS(jr_cbS(jr_cb(), URLGLOBALS__s_getMainPath_0()), jgetf_USERCONFIGURATIONPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))), jr_cbE(jr_cbS(jr_cbS(jr_cbS(jr_cbS(jr_cb(), UserConfigurationInterfaceFactory__sget_configurationName()), jm_toString_0(l_userRole)), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), UserConfigurationData__sget_UNCRYPTED_EXTENSION())));
         if jexc != 0 { return 0; }
         var l_documentString: i64 = jm_get_1__hO(CryptFileReader__new_2(UserConfigurationData__sget_UNCRYPTED_EXTENSION(), UserConfigurationData__sget_ENCRYPTED_EXTENSION()), l_abPath);
         if jexc != 0 { return 0; }

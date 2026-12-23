@@ -17,6 +17,7 @@
 
 // jclass XmlRpcAbeLicenseRetrievalClient extends XmlRpcAbeClient
 // jfield XmlRpcAbeLicenseRetrievalClient logUtil
+// jrefs XmlRpcAbeLicenseRetrievalClient logUtil
 var XmlRpcAbeLicenseRetrievalClient__sinit: i64 = 0;
 recursive fn XmlRpcAbeLicenseRetrievalClient__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -61,19 +62,19 @@ recursive fn XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO(this: i64, p_anyType:
         loop {
             var l_server: i64 = jm_getLicenseServer_1__hI(XmlRpcAbeLicenseRetrievalClient__u_getClientInfo_0(this), jm_getServer_0(this));
             if jexc != 0 { break; }
-            var l_stringBuffer: i64 = StringMaker__new_0();
+            var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, XmlRpcAbeLicenseRetrievalClient__uget_TRYING(this));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, XmlRpcAbeLicenseRetrievalClient__uget_TRYING(this));
             if jexc != 0 { break; }
-            jm_appendint_1__hI(l_stringBuffer, jm_getServer_0(this));
+            jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, jm_getServer_0(this));
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, XmlRpcAbeLicenseRetrievalClient__uget_SEP(this));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, XmlRpcAbeLicenseRetrievalClient__uget_SEP(this));
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, l_server);
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_server);
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), jr_concat(jgetf_START_LABEL(CommonLabels__s_getInstance_0()), jm_toString_0(l_stringBuffer)), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
+            jown_stringBuffer = false; jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_stringBuffer))), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
             if jexc != 0 { break; }
-            var l_param: i64 = BasicArrayListD__new_0();
+            var l_param: i64 = BasicArrayListD__new_0(); var jown_param: bool = true; defer jr_freeIf(l_param, jown_param);
             if jexc != 0 { break; }
             var l_xmlRpcClient: i64 = XmlRpcClient__new_1(l_server);
             if jexc != 0 { break; }
@@ -83,25 +84,25 @@ recursive fn XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO(this: i64, p_anyType:
             if jexc != 0 { break; }
             var l_hashtable: i64 = jm_toHashtable_0(jm_getClientInfo_0(this));
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), jr_concat(XmlRpcAbeLicenseRetrievalClient__uget_CLIENT_INFO(this), jm_toString_0(l_hashtable)), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
+            jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), XmlRpcAbeLicenseRetrievalClient__uget_CLIENT_INFO(this)), jm_toString_0(l_hashtable))), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
             if jexc != 0 { break; }
-            jm_add_1__hO(l_param, l_hashtable);
+            jown_param = false; jm_add_1__hO(l_param, l_hashtable);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_executeWithCrypt_3__hSOO(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, l_cryptInterface);
+            jown_param = false; var l_result: i64 = jm_executeWithCrypt_3__hSOO(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, l_cryptInterface);
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), jr_concat(XmlRpcAbeLicenseRetrievalClient__uget_RESULT(this), jm_toString_0(l_result)), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
+            jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), XmlRpcAbeLicenseRetrievalClient__uget_RESULT(this)), jm_toString_0(l_result))), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
             if jexc != 0 { break; }
             var l_resultHashtable: i64 = l_result;
-            let jcond_N72027: i64 = jnot(AbeClientLicense__s_hasRequiredKeys_1__hO(l_resultHashtable));
+            let jcond_N72038: i64 = jnot(AbeClientLicense__s_hasRequiredKeys_1__hO(l_resultHashtable));
             if jexc != 0 { break; }
-            if jt(jcond_N72027) {
+            if jt(jcond_N72038) {
                 jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), XmlRpcAbeLicenseRetrievalClient__uget_INVALID(this), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
                 if jexc != 0 { break; }
                 if true { let jrv: i64 = jm_tryAnother_1__hO(this, l_anyType); if jexc != 0 { break; } return jrv; }
             }
             var l_abeLicenseInterface: i64 = AbeClientLicense__new_1(l_resultHashtable);
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), jr_concat(jgetf_END(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)), jm_toString_0(l_stringBuffer)), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
+            jown_stringBuffer = false; jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), jgetf_END(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this))), jm_toString_0(l_stringBuffer))), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
             if jexc != 0 { break; }
             XmlRpcAbeLicenseRetrievalClient__uset_isOnline(this, 1);
             if jexc != 0 { break; }
@@ -113,11 +114,11 @@ recursive fn XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO(this: i64, p_anyType:
             jexc = 0;
             jm_put_4__hSOSO(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), XmlRpcAbeLicenseRetrievalClient__uget_EXCEPTION_IN_CLIENT(this), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), jr_concat(XmlRpcAbeLicenseRetrievalClient__uget_TRYING_OTHER_SERVERS(this), jm_getStackTrace_1__hO(ExceptionUtil__s_getInstance_0(), l_e)), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
+            jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), XmlRpcAbeLicenseRetrievalClient__uget_TRYING_OTHER_SERVERS(this)), jm_getStackTrace_1__hO(ExceptionUtil__s_getInstance_0(), l_e))), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
-            let jcond_N72608: i64 = jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcAbeLicenseRetrievalClient__uget_HOST_NOT_RESOLVED(this)));
+            let jcond_N72620: i64 = jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcAbeLicenseRetrievalClient__uget_HOST_NOT_RESOLVED(this)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72608) {
+            if jt(jcond_N72620) {
                 return jm_tryAnother_1__hO(this, l_anyType);
             } else {
                 XmlRpcAbeLicenseRetrievalClient__uset_isOnline(this, 0);

@@ -19,7 +19,7 @@
 var NullAudioFormat__sinit: i64 = 0;
 var NullAudioFormat__sv_NULL_AUDIO_FORMAT: i64 = 0;
 recursive fn NullAudioFormat__sget_NULL_AUDIO_FORMAT() -> i64 { NullAudioFormat__clinit(); return NullAudioFormat__sv_NULL_AUDIO_FORMAT; }
-recursive fn NullAudioFormat__sset_NULL_AUDIO_FORMAT(v: i64) -> i64 { NullAudioFormat__clinit(); if jexc != 0 { return 0; } NullAudioFormat__sv_NULL_AUDIO_FORMAT = v; return v; }
+recursive fn NullAudioFormat__sset_NULL_AUDIO_FORMAT(v: i64) -> i64 { NullAudioFormat__clinit(); if jexc != 0 { return 0; } NullAudioFormat__sv_NULL_AUDIO_FORMAT = jr_rcSwap(NullAudioFormat__sv_NULL_AUDIO_FORMAT, v); return v; }
 recursive fn NullAudioFormat__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NullAudioFormat__sinit == 2 { return jr_noClassDef("NullAudioFormat"); }
@@ -32,7 +32,7 @@ recursive fn NullAudioFormat__clinit() -> i64 {
 recursive fn NullAudioFormat__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AudioFormat__new_7(jgetf_PCM_UNSIGNED(AudioFormat__sget_Encoding()), jd(0.0), 0, 0, 0, jd(0.0), 0); if jexc != 0 { return 0; } NullAudioFormat__sv_NULL_AUDIO_FORMAT = jv; }
+    if true { let jv: i64 = AudioFormat__new_7(jgetf_PCM_UNSIGNED(AudioFormat__sget_Encoding()), jd(0.0), 0, 0, 0, jd(0.0), 0); if jexc != 0 { return 0; } NullAudioFormat__sv_NULL_AUDIO_FORMAT = jr_rcSwap(NullAudioFormat__sv_NULL_AUDIO_FORMAT, jv); }
     return 0;
 }
 recursive fn NullAudioFormat__initFields(this: i64) -> i64 {

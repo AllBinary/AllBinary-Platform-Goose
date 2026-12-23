@@ -17,6 +17,7 @@
 
 // jclass Item extends BasicItem implements OrderItemInterface
 // jfield Item group tax shippingType shippingCost shippedDate shippingAddress special
+// jrefs Item group tax shippingType shippingCost shippedDate shippingAddress special
 var Item__sinit: i64 = 0;
 recursive fn Item__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass KeylessBasicArrayListCache extends IndexedBasicArrayListCache
 // jfield KeylessBasicArrayListCache logUtil basicArrayListUtil
+// jrefs KeylessBasicArrayListCache logUtil basicArrayListUtil
 var KeylessBasicArrayListCache__sinit: i64 = 0;
 recursive fn KeylessBasicArrayListCache__clinit() -> i64 {
     if jexc != 0 { return 0; }

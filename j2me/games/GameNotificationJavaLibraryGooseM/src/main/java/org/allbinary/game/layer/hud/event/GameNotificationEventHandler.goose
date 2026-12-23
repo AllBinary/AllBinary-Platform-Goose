@@ -20,7 +20,7 @@
 var GameNotificationEventHandler__sinit: i64 = 0;
 var GameNotificationEventHandler__sv_instance: i64 = 0;
 recursive fn GameNotificationEventHandler__sget_instance() -> i64 { GameNotificationEventHandler__clinit(); return GameNotificationEventHandler__sv_instance; }
-recursive fn GameNotificationEventHandler__sset_instance(v: i64) -> i64 { GameNotificationEventHandler__clinit(); if jexc != 0 { return 0; } GameNotificationEventHandler__sv_instance = v; return v; }
+recursive fn GameNotificationEventHandler__sset_instance(v: i64) -> i64 { GameNotificationEventHandler__clinit(); if jexc != 0 { return 0; } GameNotificationEventHandler__sv_instance = jr_rcSwap(GameNotificationEventHandler__sv_instance, v); return v; }
 recursive fn GameNotificationEventHandler__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameNotificationEventHandler__sinit == 2 { return jr_noClassDef("GameNotificationEventHandler"); }
@@ -33,7 +33,7 @@ recursive fn GameNotificationEventHandler__clinit() -> i64 {
 recursive fn GameNotificationEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GameNotificationEventHandler__new_0(); if jexc != 0 { return 0; } GameNotificationEventHandler__sv_instance = jv; }
+    if true { let jv: i64 = GameNotificationEventHandler__new_0(); if jexc != 0 { return 0; } GameNotificationEventHandler__sv_instance = jr_rcSwap(GameNotificationEventHandler__sv_instance, jv); }
     return 0;
 }
 recursive fn GameNotificationEventHandler__initFields(this: i64) -> i64 {

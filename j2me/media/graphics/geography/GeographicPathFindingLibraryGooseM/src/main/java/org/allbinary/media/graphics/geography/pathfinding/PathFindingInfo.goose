@@ -17,10 +17,11 @@
 
 // jclass PathFindingInfo extends Object implements PathFindingInfoInterface
 // jfield PathFindingInfo pathFinder startPathFindingNodeList endPathFindingNodeList pathFindingNodeCostInfoFactoryInterface
+// jrefs PathFindingInfo pathFinder startPathFindingNodeList endPathFindingNodeList pathFindingNodeCostInfoFactoryInterface
 var PathFindingInfo__sinit: i64 = 0;
 var PathFindingInfo__sv_NULL_PATH_FINDING_INFO: i64 = 0;
 recursive fn PathFindingInfo__sget_NULL_PATH_FINDING_INFO() -> i64 { PathFindingInfo__clinit(); return PathFindingInfo__sv_NULL_PATH_FINDING_INFO; }
-recursive fn PathFindingInfo__sset_NULL_PATH_FINDING_INFO(v: i64) -> i64 { PathFindingInfo__clinit(); if jexc != 0 { return 0; } PathFindingInfo__sv_NULL_PATH_FINDING_INFO = v; return v; }
+recursive fn PathFindingInfo__sset_NULL_PATH_FINDING_INFO(v: i64) -> i64 { PathFindingInfo__clinit(); if jexc != 0 { return 0; } PathFindingInfo__sv_NULL_PATH_FINDING_INFO = jr_rcSwap(PathFindingInfo__sv_NULL_PATH_FINDING_INFO, v); return v; }
 recursive fn PathFindingInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PathFindingInfo__sinit == 2 { return jr_noClassDef("PathFindingInfo"); }
@@ -33,7 +34,7 @@ recursive fn PathFindingInfo__clinit() -> i64 {
 recursive fn PathFindingInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PathFindingInfo__new_3(PathFindingNodeCostInfoFactoryBase__sget_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE(), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())); if jexc != 0 { return 0; } PathFindingInfo__sv_NULL_PATH_FINDING_INFO = jv; }
+    if true { let jv: i64 = PathFindingInfo__new_3(PathFindingNodeCostInfoFactoryBase__sget_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE(), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())); if jexc != 0 { return 0; } PathFindingInfo__sv_NULL_PATH_FINDING_INFO = jr_rcSwap(PathFindingInfo__sv_NULL_PATH_FINDING_INFO, jv); }
     return 0;
 }
 recursive fn PathFindingInfo__initFields(this: i64) -> i64 {

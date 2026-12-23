@@ -17,6 +17,7 @@
 
 // jclass SWTBlackPaintable extends Paintable
 // jfield SWTBlackPaintable basicSetColorUtil BLACK
+// jrefs SWTBlackPaintable basicSetColorUtil BLACK
 var SWTBlackPaintable__sinit: i64 = 0;
 recursive fn SWTBlackPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

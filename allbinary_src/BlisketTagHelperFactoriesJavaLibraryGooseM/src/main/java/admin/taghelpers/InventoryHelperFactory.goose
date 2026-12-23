@@ -17,6 +17,7 @@
 
 // jclass InventoryHelperFactory extends TagHelperFactory
 // jfield InventoryHelperFactory logUtil
+// jrefs InventoryHelperFactory logUtil
 var InventoryHelperFactory__sinit: i64 = 0;
 recursive fn InventoryHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

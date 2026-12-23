@@ -17,6 +17,7 @@
 
 // jclass AbeLicenseClient extends Object
 // jfield AbeLicenseClient logUtil commonStrings MINSERVERS
+// jrefs AbeLicenseClient logUtil commonStrings
 var AbeLicenseClient__sinit: i64 = 0;
 recursive fn AbeLicenseClient__clinit() -> i64 {
     if jexc != 0 { return 0; }

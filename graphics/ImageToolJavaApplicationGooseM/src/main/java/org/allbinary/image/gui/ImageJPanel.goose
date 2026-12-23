@@ -17,6 +17,7 @@
 
 // jclass ImageJPanel extends JPanel
 // jfield ImageJPanel logUtil commonStrings canvasStrings isDrawn bufferedImage
+// jrefs ImageJPanel logUtil commonStrings canvasStrings bufferedImage
 var ImageJPanel__sinit: i64 = 0;
 recursive fn ImageJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }

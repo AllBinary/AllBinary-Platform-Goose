@@ -17,10 +17,11 @@
 
 // jclass KeyValueFactory extends Object
 // jfield KeyValueFactory MAP
+// jrefs KeyValueFactory MAP
 var KeyValueFactory__sinit: i64 = 0;
 var KeyValueFactory__sv_instance: i64 = 0;
 recursive fn KeyValueFactory__sget_instance() -> i64 { KeyValueFactory__clinit(); return KeyValueFactory__sv_instance; }
-recursive fn KeyValueFactory__sset_instance(v: i64) -> i64 { KeyValueFactory__clinit(); if jexc != 0 { return 0; } KeyValueFactory__sv_instance = v; return v; }
+recursive fn KeyValueFactory__sset_instance(v: i64) -> i64 { KeyValueFactory__clinit(); if jexc != 0 { return 0; } KeyValueFactory__sv_instance = jr_rcSwap(KeyValueFactory__sv_instance, v); return v; }
 recursive fn KeyValueFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if KeyValueFactory__sinit == 2 { return jr_noClassDef("KeyValueFactory"); }
@@ -33,7 +34,7 @@ recursive fn KeyValueFactory__clinit() -> i64 {
 recursive fn KeyValueFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = KeyValueFactory__new_0(); if jexc != 0 { return 0; } KeyValueFactory__sv_instance = jv; }
+    if true { let jv: i64 = KeyValueFactory__new_0(); if jexc != 0 { return 0; } KeyValueFactory__sv_instance = jr_rcSwap(KeyValueFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn KeyValueFactory__initFields(this: i64) -> i64 {

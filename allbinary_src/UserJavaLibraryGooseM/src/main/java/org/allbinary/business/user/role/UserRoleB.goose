@@ -19,7 +19,7 @@
 var UserRoleB__sinit: i64 = 0;
 var UserRoleB__sv_roleVector: i64 = 0;
 recursive fn UserRoleB__sget_roleVector() -> i64 { UserRoleB__clinit(); return UserRoleB__sv_roleVector; }
-recursive fn UserRoleB__sset_roleVector(v: i64) -> i64 { UserRoleB__clinit(); if jexc != 0 { return 0; } UserRoleB__sv_roleVector = v; return v; }
+recursive fn UserRoleB__sset_roleVector(v: i64) -> i64 { UserRoleB__clinit(); if jexc != 0 { return 0; } UserRoleB__sv_roleVector = jr_rcSwap(UserRoleB__sv_roleVector, v); return v; }
 recursive fn UserRoleB__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UserRoleB__sinit == 2 { return jr_noClassDef("UserRoleB"); }
@@ -32,7 +32,7 @@ recursive fn UserRoleB__clinit() -> i64 {
 recursive fn UserRoleB__clinitBody() -> i64 {
     UserRole__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicArrayListD__new_0(); if jexc != 0 { return 0; } UserRoleB__sv_roleVector = jv; }
+    if true { let jv: i64 = BasicArrayListD__new_0(); if jexc != 0 { return 0; } UserRoleB__sv_roleVector = jr_rcSwap(UserRoleB__sv_roleVector, jv); }
     return 0;
 }
 recursive fn UserRoleB__initFields(this: i64) -> i64 {
@@ -91,7 +91,7 @@ recursive fn UserRoleB__s_getRole_1__pS(p_role: i64) -> i64 {
             }
             if jexc != 0 { return 0; }
         }
-        jthrow(Exception__new_1(jr_concat(jr_str("Unable to get role - Unknown Role = "), l_role)));
+        jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Unable to get role - Unknown Role = "), l_role))));
         if jexc != 0 { return 0; }
     return 0;
 }

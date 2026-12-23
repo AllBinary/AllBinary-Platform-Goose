@@ -19,10 +19,10 @@
 var TimeIntervalActionScriptConditionData__sinit: i64 = 0;
 var TimeIntervalActionScriptConditionData__sv_NAME: i64 = 0;
 recursive fn TimeIntervalActionScriptConditionData__sget_NAME() -> i64 { TimeIntervalActionScriptConditionData__clinit(); return TimeIntervalActionScriptConditionData__sv_NAME; }
-recursive fn TimeIntervalActionScriptConditionData__sset_NAME(v: i64) -> i64 { TimeIntervalActionScriptConditionData__clinit(); if jexc != 0 { return 0; } TimeIntervalActionScriptConditionData__sv_NAME = v; return v; }
+recursive fn TimeIntervalActionScriptConditionData__sset_NAME(v: i64) -> i64 { TimeIntervalActionScriptConditionData__clinit(); if jexc != 0 { return 0; } TimeIntervalActionScriptConditionData__sv_NAME = jr_rcSwap(TimeIntervalActionScriptConditionData__sv_NAME, v); return v; }
 var TimeIntervalActionScriptConditionData__sv_TIME: i64 = 0;
 recursive fn TimeIntervalActionScriptConditionData__sget_TIME() -> i64 { TimeIntervalActionScriptConditionData__clinit(); return TimeIntervalActionScriptConditionData__sv_TIME; }
-recursive fn TimeIntervalActionScriptConditionData__sset_TIME(v: i64) -> i64 { TimeIntervalActionScriptConditionData__clinit(); if jexc != 0 { return 0; } TimeIntervalActionScriptConditionData__sv_TIME = v; return v; }
+recursive fn TimeIntervalActionScriptConditionData__sset_TIME(v: i64) -> i64 { TimeIntervalActionScriptConditionData__clinit(); if jexc != 0 { return 0; } TimeIntervalActionScriptConditionData__sv_TIME = jr_rcSwap(TimeIntervalActionScriptConditionData__sv_TIME, v); return v; }
 recursive fn TimeIntervalActionScriptConditionData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TimeIntervalActionScriptConditionData__sinit == 2 { return jr_noClassDef("TimeIntervalActionScriptConditionData"); }
@@ -35,8 +35,8 @@ recursive fn TimeIntervalActionScriptConditionData__clinit() -> i64 {
 recursive fn TimeIntervalActionScriptConditionData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    TimeIntervalActionScriptConditionData__sv_NAME = jr_str("TIME_INTERVAL_ACTION_CONDITION_NAME");
-    TimeIntervalActionScriptConditionData__sv_TIME = jr_str("TIME_INTERVAL_ACTION_CONDITION_TIME");
+    TimeIntervalActionScriptConditionData__sv_NAME = jr_rcSwap(TimeIntervalActionScriptConditionData__sv_NAME, jr_str("TIME_INTERVAL_ACTION_CONDITION_NAME"));
+    TimeIntervalActionScriptConditionData__sv_TIME = jr_rcSwap(TimeIntervalActionScriptConditionData__sv_TIME, jr_str("TIME_INTERVAL_ACTION_CONDITION_TIME"));
     return 0;
 }
 recursive fn TimeIntervalActionScriptConditionData__initFields(this: i64) -> i64 {

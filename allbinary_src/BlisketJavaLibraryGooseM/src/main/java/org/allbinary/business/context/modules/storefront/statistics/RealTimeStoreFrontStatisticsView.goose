@@ -17,6 +17,7 @@
 
 // jclass RealTimeStoreFrontStatisticsView extends Object implements DomNodeInterface
 // jfield RealTimeStoreFrontStatisticsView storeFrontStatisticsInterface userRole
+// jrefs RealTimeStoreFrontStatisticsView storeFrontStatisticsInterface userRole
 var RealTimeStoreFrontStatisticsView__sinit: i64 = 0;
 recursive fn RealTimeStoreFrontStatisticsView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -62,30 +63,30 @@ recursive fn RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO(this: i64, p_do
         if jexc != 0 { return 0; }
         var l_storeFrontAdvertisementsStatisticsInterface: i64 = jm_getAdvertisements_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this));
         if jexc != 0 { return 0; }
-        var l_storeFrontAdvertisementsStatisticsDomNodeInterface: i64 = StoreFrontAdvertisementsStatisticsView__new_1(l_storeFrontAdvertisementsStatisticsInterface);
+        var l_storeFrontAdvertisementsStatisticsDomNodeInterface: i64 = StoreFrontAdvertisementsStatisticsView__new_1(l_storeFrontAdvertisementsStatisticsInterface); var jown_storeFrontAdvertisementsStatisticsDomNodeInterface: bool = true; defer jr_freeIf(l_storeFrontAdvertisementsStatisticsDomNodeInterface, jown_storeFrontAdvertisementsStatisticsDomNodeInterface);
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document));
+        jown_storeFrontAdvertisementsStatisticsDomNodeInterface = false; jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document));
         if jexc != 0 { return 0; }
         var l_storeFrontInventoryStatisticsInterface: i64 = jm_getInventory_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this));
         if jexc != 0 { return 0; }
-        var l_storeFrontInventoryStatisticsDomNodeInterface: i64 = StoreFrontInventoryStatisticsView__new_1(l_storeFrontInventoryStatisticsInterface);
+        var l_storeFrontInventoryStatisticsDomNodeInterface: i64 = StoreFrontInventoryStatisticsView__new_1(l_storeFrontInventoryStatisticsInterface); var jown_storeFrontInventoryStatisticsDomNodeInterface: bool = true; defer jr_freeIf(l_storeFrontInventoryStatisticsDomNodeInterface, jown_storeFrontInventoryStatisticsDomNodeInterface);
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(l_storeFrontInventoryStatisticsDomNodeInterface, l_document));
+        jown_storeFrontInventoryStatisticsDomNodeInterface = false; jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(l_storeFrontInventoryStatisticsDomNodeInterface, l_document));
         if jexc != 0 { return 0; }
         var l_storeFrontOrdersHistoryStatisticsInterface: i64 = jm_getOrders_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this));
         if jexc != 0 { return 0; }
-        var l_storeFrontOrdersHistoryStatisticsDomNodeInterface: i64 = StoreFrontOrdersHistoryStatisticsView__new_1(l_storeFrontOrdersHistoryStatisticsInterface);
+        var l_storeFrontOrdersHistoryStatisticsDomNodeInterface: i64 = StoreFrontOrdersHistoryStatisticsView__new_1(l_storeFrontOrdersHistoryStatisticsInterface); var jown_storeFrontOrdersHistoryStatisticsDomNodeInterface: bool = true; defer jr_freeIf(l_storeFrontOrdersHistoryStatisticsDomNodeInterface, jown_storeFrontOrdersHistoryStatisticsDomNodeInterface);
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document));
+        jown_storeFrontOrdersHistoryStatisticsDomNodeInterface = false; jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document));
         if jexc != 0 { return 0; }
-        let jcond_N70195: i64 = jb(RealTimeStoreFrontStatisticsView__uget_userRole(this) == jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0()));
+        let jcond_N70204: i64 = jb(RealTimeStoreFrontStatisticsView__uget_userRole(this) == jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N70195) {
+        if jt(jcond_N70204) {
             var l_storeFrontUsersStatisticsInterface: i64 = jm_getUsers_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this));
             if jexc != 0 { return 0; }
-            var l_storeFrontUsersStatisticsDomNodeInterface: i64 = StoreFrontUsersStatisticsView__new_1(l_storeFrontUsersStatisticsInterface);
+            var l_storeFrontUsersStatisticsDomNodeInterface: i64 = StoreFrontUsersStatisticsView__new_1(l_storeFrontUsersStatisticsInterface); var jown_storeFrontUsersStatisticsDomNodeInterface: bool = true; defer jr_freeIf(l_storeFrontUsersStatisticsDomNodeInterface, jown_storeFrontUsersStatisticsDomNodeInterface);
             if jexc != 0 { return 0; }
-            jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(l_storeFrontUsersStatisticsDomNodeInterface, l_document));
+            jown_storeFrontUsersStatisticsDomNodeInterface = false; jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(l_storeFrontUsersStatisticsDomNodeInterface, l_document));
             if jexc != 0 { return 0; }
         }
         return l_node;

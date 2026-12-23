@@ -17,6 +17,7 @@
 
 // jclass ImageUnifierCell extends Object
 // jfield ImageUnifierCell width height
+// jrefs ImageUnifierCell width height
 var ImageUnifierCell__sinit: i64 = 0;
 recursive fn ImageUnifierCell__clinit() -> i64 {
     if jexc != 0 { return 0; }

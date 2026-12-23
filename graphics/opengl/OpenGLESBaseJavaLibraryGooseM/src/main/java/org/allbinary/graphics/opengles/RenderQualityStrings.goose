@@ -3,10 +3,11 @@
 
 // jclass RenderQualityStrings extends Object
 // jfield RenderQualityStrings JOGL DETAIL CAMERA_BACK CAR_GLOW SAMPLER LIGHT_POSITION LIGHT_COLOR CAMERA_POSITION DIMENSION_SEPARATOR BEGIN_METHOD LINKED_PROGRAM SHADER_LABEL CREATE_METHOD LINK_FAILURE ES3_REQUIRED LEGACY_CACHED AUTOMATIC_METHOD
+// jrefs RenderQualityStrings JOGL DETAIL CAMERA_BACK CAR_GLOW SAMPLER LIGHT_POSITION LIGHT_COLOR CAMERA_POSITION DIMENSION_SEPARATOR BEGIN_METHOD LINKED_PROGRAM SHADER_LABEL CREATE_METHOD LINK_FAILURE ES3_REQUIRED LEGACY_CACHED AUTOMATIC_METHOD
 var RenderQualityStrings__sinit: i64 = 0;
 var RenderQualityStrings__sv_INSTANCE: i64 = 0;
 recursive fn RenderQualityStrings__sget_INSTANCE() -> i64 { RenderQualityStrings__clinit(); return RenderQualityStrings__sv_INSTANCE; }
-recursive fn RenderQualityStrings__sset_INSTANCE(v: i64) -> i64 { RenderQualityStrings__clinit(); if jexc != 0 { return 0; } RenderQualityStrings__sv_INSTANCE = v; return v; }
+recursive fn RenderQualityStrings__sset_INSTANCE(v: i64) -> i64 { RenderQualityStrings__clinit(); if jexc != 0 { return 0; } RenderQualityStrings__sv_INSTANCE = jr_rcSwap(RenderQualityStrings__sv_INSTANCE, v); return v; }
 recursive fn RenderQualityStrings__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if RenderQualityStrings__sinit == 2 { return jr_noClassDef("RenderQualityStrings"); }
@@ -19,7 +20,7 @@ recursive fn RenderQualityStrings__clinit() -> i64 {
 recursive fn RenderQualityStrings__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = RenderQualityStrings__new_0(); if jexc != 0 { return 0; } RenderQualityStrings__sv_INSTANCE = jv; }
+    if true { let jv: i64 = RenderQualityStrings__new_0(); if jexc != 0 { return 0; } RenderQualityStrings__sv_INSTANCE = jr_rcSwap(RenderQualityStrings__sv_INSTANCE, jv); }
     return 0;
 }
 recursive fn RenderQualityStrings__initFields(this: i64) -> i64 {

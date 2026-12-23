@@ -17,6 +17,7 @@
 
 // jclass OrderHistoryView extends HttpStoreComponentView implements DomNodeInterface
 // jfield OrderHistoryView logUtil request shipped partiallyShipped processing preprocessing cancelled
+// jrefs OrderHistoryView logUtil request shipped partiallyShipped processing preprocessing cancelled
 var OrderHistoryView__sinit: i64 = 0;
 recursive fn OrderHistoryView__clinit() -> i64 {
     if jexc != 0 { return 0; }

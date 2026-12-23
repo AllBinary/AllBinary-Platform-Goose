@@ -17,6 +17,7 @@
 
 // jclass ColorFillPaintable extends ColorFillBasePaintable
 // jfield ColorFillPaintable displayInfoSingleton
+// jrefs ColorFillPaintable displayInfoSingleton
 var ColorFillPaintable__sinit: i64 = 0;
 recursive fn ColorFillPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

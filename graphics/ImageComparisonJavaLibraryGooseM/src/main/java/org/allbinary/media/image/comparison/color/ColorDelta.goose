@@ -17,6 +17,7 @@
 
 // jclass ColorDelta extends Object implements CacheableInterface
 // jfield ColorDelta rgb1 rgb2 key
+// jrefs ColorDelta key
 var ColorDelta__sinit: i64 = 0;
 recursive fn ColorDelta__clinit() -> i64 {
     if jexc != 0 { return 0; }

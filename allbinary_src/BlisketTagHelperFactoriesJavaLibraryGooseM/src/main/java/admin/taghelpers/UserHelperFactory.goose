@@ -17,6 +17,7 @@
 
 // jclass UserHelperFactory extends TagHelperFactory
 // jfield UserHelperFactory logUtil
+// jrefs UserHelperFactory logUtil
 var UserHelperFactory__sinit: i64 = 0;
 recursive fn UserHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

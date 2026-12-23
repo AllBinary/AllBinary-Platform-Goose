@@ -17,6 +17,7 @@
 
 // jclass GenericProfileActionScriptJPanel extends JPanel implements JTreeInterface
 // jfield GenericProfileActionScriptJPanel logUtil commonStrings defaultMutableTreeNode genericProfileActionScript actionScriptJTree jScrollPane1
+// jrefs GenericProfileActionScriptJPanel logUtil commonStrings defaultMutableTreeNode genericProfileActionScript actionScriptJTree jScrollPane1
 var GenericProfileActionScriptJPanel__sinit: i64 = 0;
 recursive fn GenericProfileActionScriptJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -101,7 +102,7 @@ recursive fn GenericProfileActionScriptJPanel__m_initComponents_0(this: i64) -> 
         if jexc != 0 { return 0; }
         GenericProfileActionScriptJPanel__uset_actionScriptJTree(this, JTree__new_0());
         if jexc != 0 { return 0; }
-        GenericProfileActionScriptJPanel__u_setLayout_1__hO(this, GridLayout__new_2(1, 0));
+        GenericProfileActionScriptJPanel__u_setLayout_1__hO(this, jr_dropArg(GridLayout__new_2(1, 0)));
         if jexc != 0 { return 0; }
         jm_setPreferredSize_1__hO(GenericProfileActionScriptJPanel__uget_actionScriptJTree(this), Dimension__new_2(500, 500));
         if jexc != 0 { return 0; }
@@ -143,6 +144,7 @@ recursive fn GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1
 
 // jclass GenericProfileActionScriptJPanel_1 extends MouseAdapter
 // jfield GenericProfileActionScriptJPanel_1 jouter
+// jrefs GenericProfileActionScriptJPanel_1 jouter
 // jouter GenericProfileActionScriptJPanel_1 GenericProfileActionScriptJPanel
 fn GenericProfileActionScriptJPanel_1__clinit() -> i64 { return 0; }
 recursive fn GenericProfileActionScriptJPanel_1__initFields(this: i64) -> i64 {

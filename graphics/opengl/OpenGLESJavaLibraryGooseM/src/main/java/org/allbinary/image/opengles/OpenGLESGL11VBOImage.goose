@@ -17,6 +17,7 @@
 
 // jclass OpenGLESGL11VBOImage extends OpenGLESImage
 // jfield OpenGLESGL11VBOImage glUtil textureVertexFloatBuffer regionRectangleFloatArray regionRectangleVertexFloatBuffer regionTextureRectangleFloatArray regionTextureVertexFloatBuffer
+// jrefs OpenGLESGL11VBOImage glUtil textureVertexFloatBuffer regionRectangleFloatArray regionRectangleVertexFloatBuffer regionTextureRectangleFloatArray regionTextureVertexFloatBuffer
 var OpenGLESGL11VBOImage__sinit: i64 = 0;
 recursive fn OpenGLESGL11VBOImage__clinit() -> i64 {
     if jexc != 0 { return 0; }

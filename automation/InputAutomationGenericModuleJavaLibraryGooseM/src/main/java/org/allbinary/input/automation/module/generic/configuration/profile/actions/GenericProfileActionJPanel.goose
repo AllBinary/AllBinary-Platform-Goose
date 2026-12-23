@@ -17,6 +17,7 @@
 
 // jclass GenericProfileActionJPanel extends JPanel
 // jfield GenericProfileActionJPanel logUtil genericProfileAction genericProfileActionScriptJPanel blankProfileActionScriptJPanel genericProfileActionScriptJScrollPane ifJLabel newAlwaysJButton newColorAtJButton newTimeIntervalJButton
+// jrefs GenericProfileActionJPanel logUtil genericProfileAction genericProfileActionScriptJPanel blankProfileActionScriptJPanel genericProfileActionScriptJScrollPane ifJLabel newAlwaysJButton newColorAtJButton newTimeIntervalJButton
 var GenericProfileActionJPanel__sinit: i64 = 0;
 recursive fn GenericProfileActionJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -193,6 +194,7 @@ recursive fn GenericProfileActionJPanel__m_newColorAtJButtonActionPerformed_1__p
 
 // jclass GenericProfileActionJPanel_1 extends ActionListener
 // jfield GenericProfileActionJPanel_1 jouter
+// jrefs GenericProfileActionJPanel_1 jouter
 // jouter GenericProfileActionJPanel_1 GenericProfileActionJPanel
 fn GenericProfileActionJPanel_1__clinit() -> i64 { return 0; }
 recursive fn GenericProfileActionJPanel_1__initFields(this: i64) -> i64 {
@@ -218,6 +220,7 @@ recursive fn GenericProfileActionJPanel_1__m_actionPerformed_1__pO(this: i64, p_
 
 // jclass GenericProfileActionJPanel_2 extends ActionListener
 // jfield GenericProfileActionJPanel_2 jouter
+// jrefs GenericProfileActionJPanel_2 jouter
 // jouter GenericProfileActionJPanel_2 GenericProfileActionJPanel
 fn GenericProfileActionJPanel_2__clinit() -> i64 { return 0; }
 recursive fn GenericProfileActionJPanel_2__initFields(this: i64) -> i64 {
@@ -243,6 +246,7 @@ recursive fn GenericProfileActionJPanel_2__m_actionPerformed_1__pO(this: i64, p_
 
 // jclass GenericProfileActionJPanel_3 extends ActionListener
 // jfield GenericProfileActionJPanel_3 jouter
+// jrefs GenericProfileActionJPanel_3 jouter
 // jouter GenericProfileActionJPanel_3 GenericProfileActionJPanel
 fn GenericProfileActionJPanel_3__clinit() -> i64 { return 0; }
 recursive fn GenericProfileActionJPanel_3__initFields(this: i64) -> i64 {

@@ -17,10 +17,11 @@
 
 // jclass BasicEventHandler extends Object implements BasicEventHandlerInterface
 // jfield BasicEventHandler logUtil eventListenerInterfaceList
+// jrefs BasicEventHandler logUtil eventListenerInterfaceList
 var BasicEventHandler__sinit: i64 = 0;
 var BasicEventHandler__sv_PERFORMANCE_MESSAGE: i64 = 0;
 recursive fn BasicEventHandler__sget_PERFORMANCE_MESSAGE() -> i64 { BasicEventHandler__clinit(); return BasicEventHandler__sv_PERFORMANCE_MESSAGE; }
-recursive fn BasicEventHandler__sset_PERFORMANCE_MESSAGE(v: i64) -> i64 { BasicEventHandler__clinit(); if jexc != 0 { return 0; } BasicEventHandler__sv_PERFORMANCE_MESSAGE = v; return v; }
+recursive fn BasicEventHandler__sset_PERFORMANCE_MESSAGE(v: i64) -> i64 { BasicEventHandler__clinit(); if jexc != 0 { return 0; } BasicEventHandler__sv_PERFORMANCE_MESSAGE = jr_rcSwap(BasicEventHandler__sv_PERFORMANCE_MESSAGE, v); return v; }
 recursive fn BasicEventHandler__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicEventHandler__sinit == 2 { return jr_noClassDef("BasicEventHandler"); }
@@ -33,7 +34,7 @@ recursive fn BasicEventHandler__clinit() -> i64 {
 recursive fn BasicEventHandler__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    BasicEventHandler__sv_PERFORMANCE_MESSAGE = jr_str("Use Custom onEvent Methods for needed optimization");
+    BasicEventHandler__sv_PERFORMANCE_MESSAGE = jr_rcSwap(BasicEventHandler__sv_PERFORMANCE_MESSAGE, jr_str("Use Custom onEvent Methods for needed optimization"));
     return 0;
 }
 recursive fn BasicEventHandler__initFields(this: i64) -> i64 {

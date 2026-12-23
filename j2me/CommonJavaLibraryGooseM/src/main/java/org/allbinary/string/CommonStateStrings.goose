@@ -17,10 +17,11 @@
 
 // jclass CommonStateStrings extends Object
 // jfield CommonStateStrings CONTEXT FINISH CREATE START RESTART RESUME PAUSE STOP DESTROY BIND ON_SAVE_INSTANCE_STATE ON_START_COMMAND
+// jrefs CommonStateStrings CONTEXT FINISH CREATE START RESTART RESUME PAUSE STOP DESTROY BIND ON_SAVE_INSTANCE_STATE ON_START_COMMAND
 var CommonStateStrings__sinit: i64 = 0;
 var CommonStateStrings__sv_instance: i64 = 0;
 recursive fn CommonStateStrings__sget_instance() -> i64 { CommonStateStrings__clinit(); return CommonStateStrings__sv_instance; }
-recursive fn CommonStateStrings__sset_instance(v: i64) -> i64 { CommonStateStrings__clinit(); if jexc != 0 { return 0; } CommonStateStrings__sv_instance = v; return v; }
+recursive fn CommonStateStrings__sset_instance(v: i64) -> i64 { CommonStateStrings__clinit(); if jexc != 0 { return 0; } CommonStateStrings__sv_instance = jr_rcSwap(CommonStateStrings__sv_instance, v); return v; }
 recursive fn CommonStateStrings__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CommonStateStrings__sinit == 2 { return jr_noClassDef("CommonStateStrings"); }
@@ -33,7 +34,7 @@ recursive fn CommonStateStrings__clinit() -> i64 {
 recursive fn CommonStateStrings__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CommonStateStrings__new_0(); if jexc != 0 { return 0; } CommonStateStrings__sv_instance = jv; }
+    if true { let jv: i64 = CommonStateStrings__new_0(); if jexc != 0 { return 0; } CommonStateStrings__sv_instance = jr_rcSwap(CommonStateStrings__sv_instance, jv); }
     return 0;
 }
 recursive fn CommonStateStrings__initFields(this: i64) -> i64 {

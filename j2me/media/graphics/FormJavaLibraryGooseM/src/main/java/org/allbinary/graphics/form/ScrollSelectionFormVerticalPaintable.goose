@@ -17,6 +17,7 @@
 
 // jclass ScrollSelectionFormVerticalPaintable extends ItemIndexPaintable
 // jfield ScrollSelectionFormVerticalPaintable scrollSelectionForm
+// jrefs ScrollSelectionFormVerticalPaintable scrollSelectionForm
 var ScrollSelectionFormVerticalPaintable__sinit: i64 = 0;
 recursive fn ScrollSelectionFormVerticalPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass StoreFrontUsersStatisticsView extends Object implements DomNodeInterface
 // jfield StoreFrontUsersStatisticsView storeFrontUsersStatisticsInterface
+// jrefs StoreFrontUsersStatisticsView storeFrontUsersStatisticsInterface
 var StoreFrontUsersStatisticsView__sinit: i64 = 0;
 recursive fn StoreFrontUsersStatisticsView__clinit() -> i64 {
     if jexc != 0 { return 0; }

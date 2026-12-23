@@ -17,6 +17,7 @@
 
 // jclass LogoValidation extends Validation implements DomNodeInterface
 // jfield LogoValidation logUtil logoFileItem logoAbPath logoFile isFile
+// jrefs LogoValidation logUtil logoFileItem logoAbPath logoFile
 var LogoValidation__sinit: i64 = 0;
 recursive fn LogoValidation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -112,17 +113,17 @@ recursive fn LogoValidation__m_getFormData_1__pO(this: i64, p_hashMap: i64) -> i
         let jcond_N73562: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N73562) {
-            var l_stringBuffer: i64 = StringMaker__new_0();
+            var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jr_str("HashMap: "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("HashMap: "));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_hashMap));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_0(l_hashMap));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jr_str("\nLogoFileName: "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("\nLogoFileName: "));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, LogoValidation__uget_logoFile(this));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, LogoValidation__uget_logoFile(this));
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("getFormData()"));
+            jown_stringBuffer = false; jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("getFormData()"));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -133,30 +134,30 @@ recursive fn LogoValidation__m_isValid_0(this: i64) -> i64 {
             var l_valid: i64 = Boolean__s_valueOf_1(1);
             var l_fileData: i64 = FileData__s_getInstance_0();
             if jexc != 0 { break; }
-            let jcond_N74044: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74051: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N74044) {
+            if jt(jcond_N74051) {
                 jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_str("LogoValidation"), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
-            let jcond_N74178: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), jm_toString_0(LogoValidation__uget_logoAbPath(this)), 0, 512));
+            let jcond_N74185: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), jm_toString_0(LogoValidation__uget_logoAbPath(this)), 0, 512));
             if jexc != 0 { break; }
-            if jt(jcond_N74178) {
-                let jcond_N74258: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N74185) {
+                let jcond_N74265: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N74258) {
-                    jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_concat(jr_str("logoPath is invalid: "), jm_toString_0(LogoValidation__uget_logoAbPath(this))), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)));
+                if jt(jcond_N74265) {
+                    jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "logoPath is invalid: "), jm_toString_0(LogoValidation__uget_logoAbPath(this))))), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }
                 return Boolean__s_valueOf_1(0);
             }
-            let jcond_N74448: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), LogoValidation__uget_logoFile(this), jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)));
+            let jcond_N74456: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), LogoValidation__uget_logoFile(this), jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)));
             if jexc != 0 { break; }
-            if jt(jcond_N74448) {
-                let jcond_N74546: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N74456) {
+                let jcond_N74554: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N74546) {
-                    jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_concat(jr_str("logoFile is invalid: "), LogoValidation__uget_logoFile(this)), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)));
+                if jt(jcond_N74554) {
+                    jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "logoFile is invalid: "), LogoValidation__uget_logoFile(this)))), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }
                 return Boolean__s_valueOf_1(0);
@@ -165,22 +166,22 @@ recursive fn LogoValidation__m_isValid_0(this: i64) -> i64 {
                 if jt(jb(LogoValidation__uget_logoFileItem(this) == 0)) {
                     return Boolean__s_valueOf_1(0);
                 }
-                let jcond_N74803: i64 = jb(jt(/* junknown GREATER */ jb(jm_getSize_0(LogoValidation__uget_logoFileItem(this)) > jgetf_MAXIMAGEFILESIZE(l_fileData))) || jt(/* junknown LESS */ jb(jm_getSize_0(LogoValidation__uget_logoFileItem(this)) < jgetf_MINIMAGEFILESIZE(l_fileData))));
+                let jcond_N74812: i64 = jb(jt(/* junknown GREATER */ jb(jm_getSize_0(LogoValidation__uget_logoFileItem(this)) > jgetf_MAXIMAGEFILESIZE(l_fileData))) || jt(/* junknown LESS */ jb(jm_getSize_0(LogoValidation__uget_logoFileItem(this)) < jgetf_MINIMAGEFILESIZE(l_fileData))));
                 if jexc != 0 { break; }
-                if jt(jcond_N74803) {
-                    let jcond_N74918: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+                if jt(jcond_N74812) {
+                    let jcond_N74927: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N74918) {
-                        jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str("Image File Is Not The Right Size. "), jr_strOfLong(jgetf_MINIMAGEFILESIZE(l_fileData))), jr_str("< > ")), jr_strOfLong(jgetf_MAXIMAGEFILESIZE(l_fileData))), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)));
+                    if jt(jcond_N74927) {
+                        jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cbL(jr_cbA(jr_cb(), "Image File Is Not The Right Size. "), jgetf_MINIMAGEFILESIZE(l_fileData)), "< > "), jgetf_MAXIMAGEFILESIZE(l_fileData)))), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)));
                         if jexc != 0 { break; }
                     }
                     return Boolean__s_valueOf_1(0);
                 }
             }
-            let jcond_N75149: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75159: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N75149) {
-                jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_concat(jr_str("Logo Validation: "), jr_strOf(l_valid)), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)));
+            if jt(jcond_N75159) {
+                jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Logo Validation: "), l_valid))), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
             return l_valid;
@@ -189,9 +190,9 @@ recursive fn LogoValidation__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N75325: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75336: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75325) {
+            if jt(jcond_N75336) {
                 jm_put_4__hSOSO(LogoValidation__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -213,9 +214,9 @@ recursive fn LogoValidation__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N75662: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75673: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75662) {
+            if jt(jcond_N75673) {
                 jm_put_4__hSOSO(LogoValidation__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -267,21 +268,21 @@ recursive fn LogoValidation__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i6
 }
 recursive fn LogoValidation__m_processLogoFile_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N76675: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N76686: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76675) {
-            var l_stringBuffer: i64 = StringMaker__new_0();
+        if jt(jcond_N76686) {
+            var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jr_str("Processing logoFile: "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Processing logoFile: "));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_0(LogoValidation__uget_logoAbPath(this)));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_0(LogoValidation__uget_logoAbPath(this)));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, LogoValidation__uget_logoFile(this));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, LogoValidation__uget_logoFile(this));
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("processLogoFile()"));
+            jown_stringBuffer = false; jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("processLogoFile()"));
             if jexc != 0 { return 0; }
         }
-        jm_saveFiles_1__hO(LogoImageFileUtil__new_2(LogoValidation__uget_logoAbPath(this), LogoValidation__uget_logoFile(this)), LogoValidation__uget_logoFileItem(this));
+        jm_saveFiles_1__hO(jr_dropArg(LogoImageFileUtil__new_2(LogoValidation__uget_logoAbPath(this), LogoValidation__uget_logoFile(this))), LogoValidation__uget_logoFileItem(this));
         if jexc != 0 { return 0; }
     return 0;
 }

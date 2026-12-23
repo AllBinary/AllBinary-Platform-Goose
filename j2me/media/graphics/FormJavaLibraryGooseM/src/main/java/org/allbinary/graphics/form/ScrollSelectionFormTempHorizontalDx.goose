@@ -17,6 +17,7 @@
 
 // jclass ScrollSelectionFormTempHorizontalDx extends ItemIndexDx
 // jfield ScrollSelectionFormTempHorizontalDx scrollSelectionForm
+// jrefs ScrollSelectionFormTempHorizontalDx scrollSelectionForm
 var ScrollSelectionFormTempHorizontalDx__sinit: i64 = 0;
 recursive fn ScrollSelectionFormTempHorizontalDx__clinit() -> i64 {
     if jexc != 0 { return 0; }

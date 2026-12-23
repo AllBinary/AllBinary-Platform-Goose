@@ -17,6 +17,7 @@
 
 // jclass ResourceLoadingLevel extends Object
 // jfield ResourceLoadingLevel name level
+// jrefs ResourceLoadingLevel name
 var ResourceLoadingLevel__sinit: i64 = 0;
 recursive fn ResourceLoadingLevel__clinit() -> i64 {
     if jexc != 0 { return 0; }

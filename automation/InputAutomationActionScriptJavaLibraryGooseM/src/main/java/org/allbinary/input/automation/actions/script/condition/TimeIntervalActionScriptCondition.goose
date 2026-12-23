@@ -17,10 +17,11 @@
 
 // jclass TimeIntervalActionScriptCondition extends BasicProfileActionScriptCondition implements TimeIntervalActionScriptConditionInterface
 // jfield TimeIntervalActionScriptCondition logUtil timeIntervalActionScriptConditionJPanel timeHelper
+// jrefs TimeIntervalActionScriptCondition logUtil timeIntervalActionScriptConditionJPanel timeHelper
 var TimeIntervalActionScriptCondition__sinit: i64 = 0;
 var TimeIntervalActionScriptCondition__sv_NAME: i64 = 0;
 recursive fn TimeIntervalActionScriptCondition__sget_NAME() -> i64 { TimeIntervalActionScriptCondition__clinit(); return TimeIntervalActionScriptCondition__sv_NAME; }
-recursive fn TimeIntervalActionScriptCondition__sset_NAME(v: i64) -> i64 { TimeIntervalActionScriptCondition__clinit(); if jexc != 0 { return 0; } TimeIntervalActionScriptCondition__sv_NAME = v; return v; }
+recursive fn TimeIntervalActionScriptCondition__sset_NAME(v: i64) -> i64 { TimeIntervalActionScriptCondition__clinit(); if jexc != 0 { return 0; } TimeIntervalActionScriptCondition__sv_NAME = jr_rcSwap(TimeIntervalActionScriptCondition__sv_NAME, v); return v; }
 recursive fn TimeIntervalActionScriptCondition__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TimeIntervalActionScriptCondition__sinit == 2 { return jr_noClassDef("TimeIntervalActionScriptCondition"); }
@@ -33,7 +34,7 @@ recursive fn TimeIntervalActionScriptCondition__clinit() -> i64 {
 recursive fn TimeIntervalActionScriptCondition__clinitBody() -> i64 {
     BasicProfileActionScriptCondition__clinit();
     if jexc != 0 { return 0; }
-    TimeIntervalActionScriptCondition__sv_NAME = jr_str("Time Interval");
+    TimeIntervalActionScriptCondition__sv_NAME = jr_rcSwap(TimeIntervalActionScriptCondition__sv_NAME, jr_str("Time Interval"));
     return 0;
 }
 recursive fn TimeIntervalActionScriptCondition__initFields(this: i64) -> i64 {
@@ -132,7 +133,7 @@ recursive fn TimeIntervalActionScriptCondition__m_toHashMap_0(this: i64) -> i64 
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, TimeIntervalActionScriptConditionData__sget_TIME(), jr_strOfLong(jgetf_delay(TimeIntervalActionScriptCondition__uget_timeHelper(this))));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(TimeIntervalActionScriptCondition__uget_logUtil(this), jr_concat(jr_str("HashMap: "), jm_toString_0(l_hashMap)), this, jr_str("toHashMap()"));
+        jm_putF_3__hSOS(TimeIntervalActionScriptCondition__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "HashMap: "), jm_toString_0(l_hashMap)))), this, jr_str("toHashMap()"));
         if jexc != 0 { return 0; }
         return l_hashMap;
     return 0;
@@ -149,7 +150,7 @@ recursive fn TimeIntervalActionScriptCondition__m_toXmlNode_1__pO(this: i64, p_d
 }
 recursive fn TimeIntervalActionScriptCondition__m_log_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(TimeIntervalActionScriptCondition__uget_logUtil(this), jr_concat(jr_str("Time Interval: "), jr_strOfLong(jgetf_delay(TimeIntervalActionScriptCondition__uget_timeHelper(this)))), this, jr_str("log"));
+        jm_putF_3__hSOS(TimeIntervalActionScriptCondition__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Time Interval: "), jgetf_delay(TimeIntervalActionScriptCondition__uget_timeHelper(this))))), this, jr_str("log"));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -169,9 +170,9 @@ recursive fn TimeIntervalActionScriptCondition__m_shouldProcess_1__pO(this: i64,
     var l_frame: i64 = p_frame;
         var l_timeHelper: i64 = jm_getTimeDelayHelper_0(this);
         if jexc != 0 { return 0; }
-        let jcond_N73185: i64 = jm_isTimeTNT_0(l_timeHelper);
+        let jcond_N73187: i64 = jm_isTimeTNT_0(l_timeHelper);
         if jexc != 0 { return 0; }
-        if jt(jcond_N73185) {
+        if jt(jcond_N73187) {
             jm_setStartTimeTNT_0(l_timeHelper);
             if jexc != 0 { return 0; }
             return BasicProfileActionScriptCondition__m_shouldProcess_1__hO(this, l_frame);

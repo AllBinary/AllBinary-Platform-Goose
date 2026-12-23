@@ -17,6 +17,7 @@
 
 // jclass PaymentGateway extends Object implements PaymentGatewayInterface
 // jfield PaymentGateway storeName name enable paymentMethod mode testProtocol testServer testPort testPath serverProtocol server serverPort serverPath timeout userName password proxyProtocol proxyServer proxyPort proxyPath proxyUserName proxyPassword proxyTimeout special1 special2 special3 special4 special5 special6 special7 special8 special9 lastModified timeEntered
+// jrefs PaymentGateway storeName name enable paymentMethod mode testProtocol testServer testPort testPath serverProtocol server serverPort serverPath timeout userName password proxyProtocol proxyServer proxyPort proxyPath proxyUserName proxyPassword proxyTimeout special1 special2 special3 special4 special5 special6 special7 special8 special9 lastModified timeEntered
 var PaymentGateway__sinit: i64 = 0;
 recursive fn PaymentGateway__clinit() -> i64 {
     if jexc != 0 { return 0; }

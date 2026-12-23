@@ -17,6 +17,7 @@
 
 // jclass Rectangle extends Object
 // jfield Rectangle point width height
+// jrefs Rectangle point
 var Rectangle__sinit: i64 = 0;
 recursive fn Rectangle__clinit() -> i64 {
     if jexc != 0 { return 0; }

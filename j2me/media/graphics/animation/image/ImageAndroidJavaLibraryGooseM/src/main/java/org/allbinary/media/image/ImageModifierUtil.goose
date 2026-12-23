@@ -17,6 +17,7 @@
 
 // jclass ImageModifierUtil extends Object
 // jfield ImageModifierUtil paint
+// jrefs ImageModifierUtil paint
 var ImageModifierUtil__sinit: i64 = 0;
 recursive fn ImageModifierUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }

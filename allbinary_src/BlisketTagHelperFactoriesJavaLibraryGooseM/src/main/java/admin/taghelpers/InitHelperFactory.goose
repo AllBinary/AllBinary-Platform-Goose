@@ -17,6 +17,7 @@
 
 // jclass InitHelperFactory extends TagHelperFactory
 // jfield InitHelperFactory logUtil
+// jrefs InitHelperFactory logUtil
 var InitHelperFactory__sinit: i64 = 0;
 recursive fn InitHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

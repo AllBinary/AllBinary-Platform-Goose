@@ -19,7 +19,7 @@
 var HeadingData__sinit: i64 = 0;
 var HeadingData__sv_NAME: i64 = 0;
 recursive fn HeadingData__sget_NAME() -> i64 { HeadingData__clinit(); return HeadingData__sv_NAME; }
-recursive fn HeadingData__sset_NAME(v: i64) -> i64 { HeadingData__clinit(); if jexc != 0 { return 0; } HeadingData__sv_NAME = v; return v; }
+recursive fn HeadingData__sset_NAME(v: i64) -> i64 { HeadingData__clinit(); if jexc != 0 { return 0; } HeadingData__sv_NAME = jr_rcSwap(HeadingData__sv_NAME, v); return v; }
 recursive fn HeadingData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if HeadingData__sinit == 2 { return jr_noClassDef("HeadingData"); }
@@ -32,7 +32,7 @@ recursive fn HeadingData__clinit() -> i64 {
 recursive fn HeadingData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    HeadingData__sv_NAME = jr_str("HEADER_NAME");
+    HeadingData__sv_NAME = jr_rcSwap(HeadingData__sv_NAME, jr_str("HEADER_NAME"));
     return 0;
 }
 recursive fn HeadingData__initFields(this: i64) -> i64 {

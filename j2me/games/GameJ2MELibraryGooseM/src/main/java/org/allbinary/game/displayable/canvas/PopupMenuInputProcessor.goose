@@ -17,6 +17,7 @@
 
 // jclass PopupMenuInputProcessor extends BasicMenuInputProcessor
 // jfield PopupMenuInputProcessor rectangleCollisionUtil CLICK_DELAY clickTimeHelper rectangle
+// jrefs PopupMenuInputProcessor rectangleCollisionUtil clickTimeHelper rectangle
 var PopupMenuInputProcessor__sinit: i64 = 0;
 recursive fn PopupMenuInputProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

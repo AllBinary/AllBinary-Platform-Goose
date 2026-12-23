@@ -17,10 +17,11 @@
 
 // jclass InputAutomationConfiguration extends Object
 // jfield InputAutomationConfiguration logUtil installed inputAutomationModuleConfigurationList
+// jrefs InputAutomationConfiguration logUtil inputAutomationModuleConfigurationList
 var InputAutomationConfiguration__sinit: i64 = 0;
 var InputAutomationConfiguration__sv_FILENAME: i64 = 0;
 recursive fn InputAutomationConfiguration__sget_FILENAME() -> i64 { InputAutomationConfiguration__clinit(); return InputAutomationConfiguration__sv_FILENAME; }
-recursive fn InputAutomationConfiguration__sset_FILENAME(v: i64) -> i64 { InputAutomationConfiguration__clinit(); if jexc != 0 { return 0; } InputAutomationConfiguration__sv_FILENAME = v; return v; }
+recursive fn InputAutomationConfiguration__sset_FILENAME(v: i64) -> i64 { InputAutomationConfiguration__clinit(); if jexc != 0 { return 0; } InputAutomationConfiguration__sv_FILENAME = jr_rcSwap(InputAutomationConfiguration__sv_FILENAME, v); return v; }
 recursive fn InputAutomationConfiguration__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InputAutomationConfiguration__sinit == 2 { return jr_noClassDef("InputAutomationConfiguration"); }
@@ -33,7 +34,7 @@ recursive fn InputAutomationConfiguration__clinit() -> i64 {
 recursive fn InputAutomationConfiguration__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    InputAutomationConfiguration__sv_FILENAME = jr_str("InputAutomationConfig.xml");
+    InputAutomationConfiguration__sv_FILENAME = jr_rcSwap(InputAutomationConfiguration__sv_FILENAME, jr_str("InputAutomationConfig.xml"));
     return 0;
 }
 recursive fn InputAutomationConfiguration__initFields(this: i64) -> i64 {
@@ -72,7 +73,7 @@ recursive fn InputAutomationConfiguration__m_setInstalled_1__pZ(this: i64, p_ins
     if jexc != 0 { return 0; }
     var l_installed: i64 = p_installed;
         InputAutomationConfiguration__uset_installed(this, l_installed);
-        jm_putF_3__hSOS(InputAutomationConfiguration__uget_logUtil(this), jr_concat(jr_str("Installed: "), jr_strOfBool(l_installed)), this, jr_str("setIntalled"));
+        jm_putF_3__hSOS(InputAutomationConfiguration__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbZ(jr_cbA(jr_cb(), "Installed: "), l_installed))), this, jr_str("setIntalled"));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -87,7 +88,7 @@ recursive fn InputAutomationConfiguration__m_save_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_file: i64 = File__new_1(InputAutomationConfiguration__uget_FILENAME(this));
         if jexc != 0 { return 0; }
-        jm_copy_2__hOO__xAbPath_AbPath(FileUtil__s_getInstance_0(), AbPath__new_2(jm_getAbsolutePath_0(l_file), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), AbPath__new_2(jr_concat(jm_getAbsolutePath_0(l_file), jr_str(".bak.xml")), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+        jm_copy_2__hOO__xAbPath_AbPath(FileUtil__s_getInstance_0(), AbPath__new_2(jm_getAbsolutePath_0(l_file), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), AbPath__new_2(jr_cbE(jr_cbA(jr_cbS(jr_cb(), jm_getAbsolutePath_0(l_file)), ".bak.xml")), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
         if jexc != 0 { return 0; }
         var l_jaxbContext: i64 = JAXBContext__s_newInstance_1__hO(jr_str("InputAutomationConfiguration"));
         if jexc != 0 { return 0; }

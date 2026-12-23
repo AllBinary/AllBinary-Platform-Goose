@@ -17,6 +17,7 @@
 
 // jclass LivesHudWidget extends BasicHud implements PaintableInterface
 // jfield LivesHudWidget lifeInterface xArray animationInterface
+// jrefs LivesHudWidget lifeInterface xArray animationInterface
 var LivesHudWidget__sinit: i64 = 0;
 recursive fn LivesHudWidget__clinit() -> i64 {
     if jexc != 0 { return 0; }

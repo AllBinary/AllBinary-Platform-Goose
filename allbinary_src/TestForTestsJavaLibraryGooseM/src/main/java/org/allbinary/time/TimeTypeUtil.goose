@@ -3,10 +3,11 @@
 
 // jclass TimeTypeUtil extends Object
 // jfield TimeTypeUtil NIGHT DAY
+// jrefs TimeTypeUtil NIGHT DAY
 var TimeTypeUtil__sinit: i64 = 0;
 var TimeTypeUtil__sv_instance: i64 = 0;
 recursive fn TimeTypeUtil__sget_instance() -> i64 { TimeTypeUtil__clinit(); return TimeTypeUtil__sv_instance; }
-recursive fn TimeTypeUtil__sset_instance(v: i64) -> i64 { TimeTypeUtil__clinit(); if jexc != 0 { return 0; } TimeTypeUtil__sv_instance = v; return v; }
+recursive fn TimeTypeUtil__sset_instance(v: i64) -> i64 { TimeTypeUtil__clinit(); if jexc != 0 { return 0; } TimeTypeUtil__sv_instance = jr_rcSwap(TimeTypeUtil__sv_instance, v); return v; }
 recursive fn TimeTypeUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TimeTypeUtil__sinit == 2 { return jr_noClassDef("TimeTypeUtil"); }
@@ -19,7 +20,7 @@ recursive fn TimeTypeUtil__clinit() -> i64 {
 recursive fn TimeTypeUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = TimeTypeUtil__new_0(); if jexc != 0 { return 0; } TimeTypeUtil__sv_instance = jv; }
+    if true { let jv: i64 = TimeTypeUtil__new_0(); if jexc != 0 { return 0; } TimeTypeUtil__sv_instance = jr_rcSwap(TimeTypeUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn TimeTypeUtil__initFields(this: i64) -> i64 {

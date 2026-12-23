@@ -17,6 +17,7 @@
 
 // jclass NumberOnOwnGroupSequenceAI extends SequenceAI
 // jfield NumberOnOwnGroupSequenceAI numberOnSameTeam
+// jrefs NumberOnOwnGroupSequenceAI numberOnSameTeam
 var NumberOnOwnGroupSequenceAI__sinit: i64 = 0;
 recursive fn NumberOnOwnGroupSequenceAI__clinit() -> i64 {
     if jexc != 0 { return 0; }

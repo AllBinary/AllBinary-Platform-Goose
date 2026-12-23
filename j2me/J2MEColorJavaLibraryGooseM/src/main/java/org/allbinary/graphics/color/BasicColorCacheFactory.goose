@@ -17,10 +17,11 @@
 
 // jclass BasicColorCacheFactory extends Object
 // jfield BasicColorCacheFactory hashtable
+// jrefs BasicColorCacheFactory hashtable
 var BasicColorCacheFactory__sinit: i64 = 0;
 var BasicColorCacheFactory__sv_instance: i64 = 0;
 recursive fn BasicColorCacheFactory__sget_instance() -> i64 { BasicColorCacheFactory__clinit(); return BasicColorCacheFactory__sv_instance; }
-recursive fn BasicColorCacheFactory__sset_instance(v: i64) -> i64 { BasicColorCacheFactory__clinit(); if jexc != 0 { return 0; } BasicColorCacheFactory__sv_instance = v; return v; }
+recursive fn BasicColorCacheFactory__sset_instance(v: i64) -> i64 { BasicColorCacheFactory__clinit(); if jexc != 0 { return 0; } BasicColorCacheFactory__sv_instance = jr_rcSwap(BasicColorCacheFactory__sv_instance, v); return v; }
 recursive fn BasicColorCacheFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicColorCacheFactory__sinit == 2 { return jr_noClassDef("BasicColorCacheFactory"); }
@@ -33,7 +34,7 @@ recursive fn BasicColorCacheFactory__clinit() -> i64 {
 recursive fn BasicColorCacheFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicColorCacheFactory__new_0(); if jexc != 0 { return 0; } BasicColorCacheFactory__sv_instance = jv; }
+    if true { let jv: i64 = BasicColorCacheFactory__new_0(); if jexc != 0 { return 0; } BasicColorCacheFactory__sv_instance = jr_rcSwap(BasicColorCacheFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn BasicColorCacheFactory__initFields(this: i64) -> i64 {

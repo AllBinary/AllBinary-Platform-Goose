@@ -19,7 +19,7 @@
 var NullShaderComposite__sinit: i64 = 0;
 var NullShaderComposite__sv_instance: i64 = 0;
 recursive fn NullShaderComposite__sget_instance() -> i64 { NullShaderComposite__clinit(); return NullShaderComposite__sv_instance; }
-recursive fn NullShaderComposite__sset_instance(v: i64) -> i64 { NullShaderComposite__clinit(); if jexc != 0 { return 0; } NullShaderComposite__sv_instance = v; return v; }
+recursive fn NullShaderComposite__sset_instance(v: i64) -> i64 { NullShaderComposite__clinit(); if jexc != 0 { return 0; } NullShaderComposite__sv_instance = jr_rcSwap(NullShaderComposite__sv_instance, v); return v; }
 recursive fn NullShaderComposite__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NullShaderComposite__sinit == 2 { return jr_noClassDef("NullShaderComposite"); }
@@ -32,7 +32,7 @@ recursive fn NullShaderComposite__clinit() -> i64 {
 recursive fn NullShaderComposite__clinitBody() -> i64 {
     ShaderComposite__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = NullShaderComposite_1__new_9(0, jgetf_VERSION_2_0(OpenGLCapabilities__s_getInstance_0()), jr_arrayOf([Shader__new_0(), Shader__new_0()]), CompositeShaderUpdater__s_getInstance_0(), ShaderInitializer__s_getInstance_0(), ModelViewProjection__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0()); if jexc != 0 { return 0; } NullShaderComposite__sv_instance = jv; }
+    if true { let jv: i64 = NullShaderComposite_1__new_9(0, jgetf_VERSION_2_0(OpenGLCapabilities__s_getInstance_0()), jr_arrayOfR([Shader__new_0(), Shader__new_0()]), CompositeShaderUpdater__s_getInstance_0(), ShaderInitializer__s_getInstance_0(), ModelViewProjection__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0()); if jexc != 0 { return 0; } NullShaderComposite__sv_instance = jr_rcSwap(NullShaderComposite__sv_instance, jv); }
     return 0;
 }
 recursive fn NullShaderComposite__initFields(this: i64) -> i64 {
@@ -73,6 +73,7 @@ recursive fn NullShaderComposite__new_8(p_requiresOpenGLVersion: i64, p_shaderAr
 
 // jclass NullShaderComposite_1 extends NullShaderComposite
 // jfield NullShaderComposite_1 jouter
+// jrefs NullShaderComposite_1 jouter
 // jouter NullShaderComposite_1 NullShaderComposite
 fn NullShaderComposite_1__clinit() -> i64 { return 0; }
 recursive fn NullShaderComposite_1__initFields(this: i64) -> i64 {

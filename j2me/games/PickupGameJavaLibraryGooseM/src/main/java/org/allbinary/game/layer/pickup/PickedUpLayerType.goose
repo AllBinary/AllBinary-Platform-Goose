@@ -17,6 +17,7 @@
 
 // jclass PickedUpLayerType extends Object
 // jfield PickedUpLayerType name
+// jrefs PickedUpLayerType name
 var PickedUpLayerType__sinit: i64 = 0;
 recursive fn PickedUpLayerType__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -53,6 +54,7 @@ recursive fn PickedUpLayerType__new_1(p_name: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
+// jnothis PickedUpLayerType__m_toString_0
 recursive fn PickedUpLayerType__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return PickedUpLayerType__uget_name(this);

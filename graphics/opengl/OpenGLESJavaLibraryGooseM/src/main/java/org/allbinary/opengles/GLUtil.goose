@@ -17,10 +17,11 @@
 
 // jclass GLUtil extends Object
 // jfield GLUtil BYTES_PER_FLOAT NULL_FLOAT_BUFFER
+// jrefs GLUtil NULL_FLOAT_BUFFER
 var GLUtil__sinit: i64 = 0;
 var GLUtil__sv_instance: i64 = 0;
 recursive fn GLUtil__sget_instance() -> i64 { GLUtil__clinit(); return GLUtil__sv_instance; }
-recursive fn GLUtil__sset_instance(v: i64) -> i64 { GLUtil__clinit(); if jexc != 0 { return 0; } GLUtil__sv_instance = v; return v; }
+recursive fn GLUtil__sset_instance(v: i64) -> i64 { GLUtil__clinit(); if jexc != 0 { return 0; } GLUtil__sv_instance = jr_rcSwap(GLUtil__sv_instance, v); return v; }
 recursive fn GLUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GLUtil__sinit == 2 { return jr_noClassDef("GLUtil"); }
@@ -33,7 +34,7 @@ recursive fn GLUtil__clinit() -> i64 {
 recursive fn GLUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GLUtil__new_0(); if jexc != 0 { return 0; } GLUtil__sv_instance = jv; }
+    if true { let jv: i64 = GLUtil__new_0(); if jexc != 0 { return 0; } GLUtil__sv_instance = jr_rcSwap(GLUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn GLUtil__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass StraightMultiProjectileWeaponPart extends BasicWeaponPart
 // jfield StraightMultiProjectileWeaponPart weaponLayerCircularStaticPool total noDecimalTrigTable
+// jrefs StraightMultiProjectileWeaponPart weaponLayerCircularStaticPool noDecimalTrigTable
 var StraightMultiProjectileWeaponPart__sinit: i64 = 0;
 recursive fn StraightMultiProjectileWeaponPart__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass PressStartMenuPaintable extends Paintable implements UpdateMyFontInterface
 // jfield PressStartMenuPaintable displayInfo PRESS_START KEY_START MENU_START myFontProcessor startString timeDelayHelper flash anchor beginWidth line
+// jrefs PressStartMenuPaintable displayInfo PRESS_START KEY_START MENU_START myFontProcessor startString timeDelayHelper
 var PressStartMenuPaintable__sinit: i64 = 0;
 recursive fn PressStartMenuPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,19 +17,20 @@
 
 // jclass UnitGameResources extends BasicGameResources
 // jfield UnitGameResources NAME RESOURCE_ICON_ANIMATION RESOURCE_ICON_BUILD RESOURCE_ICON ICON_SIZE
+// jrefs UnitGameResources NAME RESOURCE_ICON_ANIMATION RESOURCE_ICON_BUILD RESOURCE_ICON ICON_SIZE
 var UnitGameResources__sinit: i64 = 0;
 var UnitGameResources__sv_ICON: i64 = 0;
 recursive fn UnitGameResources__sget_ICON() -> i64 { UnitGameResources__clinit(); return UnitGameResources__sv_ICON; }
-recursive fn UnitGameResources__sset_ICON(v: i64) -> i64 { UnitGameResources__clinit(); if jexc != 0 { return 0; } UnitGameResources__sv_ICON = v; return v; }
+recursive fn UnitGameResources__sset_ICON(v: i64) -> i64 { UnitGameResources__clinit(); if jexc != 0 { return 0; } UnitGameResources__sv_ICON = jr_rcSwap(UnitGameResources__sv_ICON, v); return v; }
 var UnitGameResources__sv_BUILD: i64 = 0;
 recursive fn UnitGameResources__sget_BUILD() -> i64 { UnitGameResources__clinit(); return UnitGameResources__sv_BUILD; }
-recursive fn UnitGameResources__sset_BUILD(v: i64) -> i64 { UnitGameResources__clinit(); if jexc != 0 { return 0; } UnitGameResources__sv_BUILD = v; return v; }
+recursive fn UnitGameResources__sset_BUILD(v: i64) -> i64 { UnitGameResources__clinit(); if jexc != 0 { return 0; } UnitGameResources__sv_BUILD = jr_rcSwap(UnitGameResources__sv_BUILD, v); return v; }
 var UnitGameResources__sv_DESTROY: i64 = 0;
 recursive fn UnitGameResources__sget_DESTROY() -> i64 { UnitGameResources__clinit(); return UnitGameResources__sv_DESTROY; }
-recursive fn UnitGameResources__sset_DESTROY(v: i64) -> i64 { UnitGameResources__clinit(); if jexc != 0 { return 0; } UnitGameResources__sv_DESTROY = v; return v; }
+recursive fn UnitGameResources__sset_DESTROY(v: i64) -> i64 { UnitGameResources__clinit(); if jexc != 0 { return 0; } UnitGameResources__sv_DESTROY = jr_rcSwap(UnitGameResources__sv_DESTROY, v); return v; }
 var UnitGameResources__sv_ICON_BUILD: i64 = 0;
 recursive fn UnitGameResources__sget_ICON_BUILD() -> i64 { UnitGameResources__clinit(); return UnitGameResources__sv_ICON_BUILD; }
-recursive fn UnitGameResources__sset_ICON_BUILD(v: i64) -> i64 { UnitGameResources__clinit(); if jexc != 0 { return 0; } UnitGameResources__sv_ICON_BUILD = v; return v; }
+recursive fn UnitGameResources__sset_ICON_BUILD(v: i64) -> i64 { UnitGameResources__clinit(); if jexc != 0 { return 0; } UnitGameResources__sv_ICON_BUILD = jr_rcSwap(UnitGameResources__sv_ICON_BUILD, v); return v; }
 recursive fn UnitGameResources__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UnitGameResources__sinit == 2 { return jr_noClassDef("UnitGameResources"); }
@@ -42,10 +43,10 @@ recursive fn UnitGameResources__clinit() -> i64 {
 recursive fn UnitGameResources__clinitBody() -> i64 {
     BasicGameResources__clinit();
     if jexc != 0 { return 0; }
-    UnitGameResources__sv_ICON = jr_str("_icon");
-    UnitGameResources__sv_BUILD = jr_str("_build");
-    UnitGameResources__sv_DESTROY = jr_str("_destroy");
-    UnitGameResources__sv_ICON_BUILD = jr_concat(jr_str("_icon"), UnitGameResources__sget_BUILD());
+    UnitGameResources__sv_ICON = jr_rcSwap(UnitGameResources__sv_ICON, jr_str("_icon"));
+    UnitGameResources__sv_BUILD = jr_rcSwap(UnitGameResources__sv_BUILD, jr_str("_build"));
+    UnitGameResources__sv_DESTROY = jr_rcSwap(UnitGameResources__sv_DESTROY, jr_str("_destroy"));
+    UnitGameResources__sv_ICON_BUILD = jr_rcSwap(UnitGameResources__sv_ICON_BUILD, jr_cbE(jr_cbS(jr_cbA(jr_cb(), "_icon"), UnitGameResources__sget_BUILD())));
     return 0;
 }
 recursive fn UnitGameResources__initFields(this: i64) -> i64 {

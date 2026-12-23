@@ -17,6 +17,7 @@
 
 // jclass MotionEventFactory extends Object implements AllBinaryEventObjectFactoryInterface
 // jfield MotionEventFactory source id
+// jrefs MotionEventFactory source
 var MotionEventFactory__sinit: i64 = 0;
 var MotionEventFactory__sv_index: i64 = 0;
 recursive fn MotionEventFactory__sget_index() -> i64 { MotionEventFactory__clinit(); return MotionEventFactory__sv_index; }

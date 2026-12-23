@@ -19,7 +19,7 @@
 var JavaHelpSetNotifier__sinit: i64 = 0;
 var JavaHelpSetNotifier__sv_vector: i64 = 0;
 recursive fn JavaHelpSetNotifier__sget_vector() -> i64 { JavaHelpSetNotifier__clinit(); return JavaHelpSetNotifier__sv_vector; }
-recursive fn JavaHelpSetNotifier__sset_vector(v: i64) -> i64 { JavaHelpSetNotifier__clinit(); if jexc != 0 { return 0; } JavaHelpSetNotifier__sv_vector = v; return v; }
+recursive fn JavaHelpSetNotifier__sset_vector(v: i64) -> i64 { JavaHelpSetNotifier__clinit(); if jexc != 0 { return 0; } JavaHelpSetNotifier__sv_vector = jr_rcSwap(JavaHelpSetNotifier__sv_vector, v); return v; }
 recursive fn JavaHelpSetNotifier__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if JavaHelpSetNotifier__sinit == 2 { return jr_noClassDef("JavaHelpSetNotifier"); }
@@ -32,7 +32,7 @@ recursive fn JavaHelpSetNotifier__clinit() -> i64 {
 recursive fn JavaHelpSetNotifier__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicArrayListD__new_0(); if jexc != 0 { return 0; } JavaHelpSetNotifier__sv_vector = jv; }
+    if true { let jv: i64 = BasicArrayListD__new_0(); if jexc != 0 { return 0; } JavaHelpSetNotifier__sv_vector = jr_rcSwap(JavaHelpSetNotifier__sv_vector, jv); }
     return 0;
 }
 recursive fn JavaHelpSetNotifier__initFields(this: i64) -> i64 {

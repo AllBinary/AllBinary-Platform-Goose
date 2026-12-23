@@ -3,10 +3,11 @@
 
 // jclass ArrayUtil extends Object
 // jfield ArrayUtil mathUtil
+// jrefs ArrayUtil mathUtil
 var ArrayUtil__sinit: i64 = 0;
 var ArrayUtil__sv_instance: i64 = 0;
 recursive fn ArrayUtil__sget_instance() -> i64 { ArrayUtil__clinit(); return ArrayUtil__sv_instance; }
-recursive fn ArrayUtil__sset_instance(v: i64) -> i64 { ArrayUtil__clinit(); if jexc != 0 { return 0; } ArrayUtil__sv_instance = v; return v; }
+recursive fn ArrayUtil__sset_instance(v: i64) -> i64 { ArrayUtil__clinit(); if jexc != 0 { return 0; } ArrayUtil__sv_instance = jr_rcSwap(ArrayUtil__sv_instance, v); return v; }
 recursive fn ArrayUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ArrayUtil__sinit == 2 { return jr_noClassDef("ArrayUtil"); }
@@ -19,7 +20,7 @@ recursive fn ArrayUtil__clinit() -> i64 {
 recursive fn ArrayUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ArrayUtil__new_0(); if jexc != 0 { return 0; } ArrayUtil__sv_instance = jv; }
+    if true { let jv: i64 = ArrayUtil__new_0(); if jexc != 0 { return 0; } ArrayUtil__sv_instance = jr_rcSwap(ArrayUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn ArrayUtil__initFields(this: i64) -> i64 {
@@ -59,7 +60,7 @@ recursive fn ArrayUtil__m_copyOfType_3__pAIO(this: i64, p_original: i64, p_newLe
     var l_original: i64 = p_original;
     var l_newLength: i64 = p_newLength;
     var l_newType: i64 = p_newType;
-        var l_copy: i64 = jr_newArray(l_newLength);
+        var l_copy: i64 = jr_newArrayR(l_newLength);
         if jexc != 0 { return 0; }
         jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2__hII(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
         if jexc != 0 { return 0; }

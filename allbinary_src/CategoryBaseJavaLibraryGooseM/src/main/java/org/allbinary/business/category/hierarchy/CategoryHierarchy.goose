@@ -17,6 +17,7 @@
 
 // jclass CategoryHierarchy extends Object implements CategoryHierarchyInterface
 // jfield CategoryHierarchy rootCategoryInterface parentCategoryInterface level
+// jrefs CategoryHierarchy rootCategoryInterface parentCategoryInterface
 var CategoryHierarchy__sinit: i64 = 0;
 recursive fn CategoryHierarchy__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,13 +17,14 @@
 
 // jclass AllMotionRecognizer extends MotionRecognizer
 // jfield AllMotionRecognizer logUtil motionGestureRecognizer touchButtonProcessing touchButtonRecognizer id lastX lastY
+// jrefs AllMotionRecognizer logUtil motionGestureRecognizer touchButtonRecognizer
 var AllMotionRecognizer__sinit: i64 = 0;
 var AllMotionRecognizer__sv_index: i64 = 0;
 recursive fn AllMotionRecognizer__sget_index() -> i64 { AllMotionRecognizer__clinit(); return AllMotionRecognizer__sv_index; }
 recursive fn AllMotionRecognizer__sset_index(v: i64) -> i64 { AllMotionRecognizer__clinit(); if jexc != 0 { return 0; } AllMotionRecognizer__sv_index = v; return v; }
 var AllMotionRecognizer__sv_pointCircularPool: i64 = 0;
 recursive fn AllMotionRecognizer__sget_pointCircularPool() -> i64 { AllMotionRecognizer__clinit(); return AllMotionRecognizer__sv_pointCircularPool; }
-recursive fn AllMotionRecognizer__sset_pointCircularPool(v: i64) -> i64 { AllMotionRecognizer__clinit(); if jexc != 0 { return 0; } AllMotionRecognizer__sv_pointCircularPool = v; return v; }
+recursive fn AllMotionRecognizer__sset_pointCircularPool(v: i64) -> i64 { AllMotionRecognizer__clinit(); if jexc != 0 { return 0; } AllMotionRecognizer__sv_pointCircularPool = jr_rcSwap(AllMotionRecognizer__sv_pointCircularPool, v); return v; }
 recursive fn AllMotionRecognizer__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AllMotionRecognizer__sinit == 2 { return jr_noClassDef("AllMotionRecognizer"); }
@@ -37,7 +38,7 @@ recursive fn AllMotionRecognizer__clinitBody() -> i64 {
     MotionRecognizer__clinit();
     if jexc != 0 { return 0; }
     AllMotionRecognizer__sv_index = 0;
-    if true { let jv: i64 = GPointCircularPool__new_1(40); if jexc != 0 { return 0; } AllMotionRecognizer__sv_pointCircularPool = jv; }
+    if true { let jv: i64 = GPointCircularPool__new_1(40); if jexc != 0 { return 0; } AllMotionRecognizer__sv_pointCircularPool = jr_rcSwap(AllMotionRecognizer__sv_pointCircularPool, jv); }
     return 0;
 }
 recursive fn AllMotionRecognizer__initFields(this: i64) -> i64 {

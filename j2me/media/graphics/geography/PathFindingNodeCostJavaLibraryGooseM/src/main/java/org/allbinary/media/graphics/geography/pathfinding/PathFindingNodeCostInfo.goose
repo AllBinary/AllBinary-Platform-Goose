@@ -17,6 +17,7 @@
 
 // jclass PathFindingNodeCostInfo extends Object implements Comparable
 // jfield PathFindingNodeCostInfo pathFindingNodeCostInfoData costFromStartP costToEndP totalCostP
+// jrefs PathFindingNodeCostInfo pathFindingNodeCostInfoData
 var PathFindingNodeCostInfo__sinit: i64 = 0;
 recursive fn PathFindingNodeCostInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }

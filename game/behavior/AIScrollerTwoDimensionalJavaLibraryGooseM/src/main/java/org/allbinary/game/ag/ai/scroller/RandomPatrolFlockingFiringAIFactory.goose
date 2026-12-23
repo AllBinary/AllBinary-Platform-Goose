@@ -53,7 +53,7 @@ recursive fn RandomPatrolFlockingFiringAIFactory__m_getInstance_3__pOOO(this: i6
     var l_hashtable: i64 = p_hashtable;
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
     var l_gameInput: i64 = p_gameInput;
-        var l_artificialIntelligenceInterface: i64 = jr_newArray(2);
+        var l_artificialIntelligenceInterface: i64 = jr_newArrayR(2); defer jr_drop(l_artificialIntelligenceInterface);
         if jexc != 0 { return 0; }
         jr_aset(l_artificialIntelligenceInterface, 0, RandomPatrolAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput));
         if jexc != 0 { return 0; }

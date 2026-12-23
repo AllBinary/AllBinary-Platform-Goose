@@ -17,6 +17,7 @@
 
 // jclass Animation extends Object implements AnimationInterface OpenGLSurfaceChangedInterface
 // jfield Animation basicSetColorUtil basicColor colorP changeBasicColorP changeColorP alphaP
+// jrefs Animation basicSetColorUtil basicColor changeBasicColorP
 var Animation__sinit: i64 = 0;
 recursive fn Animation__clinit() -> i64 {
     if jexc != 0 { return 0; }

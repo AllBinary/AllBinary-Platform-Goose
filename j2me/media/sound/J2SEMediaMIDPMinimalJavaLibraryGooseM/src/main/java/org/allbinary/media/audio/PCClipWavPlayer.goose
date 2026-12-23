@@ -17,6 +17,7 @@
 
 // jclass PCClipWavPlayer extends BasicPlayer implements LineListener
 // jfield PCClipWavPlayer logUtil audioInputStream clip
+// jrefs PCClipWavPlayer logUtil audioInputStream clip
 var PCClipWavPlayer__sinit: i64 = 0;
 recursive fn PCClipWavPlayer__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -153,7 +154,7 @@ recursive fn PCClipWavPlayer__m_getControl_1__pS(this: i64, p_controlType: i64) 
 }
 recursive fn PCClipWavPlayer__m_getControls_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        return jr_newArray(0);
+        return jr_newArrayR(0);
     return 0;
 }
 recursive fn PCClipWavPlayer__m_setVolume_2__pII(this: i64, p_leftVolume: i64, p_rightVolume: i64) -> i64 {
@@ -175,7 +176,7 @@ recursive fn PCClipWavPlayer__m_setVolumeF_1__pD(this: i64, p_volume: i64) -> i6
     if jexc != 0 { return 0; }
     var l_volume: i64 = p_volume;
         if jt(jb(jt(jb(jf(l_volume) < jf(jd(0.0)))) || jt(jb(jf(l_volume) > jf(jd(1.0)))))) {
-            jthrow(IllegalArgumentException__new_1(jr_concat(jr_str("Volume: "), jr_strOfFloat(l_volume))));
+            jthrow(IllegalArgumentException__new_1(jr_cbE(jr_cbF(jr_cbA(jr_cb(), "Volume: "), l_volume))));
             if jexc != 0 { return 0; }
         }
         var l_masterGainFloatControl: i64 = jm_getControl_1__hO(PCClipWavPlayer__uget_clip(this), jgetf_MASTER_GAIN(FloatControl__sget_Type()));
@@ -219,6 +220,7 @@ recursive fn PCClipWavPlayer__m_update_1__pO(this: i64, p_event: i64) -> i64 {
 
 // jclass PCClipWavPlayer_1 extends ARunnable
 // jfield PCClipWavPlayer_1 jouter
+// jrefs PCClipWavPlayer_1 jouter
 // jouter PCClipWavPlayer_1 PCClipWavPlayer
 fn PCClipWavPlayer_1__clinit() -> i64 { return 0; }
 recursive fn PCClipWavPlayer_1__initFields(this: i64) -> i64 {
@@ -253,6 +255,7 @@ recursive fn PCClipWavPlayer_1__m_run_0(this: i64) -> i64 {
 
 // jclass PCClipWavPlayer_2 extends ARunnable
 // jfield PCClipWavPlayer_2 jouter
+// jrefs PCClipWavPlayer_2 jouter
 // jouter PCClipWavPlayer_2 PCClipWavPlayer
 fn PCClipWavPlayer_2__clinit() -> i64 { return 0; }
 recursive fn PCClipWavPlayer_2__initFields(this: i64) -> i64 {
@@ -287,6 +290,7 @@ recursive fn PCClipWavPlayer_2__m_run_0(this: i64) -> i64 {
 
 // jclass PCClipWavPlayer_3 extends ARunnable
 // jfield PCClipWavPlayer_3 jouter
+// jrefs PCClipWavPlayer_3 jouter
 // jouter PCClipWavPlayer_3 PCClipWavPlayer
 fn PCClipWavPlayer_3__clinit() -> i64 { return 0; }
 recursive fn PCClipWavPlayer_3__initFields(this: i64) -> i64 {

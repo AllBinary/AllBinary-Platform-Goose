@@ -17,6 +17,7 @@
 
 // jclass AdminConfigurationHelper extends BasicTable
 // jfield AdminConfigurationHelper logUtil
+// jrefs AdminConfigurationHelper logUtil
 var AdminConfigurationHelper__sinit: i64 = 0;
 recursive fn AdminConfigurationHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

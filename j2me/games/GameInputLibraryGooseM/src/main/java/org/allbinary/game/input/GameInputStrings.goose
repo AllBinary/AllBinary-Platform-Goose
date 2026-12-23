@@ -17,10 +17,11 @@
 
 // jclass GameInputStrings extends Object
 // jfield GameInputStrings PROCESS_INPUT KEY_PRESSED KEY_RELEASED KEY_REPEATED ON_PRESS_GAME_KEY ON_DOWN_GAME_KEY ON_UP_GAME_KEY NO_KEY ADD_KEY_EVENT REMOVE_KEY_EVENT STRAFE_LEFT STRAFE_RIGHT PROCESS_MOTION_INPUT UDPATE_CURRENT_TOUCH_INPUT_FACTORY ENABLE_PLAYER_GAME_INPUTS ENABLE_PLAYER_GAME_INPUT
+// jrefs GameInputStrings PROCESS_INPUT KEY_PRESSED KEY_RELEASED KEY_REPEATED ON_PRESS_GAME_KEY ON_DOWN_GAME_KEY ON_UP_GAME_KEY NO_KEY ADD_KEY_EVENT REMOVE_KEY_EVENT STRAFE_LEFT STRAFE_RIGHT PROCESS_MOTION_INPUT UDPATE_CURRENT_TOUCH_INPUT_FACTORY ENABLE_PLAYER_GAME_INPUTS ENABLE_PLAYER_GAME_INPUT
 var GameInputStrings__sinit: i64 = 0;
 var GameInputStrings__sv_instance: i64 = 0;
 recursive fn GameInputStrings__sget_instance() -> i64 { GameInputStrings__clinit(); return GameInputStrings__sv_instance; }
-recursive fn GameInputStrings__sset_instance(v: i64) -> i64 { GameInputStrings__clinit(); if jexc != 0 { return 0; } GameInputStrings__sv_instance = v; return v; }
+recursive fn GameInputStrings__sset_instance(v: i64) -> i64 { GameInputStrings__clinit(); if jexc != 0 { return 0; } GameInputStrings__sv_instance = jr_rcSwap(GameInputStrings__sv_instance, v); return v; }
 recursive fn GameInputStrings__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameInputStrings__sinit == 2 { return jr_noClassDef("GameInputStrings"); }
@@ -33,7 +34,7 @@ recursive fn GameInputStrings__clinit() -> i64 {
 recursive fn GameInputStrings__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GameInputStrings__new_0(); if jexc != 0 { return 0; } GameInputStrings__sv_instance = jv; }
+    if true { let jv: i64 = GameInputStrings__new_0(); if jexc != 0 { return 0; } GameInputStrings__sv_instance = jr_rcSwap(GameInputStrings__sv_instance, jv); }
     return 0;
 }
 recursive fn GameInputStrings__initFields(this: i64) -> i64 {

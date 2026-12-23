@@ -17,6 +17,7 @@
 
 // jclass BasicOptionItemsHelper extends BasicTable
 // jfield BasicOptionItemsHelper logUtil portion
+// jrefs BasicOptionItemsHelper logUtil portion
 var BasicOptionItemsHelper__sinit: i64 = 0;
 recursive fn BasicOptionItemsHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

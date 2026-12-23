@@ -17,10 +17,11 @@
 
 // jclass AlwaysActionScriptCondition extends BasicProfileActionScriptCondition implements AlwaysActionScriptConditionInterface
 // jfield AlwaysActionScriptCondition logUtil alwaysActionScriptConditionJPanel isOn
+// jrefs AlwaysActionScriptCondition logUtil alwaysActionScriptConditionJPanel
 var AlwaysActionScriptCondition__sinit: i64 = 0;
 var AlwaysActionScriptCondition__sv_NAME: i64 = 0;
 recursive fn AlwaysActionScriptCondition__sget_NAME() -> i64 { AlwaysActionScriptCondition__clinit(); return AlwaysActionScriptCondition__sv_NAME; }
-recursive fn AlwaysActionScriptCondition__sset_NAME(v: i64) -> i64 { AlwaysActionScriptCondition__clinit(); if jexc != 0 { return 0; } AlwaysActionScriptCondition__sv_NAME = v; return v; }
+recursive fn AlwaysActionScriptCondition__sset_NAME(v: i64) -> i64 { AlwaysActionScriptCondition__clinit(); if jexc != 0 { return 0; } AlwaysActionScriptCondition__sv_NAME = jr_rcSwap(AlwaysActionScriptCondition__sv_NAME, v); return v; }
 recursive fn AlwaysActionScriptCondition__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AlwaysActionScriptCondition__sinit == 2 { return jr_noClassDef("AlwaysActionScriptCondition"); }
@@ -33,7 +34,7 @@ recursive fn AlwaysActionScriptCondition__clinit() -> i64 {
 recursive fn AlwaysActionScriptCondition__clinitBody() -> i64 {
     BasicProfileActionScriptCondition__clinit();
     if jexc != 0 { return 0; }
-    AlwaysActionScriptCondition__sv_NAME = jr_str("Always On/Off");
+    AlwaysActionScriptCondition__sv_NAME = jr_rcSwap(AlwaysActionScriptCondition__sv_NAME, jr_str("Always On/Off"));
     return 0;
 }
 recursive fn AlwaysActionScriptCondition__initFields(this: i64) -> i64 {
@@ -141,7 +142,7 @@ recursive fn AlwaysActionScriptCondition__m_toHashMap_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, AlwaysActionScriptConditionData__sget_IS_ON(), jr_strOfBool(jm_isIsOn_0(this)));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(AlwaysActionScriptCondition__uget_logUtil(this), jr_concat(jr_str("HashMap: "), jm_toString_0(l_hashMap)), this, jr_str("toHashMap()"));
+        jm_putF_3__hSOS(AlwaysActionScriptCondition__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "HashMap: "), jm_toString_0(l_hashMap)))), this, jr_str("toHashMap()"));
         if jexc != 0 { return 0; }
         return l_hashMap;
     return 0;
@@ -159,9 +160,9 @@ recursive fn AlwaysActionScriptCondition__m_toXmlNode_1__pO(this: i64, p_documen
 recursive fn AlwaysActionScriptCondition__m_shouldProcess_1__pO(this: i64, p_frame: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_frame: i64 = p_frame;
-        let jcond_N72832: i64 = jm_isIsOn_0(this);
+        let jcond_N72833: i64 = jm_isIsOn_0(this);
         if jexc != 0 { return 0; }
-        if jt(jcond_N72832) {
+        if jt(jcond_N72833) {
             return BasicProfileActionScriptCondition__m_shouldProcess_1__hO(this, l_frame);
         }
         return 0;
@@ -169,7 +170,7 @@ recursive fn AlwaysActionScriptCondition__m_shouldProcess_1__pO(this: i64, p_fra
 }
 recursive fn AlwaysActionScriptCondition__m_log_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(AlwaysActionScriptCondition__uget_logUtil(this), jr_concat(jr_str("Is On: "), jr_strOfBool(jm_isIsOn_0(this))), this, jr_str("log"));
+        jm_putF_3__hSOS(AlwaysActionScriptCondition__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbZ(jr_cbA(jr_cb(), "Is On: "), jm_isIsOn_0(this)))), this, jr_str("log"));
         if jexc != 0 { return 0; }
     return 0;
 }

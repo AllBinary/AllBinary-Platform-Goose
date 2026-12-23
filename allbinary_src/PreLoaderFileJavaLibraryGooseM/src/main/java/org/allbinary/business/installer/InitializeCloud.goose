@@ -17,13 +17,14 @@
 
 // jclass InitializeCloud extends Object
 // jfield InitializeCloud logUtil
+// jrefs InitializeCloud logUtil
 var InitializeCloud__sinit: i64 = 0;
 var InitializeCloud__sv_CLOUD: i64 = 0;
 recursive fn InitializeCloud__sget_CLOUD() -> i64 { InitializeCloud__clinit(); return InitializeCloud__sv_CLOUD; }
-recursive fn InitializeCloud__sset_CLOUD(v: i64) -> i64 { InitializeCloud__clinit(); if jexc != 0 { return 0; } InitializeCloud__sv_CLOUD = v; return v; }
+recursive fn InitializeCloud__sset_CLOUD(v: i64) -> i64 { InitializeCloud__clinit(); if jexc != 0 { return 0; } InitializeCloud__sv_CLOUD = jr_rcSwap(InitializeCloud__sv_CLOUD, v); return v; }
 var InitializeCloud__sv_CLOUD_UPDATE: i64 = 0;
 recursive fn InitializeCloud__sget_CLOUD_UPDATE() -> i64 { InitializeCloud__clinit(); return InitializeCloud__sv_CLOUD_UPDATE; }
-recursive fn InitializeCloud__sset_CLOUD_UPDATE(v: i64) -> i64 { InitializeCloud__clinit(); if jexc != 0 { return 0; } InitializeCloud__sv_CLOUD_UPDATE = v; return v; }
+recursive fn InitializeCloud__sset_CLOUD_UPDATE(v: i64) -> i64 { InitializeCloud__clinit(); if jexc != 0 { return 0; } InitializeCloud__sv_CLOUD_UPDATE = jr_rcSwap(InitializeCloud__sv_CLOUD_UPDATE, v); return v; }
 recursive fn InitializeCloud__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InitializeCloud__sinit == 2 { return jr_noClassDef("InitializeCloud"); }
@@ -36,8 +37,8 @@ recursive fn InitializeCloud__clinit() -> i64 {
 recursive fn InitializeCloud__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    InitializeCloud__sv_CLOUD = jr_str("cloud/");
-    InitializeCloud__sv_CLOUD_UPDATE = jr_str("cloudupdate/");
+    InitializeCloud__sv_CLOUD = jr_rcSwap(InitializeCloud__sv_CLOUD, jr_str("cloud/"));
+    InitializeCloud__sv_CLOUD_UPDATE = jr_rcSwap(InitializeCloud__sv_CLOUD_UPDATE, jr_str("cloudupdate/"));
     return 0;
 }
 recursive fn InitializeCloud__initFields(this: i64) -> i64 {
@@ -72,21 +73,21 @@ recursive fn InitializeCloud__m_initialize_5__pSZZII(this: i64, p_cloud: i64, p_
             let jcond_N70327: i64 = jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_str("com.vobject.appengine.java.io"));
             if jexc != 0 { break; }
             if jt(jcond_N70327) {
-                var l_stringBuffer: i64 = StringMaker__new_0();
+                var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, l_cloud);
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_cloud);
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jgetf_DATA_PATH(PATH_GLOBALS__s_getInstance_0()));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_DATA_PATH(PATH_GLOBALS__s_getInstance_0()));
                 if jexc != 0 { break; }
-                var l_path: i64 = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+                jown_stringBuffer = false; var l_path: i64 = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
                 if jexc != 0 { break; }
-                jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+                jown_stringBuffer = false; jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
                 if jexc != 0 { break; }
-                var l_realPath: i64 = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+                jown_stringBuffer = false; var l_realPath: i64 = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
                 if jexc != 0 { break; }
                 var l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO(l_path);
                 if jexc != 0 { break; }
@@ -94,15 +95,15 @@ recursive fn InitializeCloud__m_initialize_5__pSZZII(this: i64, p_cloud: i64, p_
                 if jexc != 0 { break; }
                 var l_size: i64 = jm_size_0(l_fileBasicArrayList);
                 if jexc != 0 { break; }
-                jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+                jown_stringBuffer = false; jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jr_str("Searched: "));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Searched: "));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jm_toFileSystemString_0(l_path));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toFileSystemString_0(l_path));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jr_str(" BasicArrayList: "));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" BasicArrayList: "));
                 if jexc != 0 { break; }
-                jm_appendint_1__hI(l_stringBuffer, l_size);
+                jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_size);
                 if jexc != 0 { break; }
                 var l_portion: i64 = ji(jidiv(l_size, l_total) + 1);
                 if jexc != 0 { break; }
@@ -111,31 +112,31 @@ recursive fn InitializeCloud__m_initialize_5__pSZZII(this: i64, p_cloud: i64, p_
                 if jt(jb(l_end > l_size)) {
                     l_end = l_size;
                 }
-                jm_append_1__hS(l_stringBuffer, jr_str(" Section: "));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" Section: "));
                 if jexc != 0 { break; }
-                jm_appendint_1__hI(l_stringBuffer, l_start);
+                jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_start);
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jr_str(" - "));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" - "));
                 if jexc != 0 { break; }
-                jm_appendint_1__hI(l_stringBuffer, l_end);
+                jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_end);
                 if jexc != 0 { break; }
-                jm_putF_3__hSOS(InitializeCloud__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("initialize()"));
+                jown_stringBuffer = false; jm_putF_3__hSOS(InitializeCloud__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("initialize()"));
                 if jexc != 0 { break; }
                 var l_nextFile: i64 = 0;
                 if true {
                     var l_index: i64 = l_start;
-                    var jfirst_N71731 = true;
+                    var jfirst_N71750 = true;
                     loop {
-                        if !jfirst_N71731 {
+                        if !jfirst_N71750 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N71731 = false;
+                        jfirst_N71750 = false;
                         if !jt(jb(l_index < l_end)) { break; }
                     jasg(l_nextFile, jm_get_1__hI(l_fileBasicArrayList, l_index));
                     if jexc != 0 { break; }
-                    let jcond_N71804: i64 = jm_isDirectory_0(l_nextFile);
+                    let jcond_N71823: i64 = jm_isDirectory_0(l_nextFile);
                     if jexc != 0 { break; }
-                    if jt(jcond_N71804) {
+                    if jt(jcond_N71823) {
                     } else {
                         jm_copyToCloud_6__hOOOSZZ(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll);
                         if jexc != 0 { break; }

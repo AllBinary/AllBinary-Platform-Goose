@@ -17,6 +17,7 @@
 
 // jclass MultipartRequestParamForwardTag extends CustomTagSupport
 // jfield MultipartRequestParamForwardTag page command paramVector
+// jrefs MultipartRequestParamForwardTag page command paramVector
 var MultipartRequestParamForwardTag__sinit: i64 = 0;
 recursive fn MultipartRequestParamForwardTag__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -78,9 +79,9 @@ recursive fn MultipartRequestParamForwardTag__m_doStartTag_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_put_2__hSO(l_hashMap, AbTagData__sget_PARENT(), l_parentTag);
             if jexc != 0 { break; }
-            var l_multipartRequestParamForwardHelper: i64 = MultipartRequestParamForwardHelper__new_5(l_parentTag, MultipartRequestParamForwardTag__uget_page(this), MultipartRequestParamForwardTag__uget_command(this), MultipartRequestParamForwardTag__uget_paramVector(this), MultipartRequestParamForwardTag__uget_pageContext(this));
+            var l_multipartRequestParamForwardHelper: i64 = MultipartRequestParamForwardHelper__new_5(l_parentTag, MultipartRequestParamForwardTag__uget_page(this), MultipartRequestParamForwardTag__uget_command(this), MultipartRequestParamForwardTag__uget_paramVector(this), MultipartRequestParamForwardTag__uget_pageContext(this)); var jown_multipartRequestParamForwardHelper: bool = true; defer jr_freeIf(l_multipartRequestParamForwardHelper, jown_multipartRequestParamForwardHelper);
             if jexc != 0 { break; }
-            jm_forward_0(l_multipartRequestParamForwardHelper);
+            jown_multipartRequestParamForwardHelper = false; jm_forward_0(l_multipartRequestParamForwardHelper);
             if jexc != 0 { break; }
             return /* junknown CONVERT */ Tag__sget_SKIP_BODY();
             break;

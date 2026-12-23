@@ -17,6 +17,7 @@
 
 // jclass ImageAnalysisResultsJPanel extends JPanel
 // jfield ImageAnalysisResultsJPanel avgBlueJTextField avgGreenJTextField avgRedJTextField jComboBox1 jLabel1 jLabel10 jLabel11 jLabel12 jLabel13 jLabel2 jLabel3 jLabel4 jLabel5 jLabel6 jLabel7 jLabel8 jLabel9 matchingPixelsJTextField maxBlueJTextField maxGreenJTextField maxRedJTextField minBlueJTextField minGreenJTextField minRedJTextField percentMatchingJTextField totalPixelsJTextField
+// jrefs ImageAnalysisResultsJPanel avgBlueJTextField avgGreenJTextField avgRedJTextField jComboBox1 jLabel1 jLabel10 jLabel11 jLabel12 jLabel13 jLabel2 jLabel3 jLabel4 jLabel5 jLabel6 jLabel7 jLabel8 jLabel9 matchingPixelsJTextField maxBlueJTextField maxGreenJTextField maxRedJTextField minBlueJTextField minGreenJTextField minRedJTextField percentMatchingJTextField totalPixelsJTextField
 var ImageAnalysisResultsJPanel__sinit: i64 = 0;
 recursive fn ImageAnalysisResultsJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -124,7 +125,7 @@ recursive fn ImageAnalysisResultsJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setEditable_1__hZ(ImageAnalysisResultsJPanel__uget_matchingPixelsJTextField(this), 0);
         if jexc != 0 { return 0; }
-        jm_setModel_1__hO(ImageAnalysisResultsJPanel__uget_jComboBox1(this), DefaultComboBoxModel__new_1(jr_arrayOf([jgetf_ONE(CommonPhoneStrings__s_getInstance_0())])));
+        jm_setModel_1__hO(ImageAnalysisResultsJPanel__uget_jComboBox1(this), DefaultComboBoxModel__new_1(jr_arrayOfR([jgetf_ONE(CommonPhoneStrings__s_getInstance_0())])));
         if jexc != 0 { return 0; }
         jm_setEnabled_1__hZ(ImageAnalysisResultsJPanel__uget_jComboBox1(this), 0);
         if jexc != 0 { return 0; }

@@ -17,10 +17,11 @@
 
 // jclass CommonLabels extends Object
 // jfield CommonLabels WIDTH_LABEL HEIGHT_LABEL END_LABEL TOTAL_LABEL INDEX_LABEL START_LABEL COMMAND_LABEL NAME_LABEL START ELAPSED CURRENT NEXT ITEM_LABEL RESULT_ COLON_SEP
+// jrefs CommonLabels WIDTH_LABEL HEIGHT_LABEL END_LABEL TOTAL_LABEL INDEX_LABEL START_LABEL COMMAND_LABEL NAME_LABEL START ELAPSED CURRENT NEXT ITEM_LABEL RESULT_ COLON_SEP
 var CommonLabels__sinit: i64 = 0;
 var CommonLabels__sv_instance: i64 = 0;
 recursive fn CommonLabels__sget_instance() -> i64 { CommonLabels__clinit(); return CommonLabels__sv_instance; }
-recursive fn CommonLabels__sset_instance(v: i64) -> i64 { CommonLabels__clinit(); if jexc != 0 { return 0; } CommonLabels__sv_instance = v; return v; }
+recursive fn CommonLabels__sset_instance(v: i64) -> i64 { CommonLabels__clinit(); if jexc != 0 { return 0; } CommonLabels__sv_instance = jr_rcSwap(CommonLabels__sv_instance, v); return v; }
 recursive fn CommonLabels__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CommonLabels__sinit == 2 { return jr_noClassDef("CommonLabels"); }
@@ -33,7 +34,7 @@ recursive fn CommonLabels__clinit() -> i64 {
 recursive fn CommonLabels__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CommonLabels__new_0(); if jexc != 0 { return 0; } CommonLabels__sv_instance = jv; }
+    if true { let jv: i64 = CommonLabels__new_0(); if jexc != 0 { return 0; } CommonLabels__sv_instance = jr_rcSwap(CommonLabels__sv_instance, jv); }
     return 0;
 }
 recursive fn CommonLabels__initFields(this: i64) -> i64 {

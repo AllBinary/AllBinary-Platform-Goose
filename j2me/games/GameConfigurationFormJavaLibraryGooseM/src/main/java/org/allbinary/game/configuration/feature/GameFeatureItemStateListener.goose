@@ -17,10 +17,11 @@
 
 // jclass GameFeatureItemStateListener extends Object implements ItemStateListener
 // jfield GameFeatureItemStateListener logUtil gameOptionsForm
+// jrefs GameFeatureItemStateListener logUtil gameOptionsForm
 var GameFeatureItemStateListener__sinit: i64 = 0;
 var GameFeatureItemStateListener__sv_toggleList: i64 = 0;
 recursive fn GameFeatureItemStateListener__sget_toggleList() -> i64 { GameFeatureItemStateListener__clinit(); return GameFeatureItemStateListener__sv_toggleList; }
-recursive fn GameFeatureItemStateListener__sset_toggleList(v: i64) -> i64 { GameFeatureItemStateListener__clinit(); if jexc != 0 { return 0; } GameFeatureItemStateListener__sv_toggleList = v; return v; }
+recursive fn GameFeatureItemStateListener__sset_toggleList(v: i64) -> i64 { GameFeatureItemStateListener__clinit(); if jexc != 0 { return 0; } GameFeatureItemStateListener__sv_toggleList = jr_rcSwap(GameFeatureItemStateListener__sv_toggleList, v); return v; }
 recursive fn GameFeatureItemStateListener__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameFeatureItemStateListener__sinit == 2 { return jr_noClassDef("GameFeatureItemStateListener"); }
@@ -33,7 +34,7 @@ recursive fn GameFeatureItemStateListener__clinit() -> i64 {
 recursive fn GameFeatureItemStateListener__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicArrayListD__new_0(); if jexc != 0 { return 0; } GameFeatureItemStateListener__sv_toggleList = jv; }
+    if true { let jv: i64 = BasicArrayListD__new_0(); if jexc != 0 { return 0; } GameFeatureItemStateListener__sv_toggleList = jr_rcSwap(GameFeatureItemStateListener__sv_toggleList, jv); }
     return 0;
 }
 recursive fn GameFeatureItemStateListener__initFields(this: i64) -> i64 {
@@ -95,7 +96,7 @@ recursive fn GameFeatureItemStateListener__m_itemStateChanged_1__pO(this: i64, p
         loop {
             var l_itemLabel: i64 = jm_getLabel_0(l_item);
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(GameFeatureItemStateListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jr_str("itemStateChanged"));
+            jm_putF_3__hSOS(GameFeatureItemStateListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jr_str("itemStateChanged"));
             if jexc != 0 { break; }
             if jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) {
                 jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemStateListener__uget_gameOptionsForm(this), l_item);
@@ -103,9 +104,9 @@ recursive fn GameFeatureItemStateListener__m_itemStateChanged_1__pO(this: i64, p
             } else if jt(jb(jisa(jclass(l_item), jcid_ChoiceGroup))) {
                 var l_gameFeatureUtil: i64 = GameFeatureUtil__s_getInstance_0();
                 if jexc != 0 { break; }
-                let jcond_N81087: i64 = jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel);
+                let jcond_N81088: i64 = jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel);
                 if jexc != 0 { break; }
-                if jt(jcond_N81087) {
+                if jt(jcond_N81088) {
                     jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, l_item);
                     if jexc != 0 { break; }
                 } else {

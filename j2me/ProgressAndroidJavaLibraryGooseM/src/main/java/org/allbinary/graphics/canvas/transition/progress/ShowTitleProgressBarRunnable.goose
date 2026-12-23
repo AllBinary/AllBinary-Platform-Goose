@@ -17,6 +17,7 @@
 
 // jclass ShowTitleProgressBarRunnable extends ProgressRunnable
 // jfield ShowTitleProgressBarRunnable logUtil FADE_IN_HALF
+// jrefs ShowTitleProgressBarRunnable logUtil FADE_IN_HALF
 var ShowTitleProgressBarRunnable__sinit: i64 = 0;
 recursive fn ShowTitleProgressBarRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }

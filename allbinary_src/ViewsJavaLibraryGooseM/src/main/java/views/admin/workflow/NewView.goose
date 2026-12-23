@@ -17,6 +17,7 @@
 
 // jclass NewView extends WorkFlowView implements ValidationComponentInterface
 // jfield NewView logUtil abeClientInformation
+// jrefs NewView logUtil abeClientInformation
 var NewView__sinit: i64 = 0;
 recursive fn NewView__clinit() -> i64 {
     if jexc != 0 { return 0; }

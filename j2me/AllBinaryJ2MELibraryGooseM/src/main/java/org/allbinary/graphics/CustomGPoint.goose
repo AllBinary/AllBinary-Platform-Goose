@@ -20,7 +20,7 @@
 var CustomGPoint__sinit: i64 = 0;
 var CustomGPoint__sv_NULL_CUSTOM_POINT: i64 = 0;
 recursive fn CustomGPoint__sget_NULL_CUSTOM_POINT() -> i64 { CustomGPoint__clinit(); return CustomGPoint__sv_NULL_CUSTOM_POINT; }
-recursive fn CustomGPoint__sset_NULL_CUSTOM_POINT(v: i64) -> i64 { CustomGPoint__clinit(); if jexc != 0 { return 0; } CustomGPoint__sv_NULL_CUSTOM_POINT = v; return v; }
+recursive fn CustomGPoint__sset_NULL_CUSTOM_POINT(v: i64) -> i64 { CustomGPoint__clinit(); if jexc != 0 { return 0; } CustomGPoint__sv_NULL_CUSTOM_POINT = jr_rcSwap(CustomGPoint__sv_NULL_CUSTOM_POINT, v); return v; }
 recursive fn CustomGPoint__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CustomGPoint__sinit == 2 { return jr_noClassDef("CustomGPoint"); }
@@ -33,7 +33,7 @@ recursive fn CustomGPoint__clinit() -> i64 {
 recursive fn CustomGPoint__clinitBody() -> i64 {
     GPoint__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CustomGPoint__new_3(0, 0, 0); if jexc != 0 { return 0; } CustomGPoint__sv_NULL_CUSTOM_POINT = jv; }
+    if true { let jv: i64 = CustomGPoint__new_3(0, 0, 0); if jexc != 0 { return 0; } CustomGPoint__sv_NULL_CUSTOM_POINT = jr_rcSwap(CustomGPoint__sv_NULL_CUSTOM_POINT, jv); }
     return 0;
 }
 recursive fn CustomGPoint__initFields(this: i64) -> i64 {

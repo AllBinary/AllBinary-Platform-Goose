@@ -17,6 +17,7 @@
 
 // jclass Waypoint extends WaypointBase implements BuildingEventListenerInterface
 // jfield Waypoint logUtil basicArrayListUtil ownerLayer endList paths
+// jrefs Waypoint logUtil basicArrayListUtil ownerLayer endList paths
 var Waypoint__sinit: i64 = 0;
 recursive fn Waypoint__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -80,7 +81,7 @@ recursive fn Waypoint__m_setAllBinaryGameLayerManager_1__pO(this: i64, p_allBina
         }
         Waypoint__uset_endList(this, jm_getEndGeographicMapCellPositionList_0(Waypoint__uget_ownerLayer(this)));
         if jexc != 0 { return 0; }
-        Waypoint__uset_paths(this, jr_newArray2(jm_getColumns_0(l_tiledLayer), jm_getRows_0(l_tiledLayer)));
+        Waypoint__uset_paths(this, jr_newArray2R(jm_getColumns_0(l_tiledLayer), jm_getRows_0(l_tiledLayer)));
         if jexc != 0 { return 0; }
         jm_clearPaths_0(this);
         if jexc != 0 { return 0; }
@@ -187,7 +188,7 @@ recursive fn Waypoint__m_createPaths_1__pO(this: i64, p_startGeographicMapCellPo
             if jt(jcond_N82315) {
                 return jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this));
             } else {
-                jthrow(Exception__new_1(jr_concat(jr_str("Start should not be End: "), jr_strOfLong(jm_size_0(Waypoint__uget_endList(this))))));
+                jthrow(Exception__new_1(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Start should not be End: "), jm_size_0(Waypoint__uget_endList(this))))));
                 if jexc != 0 { return 0; }
             }
         }

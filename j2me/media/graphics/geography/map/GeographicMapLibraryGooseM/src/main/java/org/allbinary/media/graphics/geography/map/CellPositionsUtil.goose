@@ -17,10 +17,11 @@
 
 // jclass CellPositionsUtil extends Object
 // jfield CellPositionsUtil reusableSingleThreadedSurroundingList surroundArray
+// jrefs CellPositionsUtil reusableSingleThreadedSurroundingList surroundArray
 var CellPositionsUtil__sinit: i64 = 0;
 var CellPositionsUtil__sv_instance: i64 = 0;
 recursive fn CellPositionsUtil__sget_instance() -> i64 { CellPositionsUtil__clinit(); return CellPositionsUtil__sv_instance; }
-recursive fn CellPositionsUtil__sset_instance(v: i64) -> i64 { CellPositionsUtil__clinit(); if jexc != 0 { return 0; } CellPositionsUtil__sv_instance = v; return v; }
+recursive fn CellPositionsUtil__sset_instance(v: i64) -> i64 { CellPositionsUtil__clinit(); if jexc != 0 { return 0; } CellPositionsUtil__sv_instance = jr_rcSwap(CellPositionsUtil__sv_instance, v); return v; }
 recursive fn CellPositionsUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CellPositionsUtil__sinit == 2 { return jr_noClassDef("CellPositionsUtil"); }
@@ -33,13 +34,13 @@ recursive fn CellPositionsUtil__clinit() -> i64 {
 recursive fn CellPositionsUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CellPositionsUtil__new_0(); if jexc != 0 { return 0; } CellPositionsUtil__sv_instance = jv; }
+    if true { let jv: i64 = CellPositionsUtil__new_0(); if jexc != 0 { return 0; } CellPositionsUtil__sv_instance = jr_rcSwap(CellPositionsUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn CellPositionsUtil__initFields(this: i64) -> i64 {
     CellPositionsUtil__uset_reusableSingleThreadedSurroundingList(this, BasicArrayListS__new_1(8));
     if jexc != 0 { return 0; }
-    CellPositionsUtil__uset_surroundArray(this, jr_arrayOf([jr_arrayOf([(-1), (-1)]), jr_arrayOf([0, (-1)]), jr_arrayOf([1, (-1)]), jr_arrayOf([(-1), 1]), jr_arrayOf([0, 1]), jr_arrayOf([1, 1]), jr_arrayOf([1, 0]), jr_arrayOf([(-1), 0])]));
+    CellPositionsUtil__uset_surroundArray(this, jr_arrayOfR([jr_arrayOf([(-1), (-1)]), jr_arrayOf([0, (-1)]), jr_arrayOf([1, (-1)]), jr_arrayOf([(-1), 1]), jr_arrayOf([0, 1]), jr_arrayOf([1, 1]), jr_arrayOf([1, 0]), jr_arrayOf([(-1), 0])]));
     return 0;
 }
 recursive fn CellPositionsUtil__init_0(this: i64) -> i64 {

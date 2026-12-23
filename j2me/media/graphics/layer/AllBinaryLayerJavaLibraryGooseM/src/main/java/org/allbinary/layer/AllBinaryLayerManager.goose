@@ -17,6 +17,7 @@
 
 // jclass AllBinaryLayerManager extends LayerManager
 // jfield AllBinaryLayerManager layerManagerEventHandler createLayerManagerEvent deleteLayerManagerEvent basicLayerProcessorArray
+// jrefs AllBinaryLayerManager layerManagerEventHandler createLayerManagerEvent deleteLayerManagerEvent basicLayerProcessorArray
 var AllBinaryLayerManager__sinit: i64 = 0;
 recursive fn AllBinaryLayerManager__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -39,7 +40,7 @@ recursive fn AllBinaryLayerManager__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     AllBinaryLayerManager__uset_deleteLayerManagerEvent(this, LayerManagerEvent__new_2(this, jgetf_DELETE(AllBinaryLayerManager__uget_layerManagerEventHandler(this))));
     if jexc != 0 { return 0; }
-    AllBinaryLayerManager__uset_basicLayerProcessorArray(this, jr_newArray(0));
+    AllBinaryLayerManager__uset_basicLayerProcessorArray(this, jr_newArrayR(0));
     if jexc != 0 { return 0; }
     return 0;
 }

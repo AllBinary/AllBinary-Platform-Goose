@@ -19,7 +19,7 @@
 var AndroidImageUtil__sinit: i64 = 0;
 var AndroidImageUtil__sv_instance: i64 = 0;
 recursive fn AndroidImageUtil__sget_instance() -> i64 { AndroidImageUtil__clinit(); return AndroidImageUtil__sv_instance; }
-recursive fn AndroidImageUtil__sset_instance(v: i64) -> i64 { AndroidImageUtil__clinit(); if jexc != 0 { return 0; } AndroidImageUtil__sv_instance = v; return v; }
+recursive fn AndroidImageUtil__sset_instance(v: i64) -> i64 { AndroidImageUtil__clinit(); if jexc != 0 { return 0; } AndroidImageUtil__sv_instance = jr_rcSwap(AndroidImageUtil__sv_instance, v); return v; }
 recursive fn AndroidImageUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AndroidImageUtil__sinit == 2 { return jr_noClassDef("AndroidImageUtil"); }
@@ -32,7 +32,7 @@ recursive fn AndroidImageUtil__clinit() -> i64 {
 recursive fn AndroidImageUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AndroidImageUtil__new_0(); if jexc != 0 { return 0; } AndroidImageUtil__sv_instance = jv; }
+    if true { let jv: i64 = AndroidImageUtil__new_0(); if jexc != 0 { return 0; } AndroidImageUtil__sv_instance = jr_rcSwap(AndroidImageUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn AndroidImageUtil__initFields(this: i64) -> i64 {

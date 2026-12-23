@@ -17,10 +17,11 @@
 
 // jclass VectorRotationGenerator extends Object
 // jfield VectorRotationGenerator logUtil vectorAnimationUtil angleFactory
+// jrefs VectorRotationGenerator logUtil vectorAnimationUtil angleFactory
 var VectorRotationGenerator__sinit: i64 = 0;
 var VectorRotationGenerator__sv_instance: i64 = 0;
 recursive fn VectorRotationGenerator__sget_instance() -> i64 { VectorRotationGenerator__clinit(); return VectorRotationGenerator__sv_instance; }
-recursive fn VectorRotationGenerator__sset_instance(v: i64) -> i64 { VectorRotationGenerator__clinit(); if jexc != 0 { return 0; } VectorRotationGenerator__sv_instance = v; return v; }
+recursive fn VectorRotationGenerator__sset_instance(v: i64) -> i64 { VectorRotationGenerator__clinit(); if jexc != 0 { return 0; } VectorRotationGenerator__sv_instance = jr_rcSwap(VectorRotationGenerator__sv_instance, v); return v; }
 recursive fn VectorRotationGenerator__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if VectorRotationGenerator__sinit == 2 { return jr_noClassDef("VectorRotationGenerator"); }
@@ -33,7 +34,7 @@ recursive fn VectorRotationGenerator__clinit() -> i64 {
 recursive fn VectorRotationGenerator__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = VectorRotationGenerator__new_0(); if jexc != 0 { return 0; } VectorRotationGenerator__sv_instance = jv; }
+    if true { let jv: i64 = VectorRotationGenerator__new_0(); if jexc != 0 { return 0; } VectorRotationGenerator__sv_instance = jr_rcSwap(VectorRotationGenerator__sv_instance, jv); }
     return 0;
 }
 recursive fn VectorRotationGenerator__initFields(this: i64) -> i64 {
@@ -84,7 +85,7 @@ recursive fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: i64, p_
             if jexc != 0 { break; }
             var l_angleIncrement: i64 = jidiv(l_totalAngle, l_frames);
             if jexc != 0 { break; }
-            var l_pointsBasicArrayList: i64 = BasicArrayListS__new_1(jidiv(l_totalAngle, l_angleIncrement));
+            var l_pointsBasicArrayList: i64 = BasicArrayListS__new_1(jidiv(l_totalAngle, l_angleIncrement)); var jown_pointsBasicArrayList: bool = true; defer jr_freeIf(l_pointsBasicArrayList, jown_pointsBasicArrayList);
             if jexc != 0 { break; }
             var l_pointBasicArrayList: i64 = BasicArrayListS__new_1(jr_alen(l_points));
             if jexc != 0 { break; }
@@ -94,12 +95,12 @@ recursive fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: i64, p_
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N69399 = true;
+                var jfirst_N69401 = true;
                 loop {
-                    if !jfirst_N69399 {
+                    if !jfirst_N69401 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N69399 = false;
+                    jfirst_N69401 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jm_add_1__hO(l_pointBasicArrayList, jm_createXY_2__hII(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
                 if jexc != 0 { break; }
@@ -108,12 +109,12 @@ recursive fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: i64, p_
             if jexc != 0 { break; }
             var l_index: i64 = 0;
             while jt(jb(l_index < l_totalAngle)) {
-                jm_add_1__hO(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOO(this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI(VectorRotationGenerator__uget_angleFactory(this), l_index)));
+                jown_pointsBasicArrayList = false; jm_add_1__hO(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOO(this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI(VectorRotationGenerator__uget_angleFactory(this), l_index)));
                 if jexc != 0 { break; }
                 l_index = ji(l_index + l_angleIncrement);
             }
             if jexc != 0 { break; }
-            var l_newPoints: i64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList));
+            jown_pointsBasicArrayList = false; var l_newPoints: i64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList));
             if jexc != 0 { break; }
             return l_newPoints;
             break;

@@ -17,6 +17,7 @@
 
 // jclass AdvertisementAreasEntity extends AbSqlBean implements AdvertisementAreasEntityInterface
 // jfield AdvertisementAreasEntity logUtil tableName
+// jrefs AdvertisementAreasEntity logUtil tableName
 var AdvertisementAreasEntity__sinit: i64 = 0;
 recursive fn AdvertisementAreasEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }

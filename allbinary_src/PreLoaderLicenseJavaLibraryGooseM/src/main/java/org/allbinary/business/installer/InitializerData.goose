@@ -17,10 +17,11 @@
 
 // jclass InitializerData extends Object
 // jfield InitializerData DBUSER DBPASSWORD ADMINJDBCDRIVER ADMINSCHEMA ADMINSERVER ADMINPORT CUSTOMERJDBCDRIVER CUSTOMERNAME CUSTOMERUSERNAME CUSTOMERPASSWORD CUSTOMERSCHEMA CUSTOMERSERVER CUSTOMERPORT HISTORYJDBCDRIVER HISTORYNAME HISTORYUSERNAME HISTORYPASSWORD HISTORYSCHEMA HISTORYSERVER HISTORYPORT LOGJDBCDRIVER LOGNAME LOGUSERNAME LOGPASSWORD LOGSCHEMA LOGSERVER LOGPORT INVENTORYJDBCDRIVER INVENTORYNAME INVENTORYUSERNAME INVENTORYPASSWORD INVENTORYSCHEMA INVENTORYSERVER INVENTORYPORT STATICPAGESJDBCDRIVER STATICPAGESNAME STATICPAGESUSERNAME STATICPAGESPASSWORD STATICPAGESSCHEMA STATICPAGESSERVER STATICPAGESPORT
+// jrefs InitializerData DBUSER DBPASSWORD ADMINJDBCDRIVER ADMINSCHEMA ADMINSERVER ADMINPORT CUSTOMERJDBCDRIVER CUSTOMERNAME CUSTOMERUSERNAME CUSTOMERPASSWORD CUSTOMERSCHEMA CUSTOMERSERVER CUSTOMERPORT HISTORYJDBCDRIVER HISTORYNAME HISTORYUSERNAME HISTORYPASSWORD HISTORYSCHEMA HISTORYSERVER HISTORYPORT LOGJDBCDRIVER LOGNAME LOGUSERNAME LOGPASSWORD LOGSCHEMA LOGSERVER LOGPORT INVENTORYJDBCDRIVER INVENTORYNAME INVENTORYUSERNAME INVENTORYPASSWORD INVENTORYSCHEMA INVENTORYSERVER INVENTORYPORT STATICPAGESJDBCDRIVER STATICPAGESNAME STATICPAGESUSERNAME STATICPAGESPASSWORD STATICPAGESSCHEMA STATICPAGESSERVER STATICPAGESPORT
 var InitializerData__sinit: i64 = 0;
 var InitializerData__sv_instance: i64 = 0;
 recursive fn InitializerData__sget_instance() -> i64 { InitializerData__clinit(); return InitializerData__sv_instance; }
-recursive fn InitializerData__sset_instance(v: i64) -> i64 { InitializerData__clinit(); if jexc != 0 { return 0; } InitializerData__sv_instance = v; return v; }
+recursive fn InitializerData__sset_instance(v: i64) -> i64 { InitializerData__clinit(); if jexc != 0 { return 0; } InitializerData__sv_instance = jr_rcSwap(InitializerData__sv_instance, v); return v; }
 recursive fn InitializerData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InitializerData__sinit == 2 { return jr_noClassDef("InitializerData"); }
@@ -33,7 +34,7 @@ recursive fn InitializerData__clinit() -> i64 {
 recursive fn InitializerData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = InitializerData__new_0(); if jexc != 0 { return 0; } InitializerData__sv_instance = jv; }
+    if true { let jv: i64 = InitializerData__new_0(); if jexc != 0 { return 0; } InitializerData__sv_instance = jr_rcSwap(InitializerData__sv_instance, jv); }
     return 0;
 }
 recursive fn InitializerData__initFields(this: i64) -> i64 {

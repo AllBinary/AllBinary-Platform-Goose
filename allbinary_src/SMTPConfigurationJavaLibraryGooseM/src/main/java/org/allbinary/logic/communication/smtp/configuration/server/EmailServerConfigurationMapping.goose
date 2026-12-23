@@ -17,6 +17,7 @@
 
 // jclass EmailServerConfigurationMapping extends Object implements TableMappingInterface
 // jfield EmailServerConfigurationMapping emailServerConfigurationInterface
+// jrefs EmailServerConfigurationMapping emailServerConfigurationInterface
 var EmailServerConfigurationMapping__sinit: i64 = 0;
 recursive fn EmailServerConfigurationMapping__clinit() -> i64 {
     if jexc != 0 { return 0; }

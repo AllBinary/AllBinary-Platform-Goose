@@ -19,7 +19,7 @@
 var AlphaProcessor__sinit: i64 = 0;
 var AlphaProcessor__sv_instanceC: i64 = 0;
 recursive fn AlphaProcessor__sget_instanceC() -> i64 { AlphaProcessor__clinit(); return AlphaProcessor__sv_instanceC; }
-recursive fn AlphaProcessor__sset_instanceC(v: i64) -> i64 { AlphaProcessor__clinit(); if jexc != 0 { return 0; } AlphaProcessor__sv_instanceC = v; return v; }
+recursive fn AlphaProcessor__sset_instanceC(v: i64) -> i64 { AlphaProcessor__clinit(); if jexc != 0 { return 0; } AlphaProcessor__sv_instanceC = jr_rcSwap(AlphaProcessor__sv_instanceC, v); return v; }
 recursive fn AlphaProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AlphaProcessor__sinit == 2 { return jr_noClassDef("AlphaProcessor"); }
@@ -32,7 +32,7 @@ recursive fn AlphaProcessor__clinit() -> i64 {
 recursive fn AlphaProcessor__clinitBody() -> i64 {
     AlphaBaseProcessor__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AlphaProcessor__new_0(); if jexc != 0 { return 0; } AlphaProcessor__sv_instanceC = jv; }
+    if true { let jv: i64 = AlphaProcessor__new_0(); if jexc != 0 { return 0; } AlphaProcessor__sv_instanceC = jr_rcSwap(AlphaProcessor__sv_instanceC, jv); }
     return 0;
 }
 recursive fn AlphaProcessor__initFields(this: i64) -> i64 {

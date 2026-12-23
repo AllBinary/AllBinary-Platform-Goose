@@ -17,6 +17,7 @@
 
 // jclass InputAutomationConfigurationModuleChangeEvent extends Object
 // jfield InputAutomationConfigurationModuleChangeEvent inputAutomationModuleConfiguration
+// jrefs InputAutomationConfigurationModuleChangeEvent inputAutomationModuleConfiguration
 var InputAutomationConfigurationModuleChangeEvent__sinit: i64 = 0;
 recursive fn InputAutomationConfigurationModuleChangeEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

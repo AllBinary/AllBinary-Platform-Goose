@@ -17,6 +17,7 @@
 
 // jclass TransformInfoEntity extends AbSqlBean implements TransformInfoEntityInterface
 // jfield TransformInfoEntity logUtil tableName abeClientInformation transformInfoFactoryInterface transformInfoObjectConfigAndManipulatorFactoryInterface transformInfoObjectConfigGeneratorFactoryInterface
+// jrefs TransformInfoEntity logUtil tableName abeClientInformation transformInfoFactoryInterface transformInfoObjectConfigAndManipulatorFactoryInterface transformInfoObjectConfigGeneratorFactoryInterface
 var TransformInfoEntity__sinit: i64 = 0;
 recursive fn TransformInfoEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }

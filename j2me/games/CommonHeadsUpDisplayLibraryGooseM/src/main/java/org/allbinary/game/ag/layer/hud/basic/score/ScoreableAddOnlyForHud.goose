@@ -17,6 +17,7 @@
 
 // jclass ScoreableAddOnlyForHud extends Scoreable
 // jfield ScoreableAddOnlyForHud scoreHudWidget
+// jrefs ScoreableAddOnlyForHud scoreHudWidget
 var ScoreableAddOnlyForHud__sinit: i64 = 0;
 recursive fn ScoreableAddOnlyForHud__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass RTSFormInput extends Object
 // jfield RTSFormInput logUtil groupCommonFactory hashtable newUnconstructedRTSLayerInterfaceArray groupInterfaceArray selectedGeographicCellPosition stickyItemSelected selectedStickyItemIndex selectedStickyItem
+// jrefs RTSFormInput logUtil groupCommonFactory hashtable newUnconstructedRTSLayerInterfaceArray groupInterfaceArray selectedGeographicCellPosition selectedStickyItem
 var RTSFormInput__sinit: i64 = 0;
 recursive fn RTSFormInput__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -39,7 +40,7 @@ recursive fn RTSFormInput__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     RTSFormInput__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
     if jexc != 0 { return 0; }
-    RTSFormInput__uset_newUnconstructedRTSLayerInterfaceArray(this, jr_newArray(7));
+    RTSFormInput__uset_newUnconstructedRTSLayerInterfaceArray(this, jr_newArrayR(7));
     if jexc != 0 { return 0; }
     RTSFormInput__uset_selectedGeographicCellPosition(this, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
     if jexc != 0 { return 0; }
@@ -166,7 +167,7 @@ recursive fn RTSFormInput__m_getItemAt_2__pOO(this: i64, p_rtsPlayerLayerInterfa
     if jexc != 0 { return 0; }
     var l_rtsPlayerLayerInterface: i64 = p_rtsPlayerLayerInterface;
     var l_point: i64 = p_point;
-        jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Point: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str("getItemAt"));
+        jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Point: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str("getItemAt"));
         if jexc != 0 { return 0; }
         var l_scrollSelectionForm: i64 = jm_getCurrentScrollSelectionForm_0(l_rtsPlayerLayerInterface);
         if jexc != 0 { return 0; }
@@ -177,7 +178,7 @@ recursive fn RTSFormInput__m_getIndexAt_2__pOO(this: i64, p_rtsPlayerLayerInterf
     if jexc != 0 { return 0; }
     var l_rtsPlayerLayerInterface: i64 = p_rtsPlayerLayerInterface;
     var l_point: i64 = p_point;
-        jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Point: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str("getItemAt"));
+        jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Point: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str("getItemAt"));
         if jexc != 0 { return 0; }
         var l_scrollSelectionForm: i64 = jm_getCurrentScrollSelectionForm_0(l_rtsPlayerLayerInterface);
         if jexc != 0 { return 0; }
@@ -210,7 +211,7 @@ recursive fn RTSFormInput__m_getSelectedGeographicCellPosition_0(this: i64) -> i
 recursive fn RTSFormInput__m_setSelectedGeographicCellPosition_1__pO(this: i64, p_selectedGeographicCellPosition: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_selectedGeographicCellPosition: i64 = p_selectedGeographicCellPosition;
-        jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Selected GeographicMapCellPosition: ")), jm_toString_0(l_selectedGeographicCellPosition))), this, jr_str("setSelectedGeographicCellPosition"));
+        jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Selected GeographicMapCellPosition: ")), jm_toString_0(l_selectedGeographicCellPosition))), this, jr_str("setSelectedGeographicCellPosition"));
         if jexc != 0 { return 0; }
         RTSFormInput__uset_selectedGeographicCellPosition(this, l_selectedGeographicCellPosition);
     return 0;

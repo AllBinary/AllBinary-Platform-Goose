@@ -17,6 +17,7 @@
 
 // jclass TouchScreenType extends Object
 // jfield TouchScreenType name
+// jrefs TouchScreenType name
 var TouchScreenType__sinit: i64 = 0;
 recursive fn TouchScreenType__clinit() -> i64 {
     if jexc != 0 { return 0; }

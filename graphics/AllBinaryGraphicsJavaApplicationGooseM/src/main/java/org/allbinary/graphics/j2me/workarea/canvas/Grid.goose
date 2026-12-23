@@ -17,6 +17,7 @@
 
 // jclass Grid extends Object
 // jfield Grid grid isGridOn isGridPossible zoom isChanged
+// jrefs Grid grid
 var Grid__sinit: i64 = 0;
 recursive fn Grid__clinit() -> i64 {
     if jexc != 0 { return 0; }

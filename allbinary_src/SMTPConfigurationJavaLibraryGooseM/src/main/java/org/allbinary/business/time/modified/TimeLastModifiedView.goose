@@ -17,6 +17,7 @@
 
 // jclass TimeLastModifiedView extends Object implements DomNodeInterface
 // jfield TimeLastModifiedView timeLastModified
+// jrefs TimeLastModifiedView timeLastModified
 var TimeLastModifiedView__sinit: i64 = 0;
 recursive fn TimeLastModifiedView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -61,7 +62,7 @@ recursive fn TimeLastModifiedView__init_b_1(this: i64, p_node: i64) -> i64 {
     if jexc != 0 { return 0; }
     TimeLastModifiedView__initFields(this);
     if jexc != 0 { return 0; }
-        jm_setTimeLastModified_1__hO(this, TimeLastModified__new_1(DomNodeHelper__s_getTextNodeValue_1__hO(l_node)));
+        jm_setTimeLastModified_1__hO(this, jr_dropArg(TimeLastModified__new_1(DomNodeHelper__s_getTextNodeValue_1__hO(l_node))));
         if jexc != 0 { return 0; }
     return 0;
 }

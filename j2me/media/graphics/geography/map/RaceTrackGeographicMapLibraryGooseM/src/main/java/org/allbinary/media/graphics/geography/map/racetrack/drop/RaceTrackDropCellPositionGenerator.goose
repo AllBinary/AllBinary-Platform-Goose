@@ -17,6 +17,7 @@
 
 // jclass RaceTrackDropCellPositionGenerator extends BaseDropCellPositionGenerator
 // jfield RaceTrackDropCellPositionGenerator list timeDelayHelper STRAIGHTAWAY raceTrackGeographicMap raceTrackGeographicMapCellTypeFactory basicArrayListUtil
+// jrefs RaceTrackDropCellPositionGenerator list timeDelayHelper raceTrackGeographicMap raceTrackGeographicMapCellTypeFactory basicArrayListUtil
 var RaceTrackDropCellPositionGenerator__sinit: i64 = 0;
 recursive fn RaceTrackDropCellPositionGenerator__clinit() -> i64 {
     if jexc != 0 { return 0; }

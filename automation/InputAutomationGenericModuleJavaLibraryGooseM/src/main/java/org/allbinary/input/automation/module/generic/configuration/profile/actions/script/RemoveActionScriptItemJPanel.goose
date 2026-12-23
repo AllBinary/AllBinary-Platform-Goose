@@ -17,6 +17,7 @@
 
 // jclass RemoveActionScriptItemJPanel extends Panel
 // jfield RemoveActionScriptItemJPanel logUtil genericProfileActionJPanel profileActionScriptConditionInterface removeJButton
+// jrefs RemoveActionScriptItemJPanel logUtil genericProfileActionJPanel profileActionScriptConditionInterface removeJButton
 var RemoveActionScriptItemJPanel__sinit: i64 = 0;
 recursive fn RemoveActionScriptItemJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -63,7 +64,7 @@ recursive fn RemoveActionScriptItemJPanel__m_initComponents_0(this: i64) -> i64 
     if jexc != 0 { return 0; }
         RemoveActionScriptItemJPanel__uset_removeJButton(this, JButton__new_0());
         if jexc != 0 { return 0; }
-        RemoveActionScriptItemJPanel__u_setLayout_1__hO(this, GridLayout__new_0());
+        RemoveActionScriptItemJPanel__u_setLayout_1__hO(this, jr_dropArg(GridLayout__new_0()));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(RemoveActionScriptItemJPanel__uget_removeJButton(this), jr_str("Remove"));
         if jexc != 0 { return 0; }
@@ -92,6 +93,7 @@ recursive fn RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO(
 
 // jclass RemoveActionScriptItemJPanel_1 extends ActionListener
 // jfield RemoveActionScriptItemJPanel_1 jouter
+// jrefs RemoveActionScriptItemJPanel_1 jouter
 // jouter RemoveActionScriptItemJPanel_1 RemoveActionScriptItemJPanel
 fn RemoveActionScriptItemJPanel_1__clinit() -> i64 { return 0; }
 recursive fn RemoveActionScriptItemJPanel_1__initFields(this: i64) -> i64 {

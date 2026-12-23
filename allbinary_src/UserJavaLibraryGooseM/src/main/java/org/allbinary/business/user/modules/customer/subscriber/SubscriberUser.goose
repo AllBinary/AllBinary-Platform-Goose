@@ -17,6 +17,7 @@
 
 // jclass SubscriberUser extends User
 // jfield SubscriberUser subscription
+// jrefs SubscriberUser subscription
 var SubscriberUser__sinit: i64 = 0;
 recursive fn SubscriberUser__clinit() -> i64 {
     if jexc != 0 { return 0; }

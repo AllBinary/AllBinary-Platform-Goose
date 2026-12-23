@@ -17,13 +17,14 @@
 
 // jclass UpKeyEventHandlerBase extends BasicEventHandler
 // jfield UpKeyEventHandlerBase list
+// jrefs UpKeyEventHandlerBase list
 var UpKeyEventHandlerBase__sinit: i64 = 0;
 var UpKeyEventHandlerBase__sv_TOTAL_LISTENERS: i64 = 0;
 recursive fn UpKeyEventHandlerBase__sget_TOTAL_LISTENERS() -> i64 { UpKeyEventHandlerBase__clinit(); return UpKeyEventHandlerBase__sv_TOTAL_LISTENERS; }
-recursive fn UpKeyEventHandlerBase__sset_TOTAL_LISTENERS(v: i64) -> i64 { UpKeyEventHandlerBase__clinit(); if jexc != 0 { return 0; } UpKeyEventHandlerBase__sv_TOTAL_LISTENERS = v; return v; }
+recursive fn UpKeyEventHandlerBase__sset_TOTAL_LISTENERS(v: i64) -> i64 { UpKeyEventHandlerBase__clinit(); if jexc != 0 { return 0; } UpKeyEventHandlerBase__sv_TOTAL_LISTENERS = jr_rcSwap(UpKeyEventHandlerBase__sv_TOTAL_LISTENERS, v); return v; }
 var UpKeyEventHandlerBase__sv_LISTENER_LABEL: i64 = 0;
 recursive fn UpKeyEventHandlerBase__sget_LISTENER_LABEL() -> i64 { UpKeyEventHandlerBase__clinit(); return UpKeyEventHandlerBase__sv_LISTENER_LABEL; }
-recursive fn UpKeyEventHandlerBase__sset_LISTENER_LABEL(v: i64) -> i64 { UpKeyEventHandlerBase__clinit(); if jexc != 0 { return 0; } UpKeyEventHandlerBase__sv_LISTENER_LABEL = v; return v; }
+recursive fn UpKeyEventHandlerBase__sset_LISTENER_LABEL(v: i64) -> i64 { UpKeyEventHandlerBase__clinit(); if jexc != 0 { return 0; } UpKeyEventHandlerBase__sv_LISTENER_LABEL = jr_rcSwap(UpKeyEventHandlerBase__sv_LISTENER_LABEL, v); return v; }
 recursive fn UpKeyEventHandlerBase__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UpKeyEventHandlerBase__sinit == 2 { return jr_noClassDef("UpKeyEventHandlerBase"); }
@@ -36,8 +37,8 @@ recursive fn UpKeyEventHandlerBase__clinit() -> i64 {
 recursive fn UpKeyEventHandlerBase__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
-    UpKeyEventHandlerBase__sv_TOTAL_LISTENERS = jr_str(" Total PlayerGameInput Listeners: ");
-    UpKeyEventHandlerBase__sv_LISTENER_LABEL = jr_str(" PlayerGameInput Listener: ");
+    UpKeyEventHandlerBase__sv_TOTAL_LISTENERS = jr_rcSwap(UpKeyEventHandlerBase__sv_TOTAL_LISTENERS, jr_str(" Total PlayerGameInput Listeners: "));
+    UpKeyEventHandlerBase__sv_LISTENER_LABEL = jr_rcSwap(UpKeyEventHandlerBase__sv_LISTENER_LABEL, jr_str(" PlayerGameInput Listener: "));
     return 0;
 }
 recursive fn UpKeyEventHandlerBase__initFields(this: i64) -> i64 {

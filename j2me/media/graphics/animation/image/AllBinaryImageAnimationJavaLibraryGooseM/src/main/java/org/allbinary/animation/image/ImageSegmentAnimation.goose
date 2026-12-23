@@ -17,6 +17,7 @@
 
 // jclass ImageSegmentAnimation extends ImageAnimation
 // jfield ImageSegmentAnimation startX startY drawWidth drawHeight circularIndexUtil sequenceArray
+// jrefs ImageSegmentAnimation circularIndexUtil sequenceArray
 var ImageSegmentAnimation__sinit: i64 = 0;
 recursive fn ImageSegmentAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

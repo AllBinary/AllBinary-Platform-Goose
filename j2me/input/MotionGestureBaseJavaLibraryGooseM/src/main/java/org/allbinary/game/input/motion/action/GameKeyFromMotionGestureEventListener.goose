@@ -17,6 +17,7 @@
 
 // jclass GameKeyFromMotionGestureEventListener extends CompleteMotionGestureInputEventListener
 // jfield GameKeyFromMotionGestureEventListener logUtil previousGameKeyEvent
+// jrefs GameKeyFromMotionGestureEventListener logUtil previousGameKeyEvent
 var GameKeyFromMotionGestureEventListener__sinit: i64 = 0;
 recursive fn GameKeyFromMotionGestureEventListener__clinit() -> i64 {
     if jexc != 0 { return 0; }

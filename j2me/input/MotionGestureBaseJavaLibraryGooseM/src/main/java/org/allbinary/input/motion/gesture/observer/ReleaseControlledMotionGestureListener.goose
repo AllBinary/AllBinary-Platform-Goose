@@ -17,6 +17,7 @@
 
 // jclass ReleaseControlledMotionGestureListener extends Object implements MotionGestureEventListener
 // jfield ReleaseControlledMotionGestureListener logUtil commonStrings currentMotionGesture isMouseGestureOccurring motionGestureCollection signed
+// jrefs ReleaseControlledMotionGestureListener logUtil commonStrings currentMotionGesture motionGestureCollection signed
 var ReleaseControlledMotionGestureListener__sinit: i64 = 0;
 recursive fn ReleaseControlledMotionGestureListener__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -159,7 +160,7 @@ recursive fn ReleaseControlledMotionGestureListener__m_released_1__pO(this: i64,
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSO(ReleaseControlledMotionGestureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ReleaseControlledMotionGestureListener__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))), this, jr_str("release"), l_e);
+            jm_put_4__hSOSO(ReleaseControlledMotionGestureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_EXCEPTION_LABEL(ReleaseControlledMotionGestureListener__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))), this, jr_str("release"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -173,15 +174,15 @@ recursive fn ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__p
         }
         var l_motionGestureInput: i64 = jm_getMotionGesture_0(l_ev);
         if jexc != 0 { return 0; }
-        let jcond_N70577: i64 = jb(l_motionGestureInput == jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0()));
+        let jcond_N70578: i64 = jb(l_motionGestureInput == jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N70577) {
+        if jt(jcond_N70578) {
             jm_onPressedMotionGestureEvent_1__hO(this, l_ev);
             if jexc != 0 { return 0; }
         } else {
-        let jcond_N70624: i64 = jb(l_motionGestureInput == jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0()));
+        let jcond_N70625: i64 = jb(l_motionGestureInput == jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N70624) {
+        if jt(jcond_N70625) {
             jm_released_1__hO(this, l_ev);
             if jexc != 0 { return 0; }
         } else {

@@ -17,6 +17,7 @@
 
 // jclass PlayerTopViewCharacterBehavior extends TopViewCharacterBehavior
 // jfield PlayerTopViewCharacterBehavior logUtil
+// jrefs PlayerTopViewCharacterBehavior logUtil
 var PlayerTopViewCharacterBehavior__sinit: i64 = 0;
 recursive fn PlayerTopViewCharacterBehavior__clinit() -> i64 {
     if jexc != 0 { return 0; }

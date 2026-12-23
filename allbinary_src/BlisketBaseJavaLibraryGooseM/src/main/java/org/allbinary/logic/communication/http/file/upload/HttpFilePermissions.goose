@@ -17,6 +17,7 @@
 
 // jclass HttpFilePermissions extends Object
 // jfield HttpFilePermissions logUtil commonStrings file userRoles
+// jrefs HttpFilePermissions logUtil commonStrings file userRoles
 var HttpFilePermissions__sinit: i64 = 0;
 recursive fn HttpFilePermissions__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -53,19 +54,19 @@ recursive fn HttpFilePermissions__init_1(this: i64, p_fullPath: i64) -> i64 {
         let jcond_N70916: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N70916) {
-            jm_putF_3__hSOS(HttpFilePermissions__uget_logUtil(this), jr_concat(jr_str("Loading Privileges: "), jm_toFileSystemString_0(l_fullPath)), this, jgetf_CONSTRUCTOR(HttpFilePermissions__uget_commonStrings(this)));
+            jm_putF_3__hSOS(HttpFilePermissions__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Loading Privileges: "), jm_toFileSystemString_0(l_fullPath)))), this, jgetf_CONSTRUCTOR(HttpFilePermissions__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
-        let jcond_N71076: i64 = jm_isFile_0(this);
+        let jcond_N71077: i64 = jm_isFile_0(this);
         if jexc != 0 { return 0; }
-        if jt(jcond_N71076) {
+        if jt(jcond_N71077) {
             jm_add_1__hO(HttpFilePermissions__uget_userRoles(this), jgetf_ADMINISTRATOR(BasicUserRoleFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
         }
-        let jcond_N71164: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N71165: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71164) {
-            jm_putF_3__hSOS(HttpFilePermissions__uget_logUtil(this), jr_concat(jr_str("User Roles: "), jr_strOf(HttpFilePermissions__uget_userRoles(this))), this, jgetf_CONSTRUCTOR(HttpFilePermissions__uget_commonStrings(this)));
+        if jt(jcond_N71165) {
+            jm_putF_3__hSOS(HttpFilePermissions__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "User Roles: "), HttpFilePermissions__uget_userRoles(this)))), this, jgetf_CONSTRUCTOR(HttpFilePermissions__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
     return 0;

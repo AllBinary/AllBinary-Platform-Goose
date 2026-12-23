@@ -17,10 +17,11 @@
 
 // jclass ImageCopyUtil extends Object
 // jfield ImageCopyUtil logUtil imageCreationUtil anchor
+// jrefs ImageCopyUtil logUtil imageCreationUtil
 var ImageCopyUtil__sinit: i64 = 0;
 var ImageCopyUtil__sv_instance: i64 = 0;
 recursive fn ImageCopyUtil__sget_instance() -> i64 { ImageCopyUtil__clinit(); return ImageCopyUtil__sv_instance; }
-recursive fn ImageCopyUtil__sset_instance(v: i64) -> i64 { ImageCopyUtil__clinit(); if jexc != 0 { return 0; } ImageCopyUtil__sv_instance = v; return v; }
+recursive fn ImageCopyUtil__sset_instance(v: i64) -> i64 { ImageCopyUtil__clinit(); if jexc != 0 { return 0; } ImageCopyUtil__sv_instance = jr_rcSwap(ImageCopyUtil__sv_instance, v); return v; }
 recursive fn ImageCopyUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImageCopyUtil__sinit == 2 { return jr_noClassDef("ImageCopyUtil"); }
@@ -33,7 +34,7 @@ recursive fn ImageCopyUtil__clinit() -> i64 {
 recursive fn ImageCopyUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ImageCopyUtil__new_0(); if jexc != 0 { return 0; } ImageCopyUtil__sv_instance = jv; }
+    if true { let jv: i64 = ImageCopyUtil__new_0(); if jexc != 0 { return 0; } ImageCopyUtil__sv_instance = jr_rcSwap(ImageCopyUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn ImageCopyUtil__initFields(this: i64) -> i64 {

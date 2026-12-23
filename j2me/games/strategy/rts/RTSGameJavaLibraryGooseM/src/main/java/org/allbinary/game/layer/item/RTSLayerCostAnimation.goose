@@ -17,6 +17,7 @@
 
 // jclass RTSLayerCostAnimation extends Animation implements TechEventListenerInterface UpdateMyFontInterface
 // jfield RTSLayerCostAnimation logUtil primitiveLongUtil DOLLAR image layerInterfaceFactoryInterface myFontProcessor costString len adjustedCostX fontHeight
+// jrefs RTSLayerCostAnimation logUtil primitiveLongUtil DOLLAR image layerInterfaceFactoryInterface myFontProcessor costString
 var RTSLayerCostAnimation__sinit: i64 = 0;
 recursive fn RTSLayerCostAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

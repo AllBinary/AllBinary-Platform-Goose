@@ -17,6 +17,7 @@
 
 // jclass FormType extends Object
 // jfield FormType name
+// jrefs FormType name
 var FormType__sinit: i64 = 0;
 recursive fn FormType__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -53,6 +54,7 @@ recursive fn FormType__new_1(p_name: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
+// jnothis FormType__m_toString_0
 recursive fn FormType__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return FormType__uget_name(this);

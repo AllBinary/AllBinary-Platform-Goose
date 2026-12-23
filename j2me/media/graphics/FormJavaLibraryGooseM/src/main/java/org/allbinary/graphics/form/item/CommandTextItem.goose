@@ -17,6 +17,7 @@
 
 // jclass CommandTextItem extends ABTextItem
 // jfield CommandTextItem command
+// jrefs CommandTextItem command
 var CommandTextItem__sinit: i64 = 0;
 recursive fn CommandTextItem__clinit() -> i64 {
     if jexc != 0 { return 0; }

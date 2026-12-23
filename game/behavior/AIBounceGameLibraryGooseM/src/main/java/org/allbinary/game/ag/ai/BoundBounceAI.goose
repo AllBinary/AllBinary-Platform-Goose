@@ -17,6 +17,7 @@
 
 // jclass BoundBounceAI extends BasicAI
 // jfield BoundBounceAI currentRelativeAngle layerBounds boundsVisitorInterface
+// jrefs BoundBounceAI layerBounds boundsVisitorInterface
 var BoundBounceAI__sinit: i64 = 0;
 recursive fn BoundBounceAI__clinit() -> i64 {
     if jexc != 0 { return 0; }

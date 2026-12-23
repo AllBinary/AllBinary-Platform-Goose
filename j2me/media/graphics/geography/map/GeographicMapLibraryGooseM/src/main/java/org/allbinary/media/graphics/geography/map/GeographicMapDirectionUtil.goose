@@ -17,10 +17,11 @@
 
 // jclass GeographicMapDirectionUtil extends Object
 // jfield GeographicMapDirectionUtil MESSAGE ERROR EQUAL
+// jrefs GeographicMapDirectionUtil MESSAGE ERROR EQUAL
 var GeographicMapDirectionUtil__sinit: i64 = 0;
 var GeographicMapDirectionUtil__sv_instance: i64 = 0;
 recursive fn GeographicMapDirectionUtil__sget_instance() -> i64 { GeographicMapDirectionUtil__clinit(); return GeographicMapDirectionUtil__sv_instance; }
-recursive fn GeographicMapDirectionUtil__sset_instance(v: i64) -> i64 { GeographicMapDirectionUtil__clinit(); if jexc != 0 { return 0; } GeographicMapDirectionUtil__sv_instance = v; return v; }
+recursive fn GeographicMapDirectionUtil__sset_instance(v: i64) -> i64 { GeographicMapDirectionUtil__clinit(); if jexc != 0 { return 0; } GeographicMapDirectionUtil__sv_instance = jr_rcSwap(GeographicMapDirectionUtil__sv_instance, v); return v; }
 recursive fn GeographicMapDirectionUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GeographicMapDirectionUtil__sinit == 2 { return jr_noClassDef("GeographicMapDirectionUtil"); }
@@ -33,7 +34,7 @@ recursive fn GeographicMapDirectionUtil__clinit() -> i64 {
 recursive fn GeographicMapDirectionUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GeographicMapDirectionUtil__new_0(); if jexc != 0 { return 0; } GeographicMapDirectionUtil__sv_instance = jv; }
+    if true { let jv: i64 = GeographicMapDirectionUtil__new_0(); if jexc != 0 { return 0; } GeographicMapDirectionUtil__sv_instance = jr_rcSwap(GeographicMapDirectionUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn GeographicMapDirectionUtil__initFields(this: i64) -> i64 {
@@ -214,7 +215,7 @@ recursive fn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCe
                 return jgetf_DOWN(l_directionFactory);
             }
         }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); defer jr_drop(l_stringBuffer);
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, GeographicMapDirectionUtil__uget_ERROR(this));
         if jexc != 0 { return 0; }

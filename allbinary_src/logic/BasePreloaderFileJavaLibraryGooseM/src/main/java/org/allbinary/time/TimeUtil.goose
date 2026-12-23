@@ -19,10 +19,10 @@
 var TimeUtil__sinit: i64 = 0;
 var TimeUtil__sv_instance: i64 = 0;
 recursive fn TimeUtil__sget_instance() -> i64 { TimeUtil__clinit(); return TimeUtil__sv_instance; }
-recursive fn TimeUtil__sset_instance(v: i64) -> i64 { TimeUtil__clinit(); if jexc != 0 { return 0; } TimeUtil__sv_instance = v; return v; }
+recursive fn TimeUtil__sset_instance(v: i64) -> i64 { TimeUtil__clinit(); if jexc != 0 { return 0; } TimeUtil__sv_instance = jr_rcSwap(TimeUtil__sv_instance, v); return v; }
 var TimeUtil__sv_calendar: i64 = 0;
 recursive fn TimeUtil__sget_calendar() -> i64 { TimeUtil__clinit(); return TimeUtil__sv_calendar; }
-recursive fn TimeUtil__sset_calendar(v: i64) -> i64 { TimeUtil__clinit(); if jexc != 0 { return 0; } TimeUtil__sv_calendar = v; return v; }
+recursive fn TimeUtil__sset_calendar(v: i64) -> i64 { TimeUtil__clinit(); if jexc != 0 { return 0; } TimeUtil__sv_calendar = jr_rcSwap(TimeUtil__sv_calendar, v); return v; }
 recursive fn TimeUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TimeUtil__sinit == 2 { return jr_noClassDef("TimeUtil"); }
@@ -35,8 +35,8 @@ recursive fn TimeUtil__clinit() -> i64 {
 recursive fn TimeUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = TimeUtil__new_0(); if jexc != 0 { return 0; } TimeUtil__sv_instance = jv; }
-    if true { let jv: i64 = Calendar__s_getInstance_0(); if jexc != 0 { return 0; } TimeUtil__sv_calendar = jv; }
+    if true { let jv: i64 = TimeUtil__new_0(); if jexc != 0 { return 0; } TimeUtil__sv_instance = jr_rcSwap(TimeUtil__sv_instance, jv); }
+    if true { let jv: i64 = Calendar__s_getInstance_0(); if jexc != 0 { return 0; } TimeUtil__sv_calendar = jr_rcSwap(TimeUtil__sv_calendar, jv); }
     return 0;
 }
 recursive fn TimeUtil__initFields(this: i64) -> i64 {

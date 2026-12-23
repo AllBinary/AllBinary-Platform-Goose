@@ -17,6 +17,7 @@
 
 // jclass TransformInfoTag extends ModifyTag
 // jfield TransformInfoTag logUtil name storeName objectFile anyType objectConfigFile objectConfig templateFile template dataFile data type
+// jrefs TransformInfoTag logUtil name storeName objectFile anyType objectConfigFile objectConfig templateFile template dataFile data type
 var TransformInfoTag__sinit: i64 = 0;
 recursive fn TransformInfoTag__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -39,7 +40,7 @@ recursive fn TransformInfoTag__initFields(this: i64) -> i64 {
 }
 recursive fn TransformInfoTag__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        ModifyTag__init_1(this, TransformInfoRequestHelperFactory__new_0());
+        ModifyTag__init_1(this, jr_dropArg(TransformInfoRequestHelperFactory__new_0()));
         if jexc != 0 { return 0; }
         TransformInfoTag__initFields(this);
         if jexc != 0 { return 0; }
@@ -156,10 +157,10 @@ recursive fn TransformInfoTag__m_setType_1__pS(this: i64, p_value: i64) -> i64 {
         TransformInfoTag__uset_type(this, l_value);
         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_NAME(OutputTypeData__s_getInstance_0()), TransformInfoTag__uget_type(this));
         if jexc != 0 { return 0; }
-        let jcond_N71224: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N71225: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71224) {
-            jm_putF_3__hSOS(TransformInfoTag__uget_logUtil(this), jr_concat(jr_str("TransformInfoTag type set: "), TransformInfoTag__uget_type(this)), this, jr_str("setType"));
+        if jt(jcond_N71225) {
+            jm_putF_3__hSOS(TransformInfoTag__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "TransformInfoTag type set: "), TransformInfoTag__uget_type(this)))), this, jr_str("setType"));
             if jexc != 0 { return 0; }
         }
     return 0;

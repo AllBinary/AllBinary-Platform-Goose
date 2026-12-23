@@ -19,10 +19,10 @@
 var RaceTrackGameFeature__sinit: i64 = 0;
 var RaceTrackGameFeature__sv_MINI_MAP: i64 = 0;
 recursive fn RaceTrackGameFeature__sget_MINI_MAP() -> i64 { RaceTrackGameFeature__clinit(); return RaceTrackGameFeature__sv_MINI_MAP; }
-recursive fn RaceTrackGameFeature__sset_MINI_MAP(v: i64) -> i64 { RaceTrackGameFeature__clinit(); if jexc != 0 { return 0; } RaceTrackGameFeature__sv_MINI_MAP = v; return v; }
+recursive fn RaceTrackGameFeature__sset_MINI_MAP(v: i64) -> i64 { RaceTrackGameFeature__clinit(); if jexc != 0 { return 0; } RaceTrackGameFeature__sv_MINI_MAP = jr_rcSwap(RaceTrackGameFeature__sv_MINI_MAP, v); return v; }
 var RaceTrackGameFeature__sv_AUTO_FINISH_AI: i64 = 0;
 recursive fn RaceTrackGameFeature__sget_AUTO_FINISH_AI() -> i64 { RaceTrackGameFeature__clinit(); return RaceTrackGameFeature__sv_AUTO_FINISH_AI; }
-recursive fn RaceTrackGameFeature__sset_AUTO_FINISH_AI(v: i64) -> i64 { RaceTrackGameFeature__clinit(); if jexc != 0 { return 0; } RaceTrackGameFeature__sv_AUTO_FINISH_AI = v; return v; }
+recursive fn RaceTrackGameFeature__sset_AUTO_FINISH_AI(v: i64) -> i64 { RaceTrackGameFeature__clinit(); if jexc != 0 { return 0; } RaceTrackGameFeature__sv_AUTO_FINISH_AI = jr_rcSwap(RaceTrackGameFeature__sv_AUTO_FINISH_AI, v); return v; }
 recursive fn RaceTrackGameFeature__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if RaceTrackGameFeature__sinit == 2 { return jr_noClassDef("RaceTrackGameFeature"); }
@@ -35,8 +35,8 @@ recursive fn RaceTrackGameFeature__clinit() -> i64 {
 recursive fn RaceTrackGameFeature__clinitBody() -> i64 {
     GameFeature__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = RaceTrackGameFeature__new_1(jr_str("Mini Map")); if jexc != 0 { return 0; } RaceTrackGameFeature__sv_MINI_MAP = jv; }
-    if true { let jv: i64 = RaceTrackGameFeature__new_1(jr_str("Auto Finish AI")); if jexc != 0 { return 0; } RaceTrackGameFeature__sv_AUTO_FINISH_AI = jv; }
+    if true { let jv: i64 = RaceTrackGameFeature__new_1(jr_str("Mini Map")); if jexc != 0 { return 0; } RaceTrackGameFeature__sv_MINI_MAP = jr_rcSwap(RaceTrackGameFeature__sv_MINI_MAP, jv); }
+    if true { let jv: i64 = RaceTrackGameFeature__new_1(jr_str("Auto Finish AI")); if jexc != 0 { return 0; } RaceTrackGameFeature__sv_AUTO_FINISH_AI = jr_rcSwap(RaceTrackGameFeature__sv_AUTO_FINISH_AI, jv); }
     return 0;
 }
 recursive fn RaceTrackGameFeature__initFields(this: i64) -> i64 {

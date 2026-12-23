@@ -183,7 +183,7 @@ recursive fn ModDomHelper__s_createNameValueNodes_3__pOOO(p_document: i64, p_nod
                 jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, l_name, l_hashMap));
                 if jexc != 0 { break; }
             } else {
-                jthrow(Exception__new_1(/* junknown CONCAT */ jr_concat(jr_str("HashMap value is the wrong instance and is: "), jr_strOf(ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))))));
+                jthrow(Exception__new_1(/* junknown CONCAT */ jr_cbE(jr_cbO(jr_cbA(jr_cb(), "HashMap value is the wrong instance and is: "), ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))))));
                 if jexc != 0 { break; }
             }
             }

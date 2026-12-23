@@ -17,6 +17,7 @@
 
 // jclass BillingAddressHelperFactory extends TagHelperFactory
 // jfield BillingAddressHelperFactory logUtil
+// jrefs BillingAddressHelperFactory logUtil
 var BillingAddressHelperFactory__sinit: i64 = 0;
 recursive fn BillingAddressHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

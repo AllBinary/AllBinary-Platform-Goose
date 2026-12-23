@@ -16,6 +16,7 @@
 
 // jclass FakeLayerManager extends AllBinaryGameLayerManager implements GeographicMapCompositeInterface
 // jfield FakeLayerManager geographicMapInterfaceArray cachedGeographicMapCellTypes
+// jrefs FakeLayerManager geographicMapInterfaceArray cachedGeographicMapCellTypes
 var FakeLayerManager__sinit: i64 = 0;
 recursive fn FakeLayerManager__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -64,7 +65,7 @@ recursive fn FakeLayerManager__m_setGeographicMapInterface_1__pA(this: i64, p_ge
     if jexc != 0 { return 0; }
     var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
         FakeLayerManager__uset_geographicMapInterfaceArray(this, l_geographicMapInterfaceArray);
-        FakeLayerManager__uset_cachedGeographicMapCellTypes(this, jr_newArray(jr_alen(FakeLayerManager__uget_geographicMapInterfaceArray(this))));
+        FakeLayerManager__uset_cachedGeographicMapCellTypes(this, jr_newArrayR(jr_alen(FakeLayerManager__uget_geographicMapInterfaceArray(this))));
         if jexc != 0 { return 0; }
     return 0;
 }

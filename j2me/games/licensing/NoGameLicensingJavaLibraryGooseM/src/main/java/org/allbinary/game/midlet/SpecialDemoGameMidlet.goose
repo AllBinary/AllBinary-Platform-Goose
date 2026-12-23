@@ -60,7 +60,7 @@ recursive fn SpecialDemoGameMidlet__m_initView_0(this: i64) -> i64 {
 }
 recursive fn SpecialDemoGameMidlet__m_preInit_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        jm_init_0(LicenseServerInitFileUtil__new_0());
+        jm_init_0(jr_dropArg(LicenseServerInitFileUtil__new_0()));
         if jexc != 0 { return 0; }
     return 0;
 }

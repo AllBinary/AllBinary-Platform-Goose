@@ -17,10 +17,11 @@
 
 // jclass CanvasStrings extends Object
 // jfield CanvasStrings CONSTRUCTOR PAUSE UN_PAUSE SET_FULL_SCREEN_MODE SIZE_CHANGED SCALED_IMAGES PAINT ON_DISPLAY_CHANGE_EVENT UPDATE_MEASUREMENT FD_WIDTH FD_HEIGHT EMPTY_CHILD_NAME_LIST ABOUT OPTIONS FONT_ATLAS OBJ_MODEL MD2_MODEL _PNG
+// jrefs CanvasStrings CONSTRUCTOR PAUSE UN_PAUSE SET_FULL_SCREEN_MODE SIZE_CHANGED SCALED_IMAGES PAINT ON_DISPLAY_CHANGE_EVENT UPDATE_MEASUREMENT FD_WIDTH FD_HEIGHT EMPTY_CHILD_NAME_LIST ABOUT OPTIONS FONT_ATLAS OBJ_MODEL MD2_MODEL _PNG
 var CanvasStrings__sinit: i64 = 0;
 var CanvasStrings__sv_instance: i64 = 0;
 recursive fn CanvasStrings__sget_instance() -> i64 { CanvasStrings__clinit(); return CanvasStrings__sv_instance; }
-recursive fn CanvasStrings__sset_instance(v: i64) -> i64 { CanvasStrings__clinit(); if jexc != 0 { return 0; } CanvasStrings__sv_instance = v; return v; }
+recursive fn CanvasStrings__sset_instance(v: i64) -> i64 { CanvasStrings__clinit(); if jexc != 0 { return 0; } CanvasStrings__sv_instance = jr_rcSwap(CanvasStrings__sv_instance, v); return v; }
 recursive fn CanvasStrings__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CanvasStrings__sinit == 2 { return jr_noClassDef("CanvasStrings"); }
@@ -33,7 +34,7 @@ recursive fn CanvasStrings__clinit() -> i64 {
 recursive fn CanvasStrings__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CanvasStrings__new_0(); if jexc != 0 { return 0; } CanvasStrings__sv_instance = jv; }
+    if true { let jv: i64 = CanvasStrings__new_0(); if jexc != 0 { return 0; } CanvasStrings__sv_instance = jr_rcSwap(CanvasStrings__sv_instance, jv); }
     return 0;
 }
 recursive fn CanvasStrings__initFields(this: i64) -> i64 {

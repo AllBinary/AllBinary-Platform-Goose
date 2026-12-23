@@ -17,6 +17,7 @@
 
 // jclass CaptionIndexedAnimation extends IndexedAnimation
 // jfield CaptionIndexedAnimation animationInterface movieIndexedAnimationInterface captionDx captionDy dx dy time END_EVENT timeDelayHelper player
+// jrefs CaptionIndexedAnimation animationInterface movieIndexedAnimationInterface END_EVENT timeDelayHelper player
 var CaptionIndexedAnimation__sinit: i64 = 0;
 recursive fn CaptionIndexedAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

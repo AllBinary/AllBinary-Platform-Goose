@@ -17,6 +17,7 @@
 
 // jclass FileEmailQueue extends Object
 // jfield FileEmailQueue domDocumentQueueInterface
+// jrefs FileEmailQueue domDocumentQueueInterface
 var FileEmailQueue__sinit: i64 = 0;
 recursive fn FileEmailQueue__clinit() -> i64 {
     if jexc != 0 { return 0; }

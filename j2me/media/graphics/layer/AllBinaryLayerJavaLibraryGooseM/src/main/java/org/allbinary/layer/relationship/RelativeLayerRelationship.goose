@@ -17,6 +17,7 @@
 
 // jclass RelativeLayerRelationship extends RelativeRelationship
 // jfield RelativeLayerRelationship layer
+// jrefs RelativeLayerRelationship layer
 var RelativeLayerRelationship__sinit: i64 = 0;
 recursive fn RelativeLayerRelationship__clinit() -> i64 {
     if jexc != 0 { return 0; }

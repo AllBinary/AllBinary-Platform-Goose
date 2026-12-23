@@ -19,7 +19,7 @@
 var LayerUtil__sinit: i64 = 0;
 var LayerUtil__sv_HASHTABLE: i64 = 0;
 recursive fn LayerUtil__sget_HASHTABLE() -> i64 { LayerUtil__clinit(); return LayerUtil__sv_HASHTABLE; }
-recursive fn LayerUtil__sset_HASHTABLE(v: i64) -> i64 { LayerUtil__clinit(); if jexc != 0 { return 0; } LayerUtil__sv_HASHTABLE = v; return v; }
+recursive fn LayerUtil__sset_HASHTABLE(v: i64) -> i64 { LayerUtil__clinit(); if jexc != 0 { return 0; } LayerUtil__sv_HASHTABLE = jr_rcSwap(LayerUtil__sv_HASHTABLE, v); return v; }
 recursive fn LayerUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LayerUtil__sinit == 2 { return jr_noClassDef("LayerUtil"); }
@@ -32,7 +32,7 @@ recursive fn LayerUtil__clinit() -> i64 {
 recursive fn LayerUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    LayerUtil__sv_HASHTABLE = jr_str("Hashtable: ");
+    LayerUtil__sv_HASHTABLE = jr_rcSwap(LayerUtil__sv_HASHTABLE, jr_str("Hashtable: "));
     return 0;
 }
 recursive fn LayerUtil__initFields(this: i64) -> i64 {

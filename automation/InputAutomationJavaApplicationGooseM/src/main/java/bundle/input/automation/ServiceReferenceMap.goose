@@ -17,6 +17,7 @@
 
 // jclass ServiceReferenceMap extends Object implements Map
 // jfield ServiceReferenceMap serviceReference
+// jrefs ServiceReferenceMap serviceReference
 var ServiceReferenceMap__sinit: i64 = 0;
 recursive fn ServiceReferenceMap__clinit() -> i64 {
     if jexc != 0 { return 0; }

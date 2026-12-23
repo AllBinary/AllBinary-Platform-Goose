@@ -17,6 +17,7 @@
 
 // jclass BasicGenerator extends TransformInfoObjectConfigGenerator
 // jfield BasicGenerator logUtil
+// jrefs BasicGenerator logUtil
 var BasicGenerator__sinit: i64 = 0;
 recursive fn BasicGenerator__clinit() -> i64 {
     if jexc != 0 { return 0; }

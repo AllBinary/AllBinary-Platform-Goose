@@ -17,6 +17,7 @@
 
 // jclass ImageAnalysisResults extends Object
 // jfield ImageAnalysisResults imageColorRangeResults imageColorResults averageAmbientLevel
+// jrefs ImageAnalysisResults imageColorRangeResults imageColorResults
 var ImageAnalysisResults__sinit: i64 = 0;
 recursive fn ImageAnalysisResults__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass TagHelperFactory extends Object implements TagHelperFactoryInterface
 // jfield TagHelperFactory commonStrings
+// jrefs TagHelperFactory commonStrings
 var TagHelperFactory__sinit: i64 = 0;
 recursive fn TagHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

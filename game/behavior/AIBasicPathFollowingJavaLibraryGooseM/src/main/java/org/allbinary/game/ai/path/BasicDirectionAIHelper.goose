@@ -17,6 +17,7 @@
 
 // jclass BasicDirectionAIHelper extends Object
 // jfield BasicDirectionAIHelper name angleInfo
+// jrefs BasicDirectionAIHelper name angleInfo
 var BasicDirectionAIHelper__sinit: i64 = 0;
 recursive fn BasicDirectionAIHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -30,7 +30,7 @@ recursive fn FrameQuality__sget_GAME_START() -> i64 { FrameQuality__clinit(); re
 recursive fn FrameQuality__sset_GAME_START(v: i64) -> i64 { FrameQuality__clinit(); if jexc != 0 { return 0; } FrameQuality__sv_GAME_START = v; return v; }
 var FrameQuality__sv_NAMES: i64 = 0;
 recursive fn FrameQuality__sget_NAMES() -> i64 { FrameQuality__clinit(); return FrameQuality__sv_NAMES; }
-recursive fn FrameQuality__sset_NAMES(v: i64) -> i64 { FrameQuality__clinit(); if jexc != 0 { return 0; } FrameQuality__sv_NAMES = v; return v; }
+recursive fn FrameQuality__sset_NAMES(v: i64) -> i64 { FrameQuality__clinit(); if jexc != 0 { return 0; } FrameQuality__sv_NAMES = jr_rcSwap(FrameQuality__sv_NAMES, v); return v; }
 var FrameQuality__sv_WINDOW_MS: i64 = 0;
 recursive fn FrameQuality__sget_WINDOW_MS() -> i64 { FrameQuality__clinit(); return FrameQuality__sv_WINDOW_MS; }
 recursive fn FrameQuality__sset_WINDOW_MS(v: i64) -> i64 { FrameQuality__clinit(); if jexc != 0 { return 0; } FrameQuality__sv_WINDOW_MS = v; return v; }
@@ -60,7 +60,7 @@ recursive fn FrameQuality__clinitBody() -> i64 {
     FrameQuality__sv_NONE = 0;
     FrameQuality__sv_DEMO = 1;
     FrameQuality__sv_GAME_START = 2;
-    FrameQuality__sv_NAMES = jr_arrayOf([jr_str("Legacy"), jr_str("Low"), jr_str("Medium"), jr_str("High"), jr_str("Ultra")]);
+    FrameQuality__sv_NAMES = jr_rcSwap(FrameQuality__sv_NAMES, jr_arrayOfR([jr_str("Legacy"), jr_str("Low"), jr_str("Medium"), jr_str("High"), jr_str("Ultra")]));
     FrameQuality__sv_WINDOW_MS = 3000;
     FrameQuality__sv_CLOCK_TOLERANCE_MS = 1;
     FrameQuality__sv_LATE_LIMIT_PERCENT = 20;

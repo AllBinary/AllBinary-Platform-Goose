@@ -17,6 +17,7 @@
 
 // jclass AddValidationStoreFrontView extends HttpContextView implements ValidationComponentInterface
 // jfield AddValidationStoreFrontView logUtil newStoreFrontInterface
+// jrefs AddValidationStoreFrontView logUtil newStoreFrontInterface
 var AddValidationStoreFrontView__sinit: i64 = 0;
 recursive fn AddValidationStoreFrontView__clinit() -> i64 {
     if jexc != 0 { return 0; }

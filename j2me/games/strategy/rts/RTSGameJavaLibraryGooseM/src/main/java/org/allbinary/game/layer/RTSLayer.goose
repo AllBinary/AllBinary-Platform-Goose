@@ -17,6 +17,7 @@
 
 // jclass RTSLayer extends MultiPlayerGameLayer implements TickableInterface GameInputInterface GameKeyEventSourceInterface RTSInterface PathFindingLayerInterface
 // jfield RTSLayer debug showMoreCaptionStates inputProcessorArray rtsLayer2LogHelper waypointLogHelperP waypoint2LogHelperP waypointRunnableLogHelperP rtsFormInput verticleBuildAnimationInterface rangeAnimation initRangeAnimation sensorRangeAnimation initSensorRangeAnimation baseAnimationInterface buildFrameTimeHelper buildAnimationInterface animationInterface initAnimationInterface indexedButShouldBeRotationAnimationInterface emptyAnimationInterface destroyAnimationInterface fireTimeHelper rootName hashtable BUILD_VALUE geographicMapCellPositionAreaBase healthInterface level maxLevel hackVerticleBuild slightAngle percentCompleteP destroyed selected rtsLayerUtil layerDistanceUtil
+// jrefs RTSLayer inputProcessorArray rtsLayer2LogHelper waypointLogHelperP waypoint2LogHelperP waypointRunnableLogHelperP rtsFormInput verticleBuildAnimationInterface rangeAnimation initRangeAnimation sensorRangeAnimation initSensorRangeAnimation baseAnimationInterface buildFrameTimeHelper buildAnimationInterface animationInterface initAnimationInterface indexedButShouldBeRotationAnimationInterface emptyAnimationInterface destroyAnimationInterface fireTimeHelper rootName hashtable geographicMapCellPositionAreaBase healthInterface rtsLayerUtil layerDistanceUtil
 var RTSLayer__sinit: i64 = 0;
 var RTSLayer__sv_id: i64 = 0;
 recursive fn RTSLayer__sget_id() -> i64 { RTSLayer__clinit(); return RTSLayer__sv_id; }
@@ -47,7 +48,7 @@ recursive fn RTSLayer__clinitBody() -> i64 {
 recursive fn RTSLayer__initFields(this: i64) -> i64 {
     RTSLayer__uset_debug(this, 1);
     RTSLayer__uset_showMoreCaptionStates(this, RTSLayer__uget_debug(this));
-    RTSLayer__uset_inputProcessorArray(this, jr_newArray(jgetf_MAX(InputFactory__s_getInstance_0())));
+    RTSLayer__uset_inputProcessorArray(this, jr_newArrayR(jgetf_MAX(InputFactory__s_getInstance_0())));
     if jexc != 0 { return 0; }
     RTSLayer__uset_rtsLayer2LogHelper(this, RTSLayer2LogHelper__s_getInstance_0());
     if jexc != 0 { return 0; }
@@ -86,7 +87,7 @@ recursive fn RTSLayer__s_createSimulatedInstance_1__pO(p_remoteInfo: i64) -> i64
         if jexc != 0 { return 0; }
         var l_nullIndexedAnimationInterfaceFactoryInterface: i64 = NullIndexedAnimationFactory__s_getFactoryInstance_0();
         if jexc != 0 { return 0; }
-        return RTSLayer__new_16(RemoteInfo__sget_REMOTE_INFO(), jgetf_NULL_GROUP_ARRAY(GroupFactory__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Health__sget_NULL_HEALTH(), NullRTSFormInputFactory__s_getInstance_0(), l_nullAnimationInterfaceFactoryInterface, l_nullIndexedAnimationInterfaceFactoryInterface, l_nullAnimationInterfaceFactoryInterface, l_nullAnimationInterfaceFactoryInterface, l_nullIndexedAnimationInterfaceFactoryInterface, NullIndexedAnimationFactory__s_getFactoryInstance_0(), RectangleFactory__sget_SINGLETON(), 0, 0, TileLayerPositionIntoViewPosition__new_0());
+        return RTSLayer__new_16(RemoteInfo__sget_REMOTE_INFO(), jgetf_NULL_GROUP_ARRAY(GroupFactory__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Health__sget_NULL_HEALTH(), NullRTSFormInputFactory__s_getInstance_0(), l_nullAnimationInterfaceFactoryInterface, l_nullIndexedAnimationInterfaceFactoryInterface, l_nullAnimationInterfaceFactoryInterface, l_nullAnimationInterfaceFactoryInterface, l_nullIndexedAnimationInterfaceFactoryInterface, NullIndexedAnimationFactory__s_getFactoryInstance_0(), RectangleFactory__sget_SINGLETON(), 0, 0, jr_dropArg(TileLayerPositionIntoViewPosition__new_0()));
     return 0;
 }
 recursive fn RTSLayer__init_16(this: i64, p_remoteInfo: i64, p_groupInterface: i64, p_rootName: i64, p_name: i64, p_healthInterface: i64, p_rtsFormInput: i64, p_animationInterfaceFactoryInterface: i64, p_emptyAnimationInterfaceFactoryInterface: i64, p_baseAnimationInterfaceFactoryInterface: i64, p_buildAnimationInterfaceFactoryInterface: i64, p_verticleBuildAnimationInterfaceFactoryInterface: i64, p_proceduralAnimationInterfaceFactoryInterface: i64, p_rectangle: i64, p_x: i64, p_y: i64, p_viewPosition: i64) -> i64 {
@@ -239,9 +240,9 @@ recursive fn RTSLayer__m_processTick_1__pO(this: i64, p_allBinaryLayerManager: i
     if jexc != 0 { return 0; }
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         loop {
-            let jcond_N90970: i64 = jm_isCompleted_0(this);
+            let jcond_N90971: i64 = jm_isCompleted_0(this);
             if jexc != 0 { break; }
-            if jt(jcond_N90970) {
+            if jt(jcond_N90971) {
                 jm_processBuiltTick_1__hO(this, l_allBinaryLayerManager);
                 if jexc != 0 { break; }
             } else {
@@ -327,9 +328,9 @@ recursive fn RTSLayer__m_isCompleted_0(this: i64) -> i64 {
 }
 recursive fn RTSLayer__m_build_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N92169: i64 = jm_isTimeTNT_0(RTSLayer__uget_buildFrameTimeHelper(this));
+        let jcond_N92170: i64 = jm_isTimeTNT_0(RTSLayer__uget_buildFrameTimeHelper(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N92169) {
+        if jt(jcond_N92170) {
             RTSLayer__uset_animationInterface(this, RTSLayer__uget_buildAnimationInterface(this));
             jm_nextFrame_0(RTSLayer__uget_verticleBuildAnimationInterface(this));
             if jexc != 0 { return 0; }
@@ -363,9 +364,9 @@ recursive fn RTSLayer__m_getUpgradeCost_0(this: i64) -> i64 {
 }
 recursive fn RTSLayer__m_isUpgradeable_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N92684: i64 = jb(jm_getLevel_0(this) < jm_getMaxLevel_0(this));
+        let jcond_N92685: i64 = jb(jm_getLevel_0(this) < jm_getMaxLevel_0(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N92684) {
+        if jt(jcond_N92685) {
             return 1;
         } else {
             return 0;
@@ -374,9 +375,9 @@ recursive fn RTSLayer__m_isUpgradeable_0(this: i64) -> i64 {
 }
 recursive fn RTSLayer__m_isDowngradeable_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N92792: i64 = jb(jm_getLevel_0(this) > 1);
+        let jcond_N92793: i64 = jb(jm_getLevel_0(this) > 1);
         if jexc != 0 { return 0; }
-        if jt(jcond_N92792) {
+        if jt(jcond_N92793) {
             return 1;
         } else {
             return 0;
@@ -469,9 +470,9 @@ recursive fn RTSLayer__m_setDestroyed_1__pZ(this: i64, p_destroyed: i64) -> i64 
     if jexc != 0 { return 0; }
     var l_destroyed: i64 = p_destroyed;
         RTSLayer__uset_destroyed(this, l_destroyed);
-        let jcond_N94088: i64 = jm_isDestroyed_0(this);
+        let jcond_N94089: i64 = jm_isDestroyed_0(this);
         if jexc != 0 { return 0; }
-        if jt(jcond_N94088) {
+        if jt(jcond_N94089) {
             jm_add_1__hO(DestroyedLayerProcessor__s_getInstance_0(), this);
             if jexc != 0 { return 0; }
             jm_removeListener_1__hO(ViewPositionEventHandler__s_getInstance_0(), this);
@@ -642,9 +643,9 @@ recursive fn RTSLayer__s_isRTSLayer_1__pO(p_layerInterface: i64) -> i64 {
     RTSLayer__clinit();
     if jexc != 0 { return 0; }
     var l_layerInterface: i64 = p_layerInterface;
-        let jcond_N96055: i64 = jb(jt(jb(jm_getType_0(l_layerInterface) >= RTSLayer__s_getMinStaticType_0())) && jt(jb(jm_getType_0(l_layerInterface) <= RTSLayer__s_getMaxStaticType_0())));
+        let jcond_N96056: i64 = jb(jt(jb(jm_getType_0(l_layerInterface) >= RTSLayer__s_getMinStaticType_0())) && jt(jb(jm_getType_0(l_layerInterface) <= RTSLayer__s_getMaxStaticType_0())));
         if jexc != 0 { return 0; }
-        if jt(jcond_N96055) {
+        if jt(jcond_N96056) {
             return 1;
         }
         return 0;

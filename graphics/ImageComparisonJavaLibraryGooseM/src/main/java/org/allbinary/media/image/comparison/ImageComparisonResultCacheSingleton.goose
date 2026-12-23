@@ -17,10 +17,11 @@
 
 // jclass ImageComparisonResultCacheSingleton extends Object
 // jfield ImageComparisonResultCacheSingleton logUtil
+// jrefs ImageComparisonResultCacheSingleton logUtil
 var ImageComparisonResultCacheSingleton__sinit: i64 = 0;
 var ImageComparisonResultCacheSingleton__sv_cacheInterface: i64 = 0;
 recursive fn ImageComparisonResultCacheSingleton__sget_cacheInterface() -> i64 { ImageComparisonResultCacheSingleton__clinit(); return ImageComparisonResultCacheSingleton__sv_cacheInterface; }
-recursive fn ImageComparisonResultCacheSingleton__sset_cacheInterface(v: i64) -> i64 { ImageComparisonResultCacheSingleton__clinit(); if jexc != 0 { return 0; } ImageComparisonResultCacheSingleton__sv_cacheInterface = v; return v; }
+recursive fn ImageComparisonResultCacheSingleton__sset_cacheInterface(v: i64) -> i64 { ImageComparisonResultCacheSingleton__clinit(); if jexc != 0 { return 0; } ImageComparisonResultCacheSingleton__sv_cacheInterface = jr_rcSwap(ImageComparisonResultCacheSingleton__sv_cacheInterface, v); return v; }
 recursive fn ImageComparisonResultCacheSingleton__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImageComparisonResultCacheSingleton__sinit == 2 { return jr_noClassDef("ImageComparisonResultCacheSingleton"); }
@@ -33,7 +34,7 @@ recursive fn ImageComparisonResultCacheSingleton__clinit() -> i64 {
 recursive fn ImageComparisonResultCacheSingleton__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    ImageComparisonResultCacheSingleton__sv_cacheInterface = 0;
+    ImageComparisonResultCacheSingleton__sv_cacheInterface = jr_rcSwap(ImageComparisonResultCacheSingleton__sv_cacheInterface, 0);
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();

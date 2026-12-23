@@ -17,6 +17,7 @@
 
 // jclass FileTableMapping extends Object implements TableMappingInterface
 // jfield FileTableMapping file
+// jrefs FileTableMapping file
 var FileTableMapping__sinit: i64 = 0;
 recursive fn FileTableMapping__clinit() -> i64 {
     if jexc != 0 { return 0; }

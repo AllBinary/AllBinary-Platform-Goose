@@ -17,6 +17,7 @@
 
 // jclass HighScoreTextBox extends CustomTextBox
 // jfield HighScoreTextBox virtualKeyboardEventHandler highScoreUtil pleaseWait paintable submitted
+// jrefs HighScoreTextBox virtualKeyboardEventHandler highScoreUtil pleaseWait paintable
 var HighScoreTextBox__sinit: i64 = 0;
 recursive fn HighScoreTextBox__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass TransformInfoHelperFactory extends TagHelperFactory
 // jfield TransformInfoHelperFactory logUtil
+// jrefs TransformInfoHelperFactory logUtil
 var TransformInfoHelperFactory__sinit: i64 = 0;
 recursive fn TransformInfoHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -19,7 +19,7 @@
 var TouchButtonTurnRightResource__sinit: i64 = 0;
 var TouchButtonTurnRightResource__sv_instance: i64 = 0;
 recursive fn TouchButtonTurnRightResource__sget_instance() -> i64 { TouchButtonTurnRightResource__clinit(); return TouchButtonTurnRightResource__sv_instance; }
-recursive fn TouchButtonTurnRightResource__sset_instance(v: i64) -> i64 { TouchButtonTurnRightResource__clinit(); if jexc != 0 { return 0; } TouchButtonTurnRightResource__sv_instance = v; return v; }
+recursive fn TouchButtonTurnRightResource__sset_instance(v: i64) -> i64 { TouchButtonTurnRightResource__clinit(); if jexc != 0 { return 0; } TouchButtonTurnRightResource__sv_instance = jr_rcSwap(TouchButtonTurnRightResource__sv_instance, v); return v; }
 recursive fn TouchButtonTurnRightResource__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TouchButtonTurnRightResource__sinit == 2 { return jr_noClassDef("TouchButtonTurnRightResource"); }
@@ -32,7 +32,7 @@ recursive fn TouchButtonTurnRightResource__clinit() -> i64 {
 recursive fn TouchButtonTurnRightResource__clinitBody() -> i64 {
     TouchButtonResource__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = TouchButtonTurnRightResource__new_0(); if jexc != 0 { return 0; } TouchButtonTurnRightResource__sv_instance = jv; }
+    if true { let jv: i64 = TouchButtonTurnRightResource__new_0(); if jexc != 0 { return 0; } TouchButtonTurnRightResource__sv_instance = jr_rcSwap(TouchButtonTurnRightResource__sv_instance, jv); }
     return 0;
 }
 recursive fn TouchButtonTurnRightResource__initFields(this: i64) -> i64 {

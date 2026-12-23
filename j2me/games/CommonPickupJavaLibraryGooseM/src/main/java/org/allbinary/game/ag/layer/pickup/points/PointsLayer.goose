@@ -38,7 +38,7 @@ recursive fn PointsLayer__initFields(this: i64) -> i64 {
 recursive fn PointsLayer__init_1(this: i64, p_points: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_points: i64 = p_points;
-        AllBinaryLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0());
+        AllBinaryLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), jr_dropArg(ViewPosition__s_getInstanceD_0()));
         if jexc != 0 { return 0; }
         PointsLayer__initFields(this);
         if jexc != 0 { return 0; }

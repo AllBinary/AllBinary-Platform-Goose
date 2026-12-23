@@ -17,6 +17,7 @@
 
 // jclass ViewHelperFactory extends TagHelperFactory
 // jfield ViewHelperFactory logUtil
+// jrefs ViewHelperFactory logUtil
 var ViewHelperFactory__sinit: i64 = 0;
 recursive fn ViewHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

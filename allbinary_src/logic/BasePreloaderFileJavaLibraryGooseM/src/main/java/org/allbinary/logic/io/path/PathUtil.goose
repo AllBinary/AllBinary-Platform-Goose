@@ -17,10 +17,11 @@
 
 // jclass PathUtil extends Object
 // jfield PathUtil abPathData filePathData
+// jrefs PathUtil abPathData filePathData
 var PathUtil__sinit: i64 = 0;
 var PathUtil__sv_instance: i64 = 0;
 recursive fn PathUtil__sget_instance() -> i64 { PathUtil__clinit(); return PathUtil__sv_instance; }
-recursive fn PathUtil__sset_instance(v: i64) -> i64 { PathUtil__clinit(); if jexc != 0 { return 0; } PathUtil__sv_instance = v; return v; }
+recursive fn PathUtil__sset_instance(v: i64) -> i64 { PathUtil__clinit(); if jexc != 0 { return 0; } PathUtil__sv_instance = jr_rcSwap(PathUtil__sv_instance, v); return v; }
 recursive fn PathUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PathUtil__sinit == 2 { return jr_noClassDef("PathUtil"); }
@@ -33,7 +34,7 @@ recursive fn PathUtil__clinit() -> i64 {
 recursive fn PathUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PathUtil__new_0(); if jexc != 0 { return 0; } PathUtil__sv_instance = jv; }
+    if true { let jv: i64 = PathUtil__new_0(); if jexc != 0 { return 0; } PathUtil__sv_instance = jr_rcSwap(PathUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn PathUtil__initFields(this: i64) -> i64 {
@@ -154,7 +155,7 @@ recursive fn PathUtil__m_adjustStart_1__pS(this: i64, p_path: i64) -> i64 {
         let jcond_N68306: i64 = jnot(jm_isValidStart_1__hS(this, l_path));
         if jexc != 0 { return 0; }
         if jt(jcond_N68306) {
-            jasg(l_path, jr_concat(jgetf_SEPARATOR(PathUtil__uget_abPathData(this)), l_path));
+            jasg(l_path, jr_cbE(jr_cbS(jr_cbS(jr_cb(), jgetf_SEPARATOR(PathUtil__uget_abPathData(this))), l_path)));
             if jexc != 0 { return 0; }
         }
         return l_path;
@@ -166,7 +167,7 @@ recursive fn PathUtil__m_adjustEnd_1__pS(this: i64, p_path: i64) -> i64 {
         let jcond_N68472: i64 = jnot(jm_isValidEnd_1__hS(this, l_path));
         if jexc != 0 { return 0; }
         if jt(jcond_N68472) {
-            jasg(l_path, jr_concat(l_path, jgetf_SEPARATOR(PathUtil__uget_abPathData(this))));
+            jasg(l_path, jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_path), jgetf_SEPARATOR(PathUtil__uget_abPathData(this)))));
             if jexc != 0 { return 0; }
         }
         return l_path;

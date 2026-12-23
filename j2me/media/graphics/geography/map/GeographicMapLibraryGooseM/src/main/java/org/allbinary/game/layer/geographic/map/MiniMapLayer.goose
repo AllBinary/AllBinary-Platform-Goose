@@ -17,6 +17,7 @@
 
 // jclass MiniMapLayer extends AllBinaryLayer implements GeographicMapCellPositionEventListenerInterface
 // jfield MiniMapLayer allBinaryTiledLayer geographicMapCellPositionFactory list basicColorList positionList animationInterface
+// jrefs MiniMapLayer allBinaryTiledLayer geographicMapCellPositionFactory list basicColorList positionList animationInterface
 var MiniMapLayer__sinit: i64 = 0;
 recursive fn MiniMapLayer__clinit() -> i64 {
     if jexc != 0 { return 0; }

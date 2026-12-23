@@ -17,6 +17,7 @@
 
 // jclass TileLayerItem extends ABCustomItem implements ABCustomItemInterface
 // jfield TileLayerItem tiledLayer
+// jrefs TileLayerItem tiledLayer
 var TileLayerItem__sinit: i64 = 0;
 recursive fn TileLayerItem__clinit() -> i64 {
     if jexc != 0 { return 0; }

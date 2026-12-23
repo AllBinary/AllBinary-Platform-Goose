@@ -19,7 +19,7 @@
 var BaseSecretComposite__sinit: i64 = 0;
 var BaseSecretComposite__sv_NULL_SECRET_COMPOSITE: i64 = 0;
 recursive fn BaseSecretComposite__sget_NULL_SECRET_COMPOSITE() -> i64 { BaseSecretComposite__clinit(); return BaseSecretComposite__sv_NULL_SECRET_COMPOSITE; }
-recursive fn BaseSecretComposite__sset_NULL_SECRET_COMPOSITE(v: i64) -> i64 { BaseSecretComposite__clinit(); if jexc != 0 { return 0; } BaseSecretComposite__sv_NULL_SECRET_COMPOSITE = v; return v; }
+recursive fn BaseSecretComposite__sset_NULL_SECRET_COMPOSITE(v: i64) -> i64 { BaseSecretComposite__clinit(); if jexc != 0 { return 0; } BaseSecretComposite__sv_NULL_SECRET_COMPOSITE = jr_rcSwap(BaseSecretComposite__sv_NULL_SECRET_COMPOSITE, v); return v; }
 recursive fn BaseSecretComposite__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BaseSecretComposite__sinit == 2 { return jr_noClassDef("BaseSecretComposite"); }
@@ -32,7 +32,7 @@ recursive fn BaseSecretComposite__clinit() -> i64 {
 recursive fn BaseSecretComposite__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BaseSecretComposite__new_0(); if jexc != 0 { return 0; } BaseSecretComposite__sv_NULL_SECRET_COMPOSITE = jv; }
+    if true { let jv: i64 = BaseSecretComposite__new_0(); if jexc != 0 { return 0; } BaseSecretComposite__sv_NULL_SECRET_COMPOSITE = jr_rcSwap(BaseSecretComposite__sv_NULL_SECRET_COMPOSITE, jv); }
     return 0;
 }
 recursive fn BaseSecretComposite__initFields(this: i64) -> i64 {

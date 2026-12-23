@@ -17,10 +17,11 @@
 
 // jclass HtmlTableData extends Object
 // jfield HtmlTableData LEFT RIGHT NONE TOP BOTTOM TOPBOT SIDES ALL BORDERED BASIC ROWS FRAMES
+// jrefs HtmlTableData LEFT RIGHT NONE TOP BOTTOM TOPBOT SIDES ALL BORDERED BASIC ROWS FRAMES
 var HtmlTableData__sinit: i64 = 0;
 var HtmlTableData__sv_instance: i64 = 0;
 recursive fn HtmlTableData__sget_instance() -> i64 { HtmlTableData__clinit(); return HtmlTableData__sv_instance; }
-recursive fn HtmlTableData__sset_instance(v: i64) -> i64 { HtmlTableData__clinit(); if jexc != 0 { return 0; } HtmlTableData__sv_instance = v; return v; }
+recursive fn HtmlTableData__sset_instance(v: i64) -> i64 { HtmlTableData__clinit(); if jexc != 0 { return 0; } HtmlTableData__sv_instance = jr_rcSwap(HtmlTableData__sv_instance, v); return v; }
 recursive fn HtmlTableData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if HtmlTableData__sinit == 2 { return jr_noClassDef("HtmlTableData"); }
@@ -33,7 +34,7 @@ recursive fn HtmlTableData__clinit() -> i64 {
 recursive fn HtmlTableData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = HtmlTableData__new_0(); if jexc != 0 { return 0; } HtmlTableData__sv_instance = jv; }
+    if true { let jv: i64 = HtmlTableData__new_0(); if jexc != 0 { return 0; } HtmlTableData__sv_instance = jr_rcSwap(HtmlTableData__sv_instance, jv); }
     return 0;
 }
 recursive fn HtmlTableData__initFields(this: i64) -> i64 {
@@ -50,7 +51,7 @@ recursive fn HtmlTableData__initFields(this: i64) -> i64 {
     HtmlTableData__uset_BORDERED(this, jr_str("border"));
     HtmlTableData__uset_BASIC(this, jr_str("basic"));
     HtmlTableData__uset_ROWS(this, jr_str("rows"));
-    HtmlTableData__uset_FRAMES(this, jr_arrayOf([HtmlTableData__uget_NONE(this), HtmlTableData__uget_TOP(this), HtmlTableData__uget_BOTTOM(this), HtmlTableData__uget_TOPBOT(this), HtmlTableData__uget_SIDES(this), HtmlTableData__uget_ALL(this), HtmlTableData__uget_BORDERED(this)]));
+    HtmlTableData__uset_FRAMES(this, jr_arrayOfR([HtmlTableData__uget_NONE(this), HtmlTableData__uget_TOP(this), HtmlTableData__uget_BOTTOM(this), HtmlTableData__uget_TOPBOT(this), HtmlTableData__uget_SIDES(this), HtmlTableData__uget_ALL(this), HtmlTableData__uget_BORDERED(this)]));
     return 0;
 }
 recursive fn HtmlTableData__init_0(this: i64) -> i64 {

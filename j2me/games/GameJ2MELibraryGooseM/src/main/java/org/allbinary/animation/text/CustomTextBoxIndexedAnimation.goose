@@ -17,6 +17,7 @@
 
 // jclass CustomTextBoxIndexedAnimation extends IndexedAnimation implements RawKeyEventListener UpdateMyFontInterface TextInterface
 // jfield CustomTextBoxIndexedAnimation customTextBox lastText hasChanged textChangeListener
+// jrefs CustomTextBoxIndexedAnimation customTextBox lastText textChangeListener
 var CustomTextBoxIndexedAnimation__sinit: i64 = 0;
 recursive fn CustomTextBoxIndexedAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

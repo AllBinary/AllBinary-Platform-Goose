@@ -17,6 +17,7 @@
 
 // jclass UserRole extends Object implements Serializable
 // jfield UserRole basicUserRole userFactoryInterface
+// jrefs UserRole basicUserRole userFactoryInterface
 var UserRole__sinit: i64 = 0;
 recursive fn UserRole__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -55,6 +56,7 @@ recursive fn UserRole__new_2(p_aBasicUserRole: i64, p_aUserFactoryInterface: i64
     if jexc != 0 { return 0; }
     return this;
 }
+// jnothis UserRole__m_toString_0
 recursive fn UserRole__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return jm_toString_0(UserRole__uget_basicUserRole(this));

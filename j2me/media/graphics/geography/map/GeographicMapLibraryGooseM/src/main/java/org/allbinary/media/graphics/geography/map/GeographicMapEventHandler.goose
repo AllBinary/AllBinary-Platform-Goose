@@ -17,10 +17,11 @@
 
 // jclass GeographicMapEventHandler extends BasicEventHandler
 // jfield GeographicMapEventHandler list
+// jrefs GeographicMapEventHandler list
 var GeographicMapEventHandler__sinit: i64 = 0;
 var GeographicMapEventHandler__sv_instance: i64 = 0;
 recursive fn GeographicMapEventHandler__sget_instance() -> i64 { GeographicMapEventHandler__clinit(); return GeographicMapEventHandler__sv_instance; }
-recursive fn GeographicMapEventHandler__sset_instance(v: i64) -> i64 { GeographicMapEventHandler__clinit(); if jexc != 0 { return 0; } GeographicMapEventHandler__sv_instance = v; return v; }
+recursive fn GeographicMapEventHandler__sset_instance(v: i64) -> i64 { GeographicMapEventHandler__clinit(); if jexc != 0 { return 0; } GeographicMapEventHandler__sv_instance = jr_rcSwap(GeographicMapEventHandler__sv_instance, v); return v; }
 recursive fn GeographicMapEventHandler__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GeographicMapEventHandler__sinit == 2 { return jr_noClassDef("GeographicMapEventHandler"); }
@@ -33,7 +34,7 @@ recursive fn GeographicMapEventHandler__clinit() -> i64 {
 recursive fn GeographicMapEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GeographicMapEventHandler__new_0(); if jexc != 0 { return 0; } GeographicMapEventHandler__sv_instance = jv; }
+    if true { let jv: i64 = GeographicMapEventHandler__new_0(); if jexc != 0 { return 0; } GeographicMapEventHandler__sv_instance = jr_rcSwap(GeographicMapEventHandler__sv_instance, jv); }
     return 0;
 }
 recursive fn GeographicMapEventHandler__initFields(this: i64) -> i64 {

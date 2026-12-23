@@ -17,10 +17,11 @@
 
 // jclass GameCommandsFactory extends Object
 // jfield GameCommandsFactory TOGGLE_FULLSCREEN TOGGLE_KEYBOARD SET_MENU_DISPLAYABLE APPLICATION_UPDATE DISPLAY_ABOUT OPEN_WEB_URL CLOSE_OPTIONS DISPLAY_OPTIONS START_TRACE STOP_TRACE DEFAULT_OPTIONS SHOW_GAME_CANVAS CLOSE_AND_SHOW_GAME_CANVAS QUIT_COMMAND RESTART_COMMAND DISPLAY_SAVE_FORM SAVE DISPLAY_LOAD_FORM LOAD_FILE DELETE_FILE EXIT_COMMAND EXIT_WITHOUT_PROGRESS_COMMAND START_COMMAND CONTINUE_COMMAND SELECT_COMMAND FEATURE_UPDATE BUY_COMMAND
+// jrefs GameCommandsFactory TOGGLE_FULLSCREEN TOGGLE_KEYBOARD SET_MENU_DISPLAYABLE APPLICATION_UPDATE DISPLAY_ABOUT OPEN_WEB_URL CLOSE_OPTIONS DISPLAY_OPTIONS START_TRACE STOP_TRACE DEFAULT_OPTIONS SHOW_GAME_CANVAS CLOSE_AND_SHOW_GAME_CANVAS QUIT_COMMAND RESTART_COMMAND DISPLAY_SAVE_FORM SAVE DISPLAY_LOAD_FORM LOAD_FILE DELETE_FILE EXIT_COMMAND EXIT_WITHOUT_PROGRESS_COMMAND START_COMMAND CONTINUE_COMMAND SELECT_COMMAND FEATURE_UPDATE BUY_COMMAND
 var GameCommandsFactory__sinit: i64 = 0;
 var GameCommandsFactory__sv_instance: i64 = 0;
 recursive fn GameCommandsFactory__sget_instance() -> i64 { GameCommandsFactory__clinit(); return GameCommandsFactory__sv_instance; }
-recursive fn GameCommandsFactory__sset_instance(v: i64) -> i64 { GameCommandsFactory__clinit(); if jexc != 0 { return 0; } GameCommandsFactory__sv_instance = v; return v; }
+recursive fn GameCommandsFactory__sset_instance(v: i64) -> i64 { GameCommandsFactory__clinit(); if jexc != 0 { return 0; } GameCommandsFactory__sv_instance = jr_rcSwap(GameCommandsFactory__sv_instance, v); return v; }
 recursive fn GameCommandsFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameCommandsFactory__sinit == 2 { return jr_noClassDef("GameCommandsFactory"); }
@@ -33,7 +34,7 @@ recursive fn GameCommandsFactory__clinit() -> i64 {
 recursive fn GameCommandsFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameCommandsFactory__sv_instance = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameCommandsFactory__sv_instance = jr_rcSwap(GameCommandsFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn GameCommandsFactory__initFields(this: i64) -> i64 {

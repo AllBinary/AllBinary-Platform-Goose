@@ -17,6 +17,7 @@
 
 // jclass AuthenticationRequestHelperFactory extends TagHelperFactory
 // jfield AuthenticationRequestHelperFactory logUtil
+// jrefs AuthenticationRequestHelperFactory logUtil
 var AuthenticationRequestHelperFactory__sinit: i64 = 0;
 recursive fn AuthenticationRequestHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

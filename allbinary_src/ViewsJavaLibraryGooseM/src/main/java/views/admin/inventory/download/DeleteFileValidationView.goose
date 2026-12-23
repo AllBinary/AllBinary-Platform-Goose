@@ -17,6 +17,7 @@
 
 // jclass DeleteFileValidationView extends DownloadableInventoryItemView implements ValidationComponentInterface
 // jfield DeleteFileValidationView downloadItemId
+// jrefs DeleteFileValidationView downloadItemId
 var DeleteFileValidationView__sinit: i64 = 0;
 recursive fn DeleteFileValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -97,7 +98,7 @@ recursive fn DeleteFileValidationView__m_isValid_0(this: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             return Boolean__s_valueOf_1(0);
         }
         if jexc != 0 { return 0; }
@@ -119,15 +120,15 @@ recursive fn DeleteFileValidationView__m_validationInfo_0(this: i64) -> i64 {
         loop {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { break; }
-            let jcond_N76246: i64 = jb(jt(jb(DeleteFileValidationView__uget_id(this) == 0)) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this)))));
+            let jcond_N76247: i64 = jb(jt(jb(DeleteFileValidationView__uget_id(this) == 0)) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this)))));
             if jexc != 0 { break; }
-            if jt(jcond_N76246) {
+            if jt(jcond_N76247) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Id is not valid.<br />"));
                 if jexc != 0 { break; }
             }
-            let jcond_N76369: i64 = jb(jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), DeleteFileValidationView__uget_id(this)) == 0);
+            let jcond_N76370: i64 = jb(jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), DeleteFileValidationView__uget_id(this)) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N76369) {
+            if jt(jcond_N76370) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Item does not exist.<br />"));
                 if jexc != 0 { break; }
             }
@@ -135,15 +136,15 @@ recursive fn DeleteFileValidationView__m_validationInfo_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_vector: i64 = jm_getForItem_2__hSS(l_downloadItemsEntity, DeleteFileValidationView__uget_id(this), DeleteFileValidationView__uget_downloadItemId(this));
             if jexc != 0 { break; }
-            let jcond_N76614: i64 = jb(jm_size_0(l_vector) == 0);
+            let jcond_N76615: i64 = jb(jm_size_0(l_vector) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N76614) {
+            if jt(jcond_N76615) {
                 jm_append_1__hS(l_stringBuffer, jr_str("DownloadItem does not exist.<br />"));
                 if jexc != 0 { break; }
             }
-            let jcond_N76687: i64 = jb(jm_size_0(l_vector) > 1);
+            let jcond_N76688: i64 = jb(jm_size_0(l_vector) > 1);
             if jexc != 0 { break; }
-            if jt(jcond_N76687) {
+            if jt(jcond_N76688) {
                 jm_append_1__hS(l_stringBuffer, jr_str("To Many DownloadItems exist.<br />"));
                 if jexc != 0 { break; }
             }
@@ -152,7 +153,7 @@ recursive fn DeleteFileValidationView__m_validationInfo_0(this: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             return jr_str("Unkown Validation Error.<br />");
         }
         if jexc != 0 { return 0; }

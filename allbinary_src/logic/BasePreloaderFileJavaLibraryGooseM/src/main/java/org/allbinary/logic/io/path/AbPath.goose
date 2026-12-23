@@ -17,10 +17,11 @@
 
 // jclass AbPath extends Object
 // jfield AbPath commonSeps abPathData abPathUtil EMPTY_STRING schema path nameP hasSchemaP numberOfSeps
+// jrefs AbPath commonSeps abPathData abPathUtil EMPTY_STRING schema path nameP
 var AbPath__sinit: i64 = 0;
 var AbPath__sv_NETWORK_SEP: i64 = 0;
 recursive fn AbPath__sget_NETWORK_SEP() -> i64 { AbPath__clinit(); return AbPath__sv_NETWORK_SEP; }
-recursive fn AbPath__sset_NETWORK_SEP(v: i64) -> i64 { AbPath__clinit(); if jexc != 0 { return 0; } AbPath__sv_NETWORK_SEP = v; return v; }
+recursive fn AbPath__sset_NETWORK_SEP(v: i64) -> i64 { AbPath__clinit(); if jexc != 0 { return 0; } AbPath__sv_NETWORK_SEP = jr_rcSwap(AbPath__sv_NETWORK_SEP, v); return v; }
 recursive fn AbPath__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AbPath__sinit == 2 { return jr_noClassDef("AbPath"); }
@@ -33,7 +34,7 @@ recursive fn AbPath__clinit() -> i64 {
 recursive fn AbPath__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    AbPath__sv_NETWORK_SEP = jr_str(":/");
+    AbPath__sv_NETWORK_SEP = jr_rcSwap(AbPath__sv_NETWORK_SEP, jr_str(":/"));
     return 0;
 }
 recursive fn AbPath__initFields(this: i64) -> i64 {
@@ -63,7 +64,7 @@ recursive fn AbPath__s_createAbPath_0() -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_ex: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_ex, true);
             jthrow(RuntimeException__new_0());
             if jexc != 0 { return 0; }
         }
@@ -80,9 +81,9 @@ recursive fn AbPath__init_2(this: i64, p_aPath: i64, p_name: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N67681: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aPath));
+        let jcond_N67682: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aPath));
         if jexc != 0 { return 0; }
-        if jt(jcond_N67681) {
+        if jt(jcond_N67682) {
             AbPath__uset_schema(this, jm_getSchema_1__hS(this, l_aPath));
             if jexc != 0 { return 0; }
             AbPath__uset_nameP(this, l_name);
@@ -91,9 +92,9 @@ recursive fn AbPath__init_2(this: i64, p_aPath: i64, p_name: i64) -> i64 {
         } else {
             jm_init_0(this);
             if jexc != 0 { return 0; }
-            let jcond_N67745: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_name));
+            let jcond_N67746: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_name));
             if jexc != 0 { return 0; }
-            if jt(jcond_N67745) {
+            if jt(jcond_N67746) {
                 AbPath__uset_nameP(this, l_name);
             }
         }
@@ -139,9 +140,9 @@ recursive fn AbPath__m_getPathFromPath_1__pS(this: i64, p_aPath: i64) -> i64 {
         var l_filePathData: i64 = FilePathData__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_tempPath: i64 = l_aPath;
-        let jcond_N68646: i64 = jnot(jm_hasSchema_0(this));
+        let jcond_N68647: i64 = jnot(jm_hasSchema_0(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N68646) {
+        if jt(jcond_N68647) {
             jasg(l_tempPath, jm_adjustStart_1__hS(AbPath__uget_abPathUtil(this), l_tempPath));
             if jexc != 0 { return 0; }
         } else {
@@ -150,7 +151,7 @@ recursive fn AbPath__m_getPathFromPath_1__pS(this: i64, p_aPath: i64) -> i64 {
             if jt(jb(l_beginIndex >= 0)) {
                 l_beginIndex = ji(l_beginIndex + 1);
                 loop {
-                    let jcond_N68909: i64 = jb(jt(jb(jm_charAt_1__hI(l_tempPath, l_beginIndex) == jgetf_SEPARATORCHAR(AbPath__uget_abPathData(this)))) || jt(jb(jm_charAt_1__hI(l_tempPath, l_beginIndex) == jgetf_SEPARATORCHAR(l_filePathData)))); if jexc != 0 || !jt(jcond_N68909) { break; }
+                    let jcond_N68910: i64 = jb(jt(jb(jm_charAt_1__hI(l_tempPath, l_beginIndex) == jgetf_SEPARATORCHAR(AbPath__uget_abPathData(this)))) || jt(jb(jm_charAt_1__hI(l_tempPath, l_beginIndex) == jgetf_SEPARATORCHAR(l_filePathData)))); if jexc != 0 || !jt(jcond_N68910) { break; }
                     l_beginIndex = ji(l_beginIndex + 1);
                     AbPath__uset_numberOfSeps(this, ji(AbPath__uget_numberOfSeps(this) + 1));
                     if jt(jb(AbPath__uget_numberOfSeps(this) > 2)) {
@@ -181,9 +182,9 @@ recursive fn AbPath__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        let jcond_N69478: i64 = jm_hasSchema_0(this);
+        let jcond_N69479: i64 = jm_hasSchema_0(this);
         if jexc != 0 { return 0; }
-        if jt(jcond_N69478) {
+        if jt(jcond_N69479) {
             jm_append_1__hS(l_stringBuffer, AbPath__uget_schema(this));
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, AbPath__sget_NETWORK_SEP());
@@ -198,9 +199,9 @@ recursive fn AbPath__m_toString_0(this: i64) -> i64 {
 }
 recursive fn AbPath__m_toFileSystemString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N69726: i64 = jm_hasSchema_0(this);
+        let jcond_N69727: i64 = jm_hasSchema_0(this);
         if jexc != 0 { return 0; }
-        if jt(jcond_N69726) {
+        if jt(jcond_N69727) {
             var l_filePathData: i64 = FilePathData__s_getInstance_0();
             if jexc != 0 { return 0; }
             var l_stringBuffer: i64 = StringMaker__new_0();
@@ -217,7 +218,7 @@ recursive fn AbPath__m_toFileSystemString_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             return jm_toString_0(l_stringBuffer);
         } else {
-            return jr_concat(FilePathUtil__s_adjust_1__hS(jm_getPath_0(this)), AbPath__uget_nameP(this));
+            return jr_cbE(jr_cbS(jr_cbS(jr_cb(), FilePathUtil__s_adjust_1__hS(jm_getPath_0(this))), AbPath__uget_nameP(this)));
         }
     return 0;
 }

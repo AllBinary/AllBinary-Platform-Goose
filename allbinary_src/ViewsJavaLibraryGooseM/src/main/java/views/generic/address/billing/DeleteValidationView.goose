@@ -17,6 +17,7 @@
 
 // jclass DeleteValidationView extends BillingAddressView implements ValidationComponentInterface
 // jfield DeleteValidationView value
+// jrefs DeleteValidationView value
 var DeleteValidationView__sinit: i64 = 0;
 recursive fn DeleteValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

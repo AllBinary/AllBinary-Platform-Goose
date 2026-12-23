@@ -17,6 +17,7 @@
 
 // jclass PaymentProcessHelperFactory extends TagHelperFactory
 // jfield PaymentProcessHelperFactory logUtil
+// jrefs PaymentProcessHelperFactory logUtil
 var PaymentProcessHelperFactory__sinit: i64 = 0;
 recursive fn PaymentProcessHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

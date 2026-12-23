@@ -19,7 +19,7 @@
 var MotionGestureConfigurationFactory__sinit: i64 = 0;
 var MotionGestureConfigurationFactory__sv_config: i64 = 0;
 recursive fn MotionGestureConfigurationFactory__sget_config() -> i64 { MotionGestureConfigurationFactory__clinit(); return MotionGestureConfigurationFactory__sv_config; }
-recursive fn MotionGestureConfigurationFactory__sset_config(v: i64) -> i64 { MotionGestureConfigurationFactory__clinit(); if jexc != 0 { return 0; } MotionGestureConfigurationFactory__sv_config = v; return v; }
+recursive fn MotionGestureConfigurationFactory__sset_config(v: i64) -> i64 { MotionGestureConfigurationFactory__clinit(); if jexc != 0 { return 0; } MotionGestureConfigurationFactory__sv_config = jr_rcSwap(MotionGestureConfigurationFactory__sv_config, v); return v; }
 recursive fn MotionGestureConfigurationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if MotionGestureConfigurationFactory__sinit == 2 { return jr_noClassDef("MotionGestureConfigurationFactory"); }
@@ -32,7 +32,7 @@ recursive fn MotionGestureConfigurationFactory__clinit() -> i64 {
 recursive fn MotionGestureConfigurationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = MotionGestureConfiguration__new_0(); if jexc != 0 { return 0; } MotionGestureConfigurationFactory__sv_config = jv; }
+    if true { let jv: i64 = MotionGestureConfiguration__new_0(); if jexc != 0 { return 0; } MotionGestureConfigurationFactory__sv_config = jr_rcSwap(MotionGestureConfigurationFactory__sv_config, jv); }
     return 0;
 }
 recursive fn MotionGestureConfigurationFactory__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass AllBinaryLayerFactory extends Object implements AllBinaryLayerFactoryInterface
 // jfield AllBinaryLayerFactory rectangle
+// jrefs AllBinaryLayerFactory rectangle
 var AllBinaryLayerFactory__sinit: i64 = 0;
 recursive fn AllBinaryLayerFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -55,7 +56,7 @@ recursive fn AllBinaryLayerFactory__new_1(p_rectangle: i64) -> i64 {
 }
 recursive fn AllBinaryLayerFactory__m_getInstance_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        return AllBinaryLayer__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), AllBinaryLayerFactory__uget_rectangle(this), ViewPosition__s_getInstanceD_0());
+        return AllBinaryLayer__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), AllBinaryLayerFactory__uget_rectangle(this), jr_dropArg(ViewPosition__s_getInstanceD_0()));
     return 0;
 }
 

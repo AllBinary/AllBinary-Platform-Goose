@@ -17,6 +17,7 @@
 
 // jclass AnyRandomDropCellPositionGenerator extends BaseDropCellPositionGenerator
 // jfield AnyRandomDropCellPositionGenerator list geographicMapInterface
+// jrefs AnyRandomDropCellPositionGenerator list geographicMapInterface
 var AnyRandomDropCellPositionGenerator__sinit: i64 = 0;
 recursive fn AnyRandomDropCellPositionGenerator__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass Sounds extends Object
 // jfield Sounds logUtil commonStrings soundStrings soundsFactoryInterface
+// jrefs Sounds logUtil commonStrings soundStrings soundsFactoryInterface
 var Sounds__sinit: i64 = 0;
 recursive fn Sounds__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -75,17 +76,17 @@ recursive fn Sounds__m_init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_indexInteger: i64 = 0;
         var l_indexString: i64 = 0;
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N82688 = true;
+            var jfirst_N82690 = true;
             loop {
-                if !jfirst_N82688 {
+                if !jfirst_N82690 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N82688 = false;
-                let jcond_N83327: i64 = jb(l_i < jr_alen(l_soundInterfaceArray)); if jexc != 0 || !jt(jcond_N83327) { break; }
+                jfirst_N82690 = false;
+                let jcond_N83336: i64 = jb(l_i < jr_alen(l_soundInterfaceArray)); if jexc != 0 || !jt(jcond_N83336) { break; }
             var l_soundInterfaceCanBeNull: i64 = jr_aget(l_soundInterfaceArray, l_i);
             if jexc != 0 { break; }
             if jt(jb(l_soundInterfaceCanBeNull != 0)) {
@@ -93,21 +94,21 @@ recursive fn Sounds__m_init_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 jasg(l_indexString, jm_toString_0(l_indexInteger));
                 if jexc != 0 { break; }
-                jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+                jown_stringBuffer = false; jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jgetf_INDEX_LABEL(l_commonLabels));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_INDEX_LABEL(l_commonLabels));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, l_indexString);
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_indexString);
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jgetf_SOUND(Sounds__uget_soundStrings(this)));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_SOUND(Sounds__uget_soundStrings(this)));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_soundInterfaceCanBeNull));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_soundInterfaceCanBeNull));
                 if jexc != 0 { break; }
-                jm_putF_3__hSOS(Sounds__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(Sounds__uget_commonStrings(this)));
+                jown_stringBuffer = false; jm_putF_3__hSOS(Sounds__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(Sounds__uget_commonStrings(this)));
                 if jexc != 0 { break; }
                 jm_init_0(l_soundInterfaceCanBeNull);
                 if jexc != 0 { break; }
-                jm_addNormalPortion_2__hIS(l_progressCanvas, 100, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_INIT_SOUND(Sounds__uget_soundStrings(this))), l_indexString)));
+                jm_addNormalPortion_2__hIS(l_progressCanvas, 100, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_INIT_SOUND(Sounds__uget_soundStrings(this))), l_indexString)));
                 if jexc != 0 { break; }
             }
             }
@@ -130,16 +131,16 @@ recursive fn Sounds__m_stopAll_0(this: i64) -> i64 {
         var l_player: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N83794 = true;
+            var jfirst_N83803 = true;
             loop {
-                if !jfirst_N83794 {
+                if !jfirst_N83803 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N83794 = false;
-                let jcond_N84023: i64 = jb(l_index < jr_alen(l_soundInterfaceArray)); if jexc != 0 || !jt(jcond_N84023) { break; }
-            let jcond_N83802: i64 = jb(jr_aget(l_soundInterfaceArray, l_index) != 0);
+                jfirst_N83803 = false;
+                let jcond_N84032: i64 = jb(l_index < jr_alen(l_soundInterfaceArray)); if jexc != 0 || !jt(jcond_N84032) { break; }
+            let jcond_N83811: i64 = jb(jr_aget(l_soundInterfaceArray, l_index) != 0);
             if jexc != 0 { break; }
-            if jt(jcond_N83802) {
+            if jt(jcond_N83811) {
                 jasg(l_player, jm_getPlayerP_0(jr_aget(l_soundInterfaceArray, l_index)));
                 if jexc != 0 { break; }
                 if jt(jb(l_player != 0)) {
@@ -165,16 +166,16 @@ recursive fn Sounds__m_closeAll_0(this: i64) -> i64 {
         var l_player: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N84374 = true;
+            var jfirst_N84383 = true;
             loop {
-                if !jfirst_N84374 {
+                if !jfirst_N84383 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N84374 = false;
-                let jcond_N84603: i64 = jb(l_index < jr_alen(l_soundInterfaceArray)); if jexc != 0 || !jt(jcond_N84603) { break; }
-            let jcond_N84382: i64 = jb(jr_aget(l_soundInterfaceArray, l_index) != 0);
+                jfirst_N84383 = false;
+                let jcond_N84612: i64 = jb(l_index < jr_alen(l_soundInterfaceArray)); if jexc != 0 || !jt(jcond_N84612) { break; }
+            let jcond_N84391: i64 = jb(jr_aget(l_soundInterfaceArray, l_index) != 0);
             if jexc != 0 { break; }
-            if jt(jcond_N84382) {
+            if jt(jcond_N84391) {
                 jasg(l_player, jm_getPlayerP_0(jr_aget(l_soundInterfaceArray, l_index)));
                 if jexc != 0 { break; }
                 if jt(jb(l_player != 0)) {

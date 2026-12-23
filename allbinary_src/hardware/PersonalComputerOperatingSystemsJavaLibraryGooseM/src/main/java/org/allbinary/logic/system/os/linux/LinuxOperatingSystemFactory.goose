@@ -17,10 +17,11 @@
 
 // jclass LinuxOperatingSystemFactory extends Object
 // jfield LinuxOperatingSystemFactory logUtil
+// jrefs LinuxOperatingSystemFactory logUtil
 var LinuxOperatingSystemFactory__sinit: i64 = 0;
 var LinuxOperatingSystemFactory__sv_instance: i64 = 0;
 recursive fn LinuxOperatingSystemFactory__sget_instance() -> i64 { LinuxOperatingSystemFactory__clinit(); return LinuxOperatingSystemFactory__sv_instance; }
-recursive fn LinuxOperatingSystemFactory__sset_instance(v: i64) -> i64 { LinuxOperatingSystemFactory__clinit(); if jexc != 0 { return 0; } LinuxOperatingSystemFactory__sv_instance = v; return v; }
+recursive fn LinuxOperatingSystemFactory__sset_instance(v: i64) -> i64 { LinuxOperatingSystemFactory__clinit(); if jexc != 0 { return 0; } LinuxOperatingSystemFactory__sv_instance = jr_rcSwap(LinuxOperatingSystemFactory__sv_instance, v); return v; }
 recursive fn LinuxOperatingSystemFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LinuxOperatingSystemFactory__sinit == 2 { return jr_noClassDef("LinuxOperatingSystemFactory"); }
@@ -33,7 +34,7 @@ recursive fn LinuxOperatingSystemFactory__clinit() -> i64 {
 recursive fn LinuxOperatingSystemFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = LinuxOperatingSystemFactory__new_0(); if jexc != 0 { return 0; } LinuxOperatingSystemFactory__sv_instance = jv; }
+    if true { let jv: i64 = LinuxOperatingSystemFactory__new_0(); if jexc != 0 { return 0; } LinuxOperatingSystemFactory__sv_instance = jr_rcSwap(LinuxOperatingSystemFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn LinuxOperatingSystemFactory__initFields(this: i64) -> i64 {
@@ -83,7 +84,7 @@ recursive fn LinuxOperatingSystemFactory__m_getOperatingSystemInstance_0(this: i
                     jasg(l_operatingSystemInterface, LinuxOS__new_0());
                     if jexc != 0 { break; }
                 } else {
-                    jthrow(Exception__new_1(jr_concat(jr_str("Specific Linux OS Not Supported: "), l_osName)));
+                    jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Specific Linux OS Not Supported: "), l_osName))));
                     if jexc != 0 { break; }
                 }
             }

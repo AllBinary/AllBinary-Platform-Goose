@@ -17,6 +17,7 @@
 
 // jclass PaymentView extends HttpStoreComponentView implements DomNodeInterface
 // jfield PaymentView logUtil
+// jrefs PaymentView logUtil
 var PaymentView__sinit: i64 = 0;
 recursive fn PaymentView__clinit() -> i64 {
     if jexc != 0 { return 0; }

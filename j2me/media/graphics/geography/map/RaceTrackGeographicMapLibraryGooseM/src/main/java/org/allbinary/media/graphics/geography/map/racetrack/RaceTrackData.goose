@@ -17,6 +17,7 @@
 
 // jclass RaceTrackData extends Object
 // jfield RaceTrackData tileSetImage miniTileSetImage cellWidth cellHeight miniCellWidth miniCellHeight mapArray cellTypeIdToGeographicMapCellTypeArray NO_OVER_PASSES_ARRAY overPassGeographicMapCellPositionArray id
+// jrefs RaceTrackData tileSetImage miniTileSetImage mapArray cellTypeIdToGeographicMapCellTypeArray NO_OVER_PASSES_ARRAY overPassGeographicMapCellPositionArray id
 var RaceTrackData__sinit: i64 = 0;
 recursive fn RaceTrackData__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -45,7 +46,7 @@ recursive fn RaceTrackData__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     RaceTrackData__uset_cellTypeIdToGeographicMapCellTypeArray(this, jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0()));
     if jexc != 0 { return 0; }
-    RaceTrackData__uset_NO_OVER_PASSES_ARRAY(this, jr_newArray(0));
+    RaceTrackData__uset_NO_OVER_PASSES_ARRAY(this, jr_newArrayR(0));
     if jexc != 0 { return 0; }
     RaceTrackData__uset_overPassGeographicMapCellPositionArray(this, RaceTrackData__uget_NO_OVER_PASSES_ARRAY(this));
     return 0;

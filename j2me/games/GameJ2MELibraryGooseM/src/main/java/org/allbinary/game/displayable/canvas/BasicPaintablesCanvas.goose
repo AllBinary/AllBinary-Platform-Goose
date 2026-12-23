@@ -17,6 +17,7 @@
 
 // jclass BasicPaintablesCanvas extends GameCommandCanvas
 // jfield BasicPaintablesCanvas paintableArray colorFillPaintable
+// jrefs BasicPaintablesCanvas paintableArray colorFillPaintable
 var BasicPaintablesCanvas__sinit: i64 = 0;
 recursive fn BasicPaintablesCanvas__clinit() -> i64 {
     if jexc != 0 { return 0; }

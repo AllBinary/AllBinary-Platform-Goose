@@ -19,7 +19,7 @@
 var MineLayerCircularStaticPool__sinit: i64 = 0;
 var MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL: i64 = 0;
 recursive fn MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL() -> i64 { MineLayerCircularStaticPool__clinit(); return MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL; }
-recursive fn MineLayerCircularStaticPool__sset_WEAPON_LAYER_CIRCULAR_STATIC_POOL(v: i64) -> i64 { MineLayerCircularStaticPool__clinit(); if jexc != 0 { return 0; } MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = v; return v; }
+recursive fn MineLayerCircularStaticPool__sset_WEAPON_LAYER_CIRCULAR_STATIC_POOL(v: i64) -> i64 { MineLayerCircularStaticPool__clinit(); if jexc != 0 { return 0; } MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = jr_rcSwap(MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL, v); return v; }
 recursive fn MineLayerCircularStaticPool__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if MineLayerCircularStaticPool__sinit == 2 { return jr_noClassDef("MineLayerCircularStaticPool"); }
@@ -32,7 +32,7 @@ recursive fn MineLayerCircularStaticPool__clinit() -> i64 {
 recursive fn MineLayerCircularStaticPool__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = WeaponLayerCircularPool__new_0(); if jexc != 0 { return 0; } MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = jv; }
+    if true { let jv: i64 = WeaponLayerCircularPool__new_0(); if jexc != 0 { return 0; } MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = jr_rcSwap(MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL, jv); }
     return 0;
 }
 recursive fn MineLayerCircularStaticPool__initFields(this: i64) -> i64 {
@@ -58,7 +58,7 @@ recursive fn MineLayerCircularStaticPool__s_init_1__pO(p_viewPositionFactoryInte
     var l_viewPositionFactoryInterface: i64 = p_viewPositionFactoryInterface;
         MineCountedPickedUpLayerInterfaceFactory__s_init_0();
         if jexc != 0 { return 0; }
-        jm_initAllBinaryLayerCircularPool_2__hOI(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(l_viewPositionFactoryInterface), 20);
+        jm_initAllBinaryLayerCircularPool_2__hOI(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), jr_dropArg(MineLayerFactory__new_1(l_viewPositionFactoryInterface)), 20);
         if jexc != 0 { return 0; }
     return 0;
 }

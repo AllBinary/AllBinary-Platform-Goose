@@ -17,6 +17,7 @@
 
 // jclass GeographicMapCellPositionTracking extends Object
 // jfield GeographicMapCellPositionTracking currentGeographicMapCellPosition previousGeographicMapCellPosition newGeographicMapCellPosition currentCellType
+// jrefs GeographicMapCellPositionTracking currentGeographicMapCellPosition previousGeographicMapCellPosition newGeographicMapCellPosition currentCellType
 var GeographicMapCellPositionTracking__sinit: i64 = 0;
 recursive fn GeographicMapCellPositionTracking__clinit() -> i64 {
     if jexc != 0 { return 0; }

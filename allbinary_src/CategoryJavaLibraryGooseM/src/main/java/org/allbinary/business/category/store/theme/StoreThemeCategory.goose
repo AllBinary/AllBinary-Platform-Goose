@@ -17,6 +17,7 @@
 
 // jclass StoreThemeCategory extends Category implements StoreThemeCategoryInterface
 // jfield StoreThemeCategory transformInfoInterface themeVector
+// jrefs StoreThemeCategory transformInfoInterface themeVector
 var StoreThemeCategory__sinit: i64 = 0;
 recursive fn StoreThemeCategory__clinit() -> i64 {
     if jexc != 0 { return 0; }

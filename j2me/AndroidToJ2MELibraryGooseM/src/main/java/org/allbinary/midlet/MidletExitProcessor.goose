@@ -17,6 +17,7 @@
 
 // jclass MidletExitProcessor extends Processor
 // jfield MidletExitProcessor midlet
+// jrefs MidletExitProcessor midlet
 var MidletExitProcessor__sinit: i64 = 0;
 recursive fn MidletExitProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

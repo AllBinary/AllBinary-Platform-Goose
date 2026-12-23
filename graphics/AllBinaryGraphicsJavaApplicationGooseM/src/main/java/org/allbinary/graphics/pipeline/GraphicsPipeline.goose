@@ -54,18 +54,18 @@ recursive fn GraphicsPipeline__new_1(p_points: i64) -> i64 {
 recursive fn GraphicsPipeline__m_rotateTheta_1__pD(this: i64, p_aTheta: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_aTheta: i64 = p_aTheta;
-        var l_newVector: i64 = BasicArrayListD__new_0();
+        var l_newVector: i64 = BasicArrayListD__new_0(); var jown_newVector: bool = true; defer jr_freeIf(l_newVector, jown_newVector);
         if jexc != 0 { return 0; }
         var l_size: i64 = jm_size_0(GraphicsPipeline__uget_pointBasicArrayList(this));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67025 = true;
+            var jfirst_N67027 = true;
             loop {
-                if !jfirst_N67025 {
+                if !jfirst_N67027 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67025 = false;
+                jfirst_N67027 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_secondPoint: i64 = jm_get_1__hI(GraphicsPipeline__uget_pointBasicArrayList(this), l_index);
             if jexc != 0 { break; }
@@ -75,12 +75,12 @@ recursive fn GraphicsPipeline__m_rotateTheta_1__pD(this: i64, p_aTheta: i64) -> 
             if jexc != 0 { break; }
             var l_point: i64 = jm_createXY_2__hII(PointFactory__s_getInstance_0(), (jr_d2i(l_secondX)), (jr_d2i(l_secondY)));
             if jexc != 0 { break; }
-            jm_add_1__hO(l_newVector, l_point);
+            jown_newVector = false; jm_add_1__hO(l_newVector, l_point);
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        GraphicsPipeline__uset_pointBasicArrayList(this, l_newVector);
+        jown_newVector = false; GraphicsPipeline__uset_pointBasicArrayList(this, l_newVector);
     return 0;
 }
 

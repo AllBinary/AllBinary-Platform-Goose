@@ -17,6 +17,7 @@
 
 // jclass BasicTextEmailTag extends CustomTagSupport
 // jfield BasicTextEmailTag logUtil subject body
+// jrefs BasicTextEmailTag logUtil subject body
 var BasicTextEmailTag__sinit: i64 = 0;
 recursive fn BasicTextEmailTag__clinit() -> i64 {
     if jexc != 0 { return 0; }

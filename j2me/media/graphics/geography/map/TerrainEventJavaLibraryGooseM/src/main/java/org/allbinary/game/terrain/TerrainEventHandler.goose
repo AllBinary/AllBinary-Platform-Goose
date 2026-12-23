@@ -17,10 +17,11 @@
 
 // jclass TerrainEventHandler extends BasicEventHandler
 // jfield TerrainEventHandler list
+// jrefs TerrainEventHandler list
 var TerrainEventHandler__sinit: i64 = 0;
 var TerrainEventHandler__sv_hashtable: i64 = 0;
 recursive fn TerrainEventHandler__sget_hashtable() -> i64 { TerrainEventHandler__clinit(); return TerrainEventHandler__sv_hashtable; }
-recursive fn TerrainEventHandler__sset_hashtable(v: i64) -> i64 { TerrainEventHandler__clinit(); if jexc != 0 { return 0; } TerrainEventHandler__sv_hashtable = v; return v; }
+recursive fn TerrainEventHandler__sset_hashtable(v: i64) -> i64 { TerrainEventHandler__clinit(); if jexc != 0 { return 0; } TerrainEventHandler__sv_hashtable = jr_rcSwap(TerrainEventHandler__sv_hashtable, v); return v; }
 recursive fn TerrainEventHandler__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TerrainEventHandler__sinit == 2 { return jr_noClassDef("TerrainEventHandler"); }
@@ -33,7 +34,7 @@ recursive fn TerrainEventHandler__clinit() -> i64 {
 recursive fn TerrainEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_TABLE(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } TerrainEventHandler__sv_hashtable = jv; }
+    if true { let jv: i64 = jgetf_NULL_TABLE(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } TerrainEventHandler__sv_hashtable = jr_rcSwap(TerrainEventHandler__sv_hashtable, jv); }
     return 0;
 }
 recursive fn TerrainEventHandler__initFields(this: i64) -> i64 {

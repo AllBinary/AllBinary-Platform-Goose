@@ -17,6 +17,7 @@
 
 // jclass TwoDimensionalConstraint extends Object implements TwoDimensionalConstraintInterface
 // jfield TwoDimensionalConstraint widthSizeConstraintInterface heightSizeConstraintInterface
+// jrefs TwoDimensionalConstraint widthSizeConstraintInterface heightSizeConstraintInterface
 var TwoDimensionalConstraint__sinit: i64 = 0;
 recursive fn TwoDimensionalConstraint__clinit() -> i64 {
     if jexc != 0 { return 0; }

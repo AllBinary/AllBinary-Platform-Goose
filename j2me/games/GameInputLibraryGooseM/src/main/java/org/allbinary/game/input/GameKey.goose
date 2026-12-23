@@ -19,7 +19,7 @@
 var GameKey__sinit: i64 = 0;
 var GameKey__sv_NULL_GAME_KEY: i64 = 0;
 recursive fn GameKey__sget_NULL_GAME_KEY() -> i64 { GameKey__clinit(); return GameKey__sv_NULL_GAME_KEY; }
-recursive fn GameKey__sset_NULL_GAME_KEY(v: i64) -> i64 { GameKey__clinit(); if jexc != 0 { return 0; } GameKey__sv_NULL_GAME_KEY = v; return v; }
+recursive fn GameKey__sset_NULL_GAME_KEY(v: i64) -> i64 { GameKey__clinit(); if jexc != 0 { return 0; } GameKey__sv_NULL_GAME_KEY = jr_rcSwap(GameKey__sv_NULL_GAME_KEY, v); return v; }
 recursive fn GameKey__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameKey__sinit == 2 { return jr_noClassDef("GameKey"); }
@@ -32,7 +32,7 @@ recursive fn GameKey__clinit() -> i64 {
 recursive fn GameKey__clinitBody() -> i64 {
     Input__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GameKey__new_2((-1), jgetf_NULL_STRING(StringUtil__s_getInstance_0())); if jexc != 0 { return 0; } GameKey__sv_NULL_GAME_KEY = jv; }
+    if true { let jv: i64 = GameKey__new_2((-1), jgetf_NULL_STRING(StringUtil__s_getInstance_0())); if jexc != 0 { return 0; } GameKey__sv_NULL_GAME_KEY = jr_rcSwap(GameKey__sv_NULL_GAME_KEY, jv); }
     return 0;
 }
 recursive fn GameKey__initFields(this: i64) -> i64 {

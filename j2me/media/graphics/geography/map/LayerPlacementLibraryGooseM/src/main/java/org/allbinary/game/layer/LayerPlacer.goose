@@ -17,6 +17,7 @@
 
 // jclass LayerPlacer extends Object
 // jfield LayerPlacer enumerationUtil layerInterfaceVisitor dimension
+// jrefs LayerPlacer enumerationUtil layerInterfaceVisitor dimension
 var LayerPlacer__sinit: i64 = 0;
 recursive fn LayerPlacer__clinit() -> i64 {
     if jexc != 0 { return 0; }

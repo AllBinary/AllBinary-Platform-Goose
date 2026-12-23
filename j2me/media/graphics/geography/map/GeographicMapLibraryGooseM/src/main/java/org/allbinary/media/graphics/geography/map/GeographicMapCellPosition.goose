@@ -17,6 +17,7 @@
 
 // jclass GeographicMapCellPosition extends CellPosition
 // jfield GeographicMapCellPosition point midPoint
+// jrefs GeographicMapCellPosition point midPoint
 var GeographicMapCellPosition__sinit: i64 = 0;
 recursive fn GeographicMapCellPosition__clinit() -> i64 {
     if jexc != 0 { return 0; }

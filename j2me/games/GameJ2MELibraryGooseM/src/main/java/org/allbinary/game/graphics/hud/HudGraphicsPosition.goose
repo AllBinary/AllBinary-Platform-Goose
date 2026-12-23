@@ -17,10 +17,11 @@
 
 // jclass HudGraphicsPosition extends Object
 // jfield HudGraphicsPosition anchor point
+// jrefs HudGraphicsPosition point
 var HudGraphicsPosition__sinit: i64 = 0;
 var HudGraphicsPosition__sv_NULL_HUD_GRAPHICS_POSITION: i64 = 0;
 recursive fn HudGraphicsPosition__sget_NULL_HUD_GRAPHICS_POSITION() -> i64 { HudGraphicsPosition__clinit(); return HudGraphicsPosition__sv_NULL_HUD_GRAPHICS_POSITION; }
-recursive fn HudGraphicsPosition__sset_NULL_HUD_GRAPHICS_POSITION(v: i64) -> i64 { HudGraphicsPosition__clinit(); if jexc != 0 { return 0; } HudGraphicsPosition__sv_NULL_HUD_GRAPHICS_POSITION = v; return v; }
+recursive fn HudGraphicsPosition__sset_NULL_HUD_GRAPHICS_POSITION(v: i64) -> i64 { HudGraphicsPosition__clinit(); if jexc != 0 { return 0; } HudGraphicsPosition__sv_NULL_HUD_GRAPHICS_POSITION = jr_rcSwap(HudGraphicsPosition__sv_NULL_HUD_GRAPHICS_POSITION, v); return v; }
 recursive fn HudGraphicsPosition__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if HudGraphicsPosition__sinit == 2 { return jr_noClassDef("HudGraphicsPosition"); }
@@ -33,7 +34,7 @@ recursive fn HudGraphicsPosition__clinit() -> i64 {
 recursive fn HudGraphicsPosition__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = HudGraphicsPosition__new_2(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 9); if jexc != 0 { return 0; } HudGraphicsPosition__sv_NULL_HUD_GRAPHICS_POSITION = jv; }
+    if true { let jv: i64 = HudGraphicsPosition__new_2(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 9); if jexc != 0 { return 0; } HudGraphicsPosition__sv_NULL_HUD_GRAPHICS_POSITION = jr_rcSwap(HudGraphicsPosition__sv_NULL_HUD_GRAPHICS_POSITION, jv); }
     return 0;
 }
 recursive fn HudGraphicsPosition__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass CachePolicy extends Object
 // jfield CachePolicy name maxTime maxSize
+// jrefs CachePolicy name
 var CachePolicy__sinit: i64 = 0;
 recursive fn CachePolicy__clinit() -> i64 {
     if jexc != 0 { return 0; }

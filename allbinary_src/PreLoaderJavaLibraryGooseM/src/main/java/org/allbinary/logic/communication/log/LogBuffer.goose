@@ -17,6 +17,7 @@
 
 // jclass LogBuffer extends Object
 // jfield LogBuffer logUtil logEntryVector
+// jrefs LogBuffer logUtil logEntryVector
 var LogBuffer__sinit: i64 = 0;
 recursive fn LogBuffer__clinit() -> i64 {
     if jexc != 0 { return 0; }

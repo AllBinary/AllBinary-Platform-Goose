@@ -17,13 +17,14 @@
 
 // jclass GestureOnlyMotionRecognizer extends MotionRecognizer
 // jfield GestureOnlyMotionRecognizer motionGestureRecognizer id
+// jrefs GestureOnlyMotionRecognizer motionGestureRecognizer
 var GestureOnlyMotionRecognizer__sinit: i64 = 0;
 var GestureOnlyMotionRecognizer__sv_index: i64 = 0;
 recursive fn GestureOnlyMotionRecognizer__sget_index() -> i64 { GestureOnlyMotionRecognizer__clinit(); return GestureOnlyMotionRecognizer__sv_index; }
 recursive fn GestureOnlyMotionRecognizer__sset_index(v: i64) -> i64 { GestureOnlyMotionRecognizer__clinit(); if jexc != 0 { return 0; } GestureOnlyMotionRecognizer__sv_index = v; return v; }
 var GestureOnlyMotionRecognizer__sv_pointCircularPool: i64 = 0;
 recursive fn GestureOnlyMotionRecognizer__sget_pointCircularPool() -> i64 { GestureOnlyMotionRecognizer__clinit(); return GestureOnlyMotionRecognizer__sv_pointCircularPool; }
-recursive fn GestureOnlyMotionRecognizer__sset_pointCircularPool(v: i64) -> i64 { GestureOnlyMotionRecognizer__clinit(); if jexc != 0 { return 0; } GestureOnlyMotionRecognizer__sv_pointCircularPool = v; return v; }
+recursive fn GestureOnlyMotionRecognizer__sset_pointCircularPool(v: i64) -> i64 { GestureOnlyMotionRecognizer__clinit(); if jexc != 0 { return 0; } GestureOnlyMotionRecognizer__sv_pointCircularPool = jr_rcSwap(GestureOnlyMotionRecognizer__sv_pointCircularPool, v); return v; }
 recursive fn GestureOnlyMotionRecognizer__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GestureOnlyMotionRecognizer__sinit == 2 { return jr_noClassDef("GestureOnlyMotionRecognizer"); }
@@ -37,7 +38,7 @@ recursive fn GestureOnlyMotionRecognizer__clinitBody() -> i64 {
     MotionRecognizer__clinit();
     if jexc != 0 { return 0; }
     GestureOnlyMotionRecognizer__sv_index = 0;
-    if true { let jv: i64 = GPointCircularPool__new_1(40); if jexc != 0 { return 0; } GestureOnlyMotionRecognizer__sv_pointCircularPool = jv; }
+    if true { let jv: i64 = GPointCircularPool__new_1(40); if jexc != 0 { return 0; } GestureOnlyMotionRecognizer__sv_pointCircularPool = jr_rcSwap(GestureOnlyMotionRecognizer__sv_pointCircularPool, jv); }
     return 0;
 }
 recursive fn GestureOnlyMotionRecognizer__initFields(this: i64) -> i64 {

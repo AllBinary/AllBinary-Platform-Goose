@@ -17,6 +17,7 @@
 
 // jclass WeblisketSession extends Object implements WeblisketSessionInterface
 // jfield WeblisketSession session
+// jrefs WeblisketSession session
 var WeblisketSession__sinit: i64 = 0;
 recursive fn WeblisketSession__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -202,7 +203,7 @@ recursive fn WeblisketSession__m_getOrder_0(this: i64) -> i64 {
             var l_orderInterface: i64 = jm_getAttribute_1__hS(WeblisketSession__uget_session(this), l_basketName);
             if jexc != 0 { return 0; }
             if jt(jb(l_orderInterface == 0)) {
-                jasg(l_orderInterface, Order__new_1(Basket__new_0()));
+                jasg(l_orderInterface, Order__new_1(jr_dropArg(Basket__new_0())));
                 if jexc != 0 { return 0; }
             }
             jm_setAttribute_2__hSO(WeblisketSession__uget_session(this), l_basketName, l_orderInterface);
@@ -249,9 +250,9 @@ recursive fn WeblisketSession__m_removeBasket_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_basketName: i64 = jm_getBasketName_0(l_storeFrontInterface);
         if jexc != 0 { return 0; }
-        let jcond_N74068: i64 = jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_basketName));
+        let jcond_N74069: i64 = jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_basketName));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74068) {
+        if jt(jcond_N74069) {
             jm_removeAttribute_1__hS(WeblisketSession__uget_session(this), l_basketName);
             if jexc != 0 { return 0; }
         }

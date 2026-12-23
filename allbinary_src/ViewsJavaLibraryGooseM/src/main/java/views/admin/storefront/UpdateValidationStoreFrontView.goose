@@ -17,6 +17,7 @@
 
 // jclass UpdateValidationStoreFrontView extends StoreFrontComponent implements ValidationComponentInterface
 // jfield UpdateValidationStoreFrontView logUtil
+// jrefs UpdateValidationStoreFrontView logUtil
 var UpdateValidationStoreFrontView__sinit: i64 = 0;
 recursive fn UpdateValidationStoreFrontView__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -19,7 +19,7 @@
 var CombatGameCanvas__sinit: i64 = 0;
 var CombatGameCanvas__sv_basicLayerProcessor: i64 = 0;
 recursive fn CombatGameCanvas__sget_basicLayerProcessor() -> i64 { CombatGameCanvas__clinit(); return CombatGameCanvas__sv_basicLayerProcessor; }
-recursive fn CombatGameCanvas__sset_basicLayerProcessor(v: i64) -> i64 { CombatGameCanvas__clinit(); if jexc != 0 { return 0; } CombatGameCanvas__sv_basicLayerProcessor = v; return v; }
+recursive fn CombatGameCanvas__sset_basicLayerProcessor(v: i64) -> i64 { CombatGameCanvas__clinit(); if jexc != 0 { return 0; } CombatGameCanvas__sv_basicLayerProcessor = jr_rcSwap(CombatGameCanvas__sv_basicLayerProcessor, v); return v; }
 recursive fn CombatGameCanvas__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CombatGameCanvas__sinit == 2 { return jr_noClassDef("CombatGameCanvas"); }
@@ -32,7 +32,7 @@ recursive fn CombatGameCanvas__clinit() -> i64 {
 recursive fn CombatGameCanvas__clinitBody() -> i64 {
     AllBinaryGameCanvas__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jr_newArray(0); if jexc != 0 { return 0; } CombatGameCanvas__sv_basicLayerProcessor = jv; }
+    if true { let jv: i64 = jr_newArrayR(0); if jexc != 0 { return 0; } CombatGameCanvas__sv_basicLayerProcessor = jr_rcSwap(CombatGameCanvas__sv_basicLayerProcessor, jv); }
     return 0;
 }
 recursive fn CombatGameCanvas__initFields(this: i64) -> i64 {
@@ -90,14 +90,14 @@ recursive fn CombatGameCanvas__m_initConfigurablePortion_1__pI(this: i64, p_port
         let jcond_N84175: i64 = jb(jt(jm_isFeature_1__hO(l_features, jgetf_DROPPED_ITEMS(l_gameFeatureFactory))) && jt(jm_isFeature_1__hO(l_features, jgetf_DROPPED_ITEMS_FROM_DEATH(l_gameFeatureFactory))));
         if jexc != 0 { return 0; }
         if jt(jcond_N84175) {
-            CombatGameCanvas__sset_basicLayerProcessor(jr_newArray(2));
+            CombatGameCanvas__sset_basicLayerProcessor(jr_newArrayR(2));
             if jexc != 0 { return 0; }
             jr_aset(CombatGameCanvas__sget_basicLayerProcessor(), 0, DestroyedLayerProcessor__s_getInstance_0());
             if jexc != 0 { return 0; }
             jr_aset(CombatGameCanvas__sget_basicLayerProcessor(), 1, DropLayerProcessor__s_getInstance_0());
             if jexc != 0 { return 0; }
         } else {
-            CombatGameCanvas__sset_basicLayerProcessor(jr_newArray(1));
+            CombatGameCanvas__sset_basicLayerProcessor(jr_newArrayR(1));
             if jexc != 0 { return 0; }
             jr_aset(CombatGameCanvas__sget_basicLayerProcessor(), 0, DestroyedLayerProcessor__s_getInstance_0());
             if jexc != 0 { return 0; }

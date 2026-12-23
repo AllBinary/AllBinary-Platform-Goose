@@ -17,6 +17,7 @@
 
 // jclass CreateGameRunnable extends Object implements Runnable
 // jfield CreateGameRunnable logUtil commonStrings demoGameMidlet hashtable startGameMidletEvent
+// jrefs CreateGameRunnable logUtil commonStrings demoGameMidlet hashtable startGameMidletEvent
 var CreateGameRunnable__sinit: i64 = 0;
 recursive fn CreateGameRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }

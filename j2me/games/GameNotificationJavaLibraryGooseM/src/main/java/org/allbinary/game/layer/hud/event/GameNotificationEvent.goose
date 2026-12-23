@@ -17,6 +17,7 @@
 
 // jclass GameNotificationEvent extends AllBinaryEventObject
 // jfield GameNotificationEvent string seconds basicColor removeable
+// jrefs GameNotificationEvent string seconds basicColor removeable
 var GameNotificationEvent__sinit: i64 = 0;
 recursive fn GameNotificationEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

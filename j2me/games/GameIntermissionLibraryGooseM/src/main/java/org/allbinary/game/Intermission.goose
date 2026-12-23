@@ -17,6 +17,7 @@
 
 // jclass Intermission extends Object implements IntermissionInterface
 // jfield Intermission enabled timeElapsedHelper intermissionEnableListener
+// jrefs Intermission timeElapsedHelper intermissionEnableListener
 var Intermission__sinit: i64 = 0;
 recursive fn Intermission__clinit() -> i64 {
     if jexc != 0 { return 0; }

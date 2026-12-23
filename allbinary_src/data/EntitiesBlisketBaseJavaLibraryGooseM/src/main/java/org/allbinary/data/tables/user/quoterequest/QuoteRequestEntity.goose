@@ -17,6 +17,7 @@
 
 // jclass QuoteRequestEntity extends AbSqlBean implements QuoteRequestEntityInterface
 // jfield QuoteRequestEntity logUtil tableName
+// jrefs QuoteRequestEntity logUtil tableName
 var QuoteRequestEntity__sinit: i64 = 0;
 recursive fn QuoteRequestEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass NoButtonsBuilder extends BaseTouchInput
 // jfield NoButtonsBuilder logUtil
+// jrefs NoButtonsBuilder logUtil
 var NoButtonsBuilder__sinit: i64 = 0;
 recursive fn NoButtonsBuilder__clinit() -> i64 {
     if jexc != 0 { return 0; }

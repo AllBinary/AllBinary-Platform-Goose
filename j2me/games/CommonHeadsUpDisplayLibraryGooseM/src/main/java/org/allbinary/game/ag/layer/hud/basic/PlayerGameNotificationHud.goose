@@ -17,6 +17,7 @@
 
 // jclass PlayerGameNotificationHud extends GameNotificationHud implements UpdateMyFontInterface
 // jfield PlayerGameNotificationHud gameTickTimeDelayHelper EMPTY_STRING displayInfo timeDelayHelper circularIndexUtil gameNotification permanentGameNotification setAndRemoveProcessor nextUnremoveableProcessor processor PERMANENT_GAME_NOTIFICATION lastString string point width
+// jrefs PlayerGameNotificationHud gameTickTimeDelayHelper EMPTY_STRING displayInfo timeDelayHelper circularIndexUtil gameNotification permanentGameNotification setAndRemoveProcessor nextUnremoveableProcessor processor PERMANENT_GAME_NOTIFICATION lastString string point
 var PlayerGameNotificationHud__sinit: i64 = 0;
 recursive fn PlayerGameNotificationHud__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -140,7 +141,7 @@ recursive fn PlayerGameNotificationHud__m_add_4__pSOOO(this: i64, p_string: i64,
         if jt(jcond_N74773) {
             if jt(jb(PlayerGameNotificationHud__uget_lastString(this) != l_string)) {
                 PlayerGameNotificationHud__uset_lastString(this, l_string);
-                jm_putF_3__hSOS(PlayerGameNotificationHud__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), PlayerGameNotificationHud__uget_PERMANENT_GAME_NOTIFICATION(this)), l_string)), this, jgetf_ADD(PlayerGameNotificationHud__uget_commonStrings(this)));
+                jm_putF_3__hSOS(PlayerGameNotificationHud__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), PlayerGameNotificationHud__uget_PERMANENT_GAME_NOTIFICATION(this)), l_string)), this, jgetf_ADD(PlayerGameNotificationHud__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
             }
             jm_add_3__hSOO(PlayerGameNotificationHud__uget_permanentGameNotification(this), l_string, l_seconds, l_basicColor);
@@ -155,27 +156,27 @@ recursive fn PlayerGameNotificationHud__m_add_4__pSOOO(this: i64, p_string: i64,
 }
 recursive fn PlayerGameNotificationHud__m_processTick_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N75322: i64 = jm_isTime_1__hL(PlayerGameNotificationHud__uget_timeDelayHelper(this), jgetf_startTime(PlayerGameNotificationHud__uget_gameTickTimeDelayHelper(this)));
+        let jcond_N75323: i64 = jm_isTime_1__hL(PlayerGameNotificationHud__uget_timeDelayHelper(this), jgetf_startTime(PlayerGameNotificationHud__uget_gameTickTimeDelayHelper(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75322) {
+        if jt(jcond_N75323) {
             var l_gameAdState: i64 = jm_getCurrentInstance_0(GameAdStateFactory__s_getInstance_0());
             if jexc != 0 { return 0; }
-            let jcond_N75446: i64 = jm_isShowingAtLocation_1__hI(l_gameAdState, jm_getLocation_0(this));
+            let jcond_N75447: i64 = jm_isShowingAtLocation_1__hI(l_gameAdState, jm_getLocation_0(this));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75446) {
+            if jt(jcond_N75447) {
                 PlayerGameNotificationHud__uset_offsetY(this, (-54));
             } else {
                 PlayerGameNotificationHud__uset_offsetY(this, 0);
             }
-            let jcond_N75567: i64 = jb(jm_getSize_0(PlayerGameNotificationHud__uget_gameNotification(this)) > 0);
+            let jcond_N75568: i64 = jb(jm_getSize_0(PlayerGameNotificationHud__uget_gameNotification(this)) > 0);
             if jexc != 0 { return 0; }
-            if jt(jcond_N75567) {
+            if jt(jcond_N75568) {
                 jm_setAndRemove_0(this);
                 if jexc != 0 { return 0; }
             } else {
-            let jcond_N75605: i64 = jb(jm_getSize_0(PlayerGameNotificationHud__uget_permanentGameNotification(this)) > 0);
+            let jcond_N75606: i64 = jb(jm_getSize_0(PlayerGameNotificationHud__uget_permanentGameNotification(this)) > 0);
             if jexc != 0 { return 0; }
-            if jt(jcond_N75605) {
+            if jt(jcond_N75606) {
                 jm_setNextUnremoveable_0(this);
                 if jexc != 0 { return 0; }
             } else {

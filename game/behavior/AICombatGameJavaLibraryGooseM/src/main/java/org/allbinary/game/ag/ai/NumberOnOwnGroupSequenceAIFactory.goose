@@ -17,6 +17,7 @@
 
 // jclass NumberOnOwnGroupSequenceAIFactory extends Object
 // jfield NumberOnOwnGroupSequenceAIFactory logUtil
+// jrefs NumberOnOwnGroupSequenceAIFactory logUtil
 var NumberOnOwnGroupSequenceAIFactory__sinit: i64 = 0;
 recursive fn NumberOnOwnGroupSequenceAIFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -57,19 +58,19 @@ recursive fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this: i64
     var l_artificialIntelligenceInterface: i64 = p_artificialIntelligenceInterface;
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
     var l_gameInput: i64 = p_gameInput;
-        var l_integerArray: i64 = jgetf_NUMBER_ON_SAME_TEAM_SEQUENCE(NumberInSameGroupSequence__s_getInstance_0());
+        let jtm_N71179 = jr_tmark(); var l_integerArray: i64 = jgetf_NUMBER_ON_SAME_TEAM_SEQUENCE(jr_tpush(NumberInSameGroupSequence__s_getInstance_0())); jr_tdrain(jtm_N71179);
         if jexc != 0 { return 0; }
-        var l_list: i64 = BasicArrayListD__new_0();
+        var l_list: i64 = BasicArrayListD__new_0(); defer jr_drop(l_list);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71303 = true;
+            var jfirst_N71306 = true;
             loop {
-                if !jfirst_N71303 {
+                if !jfirst_N71306 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71303 = false;
-                let jcond_N71474: i64 = jb(l_index < jr_alen(l_integerArray)); if jexc != 0 || !jt(jcond_N71474) { break; }
+                jfirst_N71306 = false;
+                let jcond_N71477: i64 = jb(l_index < jr_alen(l_integerArray)); if jexc != 0 || !jt(jcond_N71477) { break; }
             var l_integerCanBeNull: i64 = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index));
             if jexc != 0 { break; }
             if jt(jb(l_integerCanBeNull == 0)) {
@@ -80,45 +81,45 @@ recursive fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this: i64
             }
         }
         if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("Total AI Properties: "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Total AI Properties: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_list));
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_list));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str(" == Total AI: "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" == Total AI: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, jr_alen(l_artificialIntelligenceInterface));
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, jr_alen(l_artificialIntelligenceInterface));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str(" + 1"));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" + 1"));
         if jexc != 0 { return 0; }
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(NumberOnOwnGroupSequenceAIFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings));
+        jown_stringBuffer = false; jm_putF_3__hSOS(NumberOnOwnGroupSequenceAIFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings));
         if jexc != 0 { return 0; }
-        let jcond_N71924: i64 = jb(ji(jr_alen(l_artificialIntelligenceInterface) - 1) > jm_size_0(l_list));
+        let jcond_N71935: i64 = jb(ji(jr_alen(l_artificialIntelligenceInterface) - 1) > jm_size_0(l_list));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71924) {
+        if jt(jcond_N71935) {
             jthrow(Exception__new_1(jr_str("Not enough AI properties.")));
             if jexc != 0 { return 0; }
         }
-        let jcond_N72019: i64 = jb(ji(jr_alen(l_artificialIntelligenceInterface) - 1) < jm_size_0(l_list));
+        let jcond_N72030: i64 = jb(ji(jr_alen(l_artificialIntelligenceInterface) - 1) < jm_size_0(l_list));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72019) {
+        if jt(jcond_N72030) {
             jthrow(Exception__new_1(jr_str("Too Many AI properties.")));
             if jexc != 0 { return 0; }
         }
-        var l_numberOnSameTeam: i64 = jr_newArray(jm_size_0(l_list));
+        var l_numberOnSameTeam: i64 = jr_newArrayR(jm_size_0(l_list)); defer jr_drop(l_numberOnSameTeam);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72193 = true;
+            var jfirst_N72205 = true;
             loop {
-                if !jfirst_N72193 {
+                if !jfirst_N72205 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72193 = false;
-                let jcond_N72288: i64 = jb(l_index < jr_alen(l_numberOnSameTeam)); if jexc != 0 || !jt(jcond_N72288) { break; }
+                jfirst_N72205 = false;
+                let jcond_N72300: i64 = jb(l_index < jr_alen(l_numberOnSameTeam)); if jexc != 0 || !jt(jcond_N72300) { break; }
             jr_aset(l_numberOnSameTeam, l_index, jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }
             }

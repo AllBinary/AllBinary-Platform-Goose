@@ -17,6 +17,7 @@
 
 // jclass HelpPaintable extends Paintable implements UpdateMyFontInterface
 // jfield HelpPaintable displayInfo updateMyFontProcessor myFontProcessor anchor title inputInfo basicColor titleBeginWidth beginWidthArray charHeight
+// jrefs HelpPaintable displayInfo updateMyFontProcessor myFontProcessor title inputInfo basicColor beginWidthArray
 var HelpPaintable__sinit: i64 = 0;
 recursive fn HelpPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass WorkFlowEntity extends AbSqlBean implements WorkFlowEntityInterface
 // jfield WorkFlowEntity logUtil abeClientInformation tableName METHOD_GET METHOD_UPDATE
+// jrefs WorkFlowEntity logUtil abeClientInformation tableName METHOD_GET METHOD_UPDATE
 var WorkFlowEntity__sinit: i64 = 0;
 recursive fn WorkFlowEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }

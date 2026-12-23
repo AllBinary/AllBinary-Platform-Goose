@@ -17,6 +17,7 @@
 
 // jclass BasicTextJDialog extends JDialog
 // jfield BasicTextJDialog closeListenerInterface jButton1 textJLabel
+// jrefs BasicTextJDialog closeListenerInterface jButton1 textJLabel
 var BasicTextJDialog__sinit: i64 = 0;
 recursive fn BasicTextJDialog__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -140,6 +141,7 @@ recursive fn BasicTextJDialog__s_main_1__pA(p_args: i64) -> i64 {
 
 // jclass BasicTextJDialog_1 extends ActionListener
 // jfield BasicTextJDialog_1 jouter
+// jrefs BasicTextJDialog_1 jouter
 // jouter BasicTextJDialog_1 BasicTextJDialog
 fn BasicTextJDialog_1__clinit() -> i64 { return 0; }
 recursive fn BasicTextJDialog_1__initFields(this: i64) -> i64 {
@@ -165,6 +167,7 @@ recursive fn BasicTextJDialog_1__m_actionPerformed_1__pO(this: i64, p_evt: i64) 
 
 // jclass BasicTextJDialog_2 extends ARunnable
 // jfield BasicTextJDialog_2 jouter
+// jrefs BasicTextJDialog_2 jouter
 // jouter BasicTextJDialog_2 BasicTextJDialog
 fn BasicTextJDialog_2__clinit() -> i64 { return 0; }
 recursive fn BasicTextJDialog_2__initFields(this: i64) -> i64 {

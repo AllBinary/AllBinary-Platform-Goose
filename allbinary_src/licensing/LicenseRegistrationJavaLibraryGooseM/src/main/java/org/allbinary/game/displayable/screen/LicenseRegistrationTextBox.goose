@@ -17,13 +17,14 @@
 
 // jclass LicenseRegistrationTextBox extends CustomTextBox
 // jfield LicenseRegistrationTextBox logUtil pleaseWaitPaintable paintable
+// jrefs LicenseRegistrationTextBox logUtil pleaseWaitPaintable paintable
 var LicenseRegistrationTextBox__sinit: i64 = 0;
 var LicenseRegistrationTextBox__sv_DISPLAY_COMMAND: i64 = 0;
 recursive fn LicenseRegistrationTextBox__sget_DISPLAY_COMMAND() -> i64 { LicenseRegistrationTextBox__clinit(); return LicenseRegistrationTextBox__sv_DISPLAY_COMMAND; }
-recursive fn LicenseRegistrationTextBox__sset_DISPLAY_COMMAND(v: i64) -> i64 { LicenseRegistrationTextBox__clinit(); if jexc != 0 { return 0; } LicenseRegistrationTextBox__sv_DISPLAY_COMMAND = v; return v; }
+recursive fn LicenseRegistrationTextBox__sset_DISPLAY_COMMAND(v: i64) -> i64 { LicenseRegistrationTextBox__clinit(); if jexc != 0 { return 0; } LicenseRegistrationTextBox__sv_DISPLAY_COMMAND = jr_rcSwap(LicenseRegistrationTextBox__sv_DISPLAY_COMMAND, v); return v; }
 var LicenseRegistrationTextBox__sv_SUBMIT_COMMAND: i64 = 0;
 recursive fn LicenseRegistrationTextBox__sget_SUBMIT_COMMAND() -> i64 { LicenseRegistrationTextBox__clinit(); return LicenseRegistrationTextBox__sv_SUBMIT_COMMAND; }
-recursive fn LicenseRegistrationTextBox__sset_SUBMIT_COMMAND(v: i64) -> i64 { LicenseRegistrationTextBox__clinit(); if jexc != 0 { return 0; } LicenseRegistrationTextBox__sv_SUBMIT_COMMAND = v; return v; }
+recursive fn LicenseRegistrationTextBox__sset_SUBMIT_COMMAND(v: i64) -> i64 { LicenseRegistrationTextBox__clinit(); if jexc != 0 { return 0; } LicenseRegistrationTextBox__sv_SUBMIT_COMMAND = jr_rcSwap(LicenseRegistrationTextBox__sv_SUBMIT_COMMAND, v); return v; }
 recursive fn LicenseRegistrationTextBox__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LicenseRegistrationTextBox__sinit == 2 { return jr_noClassDef("LicenseRegistrationTextBox"); }
@@ -36,8 +37,8 @@ recursive fn LicenseRegistrationTextBox__clinit() -> i64 {
 recursive fn LicenseRegistrationTextBox__clinitBody() -> i64 {
     CustomTextBox__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = Command__new_4(jr_str("Register"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3); if jexc != 0 { return 0; } LicenseRegistrationTextBox__sv_DISPLAY_COMMAND = jv; }
-    if true { let jv: i64 = Command__new_4(jr_str("Submit"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3); if jexc != 0 { return 0; } LicenseRegistrationTextBox__sv_SUBMIT_COMMAND = jv; }
+    if true { let jv: i64 = Command__new_4(jr_str("Register"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3); if jexc != 0 { return 0; } LicenseRegistrationTextBox__sv_DISPLAY_COMMAND = jr_rcSwap(LicenseRegistrationTextBox__sv_DISPLAY_COMMAND, jv); }
+    if true { let jv: i64 = Command__new_4(jr_str("Submit"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3); if jexc != 0 { return 0; } LicenseRegistrationTextBox__sv_SUBMIT_COMMAND = jr_rcSwap(LicenseRegistrationTextBox__sv_SUBMIT_COMMAND, jv); }
     return 0;
 }
 recursive fn LicenseRegistrationTextBox__initFields(this: i64) -> i64 {

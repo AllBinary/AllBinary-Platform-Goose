@@ -17,6 +17,7 @@
 
 // jclass FileDomDataModel extends Object implements DomNodeInterface
 // jfield FileDomDataModel file
+// jrefs FileDomDataModel file
 var FileDomDataModel__sinit: i64 = 0;
 recursive fn FileDomDataModel__clinit() -> i64 {
     if jexc != 0 { return 0; }

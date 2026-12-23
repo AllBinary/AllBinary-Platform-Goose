@@ -17,10 +17,11 @@
 
 // jclass PaymentTransactionInterfaceRequestFactory extends Object
 // jfield PaymentTransactionInterfaceRequestFactory logUtil commonStrings
+// jrefs PaymentTransactionInterfaceRequestFactory logUtil commonStrings
 var PaymentTransactionInterfaceRequestFactory__sinit: i64 = 0;
 var PaymentTransactionInterfaceRequestFactory__sv_instance: i64 = 0;
 recursive fn PaymentTransactionInterfaceRequestFactory__sget_instance() -> i64 { PaymentTransactionInterfaceRequestFactory__clinit(); return PaymentTransactionInterfaceRequestFactory__sv_instance; }
-recursive fn PaymentTransactionInterfaceRequestFactory__sset_instance(v: i64) -> i64 { PaymentTransactionInterfaceRequestFactory__clinit(); if jexc != 0 { return 0; } PaymentTransactionInterfaceRequestFactory__sv_instance = v; return v; }
+recursive fn PaymentTransactionInterfaceRequestFactory__sset_instance(v: i64) -> i64 { PaymentTransactionInterfaceRequestFactory__clinit(); if jexc != 0 { return 0; } PaymentTransactionInterfaceRequestFactory__sv_instance = jr_rcSwap(PaymentTransactionInterfaceRequestFactory__sv_instance, v); return v; }
 recursive fn PaymentTransactionInterfaceRequestFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PaymentTransactionInterfaceRequestFactory__sinit == 2 { return jr_noClassDef("PaymentTransactionInterfaceRequestFactory"); }
@@ -33,7 +34,7 @@ recursive fn PaymentTransactionInterfaceRequestFactory__clinit() -> i64 {
 recursive fn PaymentTransactionInterfaceRequestFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PaymentTransactionInterfaceRequestFactory__new_0(); if jexc != 0 { return 0; } PaymentTransactionInterfaceRequestFactory__sv_instance = jv; }
+    if true { let jv: i64 = PaymentTransactionInterfaceRequestFactory__new_0(); if jexc != 0 { return 0; } PaymentTransactionInterfaceRequestFactory__sv_instance = jr_rcSwap(PaymentTransactionInterfaceRequestFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn PaymentTransactionInterfaceRequestFactory__initFields(this: i64) -> i64 {
@@ -157,13 +158,13 @@ recursive fn PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1
             if jexc != 0 { break; }
             var l_tenderType: i64 = jm_getParameter_1__hS(l_httpServletRequest, PaymentData__sget_TENDERTYPE());
             if jexc != 0 { break; }
-            var l_payment: i64 = Payment__new_0();
+            var l_payment: i64 = Payment__new_0(); var jown_payment: bool = true; defer jr_freeIf(l_payment, jown_payment);
             if jexc != 0 { break; }
-            jm_setTransactionType_1__hS(l_payment, l_transactionType);
+            jown_payment = false; jm_setTransactionType_1__hS(l_payment, l_transactionType);
             if jexc != 0 { break; }
-            jm_setTenderType_1__hS(l_payment, l_tenderType);
+            jown_payment = false; jm_setTenderType_1__hS(l_payment, l_tenderType);
             if jexc != 0 { break; }
-            var l_orderReview: i64 = OrderHistory__new_1(Basket__new_0());
+            var l_orderReview: i64 = OrderHistory__new_1(jr_dropArg(Basket__new_0()));
             if jexc != 0 { break; }
             jm_setStoreName_1__hS(l_orderReview, jm_getName_0(l_storeFrontInterface));
             if jexc != 0 { break; }
@@ -173,9 +174,9 @@ recursive fn PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1
             if jexc != 0 { break; }
             var l_orderId: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_str("orderNumber"));
             if jexc != 0 { break; }
-            let jcond_N78594: i64 = jb(jt(jb(l_orderId == 0)) || jt(jb(jm_compareTo_1__hS__xString(l_orderId, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0)));
+            let jcond_N78599: i64 = jb(jt(jb(l_orderId == 0)) || jt(jb(jm_compareTo_1__hS__xString(l_orderId, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0)));
             if jexc != 0 { break; }
-            if jt(jcond_N78594) {
+            if jt(jcond_N78599) {
                 jasg(l_orderId, jm_getNext_0(OrderIdGenerator__new_0()));
                 if jexc != 0 { break; }
                 jm_setId_1__hS(l_orderReview, l_orderId);
@@ -196,21 +197,21 @@ recursive fn PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1
                 if jexc != 0 { break; }
                 var l_name: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_str("name"));
                 if jexc != 0 { break; }
-                jm_setName_1__hS(l_payment, l_name);
+                jown_payment = false; jm_setName_1__hS(l_payment, l_name);
                 if jexc != 0 { break; }
-                jm_setNumber_1__hS(l_payment, l_account);
+                jown_payment = false; jm_setNumber_1__hS(l_payment, l_account);
                 if jexc != 0 { break; }
-                jm_setExpiration_1__hS(l_payment, l_expirationDate);
+                jown_payment = false; jm_setExpiration_1__hS(l_payment, l_expirationDate);
                 if jexc != 0 { break; }
-                jm_setCheckNumber_1__hS(l_payment, l_checkNumber);
+                jown_payment = false; jm_setCheckNumber_1__hS(l_payment, l_checkNumber);
                 if jexc != 0 { break; }
-                jm_setDriversLicense_1__hS(l_payment, l_driversLicense);
+                jown_payment = false; jm_setDriversLicense_1__hS(l_payment, l_driversLicense);
                 if jexc != 0 { break; }
-                jm_setMagneticInkCheckReader_1__hS(l_payment, l_magneticInkCheckReader);
+                jown_payment = false; jm_setMagneticInkCheckReader_1__hS(l_payment, l_magneticInkCheckReader);
                 if jexc != 0 { break; }
-                jm_setAba_1__hS(l_payment, l_aba);
+                jown_payment = false; jm_setAba_1__hS(l_payment, l_aba);
                 if jexc != 0 { break; }
-                jm_setAccountType_1__hS(l_payment, l_accountType);
+                jown_payment = false; jm_setAccountType_1__hS(l_payment, l_accountType);
                 if jexc != 0 { break; }
                 var l_street: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_str("street"));
                 if jexc != 0 { break; }
@@ -236,7 +237,7 @@ recursive fn PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1
                 if jexc != 0 { break; }
                 var l_amount: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_str("amount"));
                 if jexc != 0 { break; }
-                jm_setTotal_1__hO(l_orderReview, Money__new_b_1(l_amount));
+                jm_setTotal_1__hO(l_orderReview, jr_dropArg(Money__new_b_1(l_amount)));
                 if jexc != 0 { break; }
                 jm_setBillingAddress_1__hO(l_orderReview, l_streetAddress);
                 if jexc != 0 { break; }
@@ -244,7 +245,7 @@ recursive fn PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1
                 jm_setId_1__hS(l_orderReview, l_orderId);
                 if jexc != 0 { break; }
             }
-            jm_setPaymentInfo_1__hO(l_orderReview, l_payment);
+            jown_payment = false; jm_setPaymentInfo_1__hO(l_orderReview, l_payment);
             if jexc != 0 { break; }
             var l_paymentTransactionInterface: i64 = jm_getInstance_1__hO(PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview);
             if jexc != 0 { break; }
@@ -254,9 +255,9 @@ recursive fn PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N80355: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N80370: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N80355) {
+            if jt(jcond_N80370) {
                 jm_put_4__hSOSO(PaymentTransactionInterfaceRequestFactory__uget_logUtil(this), jgetf_EXCEPTION(PaymentTransactionInterfaceRequestFactory__uget_commonStrings(this)), this, jr_str("generatePaymentTransactionInterfaceFromTestData()"), l_e);
                 if jexc != 0 { return 0; }
             }

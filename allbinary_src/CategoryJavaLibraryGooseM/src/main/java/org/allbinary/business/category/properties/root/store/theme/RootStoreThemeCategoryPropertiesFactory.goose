@@ -17,6 +17,7 @@
 
 // jclass RootStoreThemeCategoryPropertiesFactory extends Object implements CategoryPropertiesFactoryInterface
 // jfield RootStoreThemeCategoryPropertiesFactory logUtil categoryPropertiesInterface
+// jrefs RootStoreThemeCategoryPropertiesFactory logUtil categoryPropertiesInterface
 var RootStoreThemeCategoryPropertiesFactory__sinit: i64 = 0;
 recursive fn RootStoreThemeCategoryPropertiesFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

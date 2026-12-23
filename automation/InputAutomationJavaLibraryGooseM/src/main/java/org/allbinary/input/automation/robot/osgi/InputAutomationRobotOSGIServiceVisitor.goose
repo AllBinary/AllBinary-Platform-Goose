@@ -17,6 +17,7 @@
 
 // jclass InputAutomationRobotOSGIServiceVisitor extends Object implements OSGIServiceVisitorInterface
 // jfield InputAutomationRobotOSGIServiceVisitor logUtil commonStrings
+// jrefs InputAutomationRobotOSGIServiceVisitor logUtil commonStrings
 var InputAutomationRobotOSGIServiceVisitor__sinit: i64 = 0;
 recursive fn InputAutomationRobotOSGIServiceVisitor__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -78,8 +79,8 @@ recursive fn InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xOSGIService
                         l_index = ji(l_index + 1);
                     }
                     jfirst_N68991 = false;
-                    let jcond_N69149: i64 = jb(l_index < jr_alen(l_inputRobotInterfaceArray)); if jexc != 0 || !jt(jcond_N69149) { break; }
-                jm_putF_3__hSOS(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jr_concat(jr_str("Adding: "), jm_getName_0(jr_aget(l_inputRobotInterfaceArray, l_index))), this, jr_str("visit"));
+                    let jcond_N69150: i64 = jb(l_index < jr_alen(l_inputRobotInterfaceArray)); if jexc != 0 || !jt(jcond_N69150) { break; }
+                jm_putF_3__hSOS(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Adding: "), jm_getName_0(jr_aget(l_inputRobotInterfaceArray, l_index))))), this, jr_str("visit"));
                 if jexc != 0 { break; }
                 jm_add_1__hO(InputRobotFactory__s_getInstance_0(), jr_aget(l_inputRobotInterfaceArray, l_index));
                 if jexc != 0 { break; }

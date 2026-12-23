@@ -17,6 +17,7 @@
 
 // jclass DemoRunnable extends Object implements Runnable
 // jfield DemoRunnable logUtil commonStrings demoGameMidlet startDemoGameMidletEvent
+// jrefs DemoRunnable logUtil commonStrings demoGameMidlet startDemoGameMidletEvent
 var DemoRunnable__sinit: i64 = 0;
 recursive fn DemoRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -62,7 +63,7 @@ recursive fn DemoRunnable__new_1(p_demoGameMidlet: i64) -> i64 {
 recursive fn DemoRunnable__m_run_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            jm_putF_3__hSOS(DemoRunnable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str("GameCanvasRunnableInterface"))), this, jgetf_RUN(DemoRunnable__uget_commonStrings(this)));
+            jm_putF_3__hSOS(DemoRunnable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str("GameCanvasRunnableInterface"))), this, jgetf_RUN(DemoRunnable__uget_commonStrings(this)));
             if jexc != 0 { break; }
             jm_commandAction_2__hOO(DemoRunnable__uget_demoGameMidlet(this), jgetf_SET_DISPLAYABLE(MyCommandsFactory__s_getInstance_0()), ProgressCanvasFactory__s_getInstance_0());
             if jexc != 0 { break; }

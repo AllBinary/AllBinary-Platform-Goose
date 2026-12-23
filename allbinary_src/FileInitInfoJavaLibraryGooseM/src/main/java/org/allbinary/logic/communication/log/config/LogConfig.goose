@@ -17,6 +17,7 @@
 
 // jclass LogConfig extends Object
 // jfield LogConfig isEnabled name description path fileName
+// jrefs LogConfig name description path fileName
 var LogConfig__sinit: i64 = 0;
 recursive fn LogConfig__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -153,15 +154,15 @@ recursive fn LogConfig__m_setFileName_1__pS(this: i64, p_value: i64) -> i64 {
 }
 recursive fn LogConfig__m_getDoc_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getFileName_0(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getFileName_0(this));
         if jexc != 0 { return 0; }
-        var l_file: i64 = AbFile__s_createAbFile_1__hS(jm_toString_0(l_stringBuffer));
+        jown_stringBuffer = false; var l_file: i64 = AbFile__s_createAbFile_1__hS(jm_toString_0(l_stringBuffer));
         if jexc != 0 { return 0; }
         var l_document: i64 = DomDocumentHelper__s_create_1__hO__xInputStream(AbFileLocalInputStream__new_1(l_file));
         if jexc != 0 { return 0; }
@@ -184,12 +185,12 @@ recursive fn LogConfig__m_getTypeVector_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N74632 = true;
+            var jfirst_N74638 = true;
             loop {
-                if !jfirst_N74632 {
+                if !jfirst_N74638 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N74632 = false;
+                jfirst_N74638 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_node: i64 = jm_get_1__hI(l_logConfigTypeNodeVector, l_i);
             if jexc != 0 { break; }

@@ -17,6 +17,7 @@
 
 // jclass InventoryTag extends StoreValidationTransformTag
 // jfield InventoryTag logUtil
+// jrefs InventoryTag logUtil
 var InventoryTag__sinit: i64 = 0;
 recursive fn InventoryTag__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -77,26 +78,26 @@ recursive fn InventoryTag__m_search_0(this: i64) -> i64 {
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            var l_error: i64 = jr_str("Failed to search Inventory by keyword");
-            let jcond_N70911: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            var l_error: i64 = jr_str("Failed to search Inventory by keyword"); defer jr_free(l_error);
+            let jcond_N70912: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70911) {
+            if jt(jcond_N70912) {
                 jm_put_4__hSOSO(InventoryTag__uget_logUtil(this), jgetf_EXCEPTION(InventoryTag__uget_commonStrings(this)), this, jr_str("search()"), l_e);
                 if jexc != 0 { return 0; }
             }
             loop {
-                jm_print_1__hS(jm_getOut_0(InventoryTag__uget_pageContext(this)), jr_concat(l_error, jr_str("<br>")));
+                jm_print_1__hS(jm_getOut_0(InventoryTag__uget_pageContext(this)), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_error), "<br>"))));
                 if jexc != 0 { break; }
-                jm_print_1__hS(jm_getOut_0(InventoryTag__uget_pageContext(this)), jr_concat(jr_concat(jr_str("Exception: "), jr_strOf(l_e)), jr_str("<br>")));
+                jm_print_1__hS(jm_getOut_0(InventoryTag__uget_pageContext(this)), jr_dropArg(jr_cbE(jr_cbA(jr_cbO(jr_cbA(jr_cb(), "Exception: "), l_e), "<br>"))));
                 if jexc != 0 { break; }
                 break;
             }
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e2: i64 = jexc;
-                jexc = 0;
-                let jcond_N71199: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+                jexc = 0; defer jr_freeCaught(l_e2, true);
+                let jcond_N71202: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N71199) {
+                if jt(jcond_N71202) {
                     jm_put_4__hSOSO(InventoryTag__uget_logUtil(this), jr_str("Exception in Exception Handling"), this, jr_str("search()"), l_e);
                     if jexc != 0 { return 0; }
                 }
@@ -130,26 +131,26 @@ recursive fn InventoryTag__m_viewSummary_0(this: i64) -> i64 {
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            var l_error: i64 = jr_str("Failed to View Summary");
-            let jcond_N71819: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            var l_error: i64 = jr_str("Failed to View Summary"); defer jr_free(l_error);
+            let jcond_N71824: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71819) {
+            if jt(jcond_N71824) {
                 jm_put_4__hSOSO(InventoryTag__uget_logUtil(this), jgetf_EXCEPTION(InventoryTag__uget_commonStrings(this)), this, jr_str("viewSummary()"), l_e);
                 if jexc != 0 { return 0; }
             }
             loop {
-                jm_print_1__hS(jm_getOut_0(InventoryTag__uget_pageContext(this)), jr_concat(l_error, jr_str("<br>")));
+                jm_print_1__hS(jm_getOut_0(InventoryTag__uget_pageContext(this)), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_error), "<br>"))));
                 if jexc != 0 { break; }
-                jm_print_1__hS(jm_getOut_0(InventoryTag__uget_pageContext(this)), jr_concat(jr_concat(jr_str("Exception: "), jr_strOf(l_e)), jr_str("<br>")));
+                jm_print_1__hS(jm_getOut_0(InventoryTag__uget_pageContext(this)), jr_dropArg(jr_cbE(jr_cbA(jr_cbO(jr_cbA(jr_cb(), "Exception: "), l_e), "<br>"))));
                 if jexc != 0 { break; }
                 break;
             }
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e2: i64 = jexc;
-                jexc = 0;
-                let jcond_N72107: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+                jexc = 0; defer jr_freeCaught(l_e2, true);
+                let jcond_N72114: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N72107) {
+                if jt(jcond_N72114) {
                     jm_put_4__hSOSO(InventoryTag__uget_logUtil(this), jr_str("Exception in Exception Handling"), this, jr_str("viewSummary())"), l_e);
                     if jexc != 0 { return 0; }
                 }
@@ -162,12 +163,12 @@ recursive fn InventoryTag__m_viewSummary_0(this: i64) -> i64 {
 recursive fn InventoryTag__m_doStartTag_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N72319: i64 = jb(jm_getCommand_0(this) != 0);
+            let jcond_N72327: i64 = jb(jm_getCommand_0(this) != 0);
             if jexc != 0 { break; }
-            if jt(jcond_N72319) {
-                let jcond_N72352: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_SEARCH()) == 0);
+            if jt(jcond_N72327) {
+                let jcond_N72360: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_SEARCH()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N72352) {
+                if jt(jcond_N72360) {
                     jm_setName_1__hS(this, jr_str("Basic Search Inventory View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.inventory.AutoSearchValidationInventoryView"));
@@ -176,9 +177,9 @@ recursive fn InventoryTag__m_doStartTag_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     return /* junknown CONVERT */ InventoryTag__uget_EVAL_BODY_INCLUDE(this);
                 } else {
-                let jcond_N72412: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEWSUMMARY()) == 0);
+                let jcond_N72420: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEWSUMMARY()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N72412) {
+                if jt(jcond_N72420) {
                     jm_setName_1__hS(this, jr_str("Basic Inventory View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.inventory.AutoValidationInventoryView"));
@@ -187,16 +188,16 @@ recursive fn InventoryTag__m_doStartTag_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     return /* junknown CONVERT */ InventoryTag__uget_EVAL_BODY_INCLUDE(this);
                 } else {
-                let jcond_N72472: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
+                let jcond_N72480: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N72472) {
+                if jt(jcond_N72480) {
                     jm_setName_1__hS(this, jr_str("Basic Inventory View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.inventory.AutoValidationInventoryView"));
                     if jexc != 0 { break; }
                     if true { let jrv: i64 = StoreValidationTransformTag__m_doStartTag_0(this); if jexc != 0 { break; } return jrv; }
                 } else {
-                    jthrow(Exception__new_1(jr_concat(jr_str("No Such View Command: "), jm_getCommand_0(this))));
+                    jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "No Such View Command: "), jm_getCommand_0(this)))));
                     if jexc != 0 { break; }
                 }
                 }

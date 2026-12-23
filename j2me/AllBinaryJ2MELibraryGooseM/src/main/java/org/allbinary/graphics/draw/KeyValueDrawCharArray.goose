@@ -17,6 +17,7 @@
 
 // jclass KeyValueDrawCharArray extends Object implements UpdateMyFontInterface
 // jfield KeyValueDrawCharArray myFontProcessor LABEL labelX valueX value len
+// jrefs KeyValueDrawCharArray myFontProcessor LABEL value
 var KeyValueDrawCharArray__sinit: i64 = 0;
 recursive fn KeyValueDrawCharArray__clinit() -> i64 {
     if jexc != 0 { return 0; }

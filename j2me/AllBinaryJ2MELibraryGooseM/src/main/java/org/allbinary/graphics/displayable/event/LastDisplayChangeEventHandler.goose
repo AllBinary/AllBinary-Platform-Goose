@@ -19,7 +19,7 @@
 var LastDisplayChangeEventHandler__sinit: i64 = 0;
 var LastDisplayChangeEventHandler__sv_SINGLETON: i64 = 0;
 recursive fn LastDisplayChangeEventHandler__sget_SINGLETON() -> i64 { LastDisplayChangeEventHandler__clinit(); return LastDisplayChangeEventHandler__sv_SINGLETON; }
-recursive fn LastDisplayChangeEventHandler__sset_SINGLETON(v: i64) -> i64 { LastDisplayChangeEventHandler__clinit(); if jexc != 0 { return 0; } LastDisplayChangeEventHandler__sv_SINGLETON = v; return v; }
+recursive fn LastDisplayChangeEventHandler__sset_SINGLETON(v: i64) -> i64 { LastDisplayChangeEventHandler__clinit(); if jexc != 0 { return 0; } LastDisplayChangeEventHandler__sv_SINGLETON = jr_rcSwap(LastDisplayChangeEventHandler__sv_SINGLETON, v); return v; }
 recursive fn LastDisplayChangeEventHandler__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LastDisplayChangeEventHandler__sinit == 2 { return jr_noClassDef("LastDisplayChangeEventHandler"); }
@@ -32,7 +32,7 @@ recursive fn LastDisplayChangeEventHandler__clinit() -> i64 {
 recursive fn LastDisplayChangeEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = LastDisplayChangeEventHandler__new_0(); if jexc != 0 { return 0; } LastDisplayChangeEventHandler__sv_SINGLETON = jv; }
+    if true { let jv: i64 = LastDisplayChangeEventHandler__new_0(); if jexc != 0 { return 0; } LastDisplayChangeEventHandler__sv_SINGLETON = jr_rcSwap(LastDisplayChangeEventHandler__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn LastDisplayChangeEventHandler__initFields(this: i64) -> i64 {

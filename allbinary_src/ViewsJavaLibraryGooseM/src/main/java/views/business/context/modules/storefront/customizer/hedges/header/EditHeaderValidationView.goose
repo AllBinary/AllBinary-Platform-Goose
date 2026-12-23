@@ -17,6 +17,7 @@
 
 // jclass EditHeaderValidationView extends TopBarView implements ValidationComponentInterface
 // jfield EditHeaderValidationView logUtil
+// jrefs EditHeaderValidationView logUtil
 var EditHeaderValidationView__sinit: i64 = 0;
 recursive fn EditHeaderValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

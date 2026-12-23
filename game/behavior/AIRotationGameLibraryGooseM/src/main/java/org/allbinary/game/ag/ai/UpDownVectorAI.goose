@@ -17,6 +17,7 @@
 
 // jclass UpDownVectorAI extends BasicAI
 // jfield UpDownVectorAI velocityInterface index
+// jrefs UpDownVectorAI velocityInterface
 var UpDownVectorAI__sinit: i64 = 0;
 recursive fn UpDownVectorAI__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass TextFieldItemValidator extends ValidatorBase
 // jfield TextFieldItemValidator textFieldItem min max allowOnEmpty
+// jrefs TextFieldItemValidator textFieldItem
 var TextFieldItemValidator__sinit: i64 = 0;
 recursive fn TextFieldItemValidator__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -97,10 +98,10 @@ recursive fn TextFieldItemValidator__m_toList_0(this: i64) -> i64 {
             var l_name: i64 = jm_substring_2__hII(l_label, 0, ji(jm_length_0(l_label) - 2));
             if jexc != 0 { return 0; }
             if jt(jb(l_textLength < TextFieldItemValidator__uget_min(this))) {
-                jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jr_str(" is to short"))));
+                jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), l_name), jr_str(" is to short"))));
                 if jexc != 0 { return 0; }
             } else if jt(jb(l_textLength > TextFieldItemValidator__uget_max(this))) {
-                jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jr_str(" is to long"))));
+                jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), l_name), jr_str(" is to long"))));
                 if jexc != 0 { return 0; }
             }
         }

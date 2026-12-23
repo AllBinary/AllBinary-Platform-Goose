@@ -50,6 +50,8 @@ recursive fn CharacterSet__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
+// jfreshret CharacterSet__m_toString_0
+// jnothis CharacterSet__m_toString_0
 recursive fn CharacterSet__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return jr_str("Default Character Set: Empty Implementation");

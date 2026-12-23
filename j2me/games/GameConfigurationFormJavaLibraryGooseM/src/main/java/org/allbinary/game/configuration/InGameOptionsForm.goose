@@ -19,13 +19,13 @@
 var InGameOptionsForm__sinit: i64 = 0;
 var InGameOptionsForm__sv_DISPLAY: i64 = 0;
 recursive fn InGameOptionsForm__sget_DISPLAY() -> i64 { InGameOptionsForm__clinit(); return InGameOptionsForm__sv_DISPLAY; }
-recursive fn InGameOptionsForm__sset_DISPLAY(v: i64) -> i64 { InGameOptionsForm__clinit(); if jexc != 0 { return 0; } InGameOptionsForm__sv_DISPLAY = v; return v; }
+recursive fn InGameOptionsForm__sset_DISPLAY(v: i64) -> i64 { InGameOptionsForm__clinit(); if jexc != 0 { return 0; } InGameOptionsForm__sv_DISPLAY = jr_rcSwap(InGameOptionsForm__sv_DISPLAY, v); return v; }
 var InGameOptionsForm__sv_SAVE: i64 = 0;
 recursive fn InGameOptionsForm__sget_SAVE() -> i64 { InGameOptionsForm__clinit(); return InGameOptionsForm__sv_SAVE; }
-recursive fn InGameOptionsForm__sset_SAVE(v: i64) -> i64 { InGameOptionsForm__clinit(); if jexc != 0 { return 0; } InGameOptionsForm__sv_SAVE = v; return v; }
+recursive fn InGameOptionsForm__sset_SAVE(v: i64) -> i64 { InGameOptionsForm__clinit(); if jexc != 0 { return 0; } InGameOptionsForm__sv_SAVE = jr_rcSwap(InGameOptionsForm__sv_SAVE, v); return v; }
 var InGameOptionsForm__sv_DEFAULT: i64 = 0;
 recursive fn InGameOptionsForm__sget_DEFAULT() -> i64 { InGameOptionsForm__clinit(); return InGameOptionsForm__sv_DEFAULT; }
-recursive fn InGameOptionsForm__sset_DEFAULT(v: i64) -> i64 { InGameOptionsForm__clinit(); if jexc != 0 { return 0; } InGameOptionsForm__sv_DEFAULT = v; return v; }
+recursive fn InGameOptionsForm__sset_DEFAULT(v: i64) -> i64 { InGameOptionsForm__clinit(); if jexc != 0 { return 0; } InGameOptionsForm__sv_DEFAULT = jr_rcSwap(InGameOptionsForm__sv_DEFAULT, v); return v; }
 recursive fn InGameOptionsForm__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InGameOptionsForm__sinit == 2 { return jr_noClassDef("InGameOptionsForm"); }
@@ -38,9 +38,9 @@ recursive fn InGameOptionsForm__clinit() -> i64 {
 recursive fn InGameOptionsForm__clinitBody() -> i64 {
     CommandForm__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = Command__new_4(jr_str("Options In Game"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1); if jexc != 0 { return 0; } InGameOptionsForm__sv_DISPLAY = jv; }
-    if true { let jv: i64 = Command__new_4(jr_str("Save"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1); if jexc != 0 { return 0; } InGameOptionsForm__sv_SAVE = jv; }
-    if true { let jv: i64 = Command__new_4(jr_str("Default"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1); if jexc != 0 { return 0; } InGameOptionsForm__sv_DEFAULT = jv; }
+    if true { let jv: i64 = Command__new_4(jr_str("Options In Game"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1); if jexc != 0 { return 0; } InGameOptionsForm__sv_DISPLAY = jr_rcSwap(InGameOptionsForm__sv_DISPLAY, jv); }
+    if true { let jv: i64 = Command__new_4(jr_str("Save"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1); if jexc != 0 { return 0; } InGameOptionsForm__sv_SAVE = jr_rcSwap(InGameOptionsForm__sv_SAVE, jv); }
+    if true { let jv: i64 = Command__new_4(jr_str("Default"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1); if jexc != 0 { return 0; } InGameOptionsForm__sv_DEFAULT = jr_rcSwap(InGameOptionsForm__sv_DEFAULT, jv); }
     return 0;
 }
 recursive fn InGameOptionsForm__initFields(this: i64) -> i64 {

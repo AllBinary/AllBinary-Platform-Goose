@@ -19,10 +19,10 @@
 var AuthenticationRequestHelperFactory__sinit: i64 = 0;
 var AuthenticationRequestHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn AuthenticationRequestHelperFactory__sget_CLASSNAME() -> i64 { AuthenticationRequestHelperFactory__clinit(); return AuthenticationRequestHelperFactory__sv_CLASSNAME; }
-recursive fn AuthenticationRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { AuthenticationRequestHelperFactory__clinit(); if jexc != 0 { return 0; } AuthenticationRequestHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn AuthenticationRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { AuthenticationRequestHelperFactory__clinit(); if jexc != 0 { return 0; } AuthenticationRequestHelperFactory__sv_CLASSNAME = jr_rcSwap(AuthenticationRequestHelperFactory__sv_CLASSNAME, v); return v; }
 var AuthenticationRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn AuthenticationRequestHelperFactory__sget_FACTORYNAME() -> i64 { AuthenticationRequestHelperFactory__clinit(); return AuthenticationRequestHelperFactory__sv_FACTORYNAME; }
-recursive fn AuthenticationRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { AuthenticationRequestHelperFactory__clinit(); if jexc != 0 { return 0; } AuthenticationRequestHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn AuthenticationRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { AuthenticationRequestHelperFactory__clinit(); if jexc != 0 { return 0; } AuthenticationRequestHelperFactory__sv_FACTORYNAME = jr_rcSwap(AuthenticationRequestHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn AuthenticationRequestHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AuthenticationRequestHelperFactory__sinit == 2 { return jr_noClassDef("AuthenticationRequestHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn AuthenticationRequestHelperFactory__clinit() -> i64 {
 recursive fn AuthenticationRequestHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    AuthenticationRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.AuthenticationRequestHelper");
-    AuthenticationRequestHelperFactory__sv_FACTORYNAME = jr_str("AuthenticationRequestHelperFactory");
+    AuthenticationRequestHelperFactory__sv_CLASSNAME = jr_rcSwap(AuthenticationRequestHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.AuthenticationRequestHelper"));
+    AuthenticationRequestHelperFactory__sv_FACTORYNAME = jr_rcSwap(AuthenticationRequestHelperFactory__sv_FACTORYNAME, jr_str("AuthenticationRequestHelperFactory"));
     return 0;
 }
 recursive fn AuthenticationRequestHelperFactory__initFields(this: i64) -> i64 {

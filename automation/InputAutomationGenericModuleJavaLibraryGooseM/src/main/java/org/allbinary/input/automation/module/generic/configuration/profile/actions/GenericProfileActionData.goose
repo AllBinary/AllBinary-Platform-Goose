@@ -19,10 +19,10 @@
 var GenericProfileActionData__sinit: i64 = 0;
 var GenericProfileActionData__sv_NAME: i64 = 0;
 recursive fn GenericProfileActionData__sget_NAME() -> i64 { GenericProfileActionData__clinit(); return GenericProfileActionData__sv_NAME; }
-recursive fn GenericProfileActionData__sset_NAME(v: i64) -> i64 { GenericProfileActionData__clinit(); if jexc != 0 { return 0; } GenericProfileActionData__sv_NAME = v; return v; }
+recursive fn GenericProfileActionData__sset_NAME(v: i64) -> i64 { GenericProfileActionData__clinit(); if jexc != 0 { return 0; } GenericProfileActionData__sv_NAME = jr_rcSwap(GenericProfileActionData__sv_NAME, v); return v; }
 var GenericProfileActionData__sv_SCRIPT: i64 = 0;
 recursive fn GenericProfileActionData__sget_SCRIPT() -> i64 { GenericProfileActionData__clinit(); return GenericProfileActionData__sv_SCRIPT; }
-recursive fn GenericProfileActionData__sset_SCRIPT(v: i64) -> i64 { GenericProfileActionData__clinit(); if jexc != 0 { return 0; } GenericProfileActionData__sv_SCRIPT = v; return v; }
+recursive fn GenericProfileActionData__sset_SCRIPT(v: i64) -> i64 { GenericProfileActionData__clinit(); if jexc != 0 { return 0; } GenericProfileActionData__sv_SCRIPT = jr_rcSwap(GenericProfileActionData__sv_SCRIPT, v); return v; }
 recursive fn GenericProfileActionData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GenericProfileActionData__sinit == 2 { return jr_noClassDef("GenericProfileActionData"); }
@@ -35,8 +35,8 @@ recursive fn GenericProfileActionData__clinit() -> i64 {
 recursive fn GenericProfileActionData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    GenericProfileActionData__sv_NAME = jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_NAME");
-    GenericProfileActionData__sv_SCRIPT = jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_SCRIPT");
+    GenericProfileActionData__sv_NAME = jr_rcSwap(GenericProfileActionData__sv_NAME, jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_NAME"));
+    GenericProfileActionData__sv_SCRIPT = jr_rcSwap(GenericProfileActionData__sv_SCRIPT, jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_SCRIPT"));
     return 0;
 }
 recursive fn GenericProfileActionData__initFields(this: i64) -> i64 {

@@ -17,10 +17,11 @@
 
 // jclass InputAutomationConfigurationFactory extends Object
 // jfield InputAutomationConfigurationFactory logUtil inputAutomationConfiguration
+// jrefs InputAutomationConfigurationFactory logUtil inputAutomationConfiguration
 var InputAutomationConfigurationFactory__sinit: i64 = 0;
 var InputAutomationConfigurationFactory__sv_instance: i64 = 0;
 recursive fn InputAutomationConfigurationFactory__sget_instance() -> i64 { InputAutomationConfigurationFactory__clinit(); return InputAutomationConfigurationFactory__sv_instance; }
-recursive fn InputAutomationConfigurationFactory__sset_instance(v: i64) -> i64 { InputAutomationConfigurationFactory__clinit(); if jexc != 0 { return 0; } InputAutomationConfigurationFactory__sv_instance = v; return v; }
+recursive fn InputAutomationConfigurationFactory__sset_instance(v: i64) -> i64 { InputAutomationConfigurationFactory__clinit(); if jexc != 0 { return 0; } InputAutomationConfigurationFactory__sv_instance = jr_rcSwap(InputAutomationConfigurationFactory__sv_instance, v); return v; }
 recursive fn InputAutomationConfigurationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InputAutomationConfigurationFactory__sinit == 2 { return jr_noClassDef("InputAutomationConfigurationFactory"); }
@@ -33,7 +34,7 @@ recursive fn InputAutomationConfigurationFactory__clinit() -> i64 {
 recursive fn InputAutomationConfigurationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = InputAutomationConfigurationFactory__new_0(); if jexc != 0 { return 0; } InputAutomationConfigurationFactory__sv_instance = jv; }
+    if true { let jv: i64 = InputAutomationConfigurationFactory__new_0(); if jexc != 0 { return 0; } InputAutomationConfigurationFactory__sv_instance = jr_rcSwap(InputAutomationConfigurationFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn InputAutomationConfigurationFactory__initFields(this: i64) -> i64 {
@@ -89,7 +90,7 @@ recursive fn InputAutomationConfigurationFactory__m_init_1__pO(this: i64, p_abeC
             if jexc != 0 { return 0; }
             var l_inputAutomationModuleConfigurationList: i64 = jm_getInputAutomationModuleConfigurationList_0(InputAutomationConfigurationFactory__uget_inputAutomationConfiguration(this));
             if jexc != 0 { return 0; }
-            jm_putF_3__hSSS(l_logUtil, jr_concat(jr_concat(jr_concat(jr_str("isInstalled: "), jr_strOfBool(jm_isInstalled_0(InputAutomationConfigurationFactory__uget_inputAutomationConfiguration(this)))), jr_str(" inputAutomationModuleConfigurationList: ")), jr_strOf(l_inputAutomationModuleConfigurationList)), l_INPUT_AUTOMATION_CONFIGURATION, jgetf_INIT(l_commonStrings));
+            jm_putF_3__hSSS(l_logUtil, jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cbZ(jr_cbA(jr_cb(), "isInstalled: "), jm_isInstalled_0(InputAutomationConfigurationFactory__uget_inputAutomationConfiguration(this))), " inputAutomationModuleConfigurationList: "), l_inputAutomationModuleConfigurationList))), l_INPUT_AUTOMATION_CONFIGURATION, jgetf_INIT(l_commonStrings));
             if jexc != 0 { return 0; }
             if jt(jb(l_inputAutomationModuleConfigurationList != 0)) {
                 var l_size: i64 = jm_size_0(l_inputAutomationModuleConfigurationList);
@@ -97,12 +98,12 @@ recursive fn InputAutomationConfigurationFactory__m_init_1__pO(this: i64, p_abeC
                 var l_inputAutomationModuleConfiguration: i64 = 0;
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N78551 = true;
+                    var jfirst_N78552 = true;
                     loop {
-                        if !jfirst_N78551 {
+                        if !jfirst_N78552 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N78551 = false;
+                        jfirst_N78552 = false;
                         if !jt(jb(l_index < l_size)) { break; }
                     jasg(l_inputAutomationModuleConfiguration, jm_get_1__hI(l_inputAutomationModuleConfigurationList, l_index));
                     if jexc != 0 { break; }

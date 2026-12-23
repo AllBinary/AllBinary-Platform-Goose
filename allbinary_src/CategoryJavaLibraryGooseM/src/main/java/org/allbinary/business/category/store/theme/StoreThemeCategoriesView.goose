@@ -17,6 +17,7 @@
 
 // jclass StoreThemeCategoriesView extends Object implements DomNodeInterface
 // jfield StoreThemeCategoriesView categoryInterface
+// jrefs StoreThemeCategoriesView categoryInterface
 var StoreThemeCategoriesView__sinit: i64 = 0;
 recursive fn StoreThemeCategoriesView__clinit() -> i64 {
     if jexc != 0 { return 0; }

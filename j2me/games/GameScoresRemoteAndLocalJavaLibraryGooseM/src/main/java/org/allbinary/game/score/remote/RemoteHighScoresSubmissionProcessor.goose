@@ -17,6 +17,7 @@
 
 // jclass RemoteHighScoresSubmissionProcessor extends Object implements RemoteHighScoresSubmissionProcessorInterface
 // jfield RemoteHighScoresSubmissionProcessor logUtil commonStrings noCrypt
+// jrefs RemoteHighScoresSubmissionProcessor logUtil commonStrings noCrypt
 var RemoteHighScoresSubmissionProcessor__sinit: i64 = 0;
 recursive fn RemoteHighScoresSubmissionProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

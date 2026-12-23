@@ -18,7 +18,7 @@
 var WorkSound__sinit: i64 = 0;
 var WorkSound__sv_soundInterface: i64 = 0;
 recursive fn WorkSound__sget_soundInterface() -> i64 { WorkSound__clinit(); return WorkSound__sv_soundInterface; }
-recursive fn WorkSound__sset_soundInterface(v: i64) -> i64 { WorkSound__clinit(); if jexc != 0 { return 0; } WorkSound__sv_soundInterface = v; return v; }
+recursive fn WorkSound__sset_soundInterface(v: i64) -> i64 { WorkSound__clinit(); if jexc != 0 { return 0; } WorkSound__sv_soundInterface = jr_rcSwap(WorkSound__sv_soundInterface, v); return v; }
 recursive fn WorkSound__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if WorkSound__sinit == 2 { return jr_noClassDef("WorkSound"); }
@@ -31,7 +31,7 @@ recursive fn WorkSound__clinit() -> i64 {
 recursive fn WorkSound__clinitBody() -> i64 {
     CompositeSound__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = WorkSound__new_0(); if jexc != 0 { return 0; } WorkSound__sv_soundInterface = jv; }
+    if true { let jv: i64 = WorkSound__new_0(); if jexc != 0 { return 0; } WorkSound__sv_soundInterface = jr_rcSwap(WorkSound__sv_soundInterface, jv); }
     return 0;
 }
 recursive fn WorkSound__initFields(this: i64) -> i64 {

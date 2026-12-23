@@ -17,10 +17,11 @@
 
 // jclass PtsDamageFloaters extends DamageFloaters
 // jfield PtsDamageFloaters basicSetColorUtil layerInterface lastDamage lastDamageString lastDamageStringSizeArray circularIndexUtil primitiveLongUtil myRandomFactory
+// jrefs PtsDamageFloaters basicSetColorUtil layerInterface lastDamage lastDamageString lastDamageStringSizeArray circularIndexUtil primitiveLongUtil myRandomFactory
 var PtsDamageFloaters__sinit: i64 = 0;
 var PtsDamageFloaters__sv_basicColorArrayIndexer: i64 = 0;
 recursive fn PtsDamageFloaters__sget_basicColorArrayIndexer() -> i64 { PtsDamageFloaters__clinit(); return PtsDamageFloaters__sv_basicColorArrayIndexer; }
-recursive fn PtsDamageFloaters__sset_basicColorArrayIndexer(v: i64) -> i64 { PtsDamageFloaters__clinit(); if jexc != 0 { return 0; } PtsDamageFloaters__sv_basicColorArrayIndexer = v; return v; }
+recursive fn PtsDamageFloaters__sset_basicColorArrayIndexer(v: i64) -> i64 { PtsDamageFloaters__clinit(); if jexc != 0 { return 0; } PtsDamageFloaters__sv_basicColorArrayIndexer = jr_rcSwap(PtsDamageFloaters__sv_basicColorArrayIndexer, v); return v; }
 recursive fn PtsDamageFloaters__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PtsDamageFloaters__sinit == 2 { return jr_noClassDef("PtsDamageFloaters"); }
@@ -33,7 +34,7 @@ recursive fn PtsDamageFloaters__clinit() -> i64 {
 recursive fn PtsDamageFloaters__clinitBody() -> i64 {
     DamageFloaters__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicColorArrayIndexer__new_1(jr_arrayOf([jgetf_WHITE(BasicColorFactory__s_getInstance_0()), jgetf_RED(BasicColorFactory__s_getInstance_0()), jgetf_YELLOW(BasicColorFactory__s_getInstance_0()), jgetf_BLUE(BasicColorFactory__s_getInstance_0())])); if jexc != 0 { return 0; } PtsDamageFloaters__sv_basicColorArrayIndexer = jv; }
+    if true { let jv: i64 = BasicColorArrayIndexer__new_1(jr_arrayOfR([jgetf_WHITE(BasicColorFactory__s_getInstance_0()), jgetf_RED(BasicColorFactory__s_getInstance_0()), jgetf_YELLOW(BasicColorFactory__s_getInstance_0()), jgetf_BLUE(BasicColorFactory__s_getInstance_0())])); if jexc != 0 { return 0; } PtsDamageFloaters__sv_basicColorArrayIndexer = jr_rcSwap(PtsDamageFloaters__sv_basicColorArrayIndexer, jv); }
     return 0;
 }
 recursive fn PtsDamageFloaters__initFields(this: i64) -> i64 {

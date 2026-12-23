@@ -19,7 +19,7 @@
 var FireworksSound__sinit: i64 = 0;
 var FireworksSound__sv_soundInterface: i64 = 0;
 recursive fn FireworksSound__sget_soundInterface() -> i64 { FireworksSound__clinit(); return FireworksSound__sv_soundInterface; }
-recursive fn FireworksSound__sset_soundInterface(v: i64) -> i64 { FireworksSound__clinit(); if jexc != 0 { return 0; } FireworksSound__sv_soundInterface = v; return v; }
+recursive fn FireworksSound__sset_soundInterface(v: i64) -> i64 { FireworksSound__clinit(); if jexc != 0 { return 0; } FireworksSound__sv_soundInterface = jr_rcSwap(FireworksSound__sv_soundInterface, v); return v; }
 recursive fn FireworksSound__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if FireworksSound__sinit == 2 { return jr_noClassDef("FireworksSound"); }
@@ -32,7 +32,7 @@ recursive fn FireworksSound__clinit() -> i64 {
 recursive fn FireworksSound__clinitBody() -> i64 {
     CompositeSound__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = FireworksSound__new_0(); if jexc != 0 { return 0; } FireworksSound__sv_soundInterface = jv; }
+    if true { let jv: i64 = FireworksSound__new_0(); if jexc != 0 { return 0; } FireworksSound__sv_soundInterface = jr_rcSwap(FireworksSound__sv_soundInterface, jv); }
     return 0;
 }
 recursive fn FireworksSound__initFields(this: i64) -> i64 {

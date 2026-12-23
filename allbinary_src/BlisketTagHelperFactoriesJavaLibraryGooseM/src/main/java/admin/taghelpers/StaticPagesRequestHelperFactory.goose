@@ -17,6 +17,7 @@
 
 // jclass StaticPagesRequestHelperFactory extends TagHelperFactory
 // jfield StaticPagesRequestHelperFactory logUtil
+// jrefs StaticPagesRequestHelperFactory logUtil
 var StaticPagesRequestHelperFactory__sinit: i64 = 0;
 recursive fn StaticPagesRequestHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

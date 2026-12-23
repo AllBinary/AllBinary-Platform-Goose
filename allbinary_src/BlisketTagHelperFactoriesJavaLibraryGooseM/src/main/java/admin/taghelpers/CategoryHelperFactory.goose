@@ -17,6 +17,7 @@
 
 // jclass CategoryHelperFactory extends TagHelperFactory
 // jfield CategoryHelperFactory logUtil
+// jrefs CategoryHelperFactory logUtil
 var CategoryHelperFactory__sinit: i64 = 0;
 recursive fn CategoryHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

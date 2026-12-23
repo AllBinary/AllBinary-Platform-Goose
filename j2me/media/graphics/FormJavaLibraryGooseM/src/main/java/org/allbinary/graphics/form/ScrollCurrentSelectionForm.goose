@@ -17,6 +17,7 @@
 
 // jclass ScrollCurrentSelectionForm extends ScrollSelectionForm implements UpdateMyFontInterface
 // jfield ScrollCurrentSelectionForm moveForSmallScreen updateMyFontProcessor myFontProcessor processor preItemIndexDx dx dy maxWidth
+// jrefs ScrollCurrentSelectionForm updateMyFontProcessor myFontProcessor processor preItemIndexDx
 var ScrollCurrentSelectionForm__sinit: i64 = 0;
 recursive fn ScrollCurrentSelectionForm__clinit() -> i64 {
     if jexc != 0 { return 0; }

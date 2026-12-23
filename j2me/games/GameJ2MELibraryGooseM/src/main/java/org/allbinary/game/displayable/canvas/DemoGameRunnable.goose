@@ -17,6 +17,7 @@
 
 // jclass DemoGameRunnable extends GameRunnable
 // jfield DemoGameRunnable logUtil demoCanvas gameTickTimeDelayHelper
+// jrefs DemoGameRunnable logUtil demoCanvas gameTickTimeDelayHelper
 var DemoGameRunnable__sinit: i64 = 0;
 recursive fn DemoGameRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }

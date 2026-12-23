@@ -19,7 +19,7 @@
 var NoTimeDelayHelper__sinit: i64 = 0;
 var NoTimeDelayHelper__sv_SINGLETON: i64 = 0;
 recursive fn NoTimeDelayHelper__sget_SINGLETON() -> i64 { NoTimeDelayHelper__clinit(); return NoTimeDelayHelper__sv_SINGLETON; }
-recursive fn NoTimeDelayHelper__sset_SINGLETON(v: i64) -> i64 { NoTimeDelayHelper__clinit(); if jexc != 0 { return 0; } NoTimeDelayHelper__sv_SINGLETON = v; return v; }
+recursive fn NoTimeDelayHelper__sset_SINGLETON(v: i64) -> i64 { NoTimeDelayHelper__clinit(); if jexc != 0 { return 0; } NoTimeDelayHelper__sv_SINGLETON = jr_rcSwap(NoTimeDelayHelper__sv_SINGLETON, v); return v; }
 recursive fn NoTimeDelayHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NoTimeDelayHelper__sinit == 2 { return jr_noClassDef("NoTimeDelayHelper"); }
@@ -32,7 +32,7 @@ recursive fn NoTimeDelayHelper__clinit() -> i64 {
 recursive fn NoTimeDelayHelper__clinitBody() -> i64 {
     TimeDelayHelper__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = NoTimeDelayHelper__new_0(); if jexc != 0 { return 0; } NoTimeDelayHelper__sv_SINGLETON = jv; }
+    if true { let jv: i64 = NoTimeDelayHelper__new_0(); if jexc != 0 { return 0; } NoTimeDelayHelper__sv_SINGLETON = jr_rcSwap(NoTimeDelayHelper__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn NoTimeDelayHelper__initFields(this: i64) -> i64 {

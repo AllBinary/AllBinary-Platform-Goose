@@ -19,7 +19,7 @@
 var AnimationFrameToImageUtil__sinit: i64 = 0;
 var AnimationFrameToImageUtil__sv_instance: i64 = 0;
 recursive fn AnimationFrameToImageUtil__sget_instance() -> i64 { AnimationFrameToImageUtil__clinit(); return AnimationFrameToImageUtil__sv_instance; }
-recursive fn AnimationFrameToImageUtil__sset_instance(v: i64) -> i64 { AnimationFrameToImageUtil__clinit(); if jexc != 0 { return 0; } AnimationFrameToImageUtil__sv_instance = v; return v; }
+recursive fn AnimationFrameToImageUtil__sset_instance(v: i64) -> i64 { AnimationFrameToImageUtil__clinit(); if jexc != 0 { return 0; } AnimationFrameToImageUtil__sv_instance = jr_rcSwap(AnimationFrameToImageUtil__sv_instance, v); return v; }
 recursive fn AnimationFrameToImageUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AnimationFrameToImageUtil__sinit == 2 { return jr_noClassDef("AnimationFrameToImageUtil"); }
@@ -32,7 +32,7 @@ recursive fn AnimationFrameToImageUtil__clinit() -> i64 {
 recursive fn AnimationFrameToImageUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AnimationFrameToImageUtil__new_0(); if jexc != 0 { return 0; } AnimationFrameToImageUtil__sv_instance = jv; }
+    if true { let jv: i64 = AnimationFrameToImageUtil__new_0(); if jexc != 0 { return 0; } AnimationFrameToImageUtil__sv_instance = jr_rcSwap(AnimationFrameToImageUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn AnimationFrameToImageUtil__initFields(this: i64) -> i64 {

@@ -17,10 +17,11 @@
 
 // jclass StoreFrontData extends Object
 // jfield StoreFrontData CANCEL SELECT INSTALL INSTALL_COMPLETE NAME CURRENTHOSTNAME CURRENTHOSTNAMEPATH CURRENTHOMEHOSTNAME CURRENTHOMEHOSTNAMEPATH HOMEHOSTNAME HOMEHOSTNAMEPATH HOSTNAME HOSTNAMEPATH TESTHOMEHOSTNAME TESTHOMEHOSTNAMEPATH TESTHOSTNAME TESTHOSTNAMEPATH IMAGEPATH STATICPATH CATEGORYPATH INVENTORYCONTROL CONFIGURATION SUBSTORES TAGLOCATION PACKAGELOCATION FTP FTPPATH FTPUSERNAME FTPPASSWORD TESTFTP TESTFTPPATH TESTFTPUSERNAME TESTFTPPASSWORD SELECTSTORENAME
+// jrefs StoreFrontData CANCEL SELECT INSTALL INSTALL_COMPLETE NAME CURRENTHOSTNAME CURRENTHOSTNAMEPATH CURRENTHOMEHOSTNAME CURRENTHOMEHOSTNAMEPATH HOMEHOSTNAME HOMEHOSTNAMEPATH HOSTNAME HOSTNAMEPATH TESTHOMEHOSTNAME TESTHOMEHOSTNAMEPATH TESTHOSTNAME TESTHOSTNAMEPATH IMAGEPATH STATICPATH CATEGORYPATH INVENTORYCONTROL CONFIGURATION SUBSTORES TAGLOCATION PACKAGELOCATION FTP FTPPATH FTPUSERNAME FTPPASSWORD TESTFTP TESTFTPPATH TESTFTPUSERNAME TESTFTPPASSWORD SELECTSTORENAME
 var StoreFrontData__sinit: i64 = 0;
 var StoreFrontData__sv_instance: i64 = 0;
 recursive fn StoreFrontData__sget_instance() -> i64 { StoreFrontData__clinit(); return StoreFrontData__sv_instance; }
-recursive fn StoreFrontData__sset_instance(v: i64) -> i64 { StoreFrontData__clinit(); if jexc != 0 { return 0; } StoreFrontData__sv_instance = v; return v; }
+recursive fn StoreFrontData__sset_instance(v: i64) -> i64 { StoreFrontData__clinit(); if jexc != 0 { return 0; } StoreFrontData__sv_instance = jr_rcSwap(StoreFrontData__sv_instance, v); return v; }
 recursive fn StoreFrontData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if StoreFrontData__sinit == 2 { return jr_noClassDef("StoreFrontData"); }
@@ -33,7 +34,7 @@ recursive fn StoreFrontData__clinit() -> i64 {
 recursive fn StoreFrontData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = StoreFrontData__new_0(); if jexc != 0 { return 0; } StoreFrontData__sv_instance = jv; }
+    if true { let jv: i64 = StoreFrontData__new_0(); if jexc != 0 { return 0; } StoreFrontData__sv_instance = jr_rcSwap(StoreFrontData__sv_instance, jv); }
     return 0;
 }
 recursive fn StoreFrontData__initFields(this: i64) -> i64 {

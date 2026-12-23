@@ -17,6 +17,7 @@
 
 // jclass GameKeyCompleteMotionGestureInputEvent extends CompleteMotionGestureInputEvent implements GameKeyEventSourceInterface
 // jfield GameKeyCompleteMotionGestureInputEvent gameKeyEventFactory SOURCE_ID gameKey gameKeyEvent inputToGameKeyMapping
+// jrefs GameKeyCompleteMotionGestureInputEvent gameKeyEventFactory gameKey gameKeyEvent inputToGameKeyMapping
 var GameKeyCompleteMotionGestureInputEvent__sinit: i64 = 0;
 recursive fn GameKeyCompleteMotionGestureInputEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

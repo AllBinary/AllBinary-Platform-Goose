@@ -17,6 +17,7 @@
 
 // jclass AnimationInterfaceFactoryInterfaceComposite extends Object implements AnimationInterfaceFactoryInterface
 // jfield AnimationInterfaceFactoryInterfaceComposite animationInterfaceFactoryInterfaceArray
+// jrefs AnimationInterfaceFactoryInterfaceComposite animationInterfaceFactoryInterfaceArray
 var AnimationInterfaceFactoryInterfaceComposite__sinit: i64 = 0;
 recursive fn AnimationInterfaceFactoryInterfaceComposite__clinit() -> i64 {
     if jexc != 0 { return 0; }

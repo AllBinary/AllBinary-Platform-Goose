@@ -17,6 +17,7 @@
 
 // jclass HtmlValueInput extends HtmlInput
 // jfield HtmlValueInput value VALUE
+// jrefs HtmlValueInput value VALUE
 var HtmlValueInput__sinit: i64 = 0;
 recursive fn HtmlValueInput__clinit() -> i64 {
     if jexc != 0 { return 0; }

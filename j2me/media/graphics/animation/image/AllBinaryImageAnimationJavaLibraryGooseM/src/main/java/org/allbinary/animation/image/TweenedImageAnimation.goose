@@ -17,6 +17,7 @@
 
 // jclass TweenedImageAnimation extends IndexedAnimation
 // jfield TweenedImageAnimation image dx dy totalFrames circularIndexUtil anchor
+// jrefs TweenedImageAnimation image circularIndexUtil
 var TweenedImageAnimation__sinit: i64 = 0;
 recursive fn TweenedImageAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass ViewWrapper extends BaseViewWrapper
 // jfield ViewWrapper view
+// jrefs ViewWrapper view
 var ViewWrapper__sinit: i64 = 0;
 recursive fn ViewWrapper__clinit() -> i64 {
     if jexc != 0 { return 0; }

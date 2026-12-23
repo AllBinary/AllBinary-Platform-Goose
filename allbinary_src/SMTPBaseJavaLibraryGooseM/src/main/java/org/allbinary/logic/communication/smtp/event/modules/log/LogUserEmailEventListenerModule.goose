@@ -17,6 +17,7 @@
 
 // jclass LogUserEmailEventListenerModule extends Object implements UserEmailEventListenerInterface
 // jfield LogUserEmailEventListenerModule logUtil
+// jrefs LogUserEmailEventListenerModule logUtil
 var LogUserEmailEventListenerModule__sinit: i64 = 0;
 recursive fn LogUserEmailEventListenerModule__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -59,7 +60,7 @@ recursive fn LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO(this: i
         let jcond_N68258: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N68258) {
-            var l_message: i64 = jr_concat(jr_str("Logging EmailEvent - Temporary Listener for debugging.\n\n"), jm_toString_0(l_userEmailInfoEvent));
+            var l_message: i64 = jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Logging EmailEvent - Temporary Listener for debugging.\n\n"), jm_toString_0(l_userEmailInfoEvent))); defer jr_drop(l_message);
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(LogUserEmailEventListenerModule__uget_logUtil(this), l_message, this, jr_str("onEmailSendRequest"));
             if jexc != 0 { return 0; }

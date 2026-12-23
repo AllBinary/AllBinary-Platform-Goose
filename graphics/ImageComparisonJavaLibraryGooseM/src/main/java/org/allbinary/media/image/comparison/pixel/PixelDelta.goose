@@ -17,6 +17,7 @@
 
 // jclass PixelDelta extends Object implements CacheableInterface
 // jfield PixelDelta point colorDelta key
+// jrefs PixelDelta point colorDelta key
 var PixelDelta__sinit: i64 = 0;
 recursive fn PixelDelta__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -94,6 +95,7 @@ recursive fn PixelDelta__m_setColorDelta_1__pO(this: i64, p_colorDelta: i64) -> 
         PixelDelta__uset_colorDelta(this, l_colorDelta);
     return 0;
 }
+// jnothis PixelDelta__m_toString_0
 recursive fn PixelDelta__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("PixelDelta: Point: ")), jm_toString_0(PixelDelta__uget_point(this))), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_toString_0(PixelDelta__uget_colorDelta(this))));

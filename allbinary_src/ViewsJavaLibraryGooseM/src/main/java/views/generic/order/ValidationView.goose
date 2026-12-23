@@ -17,6 +17,7 @@
 
 // jclass ValidationView extends OrderView implements ValidationComponentInterface
 // jfield ValidationView logUtil
+// jrefs ValidationView logUtil
 var ValidationView__sinit: i64 = 0;
 recursive fn ValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass RTSPlayerGameInput extends PlayerGameInput
 // jfield RTSPlayerGameInput inputProcessorArray removeInputProcessorArray inputList isSingleKeyProcessing gameCanvas motionGestureInputList scrollPlayerGameInput selectedRTSLayerPlayerGameInput towerInfoPaintable rtsPlayerLayerInterface layerPositionFinderInterface selectedRtsFormInput
+// jrefs RTSPlayerGameInput inputProcessorArray removeInputProcessorArray inputList gameCanvas motionGestureInputList scrollPlayerGameInput selectedRTSLayerPlayerGameInput towerInfoPaintable rtsPlayerLayerInterface layerPositionFinderInterface selectedRtsFormInput
 var RTSPlayerGameInput__sinit: i64 = 0;
 recursive fn RTSPlayerGameInput__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -33,9 +34,9 @@ recursive fn RTSPlayerGameInput__clinitBody() -> i64 {
     return 0;
 }
 recursive fn RTSPlayerGameInput__initFields(this: i64) -> i64 {
-    RTSPlayerGameInput__uset_inputProcessorArray(this, jr_newArray(jgetf_MAX(InputFactory__s_getInstance_0())));
+    RTSPlayerGameInput__uset_inputProcessorArray(this, jr_newArrayR(jgetf_MAX(InputFactory__s_getInstance_0())));
     if jexc != 0 { return 0; }
-    RTSPlayerGameInput__uset_removeInputProcessorArray(this, jr_newArray(jgetf_MAX(InputFactory__s_getInstance_0())));
+    RTSPlayerGameInput__uset_removeInputProcessorArray(this, jr_newArrayR(jgetf_MAX(InputFactory__s_getInstance_0())));
     if jexc != 0 { return 0; }
     RTSPlayerGameInput__uset_isSingleKeyProcessing(this, jb(jt(jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_SINGLE_KEY_REPEAT_PRESS(InputFeatureFactory__s_getInstance_0()))) || jt(jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_SINGLE_KEY_PRESS(InputFeatureFactory__s_getInstance_0())))));
     if jexc != 0 { return 0; }
@@ -54,7 +55,7 @@ recursive fn RTSPlayerGameInput__init_7(this: i64, p_gameCanvas: i64, p_inputLis
     var l_rtsPlayerLayerInterface: i64 = p_rtsPlayerLayerInterface;
     var l_layerPositionFinderInterface: i64 = p_layerPositionFinderInterface;
     var l_selectRTSLayerVisitorFactoryInterface: i64 = p_selectRTSLayerVisitorFactoryInterface;
-        PlayerGameInput__init_3(this, l_inputList, BasicArrayListD__new_0(), l_playerInputId);
+        PlayerGameInput__init_3(this, l_inputList, jr_dropArg(BasicArrayListD__new_0()), l_playerInputId);
         if jexc != 0 { return 0; }
         RTSPlayerGameInput__initFields(this);
         if jexc != 0 { return 0; }
@@ -66,9 +67,9 @@ recursive fn RTSPlayerGameInput__init_7(this: i64, p_gameCanvas: i64, p_inputLis
         RTSPlayerGameInput__uset_rtsPlayerLayerInterface(this, l_rtsPlayerLayerInterface);
         RTSPlayerGameInput__uset_selectedRTSLayerPlayerGameInput(this, SelectedRTSLayersPlayerGameInput__new_5(jm_getRTSLayerInfoPaintable_0(this), jm_getRtsPlayerLayerInterface_0(this), RTSPlayerGameInput__uget_inputList(this), l_playerInputId, l_selectRTSLayerVisitorFactoryInterface));
         if jexc != 0 { return 0; }
-        let jcond_N95934: i64 = jb(RTSPlayerGameInput__uget_rtsPlayerLayerInterface(this) != NullRTSLayer__sget_NULL_RTS_LAYER());
+        let jcond_N95935: i64 = jb(RTSPlayerGameInput__uget_rtsPlayerLayerInterface(this) != NullRTSLayer__sget_NULL_RTS_LAYER());
         if jexc != 0 { return 0; }
-        if jt(jcond_N95934) {
+        if jt(jcond_N95935) {
             jm_setSelectedRtsFormInput_1__hO(this, jm_getRTSFormInput_0(RTSPlayerGameInput__uget_rtsPlayerLayerInterface(this)));
             if jexc != 0 { return 0; }
         }
@@ -94,9 +95,9 @@ recursive fn RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(this: i64,
     var l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
         jm_setAllBinaryGameLayerManager_1__hO(RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(this), l_allBinaryGameLayerManager);
         if jexc != 0 { return 0; }
-        let jcond_N96512: i64 = jb(RTSPlayerGameInput__uget_selectedRtsFormInput(this) != NullRTSFormInputFactory__s_getInstance_0());
+        let jcond_N96513: i64 = jb(RTSPlayerGameInput__uget_selectedRtsFormInput(this) != NullRTSFormInputFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jcond_N96512) {
+        if jt(jcond_N96513) {
             jm_setAllBinaryGameLayerManager_1__hO(RTSPlayerGameInput__uget_selectedRtsFormInput(this), l_allBinaryGameLayerManager);
             if jexc != 0 { return 0; }
         }
@@ -174,12 +175,12 @@ recursive fn RTSPlayerGameInput__m_processInput_1__pO(this: i64, p_layerManager:
             var l_key: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N98206 = true;
+                var jfirst_N98207 = true;
                 loop {
-                    if !jfirst_N98206 {
+                    if !jfirst_N98207 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N98206 = false;
+                    jfirst_N98207 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_gameKeyEvent: i64 = jm_get_1__hI(RTSPlayerGameInput__uget_inputList(this), l_index);
                 if jexc != 0 { break; }
@@ -196,9 +197,9 @@ recursive fn RTSPlayerGameInput__m_processInput_1__pO(this: i64, p_layerManager:
                 }
             }
             if jexc != 0 { break; }
-            let jcond_N98618: i64 = jm_isIsSingleKeyProcessing_0(this);
+            let jcond_N98619: i64 = jm_isIsSingleKeyProcessing_0(this);
             if jexc != 0 { break; }
-            if jt(jcond_N98618) {
+            if jt(jcond_N98619) {
                 jm_clear_0(this);
                 if jexc != 0 { break; }
             } else {
@@ -238,16 +239,16 @@ recursive fn RTSPlayerGameInput__m_select_1__pO(this: i64, p_motionGestureEvent:
         if jexc != 0 { return 0; }
         var l_geographicMapCellPosition: i64 = jm_getCellPositionAtXYNoThrow_2__hII(l_geographicMapInterface, l_x, l_y);
         if jexc != 0 { return 0; }
-        let jcond_N99416: i64 = jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
+        let jcond_N99417: i64 = jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
         if jexc != 0 { return 0; }
-        if jt(jcond_N99416) {
+        if jt(jcond_N99417) {
             jm_add_1__hO(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
             if jexc != 0 { return 0; }
             var l_layer: i64 = jm_getLayerInterface_1__hO(RTSPlayerGameInput__uget_layerPositionFinderInterface(this), l_geographicMapCellPosition);
             if jexc != 0 { return 0; }
-            let jcond_N99855: i64 = jb(l_layer == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER());
+            let jcond_N99857: i64 = jb(l_layer == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER());
             if jexc != 0 { return 0; }
-            if jt(jcond_N99855) {
+            if jt(jcond_N99857) {
                 jasg(l_layer, CollidableDestroyableDamageableLayer__s_getNullInstance_0());
                 if jexc != 0 { return 0; }
             } else {
@@ -260,7 +261,7 @@ recursive fn RTSPlayerGameInput__m_select_1__pO(this: i64, p_motionGestureEvent:
         } else {
             var l_commonLabels: i64 = CommonLabels__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Off Of Map -")), jgetf_WIDTH_LABEL(l_commonLabels)), jm_getWidth_0(l_allBinaryTiledLayer)), jgetf_HEIGHT_LABEL(l_commonLabels)), jm_getHeight_0(l_allBinaryTiledLayer))), this, jr_str("select"));
+            jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Off Of Map -")), jgetf_WIDTH_LABEL(l_commonLabels)), jm_getWidth_0(l_allBinaryTiledLayer)), jgetf_HEIGHT_LABEL(l_commonLabels)), jm_getHeight_0(l_allBinaryTiledLayer))), this, jr_str("select"));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -290,18 +291,18 @@ recursive fn RTSPlayerGameInput__m_paint_1__pO(this: i64, p_graphics: i64) -> i6
         if jexc != 0 { return 0; }
         var l_width: i64 = 0;
         var l_height: i64 = 0;
-        let jcond_N100750: i64 = jb(jm_size_0(l_list) > 0);
+        let jcond_N100752: i64 = jb(jm_size_0(l_list) > 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N100750) {
+        if jt(jcond_N100752) {
             if true {
                 var l_index: i64 = ji(jm_size_0(l_list) - 1);
                 if jexc != 0 { return 0; }
-                var jfirst_N101097 = true;
+                var jfirst_N101099 = true;
                 loop {
-                    if !jfirst_N101097 {
+                    if !jfirst_N101099 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N101097 = false;
+                    jfirst_N101099 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 var l_rtsLayer: i64 = jm_get_1__hI(l_list, l_index);
                 if jexc != 0 { break; }
@@ -315,9 +316,9 @@ recursive fn RTSPlayerGameInput__m_paint_1__pO(this: i64, p_graphics: i64) -> i6
             }
             if jexc != 0 { return 0; }
         } else {
-        let jcond_N100784: i64 = jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
+        let jcond_N100786: i64 = jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
         if jexc != 0 { return 0; }
-        if jt(jcond_N100784) {
+        if jt(jcond_N100786) {
             var l_point: i64 = jm_getPoint_0(l_geographicMapCellPosition);
             if jexc != 0 { return 0; }
             jasg(l_width, jm_getCellWidth_0(l_allBinaryTiledLayer));
@@ -347,7 +348,7 @@ recursive fn RTSPlayerGameInput__m_getSelectedRtsFormInput_0(this: i64) -> i64 {
 recursive fn RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO(this: i64, p_selectedRtsFormInput: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_selectedRtsFormInput: i64 = p_selectedRtsFormInput;
-        jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("RTSFormInput: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this, jr_str("setSelectedRtsFormInput"));
+        jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("RTSFormInput: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this, jr_str("setSelectedRtsFormInput"));
         if jexc != 0 { return 0; }
         RTSPlayerGameInput__uset_selectedRtsFormInput(this, l_selectedRtsFormInput);
     return 0;

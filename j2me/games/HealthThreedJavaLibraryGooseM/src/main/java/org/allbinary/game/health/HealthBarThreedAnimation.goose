@@ -17,6 +17,7 @@
 
 // jclass HealthBarThreedAnimation extends HealthBarAnimation
 // jfield HealthBarThreedAnimation rectangle basicColorFactory object3dProcessor
+// jrefs HealthBarThreedAnimation rectangle basicColorFactory object3dProcessor
 var HealthBarThreedAnimation__sinit: i64 = 0;
 recursive fn HealthBarThreedAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

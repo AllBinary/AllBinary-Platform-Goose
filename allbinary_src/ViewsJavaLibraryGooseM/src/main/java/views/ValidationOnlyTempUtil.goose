@@ -17,10 +17,11 @@
 
 // jclass ValidationOnlyTempUtil extends Object
 // jfield ValidationOnlyTempUtil logUtil
+// jrefs ValidationOnlyTempUtil logUtil
 var ValidationOnlyTempUtil__sinit: i64 = 0;
 var ValidationOnlyTempUtil__sv_instance: i64 = 0;
 recursive fn ValidationOnlyTempUtil__sget_instance() -> i64 { ValidationOnlyTempUtil__clinit(); return ValidationOnlyTempUtil__sv_instance; }
-recursive fn ValidationOnlyTempUtil__sset_instance(v: i64) -> i64 { ValidationOnlyTempUtil__clinit(); if jexc != 0 { return 0; } ValidationOnlyTempUtil__sv_instance = v; return v; }
+recursive fn ValidationOnlyTempUtil__sset_instance(v: i64) -> i64 { ValidationOnlyTempUtil__clinit(); if jexc != 0 { return 0; } ValidationOnlyTempUtil__sv_instance = jr_rcSwap(ValidationOnlyTempUtil__sv_instance, v); return v; }
 recursive fn ValidationOnlyTempUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ValidationOnlyTempUtil__sinit == 2 { return jr_noClassDef("ValidationOnlyTempUtil"); }
@@ -33,7 +34,7 @@ recursive fn ValidationOnlyTempUtil__clinit() -> i64 {
 recursive fn ValidationOnlyTempUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ValidationOnlyTempUtil__new_0(); if jexc != 0 { return 0; } ValidationOnlyTempUtil__sv_instance = jv; }
+    if true { let jv: i64 = ValidationOnlyTempUtil__new_0(); if jexc != 0 { return 0; } ValidationOnlyTempUtil__sv_instance = jr_rcSwap(ValidationOnlyTempUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn ValidationOnlyTempUtil__initFields(this: i64) -> i64 {
@@ -72,7 +73,7 @@ recursive fn ValidationOnlyTempUtil__m_view_1__pO(this: i64, p_validationCompone
             let jcond_N69127: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
             if jt(jcond_N69127) {
-                jm_putF_3__hSOS(ValidationOnlyTempUtil__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(jm_getTransformInfoInterface_0(l_validationComponentInterface))), this, jr_str("view()"));
+                jm_putF_3__hSOS(ValidationOnlyTempUtil__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "View Name: "), jm_getName_0(jm_getTransformInfoInterface_0(l_validationComponentInterface))))), this, jr_str("view()"));
                 if jexc != 0 { break; }
             }
             if true { let jrv: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()); if jexc != 0 { break; } return jrv; }
@@ -81,9 +82,9 @@ recursive fn ValidationOnlyTempUtil__m_view_1__pO(this: i64, p_validationCompone
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N69327: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N69328: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N69327) {
+            if jt(jcond_N69328) {
                 jm_put_4__hSOSO(ValidationOnlyTempUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

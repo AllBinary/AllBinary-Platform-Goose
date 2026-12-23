@@ -17,6 +17,7 @@
 
 // jclass PropsTileMapPlacementVisitor extends TileMapPlacementVisitor
 // jfield PropsTileMapPlacementVisitor logUtil randomFactory
+// jrefs PropsTileMapPlacementVisitor logUtil randomFactory
 var PropsTileMapPlacementVisitor__sinit: i64 = 0;
 recursive fn PropsTileMapPlacementVisitor__clinit() -> i64 {
     if jexc != 0 { return 0; }

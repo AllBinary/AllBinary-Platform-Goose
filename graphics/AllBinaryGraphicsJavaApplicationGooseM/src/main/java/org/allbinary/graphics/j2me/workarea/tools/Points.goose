@@ -17,6 +17,7 @@
 
 // jclass Points extends Object implements PointsInterface
 // jfield Points pointVector
+// jrefs Points pointVector
 var Points__sinit: i64 = 0;
 recursive fn Points__clinit() -> i64 {
     if jexc != 0 { return 0; }

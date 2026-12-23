@@ -17,10 +17,11 @@
 
 // jclass ImageCompleteUtil extends Object
 // jfield ImageCompleteUtil timeDelayHelper allTimeDelayHelper
+// jrefs ImageCompleteUtil timeDelayHelper allTimeDelayHelper
 var ImageCompleteUtil__sinit: i64 = 0;
 var ImageCompleteUtil__sv_instance: i64 = 0;
 recursive fn ImageCompleteUtil__sget_instance() -> i64 { ImageCompleteUtil__clinit(); return ImageCompleteUtil__sv_instance; }
-recursive fn ImageCompleteUtil__sset_instance(v: i64) -> i64 { ImageCompleteUtil__clinit(); if jexc != 0 { return 0; } ImageCompleteUtil__sv_instance = v; return v; }
+recursive fn ImageCompleteUtil__sset_instance(v: i64) -> i64 { ImageCompleteUtil__clinit(); if jexc != 0 { return 0; } ImageCompleteUtil__sv_instance = jr_rcSwap(ImageCompleteUtil__sv_instance, v); return v; }
 recursive fn ImageCompleteUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImageCompleteUtil__sinit == 2 { return jr_noClassDef("ImageCompleteUtil"); }
@@ -33,7 +34,7 @@ recursive fn ImageCompleteUtil__clinit() -> i64 {
 recursive fn ImageCompleteUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ImageCompleteUtil__new_0(); if jexc != 0 { return 0; } ImageCompleteUtil__sv_instance = jv; }
+    if true { let jv: i64 = ImageCompleteUtil__new_0(); if jexc != 0 { return 0; } ImageCompleteUtil__sv_instance = jr_rcSwap(ImageCompleteUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn ImageCompleteUtil__initFields(this: i64) -> i64 {
@@ -85,7 +86,7 @@ recursive fn ImageCompleteUtil__m_isReady_3__pOSO(this: i64, p_image: i64, p_nam
             let jcond_N72339: i64 = jm_isTime_0(l_timeDelayHelper);
             if jexc != 0 { return 0; }
             if jt(jcond_N72339) {
-                jthrow(Exception__new_1(jr_concat(jr_str("isReady: Timeout Waiting or GameHtmlHasLoadedResourcesProcessor does not have this Image: "), l_name)));
+                jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "isReady: Timeout Waiting or GameHtmlHasLoadedResourcesProcessor does not have this Image: "), l_name))));
                 if jexc != 0 { return 0; }
             }
             return 0;
@@ -104,7 +105,7 @@ recursive fn ImageCompleteUtil__m_waitForATime_3__pOSO(this: i64, p_image: i64, 
             let jcond_N72588: i64 = jm_isTime_0(l_timeDelayHelper);
             if jexc != 0 { break; }
             if jt(jcond_N72588) {
-                jthrow(Exception__new_1(jr_concat(jr_str("waitFor: Timeout Waiting or GameHtmlHasLoadedResourcesProcessor does not have this Image: "), l_name)));
+                jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "waitFor: Timeout Waiting or GameHtmlHasLoadedResourcesProcessor does not have this Image: "), l_name))));
                 if jexc != 0 { break; }
             }
         }
@@ -121,16 +122,16 @@ recursive fn ImageCompleteUtil__m_waitForAll_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_objectArray);
         if jexc != 0 { return 0; }
-        PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("Total: "), jr_strOfLong(l_size)), this, jr_str("waitForAll"));
+        PreLogUtil__s_put_3__hSOS(jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Total: "), l_size))), this, jr_str("waitForAll"));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73142 = true;
+            var jfirst_N73143 = true;
             loop {
-                if !jfirst_N73142 {
+                if !jfirst_N73143 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73142 = false;
+                jfirst_N73143 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_waitForATime_3__hOSO(this, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)), jr_aget(l_objectArray, l_index), ImageCompleteUtil__uget_allTimeDelayHelper(this));
             if jexc != 0 { break; }

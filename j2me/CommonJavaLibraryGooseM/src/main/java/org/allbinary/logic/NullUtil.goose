@@ -17,10 +17,11 @@
 
 // jclass NullUtil extends Object
 // jfield NullUtil NULL_OBJECT NULL_CLASS NULL_OBJECT_ARRAY NULL_CHAR_ARRAY NULL_BYTE_ARRAY NULL_SHORT_ARRAY_ARRAY NULL_INT_ARRAY NULL_INT_ARRAY_ARRAY NULL_INT_ARRAY_ARRAY_ARRAY NULL_FLOAT_ARRAY
+// jrefs NullUtil NULL_OBJECT NULL_CLASS NULL_OBJECT_ARRAY NULL_CHAR_ARRAY NULL_BYTE_ARRAY NULL_SHORT_ARRAY_ARRAY NULL_INT_ARRAY NULL_INT_ARRAY_ARRAY NULL_INT_ARRAY_ARRAY_ARRAY NULL_FLOAT_ARRAY
 var NullUtil__sinit: i64 = 0;
 var NullUtil__sv_instance: i64 = 0;
 recursive fn NullUtil__sget_instance() -> i64 { NullUtil__clinit(); return NullUtil__sv_instance; }
-recursive fn NullUtil__sset_instance(v: i64) -> i64 { NullUtil__clinit(); if jexc != 0 { return 0; } NullUtil__sv_instance = v; return v; }
+recursive fn NullUtil__sset_instance(v: i64) -> i64 { NullUtil__clinit(); if jexc != 0 { return 0; } NullUtil__sv_instance = jr_rcSwap(NullUtil__sv_instance, v); return v; }
 recursive fn NullUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NullUtil__sinit == 2 { return jr_noClassDef("NullUtil"); }
@@ -33,7 +34,7 @@ recursive fn NullUtil__clinit() -> i64 {
 recursive fn NullUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = NullUtil__new_0(); if jexc != 0 { return 0; } NullUtil__sv_instance = jv; }
+    if true { let jv: i64 = NullUtil__new_0(); if jexc != 0 { return 0; } NullUtil__sv_instance = jr_rcSwap(NullUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn NullUtil__initFields(this: i64) -> i64 {
@@ -41,7 +42,7 @@ recursive fn NullUtil__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     NullUtil__uset_NULL_CLASS(this, jr_classNameOf(NullUtil__uget_NULL_OBJECT(this)));
     if jexc != 0 { return 0; }
-    NullUtil__uset_NULL_OBJECT_ARRAY(this, jr_newArray(0));
+    NullUtil__uset_NULL_OBJECT_ARRAY(this, jr_newArrayR(0));
     if jexc != 0 { return 0; }
     NullUtil__uset_NULL_CHAR_ARRAY(this, jr_newArray(0));
     if jexc != 0 { return 0; }

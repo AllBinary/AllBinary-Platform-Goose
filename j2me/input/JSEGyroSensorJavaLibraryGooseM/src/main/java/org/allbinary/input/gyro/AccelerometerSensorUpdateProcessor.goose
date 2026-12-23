@@ -55,13 +55,13 @@ recursive fn AccelerometerSensorUpdateProcessor__m_process_0(this: i64) -> i64 {
         let jcond_N67311: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory));
         if jexc != 0 { return 0; }
         if jt(jcond_N67311) {
-            jm_setCompleteMotionGestureInputEventListener_1__hO(AccelerometerSensorFactory__s_getInstance_0(), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0());
+            jm_setCompleteMotionGestureInputEventListener_1__hO(AccelerometerSensorFactory__s_getInstance_0(), jr_dropArg(SingleKeyPressGameKeyFromMotionGestureEventListener__new_0()));
             if jexc != 0 { return 0; }
         } else {
         let jcond_N67365: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory));
         if jexc != 0 { return 0; }
         if jt(jcond_N67365) {
-            jm_setCompleteMotionGestureInputEventListener_1__hO(AccelerometerSensorFactory__s_getInstance_0(), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0());
+            jm_setCompleteMotionGestureInputEventListener_1__hO(AccelerometerSensorFactory__s_getInstance_0(), jr_dropArg(SingleKeyPressGameKeyFromMotionGestureEventListener__new_0()));
             if jexc != 0 { return 0; }
         } else {
         let jcond_N67419: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(l_sensorFeatureFactory));

@@ -17,6 +17,7 @@
 
 // jclass StoreThemeCategoryFactory extends Object implements CategoryFactoryInterface
 // jfield StoreThemeCategoryFactory logUtil commonStrings transformInfoInterface
+// jrefs StoreThemeCategoryFactory logUtil commonStrings transformInfoInterface
 var StoreThemeCategoryFactory__sinit: i64 = 0;
 recursive fn StoreThemeCategoryFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass InsertCssValidationView extends CssCustomizerView implements ValidationComponentInterface
 // jfield InsertCssValidationView logUtil
+// jrefs InsertCssValidationView logUtil
 var InsertCssValidationView__sinit: i64 = 0;
 recursive fn InsertCssValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

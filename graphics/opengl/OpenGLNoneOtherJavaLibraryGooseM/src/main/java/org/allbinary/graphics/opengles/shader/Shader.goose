@@ -17,6 +17,7 @@
 
 // jclass Shader extends Object
 // jfield Shader shaderName shaderStringList shaderAsString shaderHandle
+// jrefs Shader shaderName shaderStringList shaderAsString
 var Shader__sinit: i64 = 0;
 recursive fn Shader__clinit() -> i64 {
     if jexc != 0 { return 0; }

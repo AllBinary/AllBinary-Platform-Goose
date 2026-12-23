@@ -17,6 +17,7 @@
 
 // jclass AddValidationUserView extends HttpStoreComponentView implements ValidationComponentInterface
 // jfield AddValidationUserView logUtil user
+// jrefs AddValidationUserView logUtil user
 var AddValidationUserView__sinit: i64 = 0;
 recursive fn AddValidationUserView__clinit() -> i64 {
     if jexc != 0 { return 0; }

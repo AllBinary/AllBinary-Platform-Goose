@@ -17,6 +17,7 @@
 
 // jclass SmallInsert extends Object
 // jfield SmallInsert logUtil commonStrings fileName string
+// jrefs SmallInsert logUtil commonStrings fileName string
 var SmallInsert__sinit: i64 = 0;
 recursive fn SmallInsert__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -67,7 +68,7 @@ recursive fn SmallInsert__m_atBeginning_1__pS(this: i64, p_text: i64) -> i64 {
             if jexc != 0 { break; }
             var l_idOutData: i64 = DataOutputStream__new_1(l_idFile);
             if jexc != 0 { break; }
-            jm_writeBytes_1__hS(l_idOutData, jr_concat(l_text, SmallInsert__uget_string(this)));
+            jm_writeBytes_1__hS(l_idOutData, jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_text), SmallInsert__uget_string(this))));
             if jexc != 0 { break; }
             return 1;
             break;
@@ -94,7 +95,7 @@ recursive fn SmallInsert__m_after_2__pSS(this: i64, p_text: i64, p_after: i64) -
             var l_index: i64 = jm_indexOf_1__hS__xString(SmallInsert__uget_string(this), l_after);
             if jexc != 0 { break; }
             if jt(jb(l_index < 0)) {
-                jr_println(jr_concat(jr_concat(jr_concat(jr_str("No such start: "), l_after), jr_str(" in: ")), SmallInsert__uget_string(this)));
+                jr_printlnF(jr_cbE(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "No such start: "), l_after), " in: "), SmallInsert__uget_string(this))));
                 if jexc != 0 { break; }
                 return 0;
             }
@@ -108,7 +109,7 @@ recursive fn SmallInsert__m_after_2__pSS(this: i64, p_text: i64, p_after: i64) -
             if jexc != 0 { break; }
             var l_idOutData: i64 = DataOutputStream__new_1(l_idFile);
             if jexc != 0 { break; }
-            jm_writeBytes_1__hS(l_idOutData, jr_concat(jr_concat(l_start, l_text), l_end));
+            jm_writeBytes_1__hS(l_idOutData, jr_cbE(jr_cbS(jr_cbS(jr_cbS(jr_cb(), l_start), l_text), l_end)));
             if jexc != 0 { break; }
             jm_close_0(l_idOutData);
             if jexc != 0 { break; }
@@ -139,7 +140,7 @@ recursive fn SmallInsert__m_atEnd_1__pS(this: i64, p_text: i64) -> i64 {
             if jexc != 0 { break; }
             var l_idOutData: i64 = DataOutputStream__new_1(l_idFile);
             if jexc != 0 { break; }
-            jm_writeBytes_1__hS(l_idOutData, jr_concat(SmallInsert__uget_string(this), l_text));
+            jm_writeBytes_1__hS(l_idOutData, jr_cbE(jr_cbS(jr_cbS(jr_cb(), SmallInsert__uget_string(this)), l_text)));
             if jexc != 0 { break; }
             return 1;
             break;

@@ -17,6 +17,7 @@
 
 // jclass GameMidlet extends ProgressMidlet implements CommandListener
 // jfield GameMidlet enumerationUtil basicColorFactory features midletStrings myCommandsFactory gameStrings gameAdStateFactory gameStateFactory tsUtil DISPLAYABLE COMMAND_NAME NO_COMMAND NO_DISPLAYABLE COMMAND_ACTION PAUSE_APP_BACKGROUND UN_PAUSE_APP_BACKGROUND aboutCommandProcessor webCommandProcessor gameMidletStateFactory gameStartTimeHelper fullScreenUtil debugInterface allbinaryGameCanvasRunnableInterface thread loadGameForm isFullScreen resized startedBefore
+// jrefs GameMidlet enumerationUtil basicColorFactory features midletStrings myCommandsFactory gameStrings gameAdStateFactory gameStateFactory tsUtil DISPLAYABLE COMMAND_NAME NO_COMMAND NO_DISPLAYABLE COMMAND_ACTION PAUSE_APP_BACKGROUND UN_PAUSE_APP_BACKGROUND aboutCommandProcessor webCommandProcessor gameMidletStateFactory gameStartTimeHelper fullScreenUtil debugInterface allbinaryGameCanvasRunnableInterface thread loadGameForm
 var GameMidlet__sinit: i64 = 0;
 recursive fn GameMidlet__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -314,27 +315,27 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                 jasg(l_label, jm_getLabel_0(l_command));
                 if jexc != 0 { break; }
             }
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameMidlet__uget_COMMAND_NAME(this)), l_label), GameMidlet__uget_DISPLAYABLE(this)), l_displayableAsString)), this, GameMidlet__uget_COMMAND_ACTION(this));
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), GameMidlet__uget_COMMAND_NAME(this)), l_label), GameMidlet__uget_DISPLAYABLE(this)), l_displayableAsString)), this, GameMidlet__uget_COMMAND_ACTION(this));
             if jexc != 0 { break; }
             var l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
             if jexc != 0 { break; }
             var l_allbinaryGameCanvasRunnableInterface: i64 = GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this);
             var l_gameCanvasRunnableInterface: i64 = l_allbinaryGameCanvasRunnableInterface;
-            let jcond_N106019: i64 = jb(l_command == jgetf_SHOW_GAME_CANVAS(l_gameCommandsFactory));
+            let jcond_N106020: i64 = jb(l_command == jgetf_SHOW_GAME_CANVAS(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N106019) {
-                let jcond_N114489: i64 = jb(jt(jb(jm_getCurrent_0(jm_getDisplay_0(this)) != l_gameCanvasRunnableInterface)) && jt(jb(jm_getType_0(l_allbinaryGameCanvasRunnableInterface) != jm_getType_0(NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()))));
+            if jt(jcond_N106020) {
+                let jcond_N114500: i64 = jb(jt(jb(jm_getCurrent_0(jm_getDisplay_0(this)) != l_gameCanvasRunnableInterface)) && jt(jb(jm_getType_0(l_allbinaryGameCanvasRunnableInterface) != jm_getType_0(NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()))));
                 if jexc != 0 { break; }
-                if jt(jcond_N114489) {
+                if jt(jcond_N114500) {
                     jm_setDisplay_1__hO(this, l_gameCanvasRunnableInterface);
                     if jexc != 0 { break; }
                 }
                 jm_unPauseAppBackground_1__hZ(this, 0);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106057: i64 = jb(l_command == jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory));
+            let jcond_N106058: i64 = jb(l_command == jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N106057) {
+            if jt(jcond_N106058) {
                 var l_menuListener: i64 = l_displayable;
                 jm_close_0(l_menuListener);
                 if jexc != 0 { break; }
@@ -343,36 +344,36 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                 jm_unPauseAppBackground_1__hZ(this, 0);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106095: i64 = jb(l_command == jgetf_EXIT_COMMAND(l_gameCommandsFactory));
+            let jcond_N106096: i64 = jb(l_command == jgetf_EXIT_COMMAND(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N106095) {
-                let jcond_N114139: i64 = jb(jm_size_0(jm_getEventListenerInterfaceListP_0(GameMidletEventHandler__s_getInstance_0())) == 0);
+            if jt(jcond_N106096) {
+                let jcond_N114149: i64 = jb(jm_size_0(jm_getEventListenerInterfaceListP_0(GameMidletEventHandler__s_getInstance_0())) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N114139) {
+                if jt(jcond_N114149) {
                     jm_exitProgress_1__hZ(this, 1);
                     if jexc != 0 { break; }
                 }
-                jm_fireEvent_1__hO(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())));
+                jm_fireEvent_1__hO(GameMidletEventHandler__s_getInstance_0(), jr_dropArg(DemoGameMidletEvent__new_2(this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0()))));
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106133: i64 = jb(l_command == jgetf_EXIT_WITHOUT_PROGRESS_COMMAND(l_gameCommandsFactory));
+            let jcond_N106134: i64 = jb(l_command == jgetf_EXIT_WITHOUT_PROGRESS_COMMAND(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N106133) {
+            if jt(jcond_N106134) {
                 jm_exitProgress_1__hZ(this, 0);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106171: i64 = jb((jt(jb(l_command == jgetf_START_COMMAND(l_gameCommandsFactory))) || jt(jb(l_command == jgetf_RESTART_COMMAND(l_gameCommandsFactory)))) || jt(jb(l_command == jgetf_CONTINUE_COMMAND(l_gameCommandsFactory))));
+            let jcond_N106172: i64 = jb((jt(jb(l_command == jgetf_START_COMMAND(l_gameCommandsFactory))) || jt(jb(l_command == jgetf_RESTART_COMMAND(l_gameCommandsFactory)))) || jt(jb(l_command == jgetf_CONTINUE_COMMAND(l_gameCommandsFactory))));
             if jexc != 0 { break; }
-            if jt(jcond_N106171) {
-                let jcond_N113587: i64 = jb(jt(jb(jm_getCurrentGameState_0(GameMidlet__uget_gameMidletStateFactory(this)) != jgetf_PLAYING_GAME_STATE(GameMidlet__uget_gameStateFactory(this)))) || jt(jb(l_command == jgetf_RESTART_COMMAND(l_gameCommandsFactory))));
+            if jt(jcond_N106172) {
+                let jcond_N113597: i64 = jb(jt(jb(jm_getCurrentGameState_0(GameMidlet__uget_gameMidletStateFactory(this)) != jgetf_PLAYING_GAME_STATE(GameMidlet__uget_gameStateFactory(this)))) || jt(jb(l_command == jgetf_RESTART_COMMAND(l_gameCommandsFactory))));
                 if jexc != 0 { break; }
-                if jt(jcond_N113587) {
-                    let jcond_N113749: i64 = jm_isTimeTNT_0(GameMidlet__uget_gameStartTimeHelper(this));
+                if jt(jcond_N113597) {
+                    let jcond_N113759: i64 = jm_isTimeTNT_0(GameMidlet__uget_gameStartTimeHelper(this));
                     if jexc != 0 { break; }
-                    if jt(jcond_N113749) {
-                        let jcond_N113850: i64 = jb(jt(jb(l_command == jgetf_START_COMMAND(l_gameCommandsFactory))) && jt(jm_isDemoLoading_0(this)));
+                    if jt(jcond_N113759) {
+                        let jcond_N113860: i64 = jb(jt(jb(l_command == jgetf_START_COMMAND(l_gameCommandsFactory))) && jt(jm_isDemoLoading_0(this)));
                         if jexc != 0 { break; }
-                        if jt(jcond_N113850) {
+                        if jt(jcond_N113860) {
                             jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jr_str("Trying to Start Game Before Loading Complete"), this, jgetf_COMMAND_ACTION(GameMidlet__uget_midletStrings(this)));
                             if jexc != 0 { break; }
                         } else {
@@ -391,18 +392,18 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                     if jexc != 0 { break; }
                 }
             } else {
-            let jcond_N106293: i64 = jb(l_command == jgetf_BUY_COMMAND(l_gameCommandsFactory));
+            let jcond_N106294: i64 = jb(l_command == jgetf_BUY_COMMAND(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N106293) {
+            if jt(jcond_N106294) {
                 var l_inApplicationPurchaseFactory: i64 = InApplicationPurchaseFactory__s_getInstance_0();
                 if jexc != 0 { break; }
                 var l_list: i64 = jm_getList_0(LockableFeatureFactory__s_getInstance_0());
                 if jexc != 0 { break; }
                 var l_lockableFeature: i64 = jm_get_1__hI(l_list, 0);
                 if jexc != 0 { break; }
-                let jcond_N113410: i64 = jb(jt(jb(jm_size_0(l_list) > 0)) && jt(jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature))));
+                let jcond_N113420: i64 = jb(jt(jb(jm_size_0(l_list) > 0)) && jt(jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature))));
                 if jexc != 0 { break; }
-                if jt(jcond_N113410) {
+                if jt(jcond_N113420) {
                     jm_purchase_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature);
                     if jexc != 0 { break; }
                 } else {
@@ -410,12 +411,12 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                     if jexc != 0 { break; }
                 }
             } else {
-            let jcond_N106331: i64 = jb(l_command == jgetf_QUIT_COMMAND(l_gameCommandsFactory));
+            let jcond_N106332: i64 = jb(l_command == jgetf_QUIT_COMMAND(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N106331) {
-                let jcond_N112963: i64 = jm_isTimeTNT_0(GameMidlet__uget_gameStartTimeHelper(this));
+            if jt(jcond_N106332) {
+                let jcond_N112973: i64 = jm_isTimeTNT_0(GameMidlet__uget_gameStartTimeHelper(this));
                 if jexc != 0 { break; }
-                if jt(jcond_N112963) {
+                if jt(jcond_N112973) {
                     if jt(jb(jisa(jclass(l_displayable), jcid_HighScoreTextBox))) {
                         var l_menuListener: i64 = l_displayable;
                         jm_close_0(l_menuListener);
@@ -429,29 +430,29 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                     if jexc != 0 { break; }
                 }
             } else {
-            let jcond_N106369: i64 = jb(l_command == jgetf_RESUME_COMMAND(GameMidlet__uget_myCommandsFactory(this)));
+            let jcond_N106370: i64 = jb(l_command == jgetf_RESUME_COMMAND(GameMidlet__uget_myCommandsFactory(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N106369) {
+            if jt(jcond_N106370) {
                 jm_unPauseAppBackground_1__hZ(this, 0);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106411: i64 = jb(l_command == jgetf_PAUSE_COMMAND(GameMidlet__uget_myCommandsFactory(this)));
+            let jcond_N106412: i64 = jb(l_command == jgetf_PAUSE_COMMAND(GameMidlet__uget_myCommandsFactory(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N106411) {
+            if jt(jcond_N106412) {
                 jm_pauseAppBackground_1__hZ(this, 0);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106453: i64 = jb(l_command == jgetf_SET_DISPLAYABLE(GameMidlet__uget_myCommandsFactory(this)));
+            let jcond_N106454: i64 = jb(l_command == jgetf_SET_DISPLAYABLE(GameMidlet__uget_myCommandsFactory(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N106453) {
+            if jt(jcond_N106454) {
                 jm_pauseAppBackground_1__hZ(this, 0);
                 if jexc != 0 { break; }
                 jm_setDisplay_1__hO(this, l_displayable);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106495: i64 = jb(l_command == jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory));
+            let jcond_N106496: i64 = jb(l_command == jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N106495) {
+            if jt(jcond_N106496) {
                 jm_pauseAppBackground_1__hZ(this, 0);
                 if jexc != 0 { break; }
                 var l_menuListener: i64 = l_displayable;
@@ -460,9 +461,9 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                 jm_setDisplay_1__hO(this, l_displayable);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106533: i64 = jb(l_command == jgetf_START_TRACE(l_gameCommandsFactory));
+            let jcond_N106534: i64 = jb(l_command == jgetf_START_TRACE(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N106533) {
+            if jt(jcond_N106534) {
                 jm_start_0(GameMidlet__uget_debugInterface(this));
                 if jexc != 0 { break; }
                 var l_gameCanvas: i64 = l_allbinaryGameCanvasRunnableInterface;
@@ -471,9 +472,9 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                 jm_removeCommand_1__hO(l_gameCanvas, jgetf_START_TRACE(l_gameCommandsFactory));
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106571: i64 = jb(l_command == jgetf_STOP_TRACE(l_gameCommandsFactory));
+            let jcond_N106572: i64 = jb(l_command == jgetf_STOP_TRACE(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N106571) {
+            if jt(jcond_N106572) {
                 jm_pauseAppBackground_1__hZ(this, 0);
                 if jexc != 0 { break; }
                 jm_stop_0(GameMidlet__uget_debugInterface(this));
@@ -486,18 +487,18 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                 jm_removeCommand_1__hO(l_gameCanvas, jgetf_STOP_TRACE(l_gameCommandsFactory));
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106609: i64 = jb(l_command == jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory));
+            let jcond_N106610: i64 = jb(l_command == jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N106609) {
+            if jt(jcond_N106610) {
                 var l_tempDisplayable: i64 = l_displayable;
                 if jt(jb(jisa(jclass(l_tempDisplayable), jcid_GameOptionsForm))) {
                     jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable);
                     if jexc != 0 { break; }
                 }
             } else {
-            let jcond_N106647: i64 = jb(l_command == GameInputMappingInstructionsCanvas__sget_DISPLAY());
+            let jcond_N106648: i64 = jb(l_command == GameInputMappingInstructionsCanvas__sget_DISPLAY());
             if jexc != 0 { break; }
-            if jt(jcond_N106647) {
+            if jt(jcond_N106648) {
                 var l_tempDisplayable: i64 = l_displayable;
                 if jt(jb(jisa(jclass(l_tempDisplayable), jcid_GameInputMappingCanvas))) {
                     var l_gameInputMappingCanvas: i64 = l_tempDisplayable;
@@ -507,9 +508,9 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                 jm_commandAction_2__hOO(this, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getInputMappingInstructionsCanvas_0(this));
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106684: i64 = jm_isHighScoreCommand_1__hO(HighScoreCommandsFactory__s_getInstance_0(), l_command);
+            let jcond_N106685: i64 = jm_isHighScoreCommand_1__hO(HighScoreCommandsFactory__s_getInstance_0(), l_command);
             if jexc != 0 { break; }
-            if jt(jcond_N106684) {
+            if jt(jcond_N106685) {
                 var l_tempDisplayable: i64 = l_displayable;
                 if jt(jb(jisa(jclass(l_tempDisplayable), jcid_HighScoresCanvas))) {
                     var l_highScoresCanvas: i64 = l_tempDisplayable;
@@ -517,36 +518,36 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                     if jexc != 0 { break; }
                 }
             } else {
-            let jcond_N106727: i64 = jb(l_command == jgetf_DISPLAY(HighScoreCommands__s_getInstance_0()));
+            let jcond_N106728: i64 = jb(l_command == jgetf_DISPLAY(HighScoreCommands__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N106727) {
+            if jt(jcond_N106728) {
                 jm_commandAction_2__hOO(this, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_createHighScoresCanvas_0(this));
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106774: i64 = jb(l_command == GameInputMappingInstructionsCanvas__sget_CLOSE());
+            let jcond_N106775: i64 = jb(l_command == GameInputMappingInstructionsCanvas__sget_CLOSE());
             if jexc != 0 { break; }
-            if jt(jcond_N106774) {
+            if jt(jcond_N106775) {
                 var l_menuListener: i64 = l_displayable;
                 jm_close_0(l_menuListener);
                 if jexc != 0 { break; }
                 jm_commandAction_2__hOO(this, GameInputMappingCanvas__sget_DISPLAY(), NullCanvas__sget_NULL_CANVAS());
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106811: i64 = jb(l_command == GameInputMappingCanvas__sget_DISPLAY());
+            let jcond_N106812: i64 = jb(l_command == GameInputMappingCanvas__sget_DISPLAY());
             if jexc != 0 { break; }
-            if jt(jcond_N106811) {
-                let jcond_N111396: i64 = J2MEUtil__s_isHTML_0();
+            if jt(jcond_N106812) {
+                let jcond_N111406: i64 = J2MEUtil__s_isHTML_0();
                 if jexc != 0 { break; }
-                if jt(jcond_N111396) {
+                if jt(jcond_N111406) {
                     jm_pauseAppBackground_1__hZ(this, 0);
                     if jexc != 0 { break; }
                 }
                 jm_commandAction_2__hOO(this, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getInputMappingCanvas_0(this));
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106848: i64 = jb(l_command == GameInputMappingCanvas__sget_DEFAULT());
+            let jcond_N106849: i64 = jb(l_command == GameInputMappingCanvas__sget_DEFAULT());
             if jexc != 0 { break; }
-            if jt(jcond_N106848) {
+            if jt(jcond_N106849) {
                 var l_tempDisplayable: i64 = l_displayable;
                 if jt(jb(jisa(jclass(l_tempDisplayable), jcid_GameInputMappingCanvas))) {
                     var l_gameInputMappingCanvas: i64 = l_tempDisplayable;
@@ -554,9 +555,9 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                     if jexc != 0 { break; }
                 }
             } else {
-            let jcond_N106885: i64 = jb(l_command == InGameOptionsForm__sget_DISPLAY());
+            let jcond_N106886: i64 = jb(l_command == InGameOptionsForm__sget_DISPLAY());
             if jexc != 0 { break; }
-            if jt(jcond_N106885) {
+            if jt(jcond_N106886) {
                 jm_pauseAppBackground_1__hZ(this, 0);
                 if jexc != 0 { break; }
                 var l_progressCanvas: i64 = ProgressCanvasFactory__s_getInstance_0();
@@ -567,7 +568,7 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                 if jexc != 0 { break; }
                 var l_inGameOptionsFormFactory: i64 = InGameOptionsFormFactory__s_getInstance_0();
                 if jexc != 0 { break; }
-                jm_init_5__hOOSOO(l_inGameOptionsFormFactory, this, InGameFeatures__new_0(), jr_str("Options In Game"), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager));
+                jm_init_5__hOOSOO(l_inGameOptionsFormFactory, this, jr_dropArg(InGameFeatures__new_0()), jr_str("Options In Game"), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager));
                 if jexc != 0 { break; }
                 var l_inGameOptionsForm: i64 = jm_get_0(l_inGameOptionsFormFactory);
                 if jexc != 0 { break; }
@@ -576,17 +577,17 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                 jm_commandAction_2__hOO(this, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), l_inGameOptionsForm);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106922: i64 = jb(l_command == InGameOptionsForm__sget_DEFAULT());
+            let jcond_N106923: i64 = jb(l_command == InGameOptionsForm__sget_DEFAULT());
             if jexc != 0 { break; }
-            if jt(jcond_N106922) {
+            if jt(jcond_N106923) {
                 var l_inGameOptionsForm: i64 = jm_get_0(InGameOptionsFormFactory__s_getInstance_0());
                 if jexc != 0 { break; }
                 jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106959: i64 = jb(l_command == jgetf_DISPLAY_OPTIONS(l_gameCommandsFactory));
+            let jcond_N106960: i64 = jb(l_command == jgetf_DISPLAY_OPTIONS(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N106959) {
+            if jt(jcond_N106960) {
                 AllBinaryMediaManager__s_setMuted_1__hZ(1);
                 if jexc != 0 { break; }
                 jm_stopAll_0(this);
@@ -602,39 +603,39 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                 jm_commandAction_2__hOO(this, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getGameOptionsForm_0(this));
                 if jexc != 0 { break; }
             } else {
-            let jcond_N106997: i64 = jb(l_command == jgetf_CLOSE_OPTIONS(l_gameCommandsFactory));
+            let jcond_N106998: i64 = jb(l_command == jgetf_CLOSE_OPTIONS(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N106997) {
+            if jt(jcond_N106998) {
                 jm_fireEvent_1__hZ(ResizableListenerHandler__s_getInstance_0(), 0);
                 if jexc != 0 { break; }
                 jm_commandAction_2__hOO(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory), l_displayable);
                 if jexc != 0 { break; }
-                var l_stringBuffer: i64 = StringMaker__new_0();
+                var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jr_str("Close isFullScreen/change: "));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Close isFullScreen/change: "));
                 if jexc != 0 { break; }
-                jm_appendboolean_1__hZ(l_stringBuffer, GameMidlet__uget_isFullScreen(this));
+                jown_stringBuffer = false; jm_appendboolean_1__hZ(l_stringBuffer, GameMidlet__uget_isFullScreen(this));
                 if jexc != 0 { break; }
-                jm_appendboolean_1__hZ(l_stringBuffer, jm_isScreenChange_1__hZ(GameMidlet__uget_fullScreenUtil(this), GameMidlet__uget_isFullScreen(this)));
+                jown_stringBuffer = false; jm_appendboolean_1__hZ(l_stringBuffer, jm_isScreenChange_1__hZ(GameMidlet__uget_fullScreenUtil(this), GameMidlet__uget_isFullScreen(this)));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jr_str(" isResized: "));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" isResized: "));
                 if jexc != 0 { break; }
-                jm_appendboolean_1__hZ(l_stringBuffer, jm_isResized_0(this));
+                jown_stringBuffer = false; jm_appendboolean_1__hZ(l_stringBuffer, jm_isResized_0(this));
                 if jexc != 0 { break; }
-                PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, GameMidlet__uget_COMMAND_ACTION(this));
+                jown_stringBuffer = false; PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, GameMidlet__uget_COMMAND_ACTION(this));
                 if jexc != 0 { break; }
-                let jcond_N110200: i64 = jb(jt(jm_isResized_0(this)) || jt(jm_isScreenChange_1__hZ(GameMidlet__uget_fullScreenUtil(this), GameMidlet__uget_isFullScreen(this))));
+                let jcond_N110209: i64 = jb(jt(jm_isResized_0(this)) || jt(jm_isScreenChange_1__hZ(GameMidlet__uget_fullScreenUtil(this), GameMidlet__uget_isFullScreen(this))));
                 if jexc != 0 { break; }
-                if jt(jcond_N110200) {
+                if jt(jcond_N110209) {
                     jm_updateFullScreen_0(this);
                     if jexc != 0 { break; }
                 }
                 AllBinaryMediaManager__s_setMuted_1__hZ(0);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N107035: i64 = jb(l_command == jgetf_DISPLAY_LOAD_FORM(l_gameCommandsFactory));
+            let jcond_N107036: i64 = jb(l_command == jgetf_DISPLAY_LOAD_FORM(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N107035) {
+            if jt(jcond_N107036) {
                 jm_pauseAppBackground_1__hZ(this, 0);
                 if jexc != 0 { break; }
                 var l_keyValuePersistance: i64 = GamePersistanceSingleton__s_getInstance_0();
@@ -643,9 +644,9 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                 if jexc != 0 { break; }
                 jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, GameMidlet__uget_abeClientInformation(this));
                 if jexc != 0 { break; }
-                let jcond_N109497: i64 = jb(jm_getLoadGameForm_0(this) == CommandForm__s_getNullCommandForm_0());
+                let jcond_N109498: i64 = jb(jm_getLoadGameForm_0(this) == CommandForm__s_getNullCommandForm_0());
                 if jexc != 0 { break; }
-                if jt(jcond_N109497) {
+                if jt(jcond_N109498) {
                     var l_layerManager: i64 = jm_createGameLayerManager_0(this);
                     if jexc != 0 { break; }
                     jm_setLoadGameForm_1__hO(this, LoadGameForm__new_4(this, jr_str("Load Game"), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)));
@@ -657,9 +658,9 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                 jm_commandAction_2__hOO(this, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getLoadGameForm_0(this));
                 if jexc != 0 { break; }
             } else {
-            let jcond_N107073: i64 = jb(l_command == jgetf_LOAD_FILE(l_gameCommandsFactory));
+            let jcond_N107074: i64 = jb(l_command == jgetf_LOAD_FILE(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N107073) {
+            if jt(jcond_N107074) {
                 var l_loadGameForm: i64 = jm_getLoadGameForm_0(this);
                 if jexc != 0 { break; }
                 var l_index: i64 = jm_getSelectedId_0(l_loadGameForm);
@@ -681,9 +682,9 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                     if jexc != 0 { break; }
                 }
             } else {
-            let jcond_N107111: i64 = jb(l_command == jgetf_DELETE_FILE(l_gameCommandsFactory));
+            let jcond_N107112: i64 = jb(l_command == jgetf_DELETE_FILE(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N107111) {
+            if jt(jcond_N107112) {
                 var l_loadGameForm: i64 = jm_getLoadGameForm_0(this);
                 if jexc != 0 { break; }
                 var l_index: i64 = jm_getSelectedText_0(l_loadGameForm);
@@ -701,9 +702,9 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                     if jexc != 0 { break; }
                 }
             } else {
-            let jcond_N107149: i64 = jb(l_command == jgetf_SAVE(l_gameCommandsFactory));
+            let jcond_N107150: i64 = jb(l_command == jgetf_SAVE(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N107149) {
+            if jt(jcond_N107150) {
                 var l_keyValuePersistance: i64 = GamePersistanceSingleton__s_getInstance_0();
                 if jexc != 0 { break; }
                 jm_pauseAppBackground_1__hZ(this, 0);
@@ -713,9 +714,9 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                 jm_unPauseAppBackground_1__hZ(this, 0);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N107187: i64 = jb(l_command == HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND());
+            let jcond_N107188: i64 = jb(l_command == HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND());
             if jexc != 0 { break; }
-            if jt(jcond_N107187) {
+            if jt(jcond_N107188) {
                 jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jr_str("Submitted Score"), this, GameMidlet__uget_COMMAND_ACTION(this));
                 if jexc != 0 { break; }
                 if jt(jb(jisa(jclass(l_displayable), jcid_HighScoreTextBox))) {
@@ -728,29 +729,29 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
                 jm_commandAction_2__hOO(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory), l_displayable);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N107224: i64 = jb(l_command == jgetf_DISPLAY_ABOUT(l_gameCommandsFactory));
+            let jcond_N107225: i64 = jb(l_command == jgetf_DISPLAY_ABOUT(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N107224) {
+            if jt(jcond_N107225) {
                 jm_process_3__hOOO(GameMidlet__uget_aboutCommandProcessor(this), this, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), jm_getAboutCanvas_0(this));
                 if jexc != 0 { break; }
             } else {
-            let jcond_N107262: i64 = jb(l_command == jgetf_OPEN_WEB_URL(l_gameCommandsFactory));
+            let jcond_N107263: i64 = jb(l_command == jgetf_OPEN_WEB_URL(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N107262) {
+            if jt(jcond_N107263) {
                 jm_process_3__hOOO(GameMidlet__uget_webCommandProcessor(this), this, jgetf_OPEN_WEB_URL(l_gameCommandsFactory), NullCanvas__sget_NULL_CANVAS());
                 if jexc != 0 { break; }
             } else {
-            let jcond_N107300: i64 = jb(l_command == jgetf_TOGGLE_KEYBOARD(l_gameCommandsFactory));
+            let jcond_N107301: i64 = jb(l_command == jgetf_TOGGLE_KEYBOARD(l_gameCommandsFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N107300) {
+            if jt(jcond_N107301) {
                 var l_virtualKeyboardEventHandler: i64 = VirtualKeyboardEventHandler__s_getInstance_0();
                 if jexc != 0 { break; }
                 jm_fireEvent_1__hO(l_virtualKeyboardEventHandler, jgetf_SHOW_EVENT(l_virtualKeyboardEventHandler));
                 if jexc != 0 { break; }
             } else {
-            let jcond_N107338: i64 = jb(jm_compareTo_2__hSS(GameMidlet__uget_tsUtil(this), jm_getLabel_0(l_command), jm_getLabel_0(jgetf_TOGGLE_FULLSCREEN(l_gameCommandsFactory))) == 0);
+            let jcond_N107339: i64 = jb(jm_compareTo_2__hSS(GameMidlet__uget_tsUtil(this), jm_getLabel_0(l_command), jm_getLabel_0(jgetf_TOGGLE_FULLSCREEN(l_gameCommandsFactory))) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N107338) {
+            if jt(jcond_N107339) {
                 var l_mainFeatureFactory: i64 = MainFeatureFactory__s_getInstance_0();
                 if jexc != 0 { break; }
                 var l_isFullScreen: i64 = jm_isFeature_1__hO(GameMidlet__uget_features(this), jgetf_FULL_SCREEN(l_mainFeatureFactory));
@@ -802,11 +803,11 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSO(GameMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(GameMidlet__uget_commonStrings(this))), jm_getLabel_0(l_command))), this, jgetf_COMMAND_ACTION(GameMidlet__uget_midletStrings(this)), l_e);
+            jm_put_4__hSOSO(GameMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_EXCEPTION_LABEL(GameMidlet__uget_commonStrings(this))), jm_getLabel_0(l_command))), this, jgetf_COMMAND_ACTION(GameMidlet__uget_midletStrings(this)), l_e);
             if jexc != 0 { return 0; }
-            let jcond_N114850: i64 = jb(l_command != jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0()));
+            let jcond_N114862: i64 = jb(l_command != jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N114850) {
+            if jt(jcond_N114862) {
                 jm_exitProgress_1__hZ(this, 0);
                 if jexc != 0 { return 0; }
             }
@@ -869,7 +870,7 @@ recursive fn GameMidlet__m_startGameCanvasRunnableInterface_0(this: i64) -> i64 
         if jexc != 0 { return 0; }
         GameMidlet__uset_thread(this, jm_getInstanceGameCanvasRunnable_1__hO(l_threadFactoryUtil, GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this)));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Thread Priority: ")), jm_getPriority_0(GameMidlet__uget_thread(this)))), this, jr_str("startGameCanvasRunnableInterface"));
+        jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Thread Priority: ")), jm_getPriority_0(GameMidlet__uget_thread(this)))), this, jr_str("startGameCanvasRunnableInterface"));
         if jexc != 0 { return 0; }
         jm_setThread_1__hO(GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this), GameMidlet__uget_thread(this));
         if jexc != 0 { return 0; }
@@ -888,10 +889,10 @@ recursive fn GameMidlet__m_stopGameCanvasRunnableInterface_0(this: i64) -> i64 {
         GameEventHandlerUtil__s_removeAllListeners_0();
         if jexc != 0 { return 0; }
         var l_gameCanvasRunnableInterface: i64 = GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this);
-        let jcond_N116604: i64 = jb(l_gameCanvasRunnableInterface != NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE());
+        let jcond_N116617: i64 = jb(l_gameCanvasRunnableInterface != NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE());
         if jexc != 0 { return 0; }
-        if jt(jcond_N116604) {
-            jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Set Running False: ")), jm_toString_0(l_gameCanvasRunnableInterface))), this, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this)));
+        if jt(jcond_N116617) {
+            jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Set Running False: ")), jm_toString_0(l_gameCanvasRunnableInterface))), this, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this)));
             if jexc != 0 { return 0; }
             jm_setRunning_1__hZ(l_gameCanvasRunnableInterface, 0);
             if jexc != 0 { return 0; }
@@ -903,9 +904,9 @@ recursive fn GameMidlet__m_stopGameCanvasRunnableInterface_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_progressCanvas: i64 = ProgressCanvasFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N116991: i64 = jm_isFeature_1__hO(GameMidlet__uget_features(this), jgetf_LOAD_ALL(MainFeatureFactory__s_getInstance_0()));
+        let jcond_N117005: i64 = jm_isFeature_1__hO(GameMidlet__uget_features(this), jgetf_LOAD_ALL(MainFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N116991) {
+        if jt(jcond_N117005) {
             jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str("Stopped Game Runnable"));
             if jexc != 0 { return 0; }
         } else {
@@ -957,16 +958,16 @@ recursive fn GameMidlet__m_getCurrentStateHashtable_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_hashtable: i64 = jm_createHashtable_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        let jcond_N118197: i64 = jb(GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this) != NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE());
+        let jcond_N118211: i64 = jb(GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this) != NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE());
         if jexc != 0 { return 0; }
-        if jt(jcond_N118197) {
+        if jt(jcond_N118211) {
             var l_currentHashtable: i64 = jm_getCurrentStateHashtable_0(GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this));
             if jexc != 0 { return 0; }
             var l_enumeration: i64 = jm_keys_0(l_currentHashtable);
             if jexc != 0 { return 0; }
             var l_key: i64 = 0;
             loop {
-                let jcond_N118540: i64 = jm_hasMoreElements_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration); if jexc != 0 || !jt(jcond_N118540) { break; }
+                let jcond_N118554: i64 = jm_hasMoreElements_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration); if jexc != 0 || !jt(jcond_N118554) { break; }
                 jasg(l_key, jm_nextElement_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration));
                 if jexc != 0 { break; }
                 jm_put_2__hOO(l_hashtable, l_key, jm_get_1__hO(l_currentHashtable, l_key));
@@ -1008,9 +1009,9 @@ recursive fn GameMidlet__m_isDemoLoading_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if jt(jb(jisa(jclass(l_displayable), jcid_DemoCanvas))) {
             var l_demoCanvas: i64 = l_displayable;
-            let jcond_N119134: i64 = jm_isDemoLoading_0(l_demoCanvas);
+            let jcond_N119148: i64 = jm_isDemoLoading_0(l_demoCanvas);
             if jexc != 0 { return 0; }
-            if jt(jcond_N119134) {
+            if jt(jcond_N119148) {
                 return 1;
             }
         }

@@ -19,7 +19,7 @@
 var UserRoleData__sinit: i64 = 0;
 var UserRoleData__sv_NAME: i64 = 0;
 recursive fn UserRoleData__sget_NAME() -> i64 { UserRoleData__clinit(); return UserRoleData__sv_NAME; }
-recursive fn UserRoleData__sset_NAME(v: i64) -> i64 { UserRoleData__clinit(); if jexc != 0 { return 0; } UserRoleData__sv_NAME = v; return v; }
+recursive fn UserRoleData__sset_NAME(v: i64) -> i64 { UserRoleData__clinit(); if jexc != 0 { return 0; } UserRoleData__sv_NAME = jr_rcSwap(UserRoleData__sv_NAME, v); return v; }
 recursive fn UserRoleData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UserRoleData__sinit == 2 { return jr_noClassDef("UserRoleData"); }
@@ -32,7 +32,7 @@ recursive fn UserRoleData__clinit() -> i64 {
 recursive fn UserRoleData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    UserRoleData__sv_NAME = jr_str("ROLE");
+    UserRoleData__sv_NAME = jr_rcSwap(UserRoleData__sv_NAME, jr_str("ROLE"));
     return 0;
 }
 recursive fn UserRoleData__initFields(this: i64) -> i64 {

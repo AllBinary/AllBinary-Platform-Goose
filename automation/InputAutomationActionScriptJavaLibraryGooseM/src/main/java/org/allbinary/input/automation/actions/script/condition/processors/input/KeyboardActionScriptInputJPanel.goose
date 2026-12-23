@@ -17,6 +17,7 @@
 
 // jclass KeyboardActionScriptInputJPanel extends JPanel
 // jfield KeyboardActionScriptInputJPanel logUtil commonStrings keyActionScriptInputInterface addKeyJLabel delayBetweenJLabel delayJTextField holdTimeJLabel inputAutomationTypeJComboBox inputTypeJLabel jLabel1 jPanel1 keyActionJButton keyActionJDialog keyIntegerJComboBox keyNameJComboBox normalJRadioButton okJButton pressJRadioButton releaseJRadioButton sequenceJRadioButton simultaneousJRadioButton testJLabel textJTextField timeJTextField titleJLabel
+// jrefs KeyboardActionScriptInputJPanel logUtil commonStrings keyActionScriptInputInterface addKeyJLabel delayBetweenJLabel delayJTextField holdTimeJLabel inputAutomationTypeJComboBox inputTypeJLabel jLabel1 jPanel1 keyActionJButton keyActionJDialog keyIntegerJComboBox keyNameJComboBox normalJRadioButton okJButton pressJRadioButton releaseJRadioButton sequenceJRadioButton simultaneousJRadioButton testJLabel textJTextField timeJTextField titleJLabel
 var KeyboardActionScriptInputJPanel__sinit: i64 = 0;
 recursive fn KeyboardActionScriptInputJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -336,9 +337,9 @@ recursive fn KeyboardActionScriptInputJPanel__m_prependText_1__pO(this: i64, p_i
     if jexc != 0 { return 0; }
     var l_integer: i64 = p_integer;
         if jt(jb(l_integer != 0)) {
-            var l_newKey: i64 = jr_concat(jr_concat(jr_str("&#"), jm_toString_0(l_integer)), jr_str(";"));
+            var l_newKey: i64 = jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "&#"), jm_toString_0(l_integer)), ";")); defer jr_free(l_newKey);
             if jexc != 0 { return 0; }
-            jm_setText_1__hS(KeyboardActionScriptInputJPanel__uget_textJTextField(this), jr_concat(l_newKey, jm_getText_0(KeyboardActionScriptInputJPanel__uget_textJTextField(this))));
+            jm_setText_1__hS(KeyboardActionScriptInputJPanel__uget_textJTextField(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_newKey), jm_getText_0(KeyboardActionScriptInputJPanel__uget_textJTextField(this)))));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -355,9 +356,9 @@ recursive fn KeyboardActionScriptInputJPanel__m_keyIntegerJComboBoxActionPerform
 recursive fn KeyboardActionScriptInputJPanel__m_sequenceJRadioButtonActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-        let jcond_N80402: i64 = jm_isSelected_0(KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton(this));
+        let jcond_N80403: i64 = jm_isSelected_0(KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N80402) {
+        if jt(jcond_N80403) {
             jm_setText_1__hS(KeyboardActionScriptInputJPanel__uget_delayJTextField(this), jgetf_ONE(CommonPhoneStrings__s_getInstance_0()));
             if jexc != 0 { return 0; }
             jm_setSelected_1__hZ(KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton(this), 0);
@@ -368,9 +369,9 @@ recursive fn KeyboardActionScriptInputJPanel__m_sequenceJRadioButtonActionPerfor
 recursive fn KeyboardActionScriptInputJPanel__m_simultaneousJRadioButtonActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-        let jcond_N80597: i64 = jm_isSelected_0(KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton(this));
+        let jcond_N80598: i64 = jm_isSelected_0(KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N80597) {
+        if jt(jcond_N80598) {
             jm_setText_1__hS(KeyboardActionScriptInputJPanel__uget_delayJTextField(this), jgetf_ZERO(CommonPhoneStrings__s_getInstance_0()));
             if jexc != 0 { return 0; }
             jm_setSelected_1__hZ(KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton(this), 0);
@@ -418,9 +419,9 @@ recursive fn KeyboardActionScriptInputJPanel__m_keyActionJButtonActionPerformed_
 recursive fn KeyboardActionScriptInputJPanel__m_normalJRadioButtonActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-        let jcond_N81326: i64 = jm_isSelected_0(KeyboardActionScriptInputJPanel__uget_normalJRadioButton(this));
+        let jcond_N81327: i64 = jm_isSelected_0(KeyboardActionScriptInputJPanel__uget_normalJRadioButton(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N81326) {
+        if jt(jcond_N81327) {
             jm_setNormal_0(KeyboardActionScriptInputJPanel__uget_keyActionScriptInputInterface(this));
             if jexc != 0 { return 0; }
             jm_setSelected_1__hZ(KeyboardActionScriptInputJPanel__uget_pressJRadioButton(this), 0);
@@ -433,9 +434,9 @@ recursive fn KeyboardActionScriptInputJPanel__m_normalJRadioButtonActionPerforme
 recursive fn KeyboardActionScriptInputJPanel__m_releaseJRadioButtonActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-        let jcond_N81510: i64 = jm_isSelected_0(KeyboardActionScriptInputJPanel__uget_releaseJRadioButton(this));
+        let jcond_N81511: i64 = jm_isSelected_0(KeyboardActionScriptInputJPanel__uget_releaseJRadioButton(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N81510) {
+        if jt(jcond_N81511) {
             jm_setRelease_1__hZ(KeyboardActionScriptInputJPanel__uget_keyActionScriptInputInterface(this), 1);
             if jexc != 0 { return 0; }
             jm_setPress_1__hZ(KeyboardActionScriptInputJPanel__uget_keyActionScriptInputInterface(this), 0);
@@ -450,9 +451,9 @@ recursive fn KeyboardActionScriptInputJPanel__m_releaseJRadioButtonActionPerform
 recursive fn KeyboardActionScriptInputJPanel__m_pressJRadioButtonActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-        let jcond_N81733: i64 = jm_isSelected_0(KeyboardActionScriptInputJPanel__uget_pressJRadioButton(this));
+        let jcond_N81734: i64 = jm_isSelected_0(KeyboardActionScriptInputJPanel__uget_pressJRadioButton(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N81733) {
+        if jt(jcond_N81734) {
             jm_setPress_1__hZ(KeyboardActionScriptInputJPanel__uget_keyActionScriptInputInterface(this), 1);
             if jexc != 0 { return 0; }
             jm_setRelease_1__hZ(KeyboardActionScriptInputJPanel__uget_keyActionScriptInputInterface(this), 0);
@@ -467,6 +468,7 @@ recursive fn KeyboardActionScriptInputJPanel__m_pressJRadioButtonActionPerformed
 
 // jclass KeyboardActionScriptInputJPanel_1 extends ActionListener
 // jfield KeyboardActionScriptInputJPanel_1 jouter
+// jrefs KeyboardActionScriptInputJPanel_1 jouter
 // jouter KeyboardActionScriptInputJPanel_1 KeyboardActionScriptInputJPanel
 fn KeyboardActionScriptInputJPanel_1__clinit() -> i64 { return 0; }
 recursive fn KeyboardActionScriptInputJPanel_1__initFields(this: i64) -> i64 {
@@ -492,6 +494,7 @@ recursive fn KeyboardActionScriptInputJPanel_1__m_actionPerformed_1__pO(this: i6
 
 // jclass KeyboardActionScriptInputJPanel_2 extends ActionListener
 // jfield KeyboardActionScriptInputJPanel_2 jouter
+// jrefs KeyboardActionScriptInputJPanel_2 jouter
 // jouter KeyboardActionScriptInputJPanel_2 KeyboardActionScriptInputJPanel
 fn KeyboardActionScriptInputJPanel_2__clinit() -> i64 { return 0; }
 recursive fn KeyboardActionScriptInputJPanel_2__initFields(this: i64) -> i64 {
@@ -517,6 +520,7 @@ recursive fn KeyboardActionScriptInputJPanel_2__m_actionPerformed_1__pO(this: i6
 
 // jclass KeyboardActionScriptInputJPanel_3 extends ActionListener
 // jfield KeyboardActionScriptInputJPanel_3 jouter
+// jrefs KeyboardActionScriptInputJPanel_3 jouter
 // jouter KeyboardActionScriptInputJPanel_3 KeyboardActionScriptInputJPanel
 fn KeyboardActionScriptInputJPanel_3__clinit() -> i64 { return 0; }
 recursive fn KeyboardActionScriptInputJPanel_3__initFields(this: i64) -> i64 {
@@ -542,6 +546,7 @@ recursive fn KeyboardActionScriptInputJPanel_3__m_actionPerformed_1__pO(this: i6
 
 // jclass KeyboardActionScriptInputJPanel_4 extends ActionListener
 // jfield KeyboardActionScriptInputJPanel_4 jouter
+// jrefs KeyboardActionScriptInputJPanel_4 jouter
 // jouter KeyboardActionScriptInputJPanel_4 KeyboardActionScriptInputJPanel
 fn KeyboardActionScriptInputJPanel_4__clinit() -> i64 { return 0; }
 recursive fn KeyboardActionScriptInputJPanel_4__initFields(this: i64) -> i64 {
@@ -567,6 +572,7 @@ recursive fn KeyboardActionScriptInputJPanel_4__m_actionPerformed_1__pO(this: i6
 
 // jclass KeyboardActionScriptInputJPanel_5 extends ActionListener
 // jfield KeyboardActionScriptInputJPanel_5 jouter
+// jrefs KeyboardActionScriptInputJPanel_5 jouter
 // jouter KeyboardActionScriptInputJPanel_5 KeyboardActionScriptInputJPanel
 fn KeyboardActionScriptInputJPanel_5__clinit() -> i64 { return 0; }
 recursive fn KeyboardActionScriptInputJPanel_5__initFields(this: i64) -> i64 {
@@ -592,6 +598,7 @@ recursive fn KeyboardActionScriptInputJPanel_5__m_actionPerformed_1__pO(this: i6
 
 // jclass KeyboardActionScriptInputJPanel_6 extends ActionListener
 // jfield KeyboardActionScriptInputJPanel_6 jouter
+// jrefs KeyboardActionScriptInputJPanel_6 jouter
 // jouter KeyboardActionScriptInputJPanel_6 KeyboardActionScriptInputJPanel
 fn KeyboardActionScriptInputJPanel_6__clinit() -> i64 { return 0; }
 recursive fn KeyboardActionScriptInputJPanel_6__initFields(this: i64) -> i64 {
@@ -617,6 +624,7 @@ recursive fn KeyboardActionScriptInputJPanel_6__m_actionPerformed_1__pO(this: i6
 
 // jclass KeyboardActionScriptInputJPanel_7 extends ActionListener
 // jfield KeyboardActionScriptInputJPanel_7 jouter
+// jrefs KeyboardActionScriptInputJPanel_7 jouter
 // jouter KeyboardActionScriptInputJPanel_7 KeyboardActionScriptInputJPanel
 fn KeyboardActionScriptInputJPanel_7__clinit() -> i64 { return 0; }
 recursive fn KeyboardActionScriptInputJPanel_7__initFields(this: i64) -> i64 {
@@ -642,6 +650,7 @@ recursive fn KeyboardActionScriptInputJPanel_7__m_actionPerformed_1__pO(this: i6
 
 // jclass KeyboardActionScriptInputJPanel_8 extends ActionListener
 // jfield KeyboardActionScriptInputJPanel_8 jouter
+// jrefs KeyboardActionScriptInputJPanel_8 jouter
 // jouter KeyboardActionScriptInputJPanel_8 KeyboardActionScriptInputJPanel
 fn KeyboardActionScriptInputJPanel_8__clinit() -> i64 { return 0; }
 recursive fn KeyboardActionScriptInputJPanel_8__initFields(this: i64) -> i64 {
@@ -667,6 +676,7 @@ recursive fn KeyboardActionScriptInputJPanel_8__m_actionPerformed_1__pO(this: i6
 
 // jclass KeyboardActionScriptInputJPanel_9 extends ActionListener
 // jfield KeyboardActionScriptInputJPanel_9 jouter
+// jrefs KeyboardActionScriptInputJPanel_9 jouter
 // jouter KeyboardActionScriptInputJPanel_9 KeyboardActionScriptInputJPanel
 fn KeyboardActionScriptInputJPanel_9__clinit() -> i64 { return 0; }
 recursive fn KeyboardActionScriptInputJPanel_9__initFields(this: i64) -> i64 {

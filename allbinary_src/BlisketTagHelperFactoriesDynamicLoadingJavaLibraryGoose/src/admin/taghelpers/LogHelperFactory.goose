@@ -19,10 +19,10 @@
 var LogHelperFactory__sinit: i64 = 0;
 var LogHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn LogHelperFactory__sget_CLASSNAME() -> i64 { LogHelperFactory__clinit(); return LogHelperFactory__sv_CLASSNAME; }
-recursive fn LogHelperFactory__sset_CLASSNAME(v: i64) -> i64 { LogHelperFactory__clinit(); if jexc != 0 { return 0; } LogHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn LogHelperFactory__sset_CLASSNAME(v: i64) -> i64 { LogHelperFactory__clinit(); if jexc != 0 { return 0; } LogHelperFactory__sv_CLASSNAME = jr_rcSwap(LogHelperFactory__sv_CLASSNAME, v); return v; }
 var LogHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn LogHelperFactory__sget_FACTORYNAME() -> i64 { LogHelperFactory__clinit(); return LogHelperFactory__sv_FACTORYNAME; }
-recursive fn LogHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { LogHelperFactory__clinit(); if jexc != 0 { return 0; } LogHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn LogHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { LogHelperFactory__clinit(); if jexc != 0 { return 0; } LogHelperFactory__sv_FACTORYNAME = jr_rcSwap(LogHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn LogHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LogHelperFactory__sinit == 2 { return jr_noClassDef("LogHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn LogHelperFactory__clinit() -> i64 {
 recursive fn LogHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    LogHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.LogHelper");
-    LogHelperFactory__sv_FACTORYNAME = jr_str("LogelperFactory");
+    LogHelperFactory__sv_CLASSNAME = jr_rcSwap(LogHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.LogHelper"));
+    LogHelperFactory__sv_FACTORYNAME = jr_rcSwap(LogHelperFactory__sv_FACTORYNAME, jr_str("LogelperFactory"));
     return 0;
 }
 recursive fn LogHelperFactory__initFields(this: i64) -> i64 {

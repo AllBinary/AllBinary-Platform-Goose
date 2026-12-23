@@ -17,6 +17,7 @@
 
 // jclass FormPlayerGameInputProcessor extends Processor
 // jfield FormPlayerGameInputProcessor playerGameInputCompositeInterface
+// jrefs FormPlayerGameInputProcessor playerGameInputCompositeInterface
 var FormPlayerGameInputProcessor__sinit: i64 = 0;
 recursive fn FormPlayerGameInputProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

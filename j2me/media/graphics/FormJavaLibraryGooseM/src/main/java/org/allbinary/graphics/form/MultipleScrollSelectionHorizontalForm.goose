@@ -3,6 +3,7 @@
 
 // jclass MultipleScrollSelectionHorizontalForm extends ScrollSelectionForm implements UpdateMyFontInterface
 // jfield MultipleScrollSelectionHorizontalForm rectPaintable multipleScrollSelectionHorizontalFormTypeItemIndexPaintable backgroundColor myFontProcessor logged fontHeight
+// jrefs MultipleScrollSelectionHorizontalForm rectPaintable multipleScrollSelectionHorizontalFormTypeItemIndexPaintable myFontProcessor
 var MultipleScrollSelectionHorizontalForm__sinit: i64 = 0;
 recursive fn MultipleScrollSelectionHorizontalForm__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -196,7 +197,7 @@ recursive fn MultipleScrollSelectionHorizontalForm__m_paint_1__pO(this: i64, p_g
                     if jt(MultipleScrollSelectionHorizontalForm__uget_logged(this)) {
                     } else {
                         MultipleScrollSelectionHorizontalForm__uset_logged(this, 1);
-                        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("painting beyond maxx: ")), jm_getMaxX_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)))), this, jgetf_PAINT(MultipleScrollSelectionHorizontalForm__uget_canvasStrings(this)));
+                        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("painting beyond maxx: ")), jm_getMaxX_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)))), this, jgetf_PAINT(MultipleScrollSelectionHorizontalForm__uget_canvasStrings(this)));
                         if jexc != 0 { break; }
                     }
                 }
@@ -209,7 +210,7 @@ recursive fn MultipleScrollSelectionHorizontalForm__m_paint_1__pO(this: i64, p_g
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(MultipleScrollSelectionHorizontalForm__uget_commonStrings(this)), this, jgetf_PAINT(MultipleScrollSelectionHorizontalForm__uget_canvasStrings(this)));
             if jexc != 0 { return 0; }
         }

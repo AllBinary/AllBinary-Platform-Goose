@@ -17,6 +17,7 @@
 
 // jclass MotionRectanglesImageInputOutput extends Object implements ImageIOInterface
 // jfield MotionRectanglesImageInputOutput logUtil NUMBER_OF_IMAGES
+// jrefs MotionRectanglesImageInputOutput logUtil
 var MotionRectanglesImageInputOutput__sinit: i64 = 0;
 recursive fn MotionRectanglesImageInputOutput__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -79,7 +80,7 @@ recursive fn MotionRectanglesImageInputOutput__m_save_1__pO(this: i64, p_frame: 
             jm_save_2__hOO(this, l_motionRectangles, l_frame);
             if jexc != 0 { return 0; }
         } else {
-            jm_putF_3__hSOS(MotionRectanglesImageInputOutput__uget_logUtil(this), jr_concat(jr_str("No Motion Rectangle Results for Frame: "), jr_strOf(l_frame)), this, jgetf_SAVE(l_commonStrings));
+            jm_putF_3__hSOS(MotionRectanglesImageInputOutput__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "No Motion Rectangle Results for Frame: "), l_frame))), this, jgetf_SAVE(l_commonStrings));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -100,35 +101,35 @@ recursive fn MotionRectanglesImageInputOutput__m_save_2__pOO(this: i64, p_motion
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_filePathStringBuffer, jm_getName_0(l_motionRectangles));
         if jexc != 0 { return 0; }
-        var l_filePathStringBuffer1: i64 = StringMaker__new_0();
+        var l_filePathStringBuffer1: i64 = StringMaker__new_0(); var jown_filePathStringBuffer1: bool = true; defer jr_freeIf(l_filePathStringBuffer1, jown_filePathStringBuffer1);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_filePathStringBuffer1, jm_toString_0(l_filePathStringBuffer));
+        jown_filePathStringBuffer1 = false; jm_append_1__hS(l_filePathStringBuffer1, jm_toString_0(l_filePathStringBuffer));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_filePathStringBuffer1, jr_str("_1"));
+        jown_filePathStringBuffer1 = false; jm_append_1__hS(l_filePathStringBuffer1, jr_str("_1"));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_filePathStringBuffer1, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0())));
+        jown_filePathStringBuffer1 = false; jm_append_1__hS(l_filePathStringBuffer1, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0())));
         if jexc != 0 { return 0; }
-        var l_filePathStringBuffer2: i64 = StringMaker__new_0();
+        var l_filePathStringBuffer2: i64 = StringMaker__new_0(); var jown_filePathStringBuffer2: bool = true; defer jr_freeIf(l_filePathStringBuffer2, jown_filePathStringBuffer2);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_filePathStringBuffer2, jm_toString_0(l_filePathStringBuffer));
+        jown_filePathStringBuffer2 = false; jm_append_1__hS(l_filePathStringBuffer2, jm_toString_0(l_filePathStringBuffer));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_filePathStringBuffer2, jr_str("_2"));
+        jown_filePathStringBuffer2 = false; jm_append_1__hS(l_filePathStringBuffer2, jr_str("_2"));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_filePathStringBuffer2, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0())));
+        jown_filePathStringBuffer2 = false; jm_append_1__hS(l_filePathStringBuffer2, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0())));
         if jexc != 0 { return 0; }
-        var l_filePathStringBuffer3: i64 = StringMaker__new_0();
+        var l_filePathStringBuffer3: i64 = StringMaker__new_0(); var jown_filePathStringBuffer3: bool = true; defer jr_freeIf(l_filePathStringBuffer3, jown_filePathStringBuffer3);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_filePathStringBuffer3, jm_toString_0(l_filePathStringBuffer));
+        jown_filePathStringBuffer3 = false; jm_append_1__hS(l_filePathStringBuffer3, jm_toString_0(l_filePathStringBuffer));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_filePathStringBuffer3, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0())));
+        jown_filePathStringBuffer3 = false; jm_append_1__hS(l_filePathStringBuffer3, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0())));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(MotionRectanglesImageInputOutput__uget_logUtil(this), jr_concat(jr_str("Motion Image File Path 1: "), jm_toString_0(l_filePathStringBuffer1)), this, jgetf_SAVE(l_commonStrings));
+        jown_filePathStringBuffer1 = false; jm_putF_3__hSOS(MotionRectanglesImageInputOutput__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Motion Image File Path 1: "), jm_toString_0(l_filePathStringBuffer1)))), this, jgetf_SAVE(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(MotionRectanglesImageInputOutput__uget_logUtil(this), jr_concat(jr_str("Motion Image File Path 2: "), jm_toString_0(l_filePathStringBuffer2)), this, jgetf_SAVE(l_commonStrings));
+        jown_filePathStringBuffer2 = false; jm_putF_3__hSOS(MotionRectanglesImageInputOutput__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Motion Image File Path 2: "), jm_toString_0(l_filePathStringBuffer2)))), this, jgetf_SAVE(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(MotionRectanglesImageInputOutput__uget_logUtil(this), jr_concat(jr_str("Motion Image File Path 2: "), jm_toString_0(l_filePathStringBuffer3)), this, jgetf_SAVE(l_commonStrings));
+        jown_filePathStringBuffer3 = false; jm_putF_3__hSOS(MotionRectanglesImageInputOutput__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Motion Image File Path 2: "), jm_toString_0(l_filePathStringBuffer3)))), this, jgetf_SAVE(l_commonStrings));
         if jexc != 0 { return 0; }
-        var l_bufferedImageCacheables: i64 = jr_newArray(MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this));
+        var l_bufferedImageCacheables: i64 = jr_newArrayR(MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this)); defer jr_free(l_bufferedImageCacheables);
         if jexc != 0 { return 0; }
         var l_imageComparisonInfo: i64 = jm_getImageComparisonResult_0(l_motionRectangles);
         if jexc != 0 { return 0; }
@@ -140,12 +141,12 @@ recursive fn MotionRectanglesImageInputOutput__m_save_2__pOO(this: i64, p_motion
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73157 = true;
+            var jfirst_N73180 = true;
             loop {
-                if !jfirst_N73157 {
+                if !jfirst_N73180 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73157 = false;
+                jfirst_N73180 = false;
                 if !jt(jb(l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this))) { break; }
             jr_aset(l_bufferedImageCacheables, l_index, jm_remove_1__hO(l_poolInterface, l_bufferedImageInfo));
             if jexc != 0 { break; }
@@ -158,17 +159,17 @@ recursive fn MotionRectanglesImageInputOutput__m_save_2__pOO(this: i64, p_motion
             jm_setData_1__hO(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 1)), jm_getData_0(jr_aget(jm_getBufferedImages_0(l_imageComparisonInfo), 1)));
             if jexc != 0 { return 0; }
         }
-        var l_bufferedImageGraphicsArray: i64 = 0;
-        jasg(l_bufferedImageGraphicsArray, jr_newArray(MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this)));
+        var l_bufferedImageGraphicsArray: i64 = 0; defer jr_free(l_bufferedImageGraphicsArray);
+        jr_freeStore(l_bufferedImageGraphicsArray, jr_newArrayR(MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this)));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73632 = true;
+            var jfirst_N73659 = true;
             loop {
-                if !jfirst_N73632 {
+                if !jfirst_N73659 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73632 = false;
+                jfirst_N73659 = false;
                 if !jt(jb(l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this))) { break; }
             jr_aset(l_bufferedImageGraphicsArray, l_index, jm_getGraphics_0(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, l_index))));
             if jexc != 0 { break; }
@@ -181,12 +182,12 @@ recursive fn MotionRectanglesImageInputOutput__m_save_2__pOO(this: i64, p_motion
         if jexc != 0 { return 0; }
         if true {
             var l_index2: i64 = 0;
-            var jfirst_N73908 = true;
+            var jfirst_N73935 = true;
             loop {
-                if !jfirst_N73908 {
+                if !jfirst_N73935 {
                     l_index2 = ji(l_index2 + 1);
                 }
-                jfirst_N73908 = false;
+                jfirst_N73935 = false;
                 if !jt(jb(l_index2 < l_size)) { break; }
             var l_motionRectangle: i64 = jm_get_1__hI(l_rectangelList, l_index2);
             if jexc != 0 { break; }
@@ -194,12 +195,12 @@ recursive fn MotionRectanglesImageInputOutput__m_save_2__pOO(this: i64, p_motion
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N74042 = true;
+                var jfirst_N74069 = true;
                 loop {
-                    if !jfirst_N74042 {
+                    if !jfirst_N74069 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N74042 = false;
+                    jfirst_N74069 = false;
                     if !jt(jb(l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this))) { break; }
                 jm_setColor_1__hO(jr_aget(l_bufferedImageGraphicsArray, l_index), Color__sget_ORANGE());
                 if jexc != 0 { break; }
@@ -214,13 +215,13 @@ recursive fn MotionRectanglesImageInputOutput__m_save_2__pOO(this: i64, p_motion
         var l_imagePersistanceUtil: i64 = ImagePersistanceUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         if jt(jb(MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this) > 1)) {
-            jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer1), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 1)));
+            jown_filePathStringBuffer1 = false; jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer1), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 1)));
             if jexc != 0 { return 0; }
         }
-        jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer2), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 0)));
+        jown_filePathStringBuffer2 = false; jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer2), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 0)));
         if jexc != 0 { return 0; }
         if jt(jb(MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this) > 2)) {
-            jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer3), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 2)));
+            jown_filePathStringBuffer3 = false; jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer3), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 2)));
             if jexc != 0 { return 0; }
         }
     return 0;

@@ -17,6 +17,7 @@
 
 // jclass GamePerformanceInitUpdatePaintable extends InitUpdatePaintable implements UpdateMyFontInterface
 // jfield GamePerformanceInitUpdatePaintable halfHeight yArray myFontProcessor baseRefreshHelperCharArray defaultStringWidth RED
+// jrefs GamePerformanceInitUpdatePaintable yArray myFontProcessor baseRefreshHelperCharArray
 var GamePerformanceInitUpdatePaintable__sinit: i64 = 0;
 recursive fn GamePerformanceInitUpdatePaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

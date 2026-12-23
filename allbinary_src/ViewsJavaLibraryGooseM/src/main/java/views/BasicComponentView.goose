@@ -17,6 +17,7 @@
 
 // jclass BasicComponentView extends Object implements TransformInterface
 // jfield BasicComponentView logUtil commonStrings abeClientInformation transformDocumentInterface transformInfoInterface NO_TYPE
+// jrefs BasicComponentView logUtil commonStrings abeClientInformation transformDocumentInterface transformInfoInterface
 var BasicComponentView__sinit: i64 = 0;
 recursive fn BasicComponentView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -52,7 +53,7 @@ recursive fn BasicComponentView__init_1(this: i64, p_transformInfoInterface: i64
         let jcond_N72312: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N72312) {
-            jm_putF_3__hSOS(BasicComponentView__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(BasicComponentView__uget_commonStrings(this)));
+            jm_putF_3__hSOS(BasicComponentView__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "View Name: "), jm_getName_0(l_transformInfoInterface)))), this, jgetf_CONSTRUCTOR(BasicComponentView__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
         jm_setTransformInfoInterface_1__hO(this, l_transformInfoInterface);
@@ -127,9 +128,9 @@ recursive fn BasicComponentView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73469: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73470: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73469) {
+            if jt(jcond_N73470) {
                 jm_put_4__hSOSO(BasicComponentView__uget_logUtil(this), jgetf_EXCEPTION(BasicComponentView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

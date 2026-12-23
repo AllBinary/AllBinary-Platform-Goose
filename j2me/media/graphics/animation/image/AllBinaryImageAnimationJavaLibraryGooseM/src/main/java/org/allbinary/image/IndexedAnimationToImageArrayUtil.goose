@@ -56,7 +56,7 @@ recursive fn IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width: i6
     var l_sequentialAnimationInterface: i64 = p_sequentialAnimationInterface;
         var l_size: i64 = jm_getAnimationSize_0(l_sequentialAnimationInterface);
         if jexc != 0 { return 0; }
-        var l_imageArray: i64 = jr_newArray(l_size);
+        var l_imageArray: i64 = jr_newArrayR(l_size);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;

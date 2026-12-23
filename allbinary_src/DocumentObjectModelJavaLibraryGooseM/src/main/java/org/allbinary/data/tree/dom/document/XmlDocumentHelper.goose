@@ -17,10 +17,11 @@
 
 // jclass XmlDocumentHelper extends Object
 // jfield XmlDocumentHelper logUtil INDENT_NUMBER indent ignoreDeclaration
+// jrefs XmlDocumentHelper logUtil INDENT_NUMBER
 var XmlDocumentHelper__sinit: i64 = 0;
 var XmlDocumentHelper__sv_instance: i64 = 0;
 recursive fn XmlDocumentHelper__sget_instance() -> i64 { XmlDocumentHelper__clinit(); return XmlDocumentHelper__sv_instance; }
-recursive fn XmlDocumentHelper__sset_instance(v: i64) -> i64 { XmlDocumentHelper__clinit(); if jexc != 0 { return 0; } XmlDocumentHelper__sv_instance = v; return v; }
+recursive fn XmlDocumentHelper__sset_instance(v: i64) -> i64 { XmlDocumentHelper__clinit(); if jexc != 0 { return 0; } XmlDocumentHelper__sv_instance = jr_rcSwap(XmlDocumentHelper__sv_instance, v); return v; }
 recursive fn XmlDocumentHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if XmlDocumentHelper__sinit == 2 { return jr_noClassDef("XmlDocumentHelper"); }
@@ -33,7 +34,7 @@ recursive fn XmlDocumentHelper__clinit() -> i64 {
 recursive fn XmlDocumentHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = XmlDocumentHelper__new_0(); if jexc != 0 { return 0; } XmlDocumentHelper__sv_instance = jv; }
+    if true { let jv: i64 = XmlDocumentHelper__new_0(); if jexc != 0 { return 0; } XmlDocumentHelper__sv_instance = jr_rcSwap(XmlDocumentHelper__sv_instance, jv); }
     return 0;
 }
 recursive fn XmlDocumentHelper__initFields(this: i64) -> i64 {
@@ -89,7 +90,7 @@ recursive fn XmlDocumentHelper__m_createTransformer_2__pIZ(this: i64, p_indent: 
         }
         if jexc != 0 && (jr_catch(jcid_IllegalArgumentException)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
         }
         if jexc != 0 { return 0; }
         var l_transformer: i64 = jm_newTransformer_0(l_transformerFactory);

@@ -17,6 +17,7 @@
 
 // jclass TenderType extends Object
 // jfield TenderType name
+// jrefs TenderType name
 var TenderType__sinit: i64 = 0;
 recursive fn TenderType__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -65,6 +66,7 @@ recursive fn TenderType__m_isEqual_1__pO(this: i64, p_tenderType: i64) -> i64 {
         }
     return 0;
 }
+// jnothis TenderType__m_toString_0
 recursive fn TenderType__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return TenderType__uget_name(this);

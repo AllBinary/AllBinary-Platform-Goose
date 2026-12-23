@@ -17,10 +17,11 @@
 
 // jclass WaypointBase extends Object implements EventListenerInterface
 // jfield WaypointBase connectedWaypointList sound allBinaryGameLayerManagerP
+// jrefs WaypointBase connectedWaypointList sound allBinaryGameLayerManagerP
 var WaypointBase__sinit: i64 = 0;
 var WaypointBase__sv_NULL_WAYPOINT_BASE: i64 = 0;
 recursive fn WaypointBase__sget_NULL_WAYPOINT_BASE() -> i64 { WaypointBase__clinit(); return WaypointBase__sv_NULL_WAYPOINT_BASE; }
-recursive fn WaypointBase__sset_NULL_WAYPOINT_BASE(v: i64) -> i64 { WaypointBase__clinit(); if jexc != 0 { return 0; } WaypointBase__sv_NULL_WAYPOINT_BASE = v; return v; }
+recursive fn WaypointBase__sset_NULL_WAYPOINT_BASE(v: i64) -> i64 { WaypointBase__clinit(); if jexc != 0 { return 0; } WaypointBase__sv_NULL_WAYPOINT_BASE = jr_rcSwap(WaypointBase__sv_NULL_WAYPOINT_BASE, v); return v; }
 recursive fn WaypointBase__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if WaypointBase__sinit == 2 { return jr_noClassDef("WaypointBase"); }
@@ -33,7 +34,7 @@ recursive fn WaypointBase__clinit() -> i64 {
 recursive fn WaypointBase__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = WaypointBase__new_1(NoSound__s_getInstance_0()); if jexc != 0 { return 0; } WaypointBase__sv_NULL_WAYPOINT_BASE = jv; }
+    if true { let jv: i64 = WaypointBase__new_1(NoSound__s_getInstance_0()); if jexc != 0 { return 0; } WaypointBase__sv_NULL_WAYPOINT_BASE = jr_rcSwap(WaypointBase__sv_NULL_WAYPOINT_BASE, jv); }
     return 0;
 }
 recursive fn WaypointBase__initFields(this: i64) -> i64 {

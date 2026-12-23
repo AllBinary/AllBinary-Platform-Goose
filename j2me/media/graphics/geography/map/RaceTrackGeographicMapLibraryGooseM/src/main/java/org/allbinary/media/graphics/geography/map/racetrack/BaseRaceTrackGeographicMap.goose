@@ -17,6 +17,7 @@
 
 // jclass BaseRaceTrackGeographicMap extends BasicGeographicMap implements RaceTrackGeographicMapInterface
 // jfield BaseRaceTrackGeographicMap logUtil raceTrackInfo raceTrackData miniGeographicMap
+// jrefs BaseRaceTrackGeographicMap logUtil raceTrackInfo raceTrackData miniGeographicMap
 var BaseRaceTrackGeographicMap__sinit: i64 = 0;
 recursive fn BaseRaceTrackGeographicMap__clinit() -> i64 {
     if jexc != 0 { return 0; }

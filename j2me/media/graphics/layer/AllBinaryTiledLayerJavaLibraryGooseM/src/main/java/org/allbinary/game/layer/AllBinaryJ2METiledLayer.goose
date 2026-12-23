@@ -17,6 +17,7 @@
 
 // jclass AllBinaryJ2METiledLayer extends AllBinaryTiledLayer
 // jfield AllBinaryJ2METiledLayer tiledLayerP debugColor font2
+// jrefs AllBinaryJ2METiledLayer tiledLayerP font2
 var AllBinaryJ2METiledLayer__sinit: i64 = 0;
 recursive fn AllBinaryJ2METiledLayer__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -95,28 +96,28 @@ recursive fn AllBinaryJ2METiledLayer__m_paintDebug_1__pO(this: i64, p_graphics: 
         if jexc != 0 { return 0; }
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_stringMaker: i64 = StringMaker__new_0();
+        var l_stringMaker: i64 = StringMaker__new_0(); var jown_stringMaker: bool = true; defer jr_freeIf(l_stringMaker, jown_stringMaker);
         if jexc != 0 { return 0; }
         if true {
             var l_rowIndex: i64 = l_firstRow;
-            var jfirst_N70677 = true;
+            var jfirst_N70679 = true;
             loop {
-                if !jfirst_N70677 {
+                if !jfirst_N70679 {
                     l_rowIndex = ji(l_rowIndex + 1);
                     l_y = ji(l_y + l_tileHeight);
                 }
-                jfirst_N70677 = false;
+                jfirst_N70679 = false;
                 if !jt(jb(l_rowIndex < l_totalRows)) { break; }
             l_x = l_x0;
             if true {
                 var l_columnIndex: i64 = l_firstColumn;
-                var jfirst_N70713 = true;
+                var jfirst_N70715 = true;
                 loop {
-                    if !jfirst_N70713 {
+                    if !jfirst_N70715 {
                         l_columnIndex = ji(l_columnIndex + 1);
                         l_x = ji(l_x + l_tileWidth);
                     }
-                    jfirst_N70713 = false;
+                    jfirst_N70715 = false;
                     if !jt(jb(l_columnIndex < l_totalColumns)) { break; }
                 jasg(l_tile, jm_getCell_2__hII(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_columnIndex, l_rowIndex));
                 if jexc != 0 { break; }
@@ -128,9 +129,9 @@ recursive fn AllBinaryJ2METiledLayer__m_paintDebug_1__pO(this: i64, p_graphics: 
                     continue;
                 }
                 l_tile = ji(l_tile - 1);
-                jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
+                jown_stringMaker = false; jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
                 if jexc != 0 { break; }
-                jm_drawString_4__hSIII(l_graphics, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_columnIndex), jgetf_COMMA(l_commonSeps)), l_rowIndex), jgetf_COLON(l_commonSeps)), l_tile)), ji(l_x + 5), ji(l_y + 10), 0);
+                jown_stringMaker = false; jm_drawString_4__hSIII(l_graphics, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_columnIndex), jgetf_COMMA(l_commonSeps)), l_rowIndex), jgetf_COLON(l_commonSeps)), l_tile)), ji(l_x + 5), ji(l_y + 10), 0);
                 if jexc != 0 { break; }
                 }
             }

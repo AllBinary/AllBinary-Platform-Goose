@@ -19,7 +19,7 @@
 var GenericProfileActionScriptConditionData__sinit: i64 = 0;
 var GenericProfileActionScriptConditionData__sv_NAME: i64 = 0;
 recursive fn GenericProfileActionScriptConditionData__sget_NAME() -> i64 { GenericProfileActionScriptConditionData__clinit(); return GenericProfileActionScriptConditionData__sv_NAME; }
-recursive fn GenericProfileActionScriptConditionData__sset_NAME(v: i64) -> i64 { GenericProfileActionScriptConditionData__clinit(); if jexc != 0 { return 0; } GenericProfileActionScriptConditionData__sv_NAME = v; return v; }
+recursive fn GenericProfileActionScriptConditionData__sset_NAME(v: i64) -> i64 { GenericProfileActionScriptConditionData__clinit(); if jexc != 0 { return 0; } GenericProfileActionScriptConditionData__sv_NAME = jr_rcSwap(GenericProfileActionScriptConditionData__sv_NAME, v); return v; }
 recursive fn GenericProfileActionScriptConditionData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GenericProfileActionScriptConditionData__sinit == 2 { return jr_noClassDef("GenericProfileActionScriptConditionData"); }
@@ -32,7 +32,7 @@ recursive fn GenericProfileActionScriptConditionData__clinit() -> i64 {
 recursive fn GenericProfileActionScriptConditionData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    GenericProfileActionScriptConditionData__sv_NAME = jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_IF_NAME");
+    GenericProfileActionScriptConditionData__sv_NAME = jr_rcSwap(GenericProfileActionScriptConditionData__sv_NAME, jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_IF_NAME"));
     return 0;
 }
 recursive fn GenericProfileActionScriptConditionData__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass BillingAddressesEntity extends StreetAddressesEntity
 // jfield BillingAddressesEntity TABLENAME
+// jrefs BillingAddressesEntity TABLENAME
 var BillingAddressesEntity__sinit: i64 = 0;
 recursive fn BillingAddressesEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }

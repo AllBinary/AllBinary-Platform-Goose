@@ -17,10 +17,11 @@
 
 // jclass Driver extends Object
 // jfield Driver turnSpeed trackPathSelectionSkill aggression
+// jrefs Driver turnSpeed trackPathSelectionSkill aggression
 var Driver__sinit: i64 = 0;
 var Driver__sv_NULL_DRIVER: i64 = 0;
 recursive fn Driver__sget_NULL_DRIVER() -> i64 { Driver__clinit(); return Driver__sv_NULL_DRIVER; }
-recursive fn Driver__sset_NULL_DRIVER(v: i64) -> i64 { Driver__clinit(); if jexc != 0 { return 0; } Driver__sv_NULL_DRIVER = v; return v; }
+recursive fn Driver__sset_NULL_DRIVER(v: i64) -> i64 { Driver__clinit(); if jexc != 0 { return 0; } Driver__sv_NULL_DRIVER = jr_rcSwap(Driver__sv_NULL_DRIVER, v); return v; }
 recursive fn Driver__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if Driver__sinit == 2 { return jr_noClassDef("Driver"); }
@@ -33,7 +34,7 @@ recursive fn Driver__clinit() -> i64 {
 recursive fn Driver__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = Driver__new_3(jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0), Aggression__new_3(jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0))); if jexc != 0 { return 0; } Driver__sv_NULL_DRIVER = jv; }
+    if true { let jv: i64 = Driver__new_3(jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0), Aggression__new_3(jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0))); if jexc != 0 { return 0; } Driver__sv_NULL_DRIVER = jr_rcSwap(Driver__sv_NULL_DRIVER, jv); }
     return 0;
 }
 recursive fn Driver__initFields(this: i64) -> i64 {

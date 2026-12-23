@@ -17,19 +17,20 @@
 
 // jclass BasePatrolAI extends BasicAI
 // jfield BasePatrolAI maxDistance currentDistance xTotalDistance lastKeyDirection keyDirection
+// jrefs BasePatrolAI maxDistance
 var BasePatrolAI__sinit: i64 = 0;
 var BasePatrolAI__sv_MAX_DISTANCE: i64 = 0;
 recursive fn BasePatrolAI__sget_MAX_DISTANCE() -> i64 { BasePatrolAI__clinit(); return BasePatrolAI__sv_MAX_DISTANCE; }
-recursive fn BasePatrolAI__sset_MAX_DISTANCE(v: i64) -> i64 { BasePatrolAI__clinit(); if jexc != 0 { return 0; } BasePatrolAI__sv_MAX_DISTANCE = v; return v; }
+recursive fn BasePatrolAI__sset_MAX_DISTANCE(v: i64) -> i64 { BasePatrolAI__clinit(); if jexc != 0 { return 0; } BasePatrolAI__sv_MAX_DISTANCE = jr_rcSwap(BasePatrolAI__sv_MAX_DISTANCE, v); return v; }
 var BasePatrolAI__sv_DIRECTION_ARRAY: i64 = 0;
 recursive fn BasePatrolAI__sget_DIRECTION_ARRAY() -> i64 { BasePatrolAI__clinit(); return BasePatrolAI__sv_DIRECTION_ARRAY; }
-recursive fn BasePatrolAI__sset_DIRECTION_ARRAY(v: i64) -> i64 { BasePatrolAI__clinit(); if jexc != 0 { return 0; } BasePatrolAI__sv_DIRECTION_ARRAY = v; return v; }
+recursive fn BasePatrolAI__sset_DIRECTION_ARRAY(v: i64) -> i64 { BasePatrolAI__clinit(); if jexc != 0 { return 0; } BasePatrolAI__sv_DIRECTION_ARRAY = jr_rcSwap(BasePatrolAI__sv_DIRECTION_ARRAY, v); return v; }
 var BasePatrolAI__sv_FIRING_DISTANCE: i64 = 0;
 recursive fn BasePatrolAI__sget_FIRING_DISTANCE() -> i64 { BasePatrolAI__clinit(); return BasePatrolAI__sv_FIRING_DISTANCE; }
-recursive fn BasePatrolAI__sset_FIRING_DISTANCE(v: i64) -> i64 { BasePatrolAI__clinit(); if jexc != 0 { return 0; } BasePatrolAI__sv_FIRING_DISTANCE = v; return v; }
+recursive fn BasePatrolAI__sset_FIRING_DISTANCE(v: i64) -> i64 { BasePatrolAI__clinit(); if jexc != 0 { return 0; } BasePatrolAI__sv_FIRING_DISTANCE = jr_rcSwap(BasePatrolAI__sv_FIRING_DISTANCE, v); return v; }
 var BasePatrolAI__sv_SPEED: i64 = 0;
 recursive fn BasePatrolAI__sget_SPEED() -> i64 { BasePatrolAI__clinit(); return BasePatrolAI__sv_SPEED; }
-recursive fn BasePatrolAI__sset_SPEED(v: i64) -> i64 { BasePatrolAI__clinit(); if jexc != 0 { return 0; } BasePatrolAI__sv_SPEED = v; return v; }
+recursive fn BasePatrolAI__sset_SPEED(v: i64) -> i64 { BasePatrolAI__clinit(); if jexc != 0 { return 0; } BasePatrolAI__sv_SPEED = jr_rcSwap(BasePatrolAI__sv_SPEED, v); return v; }
 recursive fn BasePatrolAI__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasePatrolAI__sinit == 2 { return jr_noClassDef("BasePatrolAI"); }
@@ -42,10 +43,10 @@ recursive fn BasePatrolAI__clinit() -> i64 {
 recursive fn BasePatrolAI__clinitBody() -> i64 {
     BasicAI__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 2); if jexc != 0 { return 0; } BasePatrolAI__sv_MAX_DISTANCE = jv; }
-    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 3); if jexc != 0 { return 0; } BasePatrolAI__sv_DIRECTION_ARRAY = jv; }
-    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 4); if jexc != 0 { return 0; } BasePatrolAI__sv_FIRING_DISTANCE = jv; }
-    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 5); if jexc != 0 { return 0; } BasePatrolAI__sv_SPEED = jv; }
+    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 2); if jexc != 0 { return 0; } BasePatrolAI__sv_MAX_DISTANCE = jr_rcSwap(BasePatrolAI__sv_MAX_DISTANCE, jv); }
+    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 3); if jexc != 0 { return 0; } BasePatrolAI__sv_DIRECTION_ARRAY = jr_rcSwap(BasePatrolAI__sv_DIRECTION_ARRAY, jv); }
+    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 4); if jexc != 0 { return 0; } BasePatrolAI__sv_FIRING_DISTANCE = jr_rcSwap(BasePatrolAI__sv_FIRING_DISTANCE, jv); }
+    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 5); if jexc != 0 { return 0; } BasePatrolAI__sv_SPEED = jr_rcSwap(BasePatrolAI__sv_SPEED, jv); }
     return 0;
 }
 recursive fn BasePatrolAI__initFields(this: i64) -> i64 {

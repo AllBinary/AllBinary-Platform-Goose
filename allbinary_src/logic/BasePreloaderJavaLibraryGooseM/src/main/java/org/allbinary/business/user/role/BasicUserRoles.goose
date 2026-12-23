@@ -17,10 +17,11 @@
 
 // jclass BasicUserRoles extends Object
 // jfield BasicUserRoles roleVector
+// jrefs BasicUserRoles roleVector
 var BasicUserRoles__sinit: i64 = 0;
 var BasicUserRoles__sv_instance: i64 = 0;
 recursive fn BasicUserRoles__sget_instance() -> i64 { BasicUserRoles__clinit(); return BasicUserRoles__sv_instance; }
-recursive fn BasicUserRoles__sset_instance(v: i64) -> i64 { BasicUserRoles__clinit(); if jexc != 0 { return 0; } BasicUserRoles__sv_instance = v; return v; }
+recursive fn BasicUserRoles__sset_instance(v: i64) -> i64 { BasicUserRoles__clinit(); if jexc != 0 { return 0; } BasicUserRoles__sv_instance = jr_rcSwap(BasicUserRoles__sv_instance, v); return v; }
 recursive fn BasicUserRoles__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicUserRoles__sinit == 2 { return jr_noClassDef("BasicUserRoles"); }
@@ -33,7 +34,7 @@ recursive fn BasicUserRoles__clinit() -> i64 {
 recursive fn BasicUserRoles__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicUserRoles__new_0(); if jexc != 0 { return 0; } BasicUserRoles__sv_instance = jv; }
+    if true { let jv: i64 = BasicUserRoles__new_0(); if jexc != 0 { return 0; } BasicUserRoles__sv_instance = jr_rcSwap(BasicUserRoles__sv_instance, jv); }
     return 0;
 }
 recursive fn BasicUserRoles__initFields(this: i64) -> i64 {

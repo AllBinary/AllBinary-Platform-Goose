@@ -17,10 +17,11 @@
 
 // jclass SavedCaptureGenericProfileDataWorkerType extends GenericProfileDataWorkerType
 // jfield SavedCaptureGenericProfileDataWorkerType path lastFrame
+// jrefs SavedCaptureGenericProfileDataWorkerType path
 var SavedCaptureGenericProfileDataWorkerType__sinit: i64 = 0;
 var SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE: i64 = 0;
 recursive fn SavedCaptureGenericProfileDataWorkerType__sget_SAVED_CAPTURE() -> i64 { SavedCaptureGenericProfileDataWorkerType__clinit(); return SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE; }
-recursive fn SavedCaptureGenericProfileDataWorkerType__sset_SAVED_CAPTURE(v: i64) -> i64 { SavedCaptureGenericProfileDataWorkerType__clinit(); if jexc != 0 { return 0; } SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = v; return v; }
+recursive fn SavedCaptureGenericProfileDataWorkerType__sset_SAVED_CAPTURE(v: i64) -> i64 { SavedCaptureGenericProfileDataWorkerType__clinit(); if jexc != 0 { return 0; } SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = jr_rcSwap(SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE, v); return v; }
 recursive fn SavedCaptureGenericProfileDataWorkerType__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if SavedCaptureGenericProfileDataWorkerType__sinit == 2 { return jr_noClassDef("SavedCaptureGenericProfileDataWorkerType"); }
@@ -33,7 +34,7 @@ recursive fn SavedCaptureGenericProfileDataWorkerType__clinit() -> i64 {
 recursive fn SavedCaptureGenericProfileDataWorkerType__clinitBody() -> i64 {
     GenericProfileDataWorkerType__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = SavedCaptureGenericProfileDataWorkerType__new_3(jr_concat(jr_str("Saved "), jm_getName_0(InputImageType__sget_CAPTURE())), jr_str("c:\\share\\captures\\2\\"), 100); if jexc != 0 { return 0; } SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = jv; }
+    if true { let jv: i64 = SavedCaptureGenericProfileDataWorkerType__new_3(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Saved "), jm_getName_0(InputImageType__sget_CAPTURE()))), jr_str("c:\\share\\captures\\2\\"), 100); if jexc != 0 { return 0; } SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = jr_rcSwap(SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE, jv); }
     return 0;
 }
 recursive fn SavedCaptureGenericProfileDataWorkerType__initFields(this: i64) -> i64 {

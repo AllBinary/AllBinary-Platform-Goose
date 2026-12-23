@@ -17,6 +17,7 @@
 
 // jclass BasePathFinderGraphVisitor extends PathFinderGraphVisitorBase
 // jfield BasePathFinderGraphVisitor geographicMapInterface edgeMinimum minPathWeight maxPathWeight
+// jrefs BasePathFinderGraphVisitor geographicMapInterface
 var BasePathFinderGraphVisitor__sinit: i64 = 0;
 recursive fn BasePathFinderGraphVisitor__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -112,19 +113,19 @@ recursive fn BasePathFinderGraphVisitor__m_getInvalidReason_1__pO(this: i64, p_g
         let jcond_N70968: i64 = jb(jm_size_0(jm_getEdgeList_0(l_graphPath)) < BasePathFinderGraphVisitor__uget_edgeMinimum(this));
         if jexc != 0 { return 0; }
         if jt(jcond_N70968) {
-            jm_append_1__hS(l_stringBuffer, jr_concat(jr_str("Ignoring Small: "), jr_strOfLong(jm_size_0(jm_getEdgeList_0(l_graphPath)))));
+            jm_append_1__hS(l_stringBuffer, jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Ignoring Small: "), jm_size_0(jm_getEdgeList_0(l_graphPath))))));
             if jexc != 0 { return 0; }
         }
-        let jcond_N71096: i64 = jb(jm_getWeight_0(l_graphPath) <= BasePathFinderGraphVisitor__uget_minPathWeight(this));
+        let jcond_N71097: i64 = jb(jm_getWeight_0(l_graphPath) <= BasePathFinderGraphVisitor__uget_minPathWeight(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71096) {
-            jm_append_1__hS(l_stringBuffer, jr_concat(jr_str(" Low Weighted Path: "), jr_strOfLong(jm_getWeight_0(l_graphPath))));
+        if jt(jcond_N71097) {
+            jm_append_1__hS(l_stringBuffer, jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), " Low Weighted Path: "), jm_getWeight_0(l_graphPath)))));
             if jexc != 0 { return 0; }
         }
-        let jcond_N71204: i64 = jb(jm_getWeight_0(l_graphPath) >= BasePathFinderGraphVisitor__uget_maxPathWeight(this));
+        let jcond_N71206: i64 = jb(jm_getWeight_0(l_graphPath) >= BasePathFinderGraphVisitor__uget_maxPathWeight(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71204) {
-            jm_append_1__hS(l_stringBuffer, jr_concat(jr_str(" To High Weighted Path: "), jr_strOfLong(jm_getWeight_0(l_graphPath))));
+        if jt(jcond_N71206) {
+            jm_append_1__hS(l_stringBuffer, jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), " To High Weighted Path: "), jm_getWeight_0(l_graphPath)))));
             if jexc != 0 { return 0; }
         }
         return jm_toString_0(l_stringBuffer);

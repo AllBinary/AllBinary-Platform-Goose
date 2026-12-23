@@ -17,6 +17,7 @@
 
 // jclass CountedLayersHudPaintable extends Object implements PaintableInterface UpdateMyFontInterface
 // jfield CountedLayersHudPaintable displayInfoSingleton partInterfaceArray countedTotalStringColor countedPartsBorder startIndex dropSize myFontProcessor height
+// jrefs CountedLayersHudPaintable displayInfoSingleton partInterfaceArray myFontProcessor
 var CountedLayersHudPaintable__sinit: i64 = 0;
 var CountedLayersHudPaintable__sv_XXStringWidth: i64 = 0;
 recursive fn CountedLayersHudPaintable__sget_XXStringWidth() -> i64 { CountedLayersHudPaintable__clinit(); return CountedLayersHudPaintable__sv_XXStringWidth; }

@@ -17,6 +17,7 @@
 
 // jclass PickedUpLayerInterfaceFactory extends PickedUpLayerInterfaceFactoryBase
 // jfield PickedUpLayerInterfaceFactory pickedUpLayerType iconLayer animationInterface
+// jrefs PickedUpLayerInterfaceFactory pickedUpLayerType iconLayer animationInterface
 var PickedUpLayerInterfaceFactory__sinit: i64 = 0;
 recursive fn PickedUpLayerInterfaceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

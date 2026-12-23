@@ -17,6 +17,7 @@
 
 // jclass PageValidation extends Validation implements DomNodeInterface
 // jfield PageValidation logUtil title
+// jrefs PageValidation logUtil title
 var PageValidation__sinit: i64 = 0;
 recursive fn PageValidation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -120,7 +121,7 @@ recursive fn PageValidation__m_isValid_0(this: i64) -> i64 {
             let jcond_N71442: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
             if jt(jcond_N71442) {
-                jm_putF_3__hSOS(PageValidation__uget_logUtil(this), jr_concat(jr_str("PageValidation: "), jr_strOf(l_valid)), this, jgetf_IS_VALID(PageValidation__uget_commonStrings(this)));
+                jm_putF_3__hSOS(PageValidation__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "PageValidation: "), l_valid))), this, jgetf_IS_VALID(PageValidation__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
             return l_valid;
@@ -129,9 +130,9 @@ recursive fn PageValidation__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71618: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71619: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71618) {
+            if jt(jcond_N71619) {
                 jm_put_4__hSOSO(PageValidation__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(PageValidation__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -145,9 +146,9 @@ recursive fn PageValidation__m_validationInfo_0(this: i64) -> i64 {
         loop {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { break; }
-            let jcond_N71889: i64 = jnot(jm_booleanValue_0(jm_isValid_0(PageValidation__uget_title(this))));
+            let jcond_N71890: i64 = jnot(jm_booleanValue_0(jm_isValid_0(PageValidation__uget_title(this))));
             if jexc != 0 { break; }
-            if jt(jcond_N71889) {
+            if jt(jcond_N71890) {
                 jm_append_1__hS(l_stringBuffer, jm_validationInfo_0(PageValidation__uget_title(this)));
                 if jexc != 0 { break; }
             }
@@ -157,9 +158,9 @@ recursive fn PageValidation__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N72025: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72026: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72025) {
+            if jt(jcond_N72026) {
                 jm_put_4__hSOSO(PageValidation__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }

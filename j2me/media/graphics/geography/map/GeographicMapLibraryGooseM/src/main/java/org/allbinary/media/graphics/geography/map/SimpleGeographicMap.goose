@@ -17,6 +17,7 @@
 
 // jclass SimpleGeographicMap extends Object
 // jfield SimpleGeographicMap commonStrings id name cellTypeIdToGeographicMapCellType tiledLayer foregroundBasicColor backgroundBasicColor geographicMapCellTypeFactory
+// jrefs SimpleGeographicMap commonStrings id name cellTypeIdToGeographicMapCellType tiledLayer foregroundBasicColor backgroundBasicColor geographicMapCellTypeFactory
 var SimpleGeographicMap__sinit: i64 = 0;
 recursive fn SimpleGeographicMap__clinit() -> i64 {
     if jexc != 0 { return 0; }

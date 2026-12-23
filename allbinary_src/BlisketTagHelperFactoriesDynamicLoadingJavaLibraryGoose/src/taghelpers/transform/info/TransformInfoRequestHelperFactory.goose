@@ -19,10 +19,10 @@
 var TransformInfoRequestHelperFactory__sinit: i64 = 0;
 var TransformInfoRequestHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn TransformInfoRequestHelperFactory__sget_CLASSNAME() -> i64 { TransformInfoRequestHelperFactory__clinit(); return TransformInfoRequestHelperFactory__sv_CLASSNAME; }
-recursive fn TransformInfoRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { TransformInfoRequestHelperFactory__clinit(); if jexc != 0 { return 0; } TransformInfoRequestHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn TransformInfoRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { TransformInfoRequestHelperFactory__clinit(); if jexc != 0 { return 0; } TransformInfoRequestHelperFactory__sv_CLASSNAME = jr_rcSwap(TransformInfoRequestHelperFactory__sv_CLASSNAME, v); return v; }
 var TransformInfoRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn TransformInfoRequestHelperFactory__sget_FACTORYNAME() -> i64 { TransformInfoRequestHelperFactory__clinit(); return TransformInfoRequestHelperFactory__sv_FACTORYNAME; }
-recursive fn TransformInfoRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { TransformInfoRequestHelperFactory__clinit(); if jexc != 0 { return 0; } TransformInfoRequestHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn TransformInfoRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { TransformInfoRequestHelperFactory__clinit(); if jexc != 0 { return 0; } TransformInfoRequestHelperFactory__sv_FACTORYNAME = jr_rcSwap(TransformInfoRequestHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn TransformInfoRequestHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TransformInfoRequestHelperFactory__sinit == 2 { return jr_noClassDef("TransformInfoRequestHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn TransformInfoRequestHelperFactory__clinit() -> i64 {
 recursive fn TransformInfoRequestHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    TransformInfoRequestHelperFactory__sv_CLASSNAME = jr_str("taghelpers.transform.info.TransformInfoRequestHelper");
-    TransformInfoRequestHelperFactory__sv_FACTORYNAME = jr_str("TransformInfoRequestHelperFactory");
+    TransformInfoRequestHelperFactory__sv_CLASSNAME = jr_rcSwap(TransformInfoRequestHelperFactory__sv_CLASSNAME, jr_str("taghelpers.transform.info.TransformInfoRequestHelper"));
+    TransformInfoRequestHelperFactory__sv_FACTORYNAME = jr_rcSwap(TransformInfoRequestHelperFactory__sv_FACTORYNAME, jr_str("TransformInfoRequestHelperFactory"));
     return 0;
 }
 recursive fn TransformInfoRequestHelperFactory__initFields(this: i64) -> i64 {

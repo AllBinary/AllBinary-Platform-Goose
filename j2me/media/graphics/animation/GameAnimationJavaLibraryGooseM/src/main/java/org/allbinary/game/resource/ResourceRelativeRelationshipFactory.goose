@@ -17,6 +17,7 @@
 
 // jclass ResourceRelativeRelationshipFactory extends Object implements ResourceRelativeRelationshipFactoryInterface
 // jfield ResourceRelativeRelationshipFactory basicArrayListUtil hashtable initialized
+// jrefs ResourceRelativeRelationshipFactory basicArrayListUtil hashtable
 var ResourceRelativeRelationshipFactory__sinit: i64 = 0;
 recursive fn ResourceRelativeRelationshipFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

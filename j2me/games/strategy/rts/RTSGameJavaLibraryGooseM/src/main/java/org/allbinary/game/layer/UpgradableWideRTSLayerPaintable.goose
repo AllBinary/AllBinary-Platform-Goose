@@ -17,6 +17,7 @@
 
 // jclass UpgradableWideRTSLayerPaintable extends RTSLayerCompositePaintable
 // jfield UpgradableWideRTSLayerPaintable cost
+// jrefs UpgradableWideRTSLayerPaintable cost
 var UpgradableWideRTSLayerPaintable__sinit: i64 = 0;
 recursive fn UpgradableWideRTSLayerPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -59,7 +60,7 @@ recursive fn UpgradableWideRTSLayerPaintable__m_update_1__pO(this: i64, p_rtsLay
     var l_rtsLayer: i64 = p_rtsLayer;
         RTSLayerCompositePaintable__m_update_1__hO(this, l_rtsLayer);
         if jexc != 0 { return 0; }
-        jm_setCost_1__hS(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getUpgradeCost_0(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getDownGradeCost_0(this))));
+        jm_setCost_1__hS(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jm_getUpgradeCost_0(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getDownGradeCost_0(this))));
         if jexc != 0 { return 0; }
     return 0;
 }

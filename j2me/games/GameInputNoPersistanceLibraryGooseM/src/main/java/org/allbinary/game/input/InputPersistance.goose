@@ -17,6 +17,7 @@
 
 // jclass InputPersistance extends BasicPersitance
 // jfield InputPersistance hashtableUtil
+// jrefs InputPersistance hashtableUtil
 var InputPersistance__sinit: i64 = 0;
 recursive fn InputPersistance__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -62,18 +63,18 @@ recursive fn InputPersistance__m_loadAll_1__pO(this: i64, p_abeClientInformation
         var l_recordEnum: i64 = jm_enumerateRecords_3__hOOZ(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1);
         if jexc != 0 { return 0; }
         var l_hashtable: i64 = 0;
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
         var l_smallIntegerSingletonFactory: i64 = SmallIntegerSingletonFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_id: i64 = 0;
         loop {
-            let jcond_N70934: i64 = jm_hasNextElement_0(l_recordEnum); if jexc != 0 || !jt(jcond_N70934) { break; }
+            let jcond_N70938: i64 = jm_hasNextElement_0(l_recordEnum); if jexc != 0 || !jt(jcond_N70938) { break; }
             jasg(l_id, jm_nextRecordId_0(l_recordEnum));
             if jexc != 0 { break; }
-            jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+            jown_stringBuffer = false; jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(InputPersistance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, jgetf_LOADING_ID(InputPersistance__uget_persistanceStrings(this))), l_id)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this)));
+            jown_stringBuffer = false; jm_putF_3__hSOS(InputPersistance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, jgetf_LOADING_ID(InputPersistance__uget_persistanceStrings(this))), l_id)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this)));
             if jexc != 0 { break; }
             jasg(l_hashtable, jm_createHashtable_0(StdUtil__s_getInstance_0()));
             if jexc != 0 { break; }
@@ -91,7 +92,7 @@ recursive fn InputPersistance__m_save_2__pOO(this: i64, p_abeClientInformation: 
     if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_hashtable: i64 = p_hashtable;
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)));
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         var l_recordStore: i64 = RecordStore__s_openRecordStore_2__hSZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
         if jexc != 0 { return 0; }
@@ -104,12 +105,12 @@ recursive fn InputPersistance__m_save_2__pOO(this: i64, p_abeClientInformation: 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71528 = true;
+            var jfirst_N71533 = true;
             loop {
-                if !jfirst_N71528 {
+                if !jfirst_N71533 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71528 = false;
+                jfirst_N71533 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_gameActionInput, jr_aget(l_inputObjectArray, l_index));
             if jexc != 0 { break; }
@@ -117,13 +118,13 @@ recursive fn InputPersistance__m_save_2__pOO(this: i64, p_abeClientInformation: 
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N71677 = true;
+                var jfirst_N71682 = true;
                 loop {
-                    if !jfirst_N71677 {
+                    if !jfirst_N71682 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N71677 = false;
-                    let jcond_N71756: i64 = jb(l_index2 < jm_size_0(l_list)); if jexc != 0 || !jt(jcond_N71756) { break; }
+                    jfirst_N71682 = false;
+                    let jcond_N71761: i64 = jb(l_index2 < jm_size_0(l_list)); if jexc != 0 || !jt(jcond_N71761) { break; }
                 jasg(l_input, jm_get_1__hI(l_list, l_index2));
                 if jexc != 0 { break; }
                 }

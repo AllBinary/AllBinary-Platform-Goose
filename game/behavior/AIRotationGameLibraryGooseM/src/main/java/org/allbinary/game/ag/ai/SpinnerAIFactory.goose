@@ -53,7 +53,7 @@ recursive fn SpinnerAIFactory__m_getInstance_3__pOOO(this: i64, p_hashtable: i64
     var l_hashtable: i64 = p_hashtable;
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
     var l_gameInput: i64 = p_gameInput;
-        var l_direction: i64 = jr_arrayOf([Canvas__sget_LEFT()]);
+        var l_direction: i64 = jr_arrayOf([Canvas__sget_LEFT()]); defer jr_drop(l_direction);
         return SpinnerAI__new_3(l_direction, l_ownerLayerInterface, l_gameInput);
     return 0;
 }

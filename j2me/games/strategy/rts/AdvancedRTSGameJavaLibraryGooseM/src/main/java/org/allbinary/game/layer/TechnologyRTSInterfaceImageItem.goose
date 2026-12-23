@@ -17,6 +17,7 @@
 
 // jclass TechnologyRTSInterfaceImageItem extends ABCustomImageItem implements UpdateMyFontInterface
 // jfield TechnologyRTSInterfaceImageItem rtsInterface primitiveLongUtil LEVEL COST DOLLAR myFontProcessor costString costLength levelString levelLength adjustedCostLabelY adjustedCostX adjustedCostY adjustedLevelX adjustedLevelY
+// jrefs TechnologyRTSInterfaceImageItem rtsInterface primitiveLongUtil LEVEL COST DOLLAR myFontProcessor costString levelString
 var TechnologyRTSInterfaceImageItem__sinit: i64 = 0;
 recursive fn TechnologyRTSInterfaceImageItem__clinit() -> i64 {
     if jexc != 0 { return 0; }

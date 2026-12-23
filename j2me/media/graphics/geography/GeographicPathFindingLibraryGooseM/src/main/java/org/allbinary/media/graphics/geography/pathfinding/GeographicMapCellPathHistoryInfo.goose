@@ -17,6 +17,7 @@
 
 // jclass GeographicMapCellPathHistoryInfo extends Object
 // jfield GeographicMapCellPathHistoryInfo previousGeographicMapCellPosition previousOnPathGeographicMapCellPosition nextUnvisitedOnPathGeographicMapCellPosition nextOnPathGeographicMapCellPosition nextChosenOnPathGeographicMapCellPosition
+// jrefs GeographicMapCellPathHistoryInfo previousGeographicMapCellPosition previousOnPathGeographicMapCellPosition nextUnvisitedOnPathGeographicMapCellPosition nextOnPathGeographicMapCellPosition nextChosenOnPathGeographicMapCellPosition
 var GeographicMapCellPathHistoryInfo__sinit: i64 = 0;
 recursive fn GeographicMapCellPathHistoryInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }

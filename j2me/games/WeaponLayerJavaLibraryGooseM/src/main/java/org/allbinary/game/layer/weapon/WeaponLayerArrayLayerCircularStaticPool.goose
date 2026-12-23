@@ -17,10 +17,11 @@
 
 // jclass WeaponLayerArrayLayerCircularStaticPool extends Object
 // jfield WeaponLayerArrayLayerCircularStaticPool MAX circularIndexUtil WEAPONLAYER_ARRAY TWO_WEAPONLAYER_ARRAY THREE_WEAPONLAYER_ARRAY
+// jrefs WeaponLayerArrayLayerCircularStaticPool circularIndexUtil WEAPONLAYER_ARRAY TWO_WEAPONLAYER_ARRAY THREE_WEAPONLAYER_ARRAY
 var WeaponLayerArrayLayerCircularStaticPool__sinit: i64 = 0;
 var WeaponLayerArrayLayerCircularStaticPool__sv_instance: i64 = 0;
 recursive fn WeaponLayerArrayLayerCircularStaticPool__sget_instance() -> i64 { WeaponLayerArrayLayerCircularStaticPool__clinit(); return WeaponLayerArrayLayerCircularStaticPool__sv_instance; }
-recursive fn WeaponLayerArrayLayerCircularStaticPool__sset_instance(v: i64) -> i64 { WeaponLayerArrayLayerCircularStaticPool__clinit(); if jexc != 0 { return 0; } WeaponLayerArrayLayerCircularStaticPool__sv_instance = v; return v; }
+recursive fn WeaponLayerArrayLayerCircularStaticPool__sset_instance(v: i64) -> i64 { WeaponLayerArrayLayerCircularStaticPool__clinit(); if jexc != 0 { return 0; } WeaponLayerArrayLayerCircularStaticPool__sv_instance = jr_rcSwap(WeaponLayerArrayLayerCircularStaticPool__sv_instance, v); return v; }
 recursive fn WeaponLayerArrayLayerCircularStaticPool__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if WeaponLayerArrayLayerCircularStaticPool__sinit == 2 { return jr_noClassDef("WeaponLayerArrayLayerCircularStaticPool"); }
@@ -33,18 +34,18 @@ recursive fn WeaponLayerArrayLayerCircularStaticPool__clinit() -> i64 {
 recursive fn WeaponLayerArrayLayerCircularStaticPool__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = WeaponLayerArrayLayerCircularStaticPool__new_0(); if jexc != 0 { return 0; } WeaponLayerArrayLayerCircularStaticPool__sv_instance = jv; }
+    if true { let jv: i64 = WeaponLayerArrayLayerCircularStaticPool__new_0(); if jexc != 0 { return 0; } WeaponLayerArrayLayerCircularStaticPool__sv_instance = jr_rcSwap(WeaponLayerArrayLayerCircularStaticPool__sv_instance, jv); }
     return 0;
 }
 recursive fn WeaponLayerArrayLayerCircularStaticPool__initFields(this: i64) -> i64 {
     WeaponLayerArrayLayerCircularStaticPool__uset_MAX(this, 5);
     WeaponLayerArrayLayerCircularStaticPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)));
     if jexc != 0 { return 0; }
-    WeaponLayerArrayLayerCircularStaticPool__uset_WEAPONLAYER_ARRAY(this, jr_newArray(ji(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this) * 2)));
+    WeaponLayerArrayLayerCircularStaticPool__uset_WEAPONLAYER_ARRAY(this, jr_newArrayR(ji(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this) * 2)));
     if jexc != 0 { return 0; }
-    WeaponLayerArrayLayerCircularStaticPool__uset_TWO_WEAPONLAYER_ARRAY(this, jr_newArray(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)));
+    WeaponLayerArrayLayerCircularStaticPool__uset_TWO_WEAPONLAYER_ARRAY(this, jr_newArrayR(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)));
     if jexc != 0 { return 0; }
-    WeaponLayerArrayLayerCircularStaticPool__uset_THREE_WEAPONLAYER_ARRAY(this, jr_newArray(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)));
+    WeaponLayerArrayLayerCircularStaticPool__uset_THREE_WEAPONLAYER_ARRAY(this, jr_newArrayR(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)));
     if jexc != 0 { return 0; }
     return 0;
 }
@@ -79,11 +80,11 @@ recursive fn WeaponLayerArrayLayerCircularStaticPool__m_init_0(this: i64) -> i64
                 }
                 jfirst_N72174 = false;
                 if !jt(jb(l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this))) { break; }
-            jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this), l_index, jr_newArray(1));
+            jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this), l_index, jr_newArrayR(1));
             if jexc != 0 { break; }
-            jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_TWO_WEAPONLAYER_ARRAY(this), l_index, jr_newArray(2));
+            jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_TWO_WEAPONLAYER_ARRAY(this), l_index, jr_newArrayR(2));
             if jexc != 0 { break; }
-            jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY(this), l_index, jr_newArray(3));
+            jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY(this), l_index, jr_newArrayR(3));
             if jexc != 0 { break; }
             }
         }

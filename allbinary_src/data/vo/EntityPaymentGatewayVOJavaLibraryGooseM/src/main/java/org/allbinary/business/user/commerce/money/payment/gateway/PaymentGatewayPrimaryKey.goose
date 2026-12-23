@@ -17,6 +17,7 @@
 
 // jclass PaymentGatewayPrimaryKey extends Object implements Serializable
 // jfield PaymentGatewayPrimaryKey storeName name
+// jrefs PaymentGatewayPrimaryKey storeName name
 var PaymentGatewayPrimaryKey__sinit: i64 = 0;
 recursive fn PaymentGatewayPrimaryKey__clinit() -> i64 {
     if jexc != 0 { return 0; }

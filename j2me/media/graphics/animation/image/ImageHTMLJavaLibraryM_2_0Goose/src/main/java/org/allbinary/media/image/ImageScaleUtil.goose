@@ -17,10 +17,11 @@
 
 // jclass ImageScaleUtil extends Object
 // jfield ImageScaleUtil playnUtil
+// jrefs ImageScaleUtil playnUtil
 var ImageScaleUtil__sinit: i64 = 0;
 var ImageScaleUtil__sv_instance: i64 = 0;
 recursive fn ImageScaleUtil__sget_instance() -> i64 { ImageScaleUtil__clinit(); return ImageScaleUtil__sv_instance; }
-recursive fn ImageScaleUtil__sset_instance(v: i64) -> i64 { ImageScaleUtil__clinit(); if jexc != 0 { return 0; } ImageScaleUtil__sv_instance = v; return v; }
+recursive fn ImageScaleUtil__sset_instance(v: i64) -> i64 { ImageScaleUtil__clinit(); if jexc != 0 { return 0; } ImageScaleUtil__sv_instance = jr_rcSwap(ImageScaleUtil__sv_instance, v); return v; }
 recursive fn ImageScaleUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImageScaleUtil__sinit == 2 { return jr_noClassDef("ImageScaleUtil"); }
@@ -33,7 +34,7 @@ recursive fn ImageScaleUtil__clinit() -> i64 {
 recursive fn ImageScaleUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ImageScaleUtil__new_0(); if jexc != 0 { return 0; } ImageScaleUtil__sv_instance = jv; }
+    if true { let jv: i64 = ImageScaleUtil__new_0(); if jexc != 0 { return 0; } ImageScaleUtil__sv_instance = jr_rcSwap(ImageScaleUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn ImageScaleUtil__initFields(this: i64) -> i64 {

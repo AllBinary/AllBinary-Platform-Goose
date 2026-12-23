@@ -17,6 +17,7 @@
 
 // jclass ImageBaseRotationAnimation extends RotationAnimation
 // jfield ImageBaseRotationAnimation image anchor
+// jrefs ImageBaseRotationAnimation image
 var ImageBaseRotationAnimation__sinit: i64 = 0;
 recursive fn ImageBaseRotationAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass BaseImageAnimationFactory extends Object implements AnimationInterfaceFactoryInterface
 // jfield BaseImageAnimationFactory animationFactoryImageScaleUtil image animationBehaviorFactory sequenceArray animationFactoryInitializationVisitor scaleProperties
+// jrefs BaseImageAnimationFactory animationFactoryImageScaleUtil image animationBehaviorFactory sequenceArray animationFactoryInitializationVisitor scaleProperties
 var BaseImageAnimationFactory__sinit: i64 = 0;
 recursive fn BaseImageAnimationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

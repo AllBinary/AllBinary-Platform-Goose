@@ -19,7 +19,7 @@
 var DisplaysUtil__sinit: i64 = 0;
 var DisplaysUtil__sv_instance: i64 = 0;
 recursive fn DisplaysUtil__sget_instance() -> i64 { DisplaysUtil__clinit(); return DisplaysUtil__sv_instance; }
-recursive fn DisplaysUtil__sset_instance(v: i64) -> i64 { DisplaysUtil__clinit(); if jexc != 0 { return 0; } DisplaysUtil__sv_instance = v; return v; }
+recursive fn DisplaysUtil__sset_instance(v: i64) -> i64 { DisplaysUtil__clinit(); if jexc != 0 { return 0; } DisplaysUtil__sv_instance = jr_rcSwap(DisplaysUtil__sv_instance, v); return v; }
 recursive fn DisplaysUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if DisplaysUtil__sinit == 2 { return jr_noClassDef("DisplaysUtil"); }
@@ -32,7 +32,7 @@ recursive fn DisplaysUtil__clinit() -> i64 {
 recursive fn DisplaysUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = DisplaysUtil__new_0(); if jexc != 0 { return 0; } DisplaysUtil__sv_instance = jv; }
+    if true { let jv: i64 = DisplaysUtil__new_0(); if jexc != 0 { return 0; } DisplaysUtil__sv_instance = jr_rcSwap(DisplaysUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn DisplaysUtil__initFields(this: i64) -> i64 {
@@ -76,7 +76,7 @@ recursive fn DisplaysUtil__m_getScreenSizesAsRectangleArray_0(this: i64) -> i64 
         var l_rectangle: i64 = 0;
         var l_size: i64 = jr_alen(l_graphicsDeviceArray);
         if jexc != 0 { return 0; }
-        var l_rectangleArray: i64 = jr_newArray(l_size);
+        var l_rectangleArray: i64 = jr_newArrayR(l_size);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;

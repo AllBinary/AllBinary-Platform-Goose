@@ -17,6 +17,7 @@
 
 // jclass GameMotionGestureListener extends Object implements MotionGestureEventListener
 // jfield GameMotionGestureListener logUtil commonStrings motionGestureCollection touchGestureCollection signed
+// jrefs GameMotionGestureListener logUtil commonStrings motionGestureCollection touchGestureCollection signed
 var GameMotionGestureListener__sinit: i64 = 0;
 recursive fn GameMotionGestureListener__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -148,13 +149,13 @@ recursive fn GameMotionGestureListener__m_released_1__pO(this: i64, p_ev: i64) -
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            var l_stringBuffer: i64 = StringMaker__new_0();
+            var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jgetf_EXCEPTION_LABEL(GameMotionGestureListener__uget_commonStrings(this)));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_EXCEPTION_LABEL(GameMotionGestureListener__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)));
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSO(GameMotionGestureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("release"), l_e);
+            jown_stringBuffer = false; jm_put_4__hSOSO(GameMotionGestureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("release"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -171,15 +172,15 @@ recursive fn GameMotionGestureListener__m_onMotionGestureEvent_1__pO(this: i64, 
         loop {
             var l_motionGestureInput: i64 = jm_getMotionGesture_0(l_ev);
             if jexc != 0 { break; }
-            let jcond_N70500: i64 = jb(l_motionGestureInput == jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0()));
+            let jcond_N70505: i64 = jb(l_motionGestureInput == jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N70500) {
+            if jt(jcond_N70505) {
                 jm_onPressedMotionGestureEvent_1__hO(this, l_ev);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N70547: i64 = jb(l_motionGestureInput == jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0()));
+            let jcond_N70552: i64 = jb(l_motionGestureInput == jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N70547) {
+            if jt(jcond_N70552) {
                 jm_released_1__hO(this, l_ev);
                 if jexc != 0 { break; }
             } else {
@@ -198,13 +199,13 @@ recursive fn GameMotionGestureListener__m_onMotionGestureEvent_1__pO(this: i64, 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            var l_stringBuffer: i64 = StringMaker__new_0();
+            var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jgetf_EXCEPTION_LABEL(GameMotionGestureListener__uget_commonStrings(this)));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_EXCEPTION_LABEL(GameMotionGestureListener__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)));
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSO(GameMotionGestureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("onMotionGestureEvent"), l_e);
+            jown_stringBuffer = false; jm_put_4__hSOSO(GameMotionGestureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("onMotionGestureEvent"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

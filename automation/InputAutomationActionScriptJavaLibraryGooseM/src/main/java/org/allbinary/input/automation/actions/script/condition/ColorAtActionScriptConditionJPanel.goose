@@ -17,6 +17,7 @@
 
 // jclass ColorAtActionScriptConditionJPanel extends JPanel
 // jfield ColorAtActionScriptConditionJPanel logUtil commonStrings colorAtActionScriptConditionInterface blueJLabel colorAtActionJButton colorAtActionJDialog colorAtXJTextField colorAtYJTextField colorRangeJLabel greenJLabel jLabel1 locationJLabel maxBlueJTextField maxGreenJTextField maxJLabel maxRedJTextField minBlueJTextField minGreenJTextField minJLabel minRedJTextField okJButton redJLabel titleJLabel xJLabel yJLabel
+// jrefs ColorAtActionScriptConditionJPanel logUtil commonStrings colorAtActionScriptConditionInterface blueJLabel colorAtActionJButton colorAtActionJDialog colorAtXJTextField colorAtYJTextField colorRangeJLabel greenJLabel jLabel1 locationJLabel maxBlueJTextField maxGreenJTextField maxJLabel maxRedJTextField minBlueJTextField minGreenJTextField minJLabel minRedJTextField okJButton redJLabel titleJLabel xJLabel yJLabel
 var ColorAtActionScriptConditionJPanel__sinit: i64 = 0;
 recursive fn ColorAtActionScriptConditionJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -350,6 +351,7 @@ recursive fn ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPer
 
 // jclass ColorAtActionScriptConditionJPanel_1 extends ActionListener
 // jfield ColorAtActionScriptConditionJPanel_1 jouter
+// jrefs ColorAtActionScriptConditionJPanel_1 jouter
 // jouter ColorAtActionScriptConditionJPanel_1 ColorAtActionScriptConditionJPanel
 fn ColorAtActionScriptConditionJPanel_1__clinit() -> i64 { return 0; }
 recursive fn ColorAtActionScriptConditionJPanel_1__initFields(this: i64) -> i64 {
@@ -375,6 +377,7 @@ recursive fn ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO(this:
 
 // jclass ColorAtActionScriptConditionJPanel_2 extends ActionListener
 // jfield ColorAtActionScriptConditionJPanel_2 jouter
+// jrefs ColorAtActionScriptConditionJPanel_2 jouter
 // jouter ColorAtActionScriptConditionJPanel_2 ColorAtActionScriptConditionJPanel
 fn ColorAtActionScriptConditionJPanel_2__clinit() -> i64 { return 0; }
 recursive fn ColorAtActionScriptConditionJPanel_2__initFields(this: i64) -> i64 {

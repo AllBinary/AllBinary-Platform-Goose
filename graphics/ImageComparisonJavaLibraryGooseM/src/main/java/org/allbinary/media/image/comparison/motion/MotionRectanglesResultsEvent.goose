@@ -17,6 +17,7 @@
 
 // jclass MotionRectanglesResultsEvent extends AllBinaryEventObject
 // jfield MotionRectanglesResultsEvent frame motionRectangles
+// jrefs MotionRectanglesResultsEvent frame motionRectangles
 var MotionRectanglesResultsEvent__sinit: i64 = 0;
 recursive fn MotionRectanglesResultsEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

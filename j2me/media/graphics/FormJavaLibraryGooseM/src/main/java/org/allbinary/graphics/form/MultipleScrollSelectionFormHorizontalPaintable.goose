@@ -17,6 +17,7 @@
 
 // jclass MultipleScrollSelectionFormHorizontalPaintable extends ItemIndexPaintable
 // jfield MultipleScrollSelectionFormHorizontalPaintable multipleScrollSelectionForm
+// jrefs MultipleScrollSelectionFormHorizontalPaintable multipleScrollSelectionForm
 var MultipleScrollSelectionFormHorizontalPaintable__sinit: i64 = 0;
 recursive fn MultipleScrollSelectionFormHorizontalPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,10 +17,11 @@
 
 // jclass GameConfigurationCentral extends Object
 // jfield GameConfigurationCentral logUtil SCALE ORIENTATION SENSOR_UPDATE_RATE VIBRATION CHALLENGE_LEVEL COLLIDE_DAMAGE DURABILITY_CHALLENGE_LEVEL SPEED_CHALLENGE_LEVEL ATTACK_CHALLENGE_LEVEL CONTROL_LEVEL PLAYER_INPUT_WAIT SPEED SOUND_VOLUME MAX_GAME_OBJECTS MAX_LAYERS gameControlFidelity
+// jrefs GameConfigurationCentral logUtil SCALE ORIENTATION SENSOR_UPDATE_RATE VIBRATION CHALLENGE_LEVEL COLLIDE_DAMAGE DURABILITY_CHALLENGE_LEVEL SPEED_CHALLENGE_LEVEL ATTACK_CHALLENGE_LEVEL CONTROL_LEVEL PLAYER_INPUT_WAIT SPEED SOUND_VOLUME MAX_GAME_OBJECTS MAX_LAYERS
 var GameConfigurationCentral__sinit: i64 = 0;
 var GameConfigurationCentral__sv_SINGLETON: i64 = 0;
 recursive fn GameConfigurationCentral__sget_SINGLETON() -> i64 { GameConfigurationCentral__clinit(); return GameConfigurationCentral__sv_SINGLETON; }
-recursive fn GameConfigurationCentral__sset_SINGLETON(v: i64) -> i64 { GameConfigurationCentral__clinit(); if jexc != 0 { return 0; } GameConfigurationCentral__sv_SINGLETON = v; return v; }
+recursive fn GameConfigurationCentral__sset_SINGLETON(v: i64) -> i64 { GameConfigurationCentral__clinit(); if jexc != 0 { return 0; } GameConfigurationCentral__sv_SINGLETON = jr_rcSwap(GameConfigurationCentral__sv_SINGLETON, v); return v; }
 recursive fn GameConfigurationCentral__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameConfigurationCentral__sinit == 2 { return jr_noClassDef("GameConfigurationCentral"); }
@@ -33,7 +34,7 @@ recursive fn GameConfigurationCentral__clinit() -> i64 {
 recursive fn GameConfigurationCentral__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameConfigurationCentral__sv_SINGLETON = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameConfigurationCentral__sv_SINGLETON = jr_rcSwap(GameConfigurationCentral__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn GameConfigurationCentral__initFields(this: i64) -> i64 {
@@ -155,6 +156,7 @@ recursive fn GameConfigurationCentral__m_getGameControlFidelity_0(this: i64) -> 
         return GameConfigurationCentral__uget_gameControlFidelity(this);
     return 0;
 }
+// jnothis GameConfigurationCentral__m_toString_0
 recursive fn GameConfigurationCentral__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();

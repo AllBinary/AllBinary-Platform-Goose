@@ -17,10 +17,11 @@
 
 // jclass AllBinaryVibration extends AllBinaryVibrationME
 // jfield AllBinaryVibration vibrator
+// jrefs AllBinaryVibration vibrator
 var AllBinaryVibration__sinit: i64 = 0;
 var AllBinaryVibration__sv_VIBRATION: i64 = 0;
 recursive fn AllBinaryVibration__sget_VIBRATION() -> i64 { AllBinaryVibration__clinit(); return AllBinaryVibration__sv_VIBRATION; }
-recursive fn AllBinaryVibration__sset_VIBRATION(v: i64) -> i64 { AllBinaryVibration__clinit(); if jexc != 0 { return 0; } AllBinaryVibration__sv_VIBRATION = v; return v; }
+recursive fn AllBinaryVibration__sset_VIBRATION(v: i64) -> i64 { AllBinaryVibration__clinit(); if jexc != 0 { return 0; } AllBinaryVibration__sv_VIBRATION = jr_rcSwap(AllBinaryVibration__sv_VIBRATION, v); return v; }
 recursive fn AllBinaryVibration__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AllBinaryVibration__sinit == 2 { return jr_noClassDef("AllBinaryVibration"); }
@@ -33,7 +34,7 @@ recursive fn AllBinaryVibration__clinit() -> i64 {
 recursive fn AllBinaryVibration__clinitBody() -> i64 {
     AllBinaryVibrationME__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AllBinaryNoVibration__sget_NO_VIBRATION(); if jexc != 0 { return 0; } AllBinaryVibration__sv_VIBRATION = jv; }
+    if true { let jv: i64 = AllBinaryNoVibration__sget_NO_VIBRATION(); if jexc != 0 { return 0; } AllBinaryVibration__sv_VIBRATION = jr_rcSwap(AllBinaryVibration__sv_VIBRATION, jv); }
     return 0;
 }
 recursive fn AllBinaryVibration__initFields(this: i64) -> i64 {

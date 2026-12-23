@@ -16,6 +16,7 @@
 
 // jclass BuildingAdvancedRTSFormInput extends BuildingRTSFormInput
 // jfield BuildingAdvancedRTSFormInput atLeastOneHouseGameNotificationEvent BUILD_BUILDING_RTS_LAYER_EVENT
+// jrefs BuildingAdvancedRTSFormInput atLeastOneHouseGameNotificationEvent BUILD_BUILDING_RTS_LAYER_EVENT
 var BuildingAdvancedRTSFormInput__sinit: i64 = 0;
 recursive fn BuildingAdvancedRTSFormInput__clinit() -> i64 {
     if jexc != 0 { return 0; }

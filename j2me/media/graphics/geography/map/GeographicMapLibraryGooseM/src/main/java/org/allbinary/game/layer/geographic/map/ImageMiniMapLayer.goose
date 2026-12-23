@@ -17,6 +17,7 @@
 
 // jclass ImageMiniMapLayer extends MiniMapLayer
 // jfield ImageMiniMapLayer image anchor
+// jrefs ImageMiniMapLayer image
 var ImageMiniMapLayer__sinit: i64 = 0;
 recursive fn ImageMiniMapLayer__clinit() -> i64 {
     if jexc != 0 { return 0; }

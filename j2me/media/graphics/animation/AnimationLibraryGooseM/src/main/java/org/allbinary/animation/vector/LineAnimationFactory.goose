@@ -17,6 +17,7 @@
 
 // jclass LineAnimationFactory extends Object implements AnimationInterfaceFactoryInterface
 // jfield LineAnimationFactory basicColor
+// jrefs LineAnimationFactory basicColor
 var LineAnimationFactory__sinit: i64 = 0;
 recursive fn LineAnimationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

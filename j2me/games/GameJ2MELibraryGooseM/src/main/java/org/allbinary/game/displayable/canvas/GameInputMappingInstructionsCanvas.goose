@@ -17,16 +17,17 @@
 
 // jclass GameInputMappingInstructionsCanvas extends GameCommandCanvas
 // jfield GameInputMappingInstructionsCanvas drawStringUtil TITLE instructions colorFillPaintable anchor
+// jrefs GameInputMappingInstructionsCanvas drawStringUtil TITLE instructions colorFillPaintable
 var GameInputMappingInstructionsCanvas__sinit: i64 = 0;
 var GameInputMappingInstructionsCanvas__sv_DISPLAY: i64 = 0;
 recursive fn GameInputMappingInstructionsCanvas__sget_DISPLAY() -> i64 { GameInputMappingInstructionsCanvas__clinit(); return GameInputMappingInstructionsCanvas__sv_DISPLAY; }
-recursive fn GameInputMappingInstructionsCanvas__sset_DISPLAY(v: i64) -> i64 { GameInputMappingInstructionsCanvas__clinit(); if jexc != 0 { return 0; } GameInputMappingInstructionsCanvas__sv_DISPLAY = v; return v; }
+recursive fn GameInputMappingInstructionsCanvas__sset_DISPLAY(v: i64) -> i64 { GameInputMappingInstructionsCanvas__clinit(); if jexc != 0 { return 0; } GameInputMappingInstructionsCanvas__sv_DISPLAY = jr_rcSwap(GameInputMappingInstructionsCanvas__sv_DISPLAY, v); return v; }
 var GameInputMappingInstructionsCanvas__sv_CLOSE: i64 = 0;
 recursive fn GameInputMappingInstructionsCanvas__sget_CLOSE() -> i64 { GameInputMappingInstructionsCanvas__clinit(); return GameInputMappingInstructionsCanvas__sv_CLOSE; }
-recursive fn GameInputMappingInstructionsCanvas__sset_CLOSE(v: i64) -> i64 { GameInputMappingInstructionsCanvas__clinit(); if jexc != 0 { return 0; } GameInputMappingInstructionsCanvas__sv_CLOSE = v; return v; }
+recursive fn GameInputMappingInstructionsCanvas__sset_CLOSE(v: i64) -> i64 { GameInputMappingInstructionsCanvas__clinit(); if jexc != 0 { return 0; } GameInputMappingInstructionsCanvas__sv_CLOSE = jr_rcSwap(GameInputMappingInstructionsCanvas__sv_CLOSE, v); return v; }
 var GameInputMappingInstructionsCanvas__sv_NAME: i64 = 0;
 recursive fn GameInputMappingInstructionsCanvas__sget_NAME() -> i64 { GameInputMappingInstructionsCanvas__clinit(); return GameInputMappingInstructionsCanvas__sv_NAME; }
-recursive fn GameInputMappingInstructionsCanvas__sset_NAME(v: i64) -> i64 { GameInputMappingInstructionsCanvas__clinit(); if jexc != 0 { return 0; } GameInputMappingInstructionsCanvas__sv_NAME = v; return v; }
+recursive fn GameInputMappingInstructionsCanvas__sset_NAME(v: i64) -> i64 { GameInputMappingInstructionsCanvas__clinit(); if jexc != 0 { return 0; } GameInputMappingInstructionsCanvas__sv_NAME = jr_rcSwap(GameInputMappingInstructionsCanvas__sv_NAME, v); return v; }
 recursive fn GameInputMappingInstructionsCanvas__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameInputMappingInstructionsCanvas__sinit == 2 { return jr_noClassDef("GameInputMappingInstructionsCanvas"); }
@@ -39,16 +40,16 @@ recursive fn GameInputMappingInstructionsCanvas__clinit() -> i64 {
 recursive fn GameInputMappingInstructionsCanvas__clinitBody() -> i64 {
     GameCommandCanvas__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = Command__new_4(jr_str("Help"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1); if jexc != 0 { return 0; } GameInputMappingInstructionsCanvas__sv_DISPLAY = jv; }
-    if true { let jv: i64 = Command__new_4(jr_str("Close"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1); if jexc != 0 { return 0; } GameInputMappingInstructionsCanvas__sv_CLOSE = jv; }
-    GameInputMappingInstructionsCanvas__sv_NAME = jr_str("GameInputMappingInstructionsCanvas");
+    if true { let jv: i64 = Command__new_4(jr_str("Help"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1); if jexc != 0 { return 0; } GameInputMappingInstructionsCanvas__sv_DISPLAY = jr_rcSwap(GameInputMappingInstructionsCanvas__sv_DISPLAY, jv); }
+    if true { let jv: i64 = Command__new_4(jr_str("Close"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1); if jexc != 0 { return 0; } GameInputMappingInstructionsCanvas__sv_CLOSE = jr_rcSwap(GameInputMappingInstructionsCanvas__sv_CLOSE, jv); }
+    GameInputMappingInstructionsCanvas__sv_NAME = jr_rcSwap(GameInputMappingInstructionsCanvas__sv_NAME, jr_str("GameInputMappingInstructionsCanvas"));
     return 0;
 }
 recursive fn GameInputMappingInstructionsCanvas__initFields(this: i64) -> i64 {
     GameInputMappingInstructionsCanvas__uset_drawStringUtil(this, DrawStringUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     GameInputMappingInstructionsCanvas__uset_TITLE(this, jr_str("Input Instructions"));
-    GameInputMappingInstructionsCanvas__uset_instructions(this, jr_arrayOf([jr_str("Add Input Mapping:"), jr_str("1. Select the desired action by generating a currently defined input for a given action."), jr_str("(Example: Press the '1' key to select the Fire action)"), jr_str("2. Make the newly desired input for the selected action."), jr_str("(Example: Press 'f' to add it to the selected action)"), jr_str("Note: If the input is already mapped to another action then it will not be added. You"), jr_str("will need to deleted from the other action before adding it to another."), jr_str("Warning: Not all keys map for a given platform and show as Unknown."), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_str("Remove Input Mapping:"), jr_str("1. Select the desired action by generating a currently defined input for a given action."), jr_str("(Example: Press the key '1' to select the Fire action)"), jr_str("2. Select a mapped input for the selected action."), jr_str("(Example: Press the key '1' to select the '1' key input for the selected Fire action)"), jr_str("3. Press the Delete Key.")]));
+    GameInputMappingInstructionsCanvas__uset_instructions(this, jr_arrayOfR([jr_str("Add Input Mapping:"), jr_str("1. Select the desired action by generating a currently defined input for a given action."), jr_str("(Example: Press the '1' key to select the Fire action)"), jr_str("2. Make the newly desired input for the selected action."), jr_str("(Example: Press 'f' to add it to the selected action)"), jr_str("Note: If the input is already mapped to another action then it will not be added. You"), jr_str("will need to deleted from the other action before adding it to another."), jr_str("Warning: Not all keys map for a given platform and show as Unknown."), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_str("Remove Input Mapping:"), jr_str("1. Select the desired action by generating a currently defined input for a given action."), jr_str("(Example: Press the key '1' to select the Fire action)"), jr_str("2. Select a mapped input for the selected action."), jr_str("(Example: Press the key '1' to select the '1' key input for the selected Fire action)"), jr_str("3. Press the Delete Key.")]));
     if jexc != 0 { return 0; }
     GameInputMappingInstructionsCanvas__uset_anchor(this, Anchor__sget_TOP_LEFT());
     if jexc != 0 { return 0; }

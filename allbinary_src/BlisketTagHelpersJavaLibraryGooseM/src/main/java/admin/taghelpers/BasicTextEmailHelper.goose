@@ -17,6 +17,7 @@
 
 // jclass BasicTextEmailHelper extends TagHelper
 // jfield BasicTextEmailHelper abeClientInformation hashMap pageContext
+// jrefs BasicTextEmailHelper abeClientInformation hashMap pageContext
 var BasicTextEmailHelper__sinit: i64 = 0;
 recursive fn BasicTextEmailHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

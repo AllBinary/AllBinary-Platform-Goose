@@ -19,7 +19,7 @@
 var MESSAGES__sinit: i64 = 0;
 var MESSAGES__sv_CONTACTADMIN: i64 = 0;
 recursive fn MESSAGES__sget_CONTACTADMIN() -> i64 { MESSAGES__clinit(); return MESSAGES__sv_CONTACTADMIN; }
-recursive fn MESSAGES__sset_CONTACTADMIN(v: i64) -> i64 { MESSAGES__clinit(); if jexc != 0 { return 0; } MESSAGES__sv_CONTACTADMIN = v; return v; }
+recursive fn MESSAGES__sset_CONTACTADMIN(v: i64) -> i64 { MESSAGES__clinit(); if jexc != 0 { return 0; } MESSAGES__sv_CONTACTADMIN = jr_rcSwap(MESSAGES__sv_CONTACTADMIN, v); return v; }
 recursive fn MESSAGES__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if MESSAGES__sinit == 2 { return jr_noClassDef("MESSAGES"); }
@@ -32,7 +32,7 @@ recursive fn MESSAGES__clinit() -> i64 {
 recursive fn MESSAGES__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    MESSAGES__sv_CONTACTADMIN = jr_str("Please contact the administrator.");
+    MESSAGES__sv_CONTACTADMIN = jr_rcSwap(MESSAGES__sv_CONTACTADMIN, jr_str("Please contact the administrator."));
     return 0;
 }
 recursive fn MESSAGES__initFields(this: i64) -> i64 {

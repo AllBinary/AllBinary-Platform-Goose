@@ -17,6 +17,7 @@
 
 // jclass DiveAndDirectionalTrackingAI extends BasicAI implements TrackingEventListenerInterface DestroyedEventListenerInterface
 // jfield DiveAndDirectionalTrackingAI mathUtil directionFactory gameTickTimeDelayHelper timeDelayHelper list directionalInterface velocityInterface directionToKeyMap initialDropped diveP directionOfTarget MIN_DISTANCE lastTrackingLayerInterface artificialIntelligenceInterface aiVistor lastDirection
+// jrefs DiveAndDirectionalTrackingAI mathUtil directionFactory gameTickTimeDelayHelper timeDelayHelper list directionalInterface velocityInterface directionToKeyMap directionOfTarget lastTrackingLayerInterface artificialIntelligenceInterface aiVistor lastDirection
 var DiveAndDirectionalTrackingAI__sinit: i64 = 0;
 recursive fn DiveAndDirectionalTrackingAI__clinit() -> i64 {
     if jexc != 0 { return 0; }

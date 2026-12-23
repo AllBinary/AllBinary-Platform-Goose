@@ -17,6 +17,7 @@
 
 // jclass PaymentGatewayIdGenerator extends UniqueIdGenerator
 // jfield PaymentGatewayIdGenerator IDFILE
+// jrefs PaymentGatewayIdGenerator IDFILE
 var PaymentGatewayIdGenerator__sinit: i64 = 0;
 recursive fn PaymentGatewayIdGenerator__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -42,17 +43,17 @@ recursive fn PaymentGatewayIdGenerator__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     PaymentGatewayIdGenerator__initFields(this);
     if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0());
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0());
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, PaymentGatewayIdGenerator__uget_IDFILE(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, PaymentGatewayIdGenerator__uget_IDFILE(this));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, UniqueIdGenerator__sget_EXT());
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, UniqueIdGenerator__sget_EXT());
         if jexc != 0 { return 0; }
-        UniqueIdGenerator__m_setFile_2__hSS(this, jm_toString_0(l_stringBuffer), PaymentGatewayIdGenerator__uget_IDFILE(this));
+        jown_stringBuffer = false; UniqueIdGenerator__m_setFile_2__hSS(this, jm_toString_0(l_stringBuffer), PaymentGatewayIdGenerator__uget_IDFILE(this));
         if jexc != 0 { return 0; }
     return 0;
 }

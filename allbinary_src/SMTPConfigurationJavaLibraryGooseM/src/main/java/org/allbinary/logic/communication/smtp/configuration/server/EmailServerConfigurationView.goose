@@ -17,6 +17,7 @@
 
 // jclass EmailServerConfigurationView extends Object implements DomNodeInterface
 // jfield EmailServerConfigurationView emailServerConfigurationInterface
+// jrefs EmailServerConfigurationView emailServerConfigurationInterface
 var EmailServerConfigurationView__sinit: i64 = 0;
 recursive fn EmailServerConfigurationView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -88,9 +89,9 @@ recursive fn EmailServerConfigurationView__m_getEmailConfigurationInterface_0(th
 recursive fn EmailServerConfigurationView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
-        var l_emailConfigurationMapping: i64 = EmailServerConfigurationMapping__new_1(EmailServerConfigurationView__uget_emailServerConfigurationInterface(this));
+        var l_emailConfigurationMapping: i64 = EmailServerConfigurationMapping__new_1(EmailServerConfigurationView__uget_emailServerConfigurationInterface(this)); var jown_emailConfigurationMapping: bool = true; defer jr_freeIf(l_emailConfigurationMapping, jown_emailConfigurationMapping);
         if jexc != 0 { return 0; }
-        var l_hashMap: i64 = jm_toHashMap_0(l_emailConfigurationMapping);
+        jown_emailConfigurationMapping = false; var l_hashMap: i64 = jm_toHashMap_0(l_emailConfigurationMapping);
         if jexc != 0 { return 0; }
         var l_node: i64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, EmailServerConfigurationData__sget_NAME(), l_hashMap);
         if jexc != 0 { return 0; }

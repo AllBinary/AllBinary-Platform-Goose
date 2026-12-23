@@ -17,6 +17,7 @@
 
 // jclass HttpComponentView extends TransformInfoHttpComposite implements TransformInterface
 // jfield HttpComponentView logUtil abeClientInformation domNodeInterfaceVector transformDocumentInterface NO_TYPE
+// jrefs HttpComponentView logUtil abeClientInformation domNodeInterfaceVector transformDocumentInterface
 var HttpComponentView__sinit: i64 = 0;
 recursive fn HttpComponentView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -50,7 +51,7 @@ recursive fn HttpComponentView__init_1(this: i64, p_transformInfoInterface: i64)
         let jcond_N72974: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N72974) {
-            jm_putF_3__hSOS(HttpComponentView__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(HttpComponentView__uget_commonStrings(this)));
+            jm_putF_3__hSOS(HttpComponentView__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "View Name: "), jm_getName_0(l_transformInfoInterface)))), this, jgetf_CONSTRUCTOR(HttpComponentView__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
         HttpComponentView__uset_domNodeInterfaceVector(this, BasicArrayListD__new_0());
@@ -97,12 +98,12 @@ recursive fn HttpComponentView__m_toXmlDoc_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N73644 = true;
+                var jfirst_N73645 = true;
                 loop {
-                    if !jfirst_N73644 {
+                    if !jfirst_N73645 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N73644 = false;
+                    jfirst_N73645 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_domNodeInterface: i64 = jm_get_1__hI(HttpComponentView__uget_domNodeInterfaceVector(this), l_index);
                 if jexc != 0 { break; }
@@ -117,9 +118,9 @@ recursive fn HttpComponentView__m_toXmlDoc_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73932: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73933: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73932) {
+            if jt(jcond_N73933) {
                 jm_put_4__hSOSO(HttpComponentView__uget_logUtil(this), jgetf_EXCEPTION(HttpComponentView__uget_commonStrings(this)), this, jr_str("toXmlDoc()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -161,9 +162,9 @@ recursive fn HttpComponentView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74744: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74745: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74744) {
+            if jt(jcond_N74745) {
                 jm_put_4__hSOSO(HttpComponentView__uget_logUtil(this), jgetf_EXCEPTION(HttpComponentView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

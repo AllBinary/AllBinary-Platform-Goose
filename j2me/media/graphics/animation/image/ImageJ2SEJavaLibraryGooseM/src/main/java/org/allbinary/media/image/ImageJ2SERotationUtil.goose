@@ -17,10 +17,11 @@
 
 // jclass ImageJ2SERotationUtil extends Object
 // jfield ImageJ2SERotationUtil imageUtil imageJ2SEUtil TWO_PIE
+// jrefs ImageJ2SERotationUtil imageUtil imageJ2SEUtil
 var ImageJ2SERotationUtil__sinit: i64 = 0;
 var ImageJ2SERotationUtil__sv_instance: i64 = 0;
 recursive fn ImageJ2SERotationUtil__sget_instance() -> i64 { ImageJ2SERotationUtil__clinit(); return ImageJ2SERotationUtil__sv_instance; }
-recursive fn ImageJ2SERotationUtil__sset_instance(v: i64) -> i64 { ImageJ2SERotationUtil__clinit(); if jexc != 0 { return 0; } ImageJ2SERotationUtil__sv_instance = v; return v; }
+recursive fn ImageJ2SERotationUtil__sset_instance(v: i64) -> i64 { ImageJ2SERotationUtil__clinit(); if jexc != 0 { return 0; } ImageJ2SERotationUtil__sv_instance = jr_rcSwap(ImageJ2SERotationUtil__sv_instance, v); return v; }
 recursive fn ImageJ2SERotationUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImageJ2SERotationUtil__sinit == 2 { return jr_noClassDef("ImageJ2SERotationUtil"); }
@@ -33,7 +34,7 @@ recursive fn ImageJ2SERotationUtil__clinit() -> i64 {
 recursive fn ImageJ2SERotationUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ImageJ2SERotationUtil__new_0(); if jexc != 0 { return 0; } ImageJ2SERotationUtil__sv_instance = jv; }
+    if true { let jv: i64 = ImageJ2SERotationUtil__new_0(); if jexc != 0 { return 0; } ImageJ2SERotationUtil__sv_instance = jr_rcSwap(ImageJ2SERotationUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn ImageJ2SERotationUtil__initFields(this: i64) -> i64 {
@@ -126,7 +127,7 @@ recursive fn ImageJ2SERotationUtil__m_getRotatedImages_3__pOII(this: i64, p_buff
     var l_bufferedImage: i64 = p_bufferedImage;
     var l_numberOfFrames: i64 = p_numberOfFrames;
     var l_totalAngle: i64 = p_totalAngle;
-        var l_bufferedImageArray: i64 = jr_newArray(l_numberOfFrames);
+        var l_bufferedImageArray: i64 = jr_newArrayR(l_numberOfFrames);
         if jexc != 0 { return 0; }
         var l_arc: i64 = jd(jf(jd(jf((ImageJ2SERotationUtil__uget_TWO_PIE(this))) * jf(jl2d(l_totalAngle)))) / jf(jd(360.0)));
         var l_size: i64 = jr_alen(l_bufferedImageArray);

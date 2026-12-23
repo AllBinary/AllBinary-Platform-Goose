@@ -17,6 +17,7 @@
 
 // jclass WorkFlowView extends HttpStoreComponentView implements DomNodeInterface
 // jfield WorkFlowView logUtil workFlowInterface
+// jrefs WorkFlowView logUtil workFlowInterface
 var WorkFlowView__sinit: i64 = 0;
 recursive fn WorkFlowView__clinit() -> i64 {
     if jexc != 0 { return 0; }

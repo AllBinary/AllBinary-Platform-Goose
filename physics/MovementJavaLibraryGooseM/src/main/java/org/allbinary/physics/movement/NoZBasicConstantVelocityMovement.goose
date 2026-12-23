@@ -17,6 +17,7 @@
 
 // jclass NoZBasicConstantVelocityMovement extends Movement implements VelocityInterfaceCompositeInterface
 // jfield NoZBasicConstantVelocityMovement velocityProperties speedBasicDecimal axisMathVectorUtil
+// jrefs NoZBasicConstantVelocityMovement velocityProperties speedBasicDecimal axisMathVectorUtil
 var NoZBasicConstantVelocityMovement__sinit: i64 = 0;
 recursive fn NoZBasicConstantVelocityMovement__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -95,6 +96,7 @@ recursive fn NoZBasicConstantVelocityMovement__m_process_1__pO(this: i64, p_laye
         if jexc != 0 { return 0; }
     return 0;
 }
+// jnothis NoZBasicConstantVelocityMovement__m_toString_0
 recursive fn NoZBasicConstantVelocityMovement__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return jm_toString_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this));

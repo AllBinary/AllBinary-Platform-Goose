@@ -17,10 +17,11 @@
 
 // jclass HtmlMetaAttributeValuesData extends Object
 // jfield HtmlMetaAttributeValuesData ABSTRACT DESCRIPTION KEYWORDS
+// jrefs HtmlMetaAttributeValuesData ABSTRACT DESCRIPTION KEYWORDS
 var HtmlMetaAttributeValuesData__sinit: i64 = 0;
 var HtmlMetaAttributeValuesData__sv_instance: i64 = 0;
 recursive fn HtmlMetaAttributeValuesData__sget_instance() -> i64 { HtmlMetaAttributeValuesData__clinit(); return HtmlMetaAttributeValuesData__sv_instance; }
-recursive fn HtmlMetaAttributeValuesData__sset_instance(v: i64) -> i64 { HtmlMetaAttributeValuesData__clinit(); if jexc != 0 { return 0; } HtmlMetaAttributeValuesData__sv_instance = v; return v; }
+recursive fn HtmlMetaAttributeValuesData__sset_instance(v: i64) -> i64 { HtmlMetaAttributeValuesData__clinit(); if jexc != 0 { return 0; } HtmlMetaAttributeValuesData__sv_instance = jr_rcSwap(HtmlMetaAttributeValuesData__sv_instance, v); return v; }
 recursive fn HtmlMetaAttributeValuesData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if HtmlMetaAttributeValuesData__sinit == 2 { return jr_noClassDef("HtmlMetaAttributeValuesData"); }
@@ -33,7 +34,7 @@ recursive fn HtmlMetaAttributeValuesData__clinit() -> i64 {
 recursive fn HtmlMetaAttributeValuesData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = HtmlMetaAttributeValuesData__new_0(); if jexc != 0 { return 0; } HtmlMetaAttributeValuesData__sv_instance = jv; }
+    if true { let jv: i64 = HtmlMetaAttributeValuesData__new_0(); if jexc != 0 { return 0; } HtmlMetaAttributeValuesData__sv_instance = jr_rcSwap(HtmlMetaAttributeValuesData__sv_instance, jv); }
     return 0;
 }
 recursive fn HtmlMetaAttributeValuesData__initFields(this: i64) -> i64 {

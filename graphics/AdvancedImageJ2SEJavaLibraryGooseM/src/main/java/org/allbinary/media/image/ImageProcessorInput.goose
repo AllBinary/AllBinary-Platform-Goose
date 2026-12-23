@@ -17,6 +17,7 @@
 
 // jclass ImageProcessorInput extends Object
 // jfield ImageProcessorInput bufferedImageArray files
+// jrefs ImageProcessorInput bufferedImageArray files
 var ImageProcessorInput__sinit: i64 = 0;
 recursive fn ImageProcessorInput__clinit() -> i64 {
     if jexc != 0 { return 0; }

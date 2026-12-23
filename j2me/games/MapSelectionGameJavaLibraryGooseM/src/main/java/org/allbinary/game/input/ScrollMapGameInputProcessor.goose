@@ -17,6 +17,7 @@
 
 // jclass ScrollMapGameInputProcessor extends GameInputProcessor
 // jfield ScrollMapGameInputProcessor scrollMapPlayerGameInput
+// jrefs ScrollMapGameInputProcessor scrollMapPlayerGameInput
 var ScrollMapGameInputProcessor__sinit: i64 = 0;
 recursive fn ScrollMapGameInputProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

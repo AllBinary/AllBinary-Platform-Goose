@@ -17,10 +17,11 @@
 
 // jclass LockedResources extends Object
 // jfield LockedResources LOCKED_DEMO_GAME_FEATURE_RESOURCE
+// jrefs LockedResources LOCKED_DEMO_GAME_FEATURE_RESOURCE
 var LockedResources__sinit: i64 = 0;
 var LockedResources__sv_instance: i64 = 0;
 recursive fn LockedResources__sget_instance() -> i64 { LockedResources__clinit(); return LockedResources__sv_instance; }
-recursive fn LockedResources__sset_instance(v: i64) -> i64 { LockedResources__clinit(); if jexc != 0 { return 0; } LockedResources__sv_instance = v; return v; }
+recursive fn LockedResources__sset_instance(v: i64) -> i64 { LockedResources__clinit(); if jexc != 0 { return 0; } LockedResources__sv_instance = jr_rcSwap(LockedResources__sv_instance, v); return v; }
 recursive fn LockedResources__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LockedResources__sinit == 2 { return jr_noClassDef("LockedResources"); }
@@ -33,7 +34,7 @@ recursive fn LockedResources__clinit() -> i64 {
 recursive fn LockedResources__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = LockedResources__new_0(); if jexc != 0 { return 0; } LockedResources__sv_instance = jv; }
+    if true { let jv: i64 = LockedResources__new_0(); if jexc != 0 { return 0; } LockedResources__sv_instance = jr_rcSwap(LockedResources__sv_instance, jv); }
     return 0;
 }
 recursive fn LockedResources__initFields(this: i64) -> i64 {

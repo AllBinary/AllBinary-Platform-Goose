@@ -17,6 +17,7 @@
 
 // jclass Basket extends Object implements BasketInterface Serializable
 // jfield Basket items
+// jrefs Basket items
 var Basket__sinit: i64 = 0;
 recursive fn Basket__clinit() -> i64 {
     if jexc != 0 { return 0; }

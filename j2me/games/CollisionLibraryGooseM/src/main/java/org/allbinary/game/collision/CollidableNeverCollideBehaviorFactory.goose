@@ -17,10 +17,11 @@
 
 // jclass CollidableNeverCollideBehaviorFactory extends CollidableBaseBehaviorFactory
 // jfield CollidableNeverCollideBehaviorFactory instance
+// jrefs CollidableNeverCollideBehaviorFactory instance
 var CollidableNeverCollideBehaviorFactory__sinit: i64 = 0;
 var CollidableNeverCollideBehaviorFactory__sv_instanceC: i64 = 0;
 recursive fn CollidableNeverCollideBehaviorFactory__sget_instanceC() -> i64 { CollidableNeverCollideBehaviorFactory__clinit(); return CollidableNeverCollideBehaviorFactory__sv_instanceC; }
-recursive fn CollidableNeverCollideBehaviorFactory__sset_instanceC(v: i64) -> i64 { CollidableNeverCollideBehaviorFactory__clinit(); if jexc != 0 { return 0; } CollidableNeverCollideBehaviorFactory__sv_instanceC = v; return v; }
+recursive fn CollidableNeverCollideBehaviorFactory__sset_instanceC(v: i64) -> i64 { CollidableNeverCollideBehaviorFactory__clinit(); if jexc != 0 { return 0; } CollidableNeverCollideBehaviorFactory__sv_instanceC = jr_rcSwap(CollidableNeverCollideBehaviorFactory__sv_instanceC, v); return v; }
 recursive fn CollidableNeverCollideBehaviorFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CollidableNeverCollideBehaviorFactory__sinit == 2 { return jr_noClassDef("CollidableNeverCollideBehaviorFactory"); }
@@ -33,7 +34,7 @@ recursive fn CollidableNeverCollideBehaviorFactory__clinit() -> i64 {
 recursive fn CollidableNeverCollideBehaviorFactory__clinitBody() -> i64 {
     CollidableBaseBehaviorFactory__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CollidableNeverCollideBehaviorFactory__new_0(); if jexc != 0 { return 0; } CollidableNeverCollideBehaviorFactory__sv_instanceC = jv; }
+    if true { let jv: i64 = CollidableNeverCollideBehaviorFactory__new_0(); if jexc != 0 { return 0; } CollidableNeverCollideBehaviorFactory__sv_instanceC = jr_rcSwap(CollidableNeverCollideBehaviorFactory__sv_instanceC, jv); }
     return 0;
 }
 recursive fn CollidableNeverCollideBehaviorFactory__initFields(this: i64) -> i64 {

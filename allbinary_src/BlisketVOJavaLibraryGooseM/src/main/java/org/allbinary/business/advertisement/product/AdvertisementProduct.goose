@@ -17,6 +17,7 @@
 
 // jclass AdvertisementProduct extends Object implements AdvertisementProductInterface
 // jfield AdvertisementProduct type link number constraint
+// jrefs AdvertisementProduct type link constraint
 var AdvertisementProduct__sinit: i64 = 0;
 recursive fn AdvertisementProduct__clinit() -> i64 {
     if jexc != 0 { return 0; }

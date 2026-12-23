@@ -17,6 +17,7 @@
 
 // jclass MotionRectangle extends Object implements Cloneable
 // jfield MotionRectangle rectangle pixelDeltaVector
+// jrefs MotionRectangle rectangle pixelDeltaVector
 var MotionRectangle__sinit: i64 = 0;
 recursive fn MotionRectangle__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -44,7 +45,7 @@ recursive fn MotionRectangle__init_1(this: i64, p_rectangle: i64) -> i64 {
     if jexc != 0 { return 0; }
         jm_setRectangle_1__hO(this, l_rectangle);
         if jexc != 0 { return 0; }
-        jm_setPixelDeltaVector_1__hO(this, BasicArrayListD__new_0());
+        jm_setPixelDeltaVector_1__hO(this, jr_dropArg(BasicArrayListD__new_0()));
         if jexc != 0 { return 0; }
     return 0;
 }

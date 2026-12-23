@@ -17,6 +17,7 @@
 
 // jclass LapWidget extends BasicHud
 // jfield LapWidget LAP_STR OF_STR string
+// jrefs LapWidget LAP_STR OF_STR string
 var LapWidget__sinit: i64 = 0;
 recursive fn LapWidget__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -63,19 +64,19 @@ recursive fn LapWidget__new_3(p_location: i64, p_direction: i64, p_basicColor: i
 recursive fn LapWidget__m_update_1__pO(this: i64, p_lapInfo: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_lapInfo: i64 = p_lapInfo;
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+        jown_stringBuffer = false; jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, LapWidget__uget_LAP_STR(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, LapWidget__uget_LAP_STR(this));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, jm_getCurrentLap_0(l_lapInfo));
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, jm_getCurrentLap_0(l_lapInfo));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, LapWidget__uget_OF_STR(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, LapWidget__uget_OF_STR(this));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, jm_getTotalLaps_0(l_lapInfo));
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, jm_getTotalLaps_0(l_lapInfo));
         if jexc != 0 { return 0; }
-        LapWidget__uset_string(this, jm_toString_0(l_stringBuffer));
+        jown_stringBuffer = false; LapWidget__uset_string(this, jm_toString_0(l_stringBuffer));
         if jexc != 0 { return 0; }
     return 0;
 }

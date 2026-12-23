@@ -17,10 +17,11 @@
 
 // jclass AlwaysRepaintBehavior extends RepaintBehavior
 // jfield AlwaysRepaintBehavior NAME
+// jrefs AlwaysRepaintBehavior NAME
 var AlwaysRepaintBehavior__sinit: i64 = 0;
 var AlwaysRepaintBehavior__sv_instanceC: i64 = 0;
 recursive fn AlwaysRepaintBehavior__sget_instanceC() -> i64 { AlwaysRepaintBehavior__clinit(); return AlwaysRepaintBehavior__sv_instanceC; }
-recursive fn AlwaysRepaintBehavior__sset_instanceC(v: i64) -> i64 { AlwaysRepaintBehavior__clinit(); if jexc != 0 { return 0; } AlwaysRepaintBehavior__sv_instanceC = v; return v; }
+recursive fn AlwaysRepaintBehavior__sset_instanceC(v: i64) -> i64 { AlwaysRepaintBehavior__clinit(); if jexc != 0 { return 0; } AlwaysRepaintBehavior__sv_instanceC = jr_rcSwap(AlwaysRepaintBehavior__sv_instanceC, v); return v; }
 recursive fn AlwaysRepaintBehavior__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AlwaysRepaintBehavior__sinit == 2 { return jr_noClassDef("AlwaysRepaintBehavior"); }
@@ -33,7 +34,7 @@ recursive fn AlwaysRepaintBehavior__clinit() -> i64 {
 recursive fn AlwaysRepaintBehavior__clinitBody() -> i64 {
     RepaintBehavior__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AlwaysRepaintBehavior__new_0(); if jexc != 0 { return 0; } AlwaysRepaintBehavior__sv_instanceC = jv; }
+    if true { let jv: i64 = AlwaysRepaintBehavior__new_0(); if jexc != 0 { return 0; } AlwaysRepaintBehavior__sv_instanceC = jr_rcSwap(AlwaysRepaintBehavior__sv_instanceC, jv); }
     return 0;
 }
 recursive fn AlwaysRepaintBehavior__initFields(this: i64) -> i64 {
@@ -73,7 +74,7 @@ recursive fn AlwaysRepaintBehavior__m_repaint_1__pO(this: i64, p_canvas: i64) ->
             jm_process_0(DisplayInfoSingleton__s_getInstance_0());
             if jexc != 0 { return 0; }
         } else {
-            var l_thread: i64 = Thread__new_2(RepaintRunnable__new_1(l_canvas), AlwaysRepaintBehavior__uget_NAME(this));
+            var l_thread: i64 = Thread__new_2(jr_dropArg(RepaintRunnable__new_1(l_canvas)), AlwaysRepaintBehavior__uget_NAME(this));
             if jexc != 0 { return 0; }
             jm_start_0(l_thread);
             if jexc != 0 { return 0; }

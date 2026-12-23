@@ -17,6 +17,7 @@
 
 // jclass VectorInfo extends Object
 // jfield VectorInfo width height points totalFrames
+// jrefs VectorInfo points
 var VectorInfo__sinit: i64 = 0;
 recursive fn VectorInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }

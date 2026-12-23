@@ -17,6 +17,7 @@
 
 // jclass AdvancedRTSLayerFormFactory extends RTSLayerFormFactory
 // jfield AdvancedRTSLayerFormFactory logUtil scrollSelectionForm
+// jrefs AdvancedRTSLayerFormFactory logUtil scrollSelectionForm
 var AdvancedRTSLayerFormFactory__sinit: i64 = 0;
 recursive fn AdvancedRTSLayerFormFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

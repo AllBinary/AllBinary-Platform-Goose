@@ -17,10 +17,11 @@
 
 // jclass AbeLicenseInterfaceFactory extends Object
 // jfield AbeLicenseInterfaceFactory logUtil commonStrings time check checkPeriod abeLicenseInterface
+// jrefs AbeLicenseInterfaceFactory logUtil commonStrings abeLicenseInterface
 var AbeLicenseInterfaceFactory__sinit: i64 = 0;
 var AbeLicenseInterfaceFactory__sv_SINGLETON: i64 = 0;
 recursive fn AbeLicenseInterfaceFactory__sget_SINGLETON() -> i64 { AbeLicenseInterfaceFactory__clinit(); return AbeLicenseInterfaceFactory__sv_SINGLETON; }
-recursive fn AbeLicenseInterfaceFactory__sset_SINGLETON(v: i64) -> i64 { AbeLicenseInterfaceFactory__clinit(); if jexc != 0 { return 0; } AbeLicenseInterfaceFactory__sv_SINGLETON = v; return v; }
+recursive fn AbeLicenseInterfaceFactory__sset_SINGLETON(v: i64) -> i64 { AbeLicenseInterfaceFactory__clinit(); if jexc != 0 { return 0; } AbeLicenseInterfaceFactory__sv_SINGLETON = jr_rcSwap(AbeLicenseInterfaceFactory__sv_SINGLETON, v); return v; }
 recursive fn AbeLicenseInterfaceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AbeLicenseInterfaceFactory__sinit == 2 { return jr_noClassDef("AbeLicenseInterfaceFactory"); }
@@ -33,7 +34,7 @@ recursive fn AbeLicenseInterfaceFactory__clinit() -> i64 {
 recursive fn AbeLicenseInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AbeLicenseInterfaceFactory__new_0(); if jexc != 0 { return 0; } AbeLicenseInterfaceFactory__sv_SINGLETON = jv; }
+    if true { let jv: i64 = AbeLicenseInterfaceFactory__new_0(); if jexc != 0 { return 0; } AbeLicenseInterfaceFactory__sv_SINGLETON = jr_rcSwap(AbeLicenseInterfaceFactory__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn AbeLicenseInterfaceFactory__initFields(this: i64) -> i64 {
@@ -89,12 +90,12 @@ recursive fn AbeLicenseInterfaceFactory__m_get_1__pO(this: i64, p_abeClientInfor
             if jexc != 0 { break; }
             AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this, AbeNoLicense__s_getInstance_0());
             if jexc != 0 { break; }
-            var l_licenseClient: i64 = AbeLicenseClient__new_0();
+            var l_licenseClient: i64 = AbeLicenseClient__new_0(); var jown_licenseClient: bool = true; defer jr_freeIf(l_licenseClient, jown_licenseClient);
             if jexc != 0 { break; }
-            AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this, jm_get_1__hO(l_licenseClient, l_abeClientInformation));
+            jown_licenseClient = false; AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this, jm_get_1__hO(l_licenseClient, l_abeClientInformation));
             if jexc != 0 { break; }
             if jt(jb(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) != 0)) {
-                jm_putF_3__hSOS(AbeLicenseInterfaceFactory__uget_logUtil(this), jr_concat(jr_str("Default Key: "), jm_getKey_1__hS(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this), jgetf_KEY(AbeClientInformationData__s_getInstance_0()))), this, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(this)));
+                jm_putF_3__hSOS(AbeLicenseInterfaceFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Default Key: "), jm_getKey_1__hS(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this), jgetf_KEY(AbeClientInformationData__s_getInstance_0()))))), this, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
             return AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this);
@@ -105,7 +106,7 @@ recursive fn AbeLicenseInterfaceFactory__m_get_1__pO(this: i64, p_abeClientInfor
             jexc = 0;
             jm_put_4__hSOSO(AbeLicenseInterfaceFactory__uget_logUtil(this), jr_str("Licensing IO Error"), this, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
-            jthrow(LicensingException__new_1(jr_str("License Server Connection Error")));
+            jthrowF(LicensingException__new_1(jr_str("License Server Connection Error")), 0);
             if jexc != 0 { return 0; }
         }
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
@@ -113,7 +114,7 @@ recursive fn AbeLicenseInterfaceFactory__m_get_1__pO(this: i64, p_abeClientInfor
             jexc = 0;
             jm_put_4__hSOSO(AbeLicenseInterfaceFactory__uget_logUtil(this), jr_str("Licensing Failure"), this, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
-            jthrow(LicensingException__new_1(jr_concat(jr_str("Unknown License Failure: "), jr_classNameOf(this))));
+            jthrowF(LicensingException__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Unknown License Failure: "), jr_classNameOf(this)))), 1);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -125,9 +126,9 @@ recursive fn AbeLicenseInterfaceFactory__m_isTimeToGetKey_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_currentTime: i64 = jm_getTimeInMillis_0(l_calendar);
         if jexc != 0 { return 0; }
-        let jcond_N70222: i64 = jb((((jt(jb(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) == 0)) || jt(jb(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) == AbeNoLicense__s_getInstance_0()))) || jt(jnot(jm_hasKey_0(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this))))) || jt(AbeLicenseInterfaceFactory__u_isCheck_0(this))) || jt(jb(jlsub(l_currentTime, AbeLicenseInterfaceFactory__uget_checkPeriod(this)) > AbeLicenseInterfaceFactory__uget_time(this))));
+        let jcond_N70230: i64 = jb((((jt(jb(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) == 0)) || jt(jb(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) == AbeNoLicense__s_getInstance_0()))) || jt(jnot(jm_hasKey_0(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this))))) || jt(AbeLicenseInterfaceFactory__u_isCheck_0(this))) || jt(jb(jlsub(l_currentTime, AbeLicenseInterfaceFactory__uget_checkPeriod(this)) > AbeLicenseInterfaceFactory__uget_time(this))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N70222) {
+        if jt(jcond_N70230) {
             AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this, 0);
             AbeLicenseInterfaceFactory__uset_time(this, l_currentTime);
             return 1;

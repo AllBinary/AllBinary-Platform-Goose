@@ -17,6 +17,7 @@
 
 // jclass ShippingAddressView extends HttpStoreComponentView implements DomNodeInterface
 // jfield ShippingAddressView logUtil request streetAddress
+// jrefs ShippingAddressView logUtil request streetAddress
 var ShippingAddressView__sinit: i64 = 0;
 recursive fn ShippingAddressView__clinit() -> i64 {
     if jexc != 0 { return 0; }

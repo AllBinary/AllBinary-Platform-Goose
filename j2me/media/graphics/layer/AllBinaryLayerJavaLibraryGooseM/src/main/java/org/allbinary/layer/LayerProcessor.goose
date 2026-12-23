@@ -17,6 +17,7 @@
 
 // jclass LayerProcessor extends Object implements LayerProcessorInterface
 // jfield LayerProcessor commonStrings layerManager
+// jrefs LayerProcessor commonStrings layerManager
 var LayerProcessor__sinit: i64 = 0;
 recursive fn LayerProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

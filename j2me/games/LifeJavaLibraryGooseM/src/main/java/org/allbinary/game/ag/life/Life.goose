@@ -20,7 +20,7 @@
 var Life__sinit: i64 = 0;
 var Life__sv_NO_LIFE: i64 = 0;
 recursive fn Life__sget_NO_LIFE() -> i64 { Life__clinit(); return Life__sv_NO_LIFE; }
-recursive fn Life__sset_NO_LIFE(v: i64) -> i64 { Life__clinit(); if jexc != 0 { return 0; } Life__sv_NO_LIFE = v; return v; }
+recursive fn Life__sset_NO_LIFE(v: i64) -> i64 { Life__clinit(); if jexc != 0 { return 0; } Life__sv_NO_LIFE = jr_rcSwap(Life__sv_NO_LIFE, v); return v; }
 recursive fn Life__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if Life__sinit == 2 { return jr_noClassDef("Life"); }
@@ -33,7 +33,7 @@ recursive fn Life__clinit() -> i64 {
 recursive fn Life__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = Life__s_createLife_0(); if jexc != 0 { return 0; } Life__sv_NO_LIFE = jv; }
+    if true { let jv: i64 = Life__s_createLife_0(); if jexc != 0 { return 0; } Life__sv_NO_LIFE = jr_rcSwap(Life__sv_NO_LIFE, jv); }
     return 0;
 }
 recursive fn Life__initFields(this: i64) -> i64 {
@@ -48,7 +48,7 @@ recursive fn Life__s_createLife_0() -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             jthrow(RuntimeException__new_0());
             if jexc != 0 { return 0; }
         }
@@ -99,12 +99,12 @@ recursive fn Life__m_reset_0(this: i64) -> i64 {
 recursive fn Life__m_add_1__pI(this: i64, p_lives: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_lives: i64 = p_lives;
-        let jcond_N66793: i64 = jnot(jm_reachedLimit_0(this));
+        let jcond_N66794: i64 = jnot(jm_reachedLimit_0(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N66793) {
-            let jcond_N66822: i64 = jb(ji(Life__uget_lives(this) + l_lives) <= jm_getMaxlives_0(this));
+        if jt(jcond_N66794) {
+            let jcond_N66823: i64 = jb(ji(Life__uget_lives(this) + l_lives) <= jm_getMaxlives_0(this));
             if jexc != 0 { return 0; }
-            if jt(jcond_N66822) {
+            if jt(jcond_N66823) {
                 Life__uset_lives(this, jr_i16((ji(Life__uget_lives(this) + l_lives))));
             } else {
                 Life__uset_lives(this, jm_getMaxlives_0(this));
@@ -139,9 +139,9 @@ recursive fn Life__m_reachedLimit_0(this: i64) -> i64 {
 recursive fn Life__m_deaths_1__pI(this: i64, p_lives: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_lives: i64 = p_lives;
-        let jcond_N67322: i64 = jnot(jm_reachedLimit_0(this));
+        let jcond_N67323: i64 = jnot(jm_reachedLimit_0(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N67322) {
+        if jt(jcond_N67323) {
             if jt(jb(ji(Life__uget_lives(this) - l_lives) >= 0)) {
                 Life__uset_lives(this, jr_i16((ji(Life__uget_lives(this) - l_lives))));
             } else {

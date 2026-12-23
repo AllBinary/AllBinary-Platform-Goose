@@ -17,6 +17,7 @@
 
 // jclass BooleanFileVisitor extends Object implements VisitorInterface
 // jfield BooleanFileVisitor commonStrings filterStringBasicArrayList
+// jrefs BooleanFileVisitor commonStrings filterStringBasicArrayList
 var BooleanFileVisitor__sinit: i64 = 0;
 recursive fn BooleanFileVisitor__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -46,7 +47,7 @@ recursive fn BooleanFileVisitor__init_1(this: i64, p_filterStringBasicArrayList:
     if jexc != 0 { return 0; }
         jm_setFilterStringBasicArrayList_1__hO(this, l_filterStringBasicArrayList);
         if jexc != 0 { return 0; }
-        PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("Filter BasicArrayList: "), jm_toString_0(jm_getFilterStringBasicArrayList_0(this))), this, jgetf_CONSTRUCTOR(BooleanFileVisitor__uget_commonStrings(this)));
+        PreLogUtil__s_put_3__hSOS(jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Filter BasicArrayList: "), jm_toString_0(jm_getFilterStringBasicArrayList_0(this))))), this, jgetf_CONSTRUCTOR(BooleanFileVisitor__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -74,18 +75,18 @@ recursive fn BooleanFileVisitor__m_visit_1__pO__xAbFile(this: i64, p_file: i64) 
         var l_nextFileFilterString: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68455 = true;
+            var jfirst_N68456 = true;
             loop {
-                if !jfirst_N68455 {
+                if !jfirst_N68456 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68455 = false;
+                jfirst_N68456 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_nextFileFilterString, jm_get_1__hI(l_list, l_index));
             if jexc != 0 { break; }
-            let jcond_N68528: i64 = jm_booleanValue_0(jm_visit_2__hOS(this, l_file, l_nextFileFilterString));
+            let jcond_N68529: i64 = jm_booleanValue_0(jm_visit_2__hOS(this, l_file, l_nextFileFilterString));
             if jexc != 0 { break; }
-            if jt(jcond_N68528) {
+            if jt(jcond_N68529) {
                 return Boolean__s_valueOf_1(1);
             }
             }

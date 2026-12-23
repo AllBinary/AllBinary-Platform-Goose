@@ -17,10 +17,11 @@
 
 // jclass ThreadUtil extends Object
 // jfield ThreadUtil logUtil JOIN
+// jrefs ThreadUtil logUtil JOIN
 var ThreadUtil__sinit: i64 = 0;
 var ThreadUtil__sv_instance: i64 = 0;
 recursive fn ThreadUtil__sget_instance() -> i64 { ThreadUtil__clinit(); return ThreadUtil__sv_instance; }
-recursive fn ThreadUtil__sset_instance(v: i64) -> i64 { ThreadUtil__clinit(); if jexc != 0 { return 0; } ThreadUtil__sv_instance = v; return v; }
+recursive fn ThreadUtil__sset_instance(v: i64) -> i64 { ThreadUtil__clinit(); if jexc != 0 { return 0; } ThreadUtil__sv_instance = jr_rcSwap(ThreadUtil__sv_instance, v); return v; }
 recursive fn ThreadUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ThreadUtil__sinit == 2 { return jr_noClassDef("ThreadUtil"); }
@@ -33,7 +34,7 @@ recursive fn ThreadUtil__clinit() -> i64 {
 recursive fn ThreadUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ThreadUtil__new_0(); if jexc != 0 { return 0; } ThreadUtil__sv_instance = jv; }
+    if true { let jv: i64 = ThreadUtil__new_0(); if jexc != 0 { return 0; } ThreadUtil__sv_instance = jr_rcSwap(ThreadUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn ThreadUtil__initFields(this: i64) -> i64 {

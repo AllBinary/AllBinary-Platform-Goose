@@ -17,6 +17,7 @@
 
 // jclass UserEntity extends AbSqlBean implements UserEntityInterface
 // jfield UserEntity logUtil tableName COMMAND_SUCCESS_FOR_USER PASSWORD_LABEL EQUALS COMMAND_SUCCESS_BUT_LOGIN_FAILED INVALID_PASSWORD_LABEL NOT_EQUAL END_QUOTES
+// jrefs UserEntity logUtil tableName COMMAND_SUCCESS_FOR_USER PASSWORD_LABEL EQUALS COMMAND_SUCCESS_BUT_LOGIN_FAILED INVALID_PASSWORD_LABEL NOT_EQUAL END_QUOTES
 var UserEntity__sinit: i64 = 0;
 recursive fn UserEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -268,15 +269,15 @@ recursive fn UserEntity__m_login_2__pSS(this: i64, p_userName: i64, p_password: 
                 let jcond_N82073: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
                 if jt(jcond_N82073) {
-                    jm_putF_3__hSOS(UserEntity__uget_logUtil(this), jr_concat(jr_concat(jr_str("Command Success but login failed for user: "), l_userName), jr_str(" because user did not exist")), this, jr_str("login"));
+                    jm_putF_3__hSOS(UserEntity__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Command Success but login failed for user: "), l_userName), " because user did not exist"))), this, jr_str("login"));
                     if jexc != 0 { break; }
                 }
                 return GLOBALS2__sget_LOGINFAILED();
             }
             if jt(jb(l_isUserNameAndPasswordCorrect == 0)) {
-                let jcond_N82918: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N82919: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N82918) {
+                if jt(jcond_N82919) {
                     var l_stringBuffer: i64 = StringMaker__new_0();
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, UserEntity__uget_COMMAND_SUCCESS_FOR_USER(this));
@@ -296,9 +297,9 @@ recursive fn UserEntity__m_login_2__pSS(this: i64, p_userName: i64, p_password: 
                 }
                 return GLOBALS2__sget_LOGINSUCCESS();
             } else {
-                let jcond_N82386: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N82387: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N82386) {
+                if jt(jcond_N82387) {
                     var l_stringBuffer: i64 = StringMaker__new_0();
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, UserEntity__uget_COMMAND_SUCCESS_BUT_LOGIN_FAILED(this));
@@ -325,9 +326,9 @@ recursive fn UserEntity__m_login_2__pSS(this: i64, p_userName: i64, p_password: 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N83351: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N83352: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N83351) {
+            if jt(jcond_N83352) {
                 jm_put_4__hSOSO(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, jr_str("login"), l_e);
                 if jexc != 0 { return 0; }
             }

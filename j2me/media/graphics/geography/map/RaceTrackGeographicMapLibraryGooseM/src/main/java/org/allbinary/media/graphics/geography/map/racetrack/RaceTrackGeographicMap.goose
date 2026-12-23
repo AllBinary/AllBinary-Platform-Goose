@@ -17,6 +17,7 @@
 
 // jclass RaceTrackGeographicMap extends BaseRaceTrackGeographicMap
 // jfield RaceTrackGeographicMap customMapGenerator
+// jrefs RaceTrackGeographicMap customMapGenerator
 var RaceTrackGeographicMap__sinit: i64 = 0;
 recursive fn RaceTrackGeographicMap__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -44,7 +45,7 @@ recursive fn RaceTrackGeographicMap__init_7(this: i64, p_raceTrackInfo: i64, p_r
     var l_geographicMapCellPositionBaseFactory: i64 = p_geographicMapCellPositionBaseFactory;
     var l_geographicMapCellTypeFactory: i64 = p_geographicMapCellTypeFactory;
     var l_customMapGeneratorBaseFactory: i64 = p_customMapGeneratorBaseFactory;
-        BaseRaceTrackGeographicMap__init_7(this, l_raceTrackInfo, l_raceTrackData, jm_getInstance_2__hOO(l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), jm_getInstance_5__hOOOOO(BasicGeographicMapFactory__new_0(), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory);
+        BaseRaceTrackGeographicMap__init_7(this, l_raceTrackInfo, l_raceTrackData, jm_getInstance_2__hOO(l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), jm_getInstance_5__hOOOOO(jr_dropArg(BasicGeographicMapFactory__new_0()), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory);
         if jexc != 0 { return 0; }
         RaceTrackGeographicMap__initFields(this);
         if jexc != 0 { return 0; }
@@ -70,9 +71,9 @@ recursive fn RaceTrackGeographicMap__m_isValid_1__pO(this: i64, p_geographicMapC
     var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
         var l_customMapArray: i64 = jm_getCustomMapArray_0(RaceTrackGeographicMap__uget_customMapGenerator(this));
         if jexc != 0 { return 0; }
-        let jcond_N70186: i64 = jb(jm_getColumn_0(l_geographicMapCellPosition) >= jr_alen(jr_aget(l_customMapArray, 0)));
+        let jcond_N70187: i64 = jb(jm_getColumn_0(l_geographicMapCellPosition) >= jr_alen(jr_aget(l_customMapArray, 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N70186) {
+        if jt(jcond_N70187) {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("Column: "));
@@ -85,17 +86,17 @@ recursive fn RaceTrackGeographicMap__m_isValid_1__pO(this: i64, p_geographicMapC
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(RaceTrackGeographicMap__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(RaceTrackGeographicMap__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
-            let jcond_N70971: i64 = jb(jm_getColumn_0(l_geographicMapCellPosition) == jr_alen(jr_aget(l_customMapArray, 0)));
+            let jcond_N70972: i64 = jb(jm_getColumn_0(l_geographicMapCellPosition) == jr_alen(jr_aget(l_customMapArray, 0)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70971) {
+            if jt(jcond_N70972) {
                 return 1;
             } else {
                 return 0;
             }
         } else {
-        let jcond_N70247: i64 = jb(jm_getRow_0(l_geographicMapCellPosition) > jr_alen(l_customMapArray));
+        let jcond_N70248: i64 = jb(jm_getRow_0(l_geographicMapCellPosition) > jr_alen(l_customMapArray));
         if jexc != 0 { return 0; }
-        if jt(jcond_N70247) {
+        if jt(jcond_N70248) {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("Row: "));
@@ -108,9 +109,9 @@ recursive fn RaceTrackGeographicMap__m_isValid_1__pO(this: i64, p_geographicMapC
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(RaceTrackGeographicMap__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(RaceTrackGeographicMap__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
-            let jcond_N70585: i64 = jb(jm_getRow_0(l_geographicMapCellPosition) == jr_alen(l_customMapArray));
+            let jcond_N70586: i64 = jb(jm_getRow_0(l_geographicMapCellPosition) == jr_alen(l_customMapArray));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70585) {
+            if jt(jcond_N70586) {
                 return 1;
             } else {
                 return 0;

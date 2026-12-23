@@ -17,6 +17,7 @@
 
 // jclass AdConfiguration extends Object
 // jfield AdConfiguration INNERACTIVE LEADBOLT ADMOB
+// jrefs AdConfiguration INNERACTIVE LEADBOLT ADMOB
 var AdConfiguration__sinit: i64 = 0;
 recursive fn AdConfiguration__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -60,7 +61,7 @@ recursive fn AdConfiguration__new_1(p_advertIdArray: i64) -> i64 {
 }
 recursive fn AdConfiguration__m_getValidAdSpots_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        return jr_newArray(0);
+        return jr_newArrayR(0);
     return 0;
 }
 recursive fn AdConfiguration__m_process_1__pO(this: i64, p_gameState: i64) -> i64 {

@@ -17,10 +17,11 @@
 
 // jclass RaceGameStateFactory extends Object
 // jfield RaceGameStateFactory START_GAME_STATE YELLOW_LIGHT_GAME_STATE RED_LIGHT_GAME_STATE
+// jrefs RaceGameStateFactory START_GAME_STATE YELLOW_LIGHT_GAME_STATE RED_LIGHT_GAME_STATE
 var RaceGameStateFactory__sinit: i64 = 0;
 var RaceGameStateFactory__sv_instance: i64 = 0;
 recursive fn RaceGameStateFactory__sget_instance() -> i64 { RaceGameStateFactory__clinit(); return RaceGameStateFactory__sv_instance; }
-recursive fn RaceGameStateFactory__sset_instance(v: i64) -> i64 { RaceGameStateFactory__clinit(); if jexc != 0 { return 0; } RaceGameStateFactory__sv_instance = v; return v; }
+recursive fn RaceGameStateFactory__sset_instance(v: i64) -> i64 { RaceGameStateFactory__clinit(); if jexc != 0 { return 0; } RaceGameStateFactory__sv_instance = jr_rcSwap(RaceGameStateFactory__sv_instance, v); return v; }
 recursive fn RaceGameStateFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if RaceGameStateFactory__sinit == 2 { return jr_noClassDef("RaceGameStateFactory"); }
@@ -33,7 +34,7 @@ recursive fn RaceGameStateFactory__clinit() -> i64 {
 recursive fn RaceGameStateFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } RaceGameStateFactory__sv_instance = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } RaceGameStateFactory__sv_instance = jr_rcSwap(RaceGameStateFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn RaceGameStateFactory__initFields(this: i64) -> i64 {

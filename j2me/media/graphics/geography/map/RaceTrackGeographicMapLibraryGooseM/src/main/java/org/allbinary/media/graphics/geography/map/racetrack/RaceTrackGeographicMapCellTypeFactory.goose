@@ -17,10 +17,11 @@
 
 // jclass RaceTrackGeographicMapCellTypeFactory extends GeographicMapCellTypeFactory
 // jfield RaceTrackGeographicMapCellTypeFactory EMPTY_CELL_TYPE EASY_CELL_TYPE BOTTOM_LEFT_TURN_ROAD_CELL_TYPE BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE TOP_LEFT_TURN_ROAD_CELL_TYPE TOP_RIGHT_TURN_ROAD_CELL_TYPE HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE VERTICAL_STRAIGHT_ROAD_CELL_TYPE START_LINE_ROAD_CELL_TYPE DEFAULT_FINISH_LINE_ROAD_CELL_TYPE FINISH_LINE_ROAD_CELL_TYPE
+// jrefs RaceTrackGeographicMapCellTypeFactory EMPTY_CELL_TYPE EASY_CELL_TYPE BOTTOM_LEFT_TURN_ROAD_CELL_TYPE BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE TOP_LEFT_TURN_ROAD_CELL_TYPE TOP_RIGHT_TURN_ROAD_CELL_TYPE HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE VERTICAL_STRAIGHT_ROAD_CELL_TYPE START_LINE_ROAD_CELL_TYPE DEFAULT_FINISH_LINE_ROAD_CELL_TYPE FINISH_LINE_ROAD_CELL_TYPE
 var RaceTrackGeographicMapCellTypeFactory__sinit: i64 = 0;
 var RaceTrackGeographicMapCellTypeFactory__sv_instanceC: i64 = 0;
 recursive fn RaceTrackGeographicMapCellTypeFactory__sget_instanceC() -> i64 { RaceTrackGeographicMapCellTypeFactory__clinit(); return RaceTrackGeographicMapCellTypeFactory__sv_instanceC; }
-recursive fn RaceTrackGeographicMapCellTypeFactory__sset_instanceC(v: i64) -> i64 { RaceTrackGeographicMapCellTypeFactory__clinit(); if jexc != 0 { return 0; } RaceTrackGeographicMapCellTypeFactory__sv_instanceC = v; return v; }
+recursive fn RaceTrackGeographicMapCellTypeFactory__sset_instanceC(v: i64) -> i64 { RaceTrackGeographicMapCellTypeFactory__clinit(); if jexc != 0 { return 0; } RaceTrackGeographicMapCellTypeFactory__sv_instanceC = jr_rcSwap(RaceTrackGeographicMapCellTypeFactory__sv_instanceC, v); return v; }
 recursive fn RaceTrackGeographicMapCellTypeFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if RaceTrackGeographicMapCellTypeFactory__sinit == 2 { return jr_noClassDef("RaceTrackGeographicMapCellTypeFactory"); }
@@ -33,7 +34,7 @@ recursive fn RaceTrackGeographicMapCellTypeFactory__clinit() -> i64 {
 recursive fn RaceTrackGeographicMapCellTypeFactory__clinitBody() -> i64 {
     GeographicMapCellTypeFactory__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = RaceTrackGeographicMapCellTypeFactory__new_0(); if jexc != 0 { return 0; } RaceTrackGeographicMapCellTypeFactory__sv_instanceC = jv; }
+    if true { let jv: i64 = RaceTrackGeographicMapCellTypeFactory__new_0(); if jexc != 0 { return 0; } RaceTrackGeographicMapCellTypeFactory__sv_instanceC = jr_rcSwap(RaceTrackGeographicMapCellTypeFactory__sv_instanceC, jv); }
     return 0;
 }
 recursive fn RaceTrackGeographicMapCellTypeFactory__initFields(this: i64) -> i64 {

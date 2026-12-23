@@ -17,6 +17,7 @@
 
 // jclass EndLevelIntermissionProcessor extends Processor
 // jfield EndLevelIntermissionProcessor gameCanvas
+// jrefs EndLevelIntermissionProcessor gameCanvas
 var EndLevelIntermissionProcessor__sinit: i64 = 0;
 recursive fn EndLevelIntermissionProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

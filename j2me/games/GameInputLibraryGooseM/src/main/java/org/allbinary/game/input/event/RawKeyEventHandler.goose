@@ -17,16 +17,17 @@
 
 // jclass RawKeyEventHandler extends Object
 // jfield RawKeyEventHandler logUtil eventListenerInterfaceList
+// jrefs RawKeyEventHandler logUtil eventListenerInterfaceList
 var RawKeyEventHandler__sinit: i64 = 0;
 var RawKeyEventHandler__sv_instance: i64 = 0;
 recursive fn RawKeyEventHandler__sget_instance() -> i64 { RawKeyEventHandler__clinit(); return RawKeyEventHandler__sv_instance; }
-recursive fn RawKeyEventHandler__sset_instance(v: i64) -> i64 { RawKeyEventHandler__clinit(); if jexc != 0 { return 0; } RawKeyEventHandler__sv_instance = v; return v; }
+recursive fn RawKeyEventHandler__sset_instance(v: i64) -> i64 { RawKeyEventHandler__clinit(); if jexc != 0 { return 0; } RawKeyEventHandler__sv_instance = jr_rcSwap(RawKeyEventHandler__sv_instance, v); return v; }
 var RawKeyEventHandler__sv_TOTAL_LISTENERS: i64 = 0;
 recursive fn RawKeyEventHandler__sget_TOTAL_LISTENERS() -> i64 { RawKeyEventHandler__clinit(); return RawKeyEventHandler__sv_TOTAL_LISTENERS; }
-recursive fn RawKeyEventHandler__sset_TOTAL_LISTENERS(v: i64) -> i64 { RawKeyEventHandler__clinit(); if jexc != 0 { return 0; } RawKeyEventHandler__sv_TOTAL_LISTENERS = v; return v; }
+recursive fn RawKeyEventHandler__sset_TOTAL_LISTENERS(v: i64) -> i64 { RawKeyEventHandler__clinit(); if jexc != 0 { return 0; } RawKeyEventHandler__sv_TOTAL_LISTENERS = jr_rcSwap(RawKeyEventHandler__sv_TOTAL_LISTENERS, v); return v; }
 var RawKeyEventHandler__sv_LISTENER_LABEL: i64 = 0;
 recursive fn RawKeyEventHandler__sget_LISTENER_LABEL() -> i64 { RawKeyEventHandler__clinit(); return RawKeyEventHandler__sv_LISTENER_LABEL; }
-recursive fn RawKeyEventHandler__sset_LISTENER_LABEL(v: i64) -> i64 { RawKeyEventHandler__clinit(); if jexc != 0 { return 0; } RawKeyEventHandler__sv_LISTENER_LABEL = v; return v; }
+recursive fn RawKeyEventHandler__sset_LISTENER_LABEL(v: i64) -> i64 { RawKeyEventHandler__clinit(); if jexc != 0 { return 0; } RawKeyEventHandler__sv_LISTENER_LABEL = jr_rcSwap(RawKeyEventHandler__sv_LISTENER_LABEL, v); return v; }
 recursive fn RawKeyEventHandler__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if RawKeyEventHandler__sinit == 2 { return jr_noClassDef("RawKeyEventHandler"); }
@@ -39,9 +40,9 @@ recursive fn RawKeyEventHandler__clinit() -> i64 {
 recursive fn RawKeyEventHandler__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = RawKeyEventHandler__new_0(); if jexc != 0 { return 0; } RawKeyEventHandler__sv_instance = jv; }
-    RawKeyEventHandler__sv_TOTAL_LISTENERS = jr_str("Total Listeners: ");
-    RawKeyEventHandler__sv_LISTENER_LABEL = jr_str(" Listener: ");
+    if true { let jv: i64 = RawKeyEventHandler__new_0(); if jexc != 0 { return 0; } RawKeyEventHandler__sv_instance = jr_rcSwap(RawKeyEventHandler__sv_instance, jv); }
+    RawKeyEventHandler__sv_TOTAL_LISTENERS = jr_rcSwap(RawKeyEventHandler__sv_TOTAL_LISTENERS, jr_str("Total Listeners: "));
+    RawKeyEventHandler__sv_LISTENER_LABEL = jr_rcSwap(RawKeyEventHandler__sv_LISTENER_LABEL, jr_str(" Listener: "));
     return 0;
 }
 recursive fn RawKeyEventHandler__initFields(this: i64) -> i64 {

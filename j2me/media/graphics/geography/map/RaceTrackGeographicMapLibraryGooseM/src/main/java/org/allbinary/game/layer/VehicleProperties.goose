@@ -17,6 +17,7 @@
 
 // jclass VehicleProperties extends Object
 // jfield VehicleProperties velocityProperties vehicleFrictionProperties
+// jrefs VehicleProperties velocityProperties vehicleFrictionProperties
 var VehicleProperties__sinit: i64 = 0;
 recursive fn VehicleProperties__clinit() -> i64 {
     if jexc != 0 { return 0; }

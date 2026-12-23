@@ -17,6 +17,7 @@
 
 // jclass Usb extends Object implements HardwareComponentInterface UsbInterface
 // jfield Usb data
+// jrefs Usb data
 var Usb__sinit: i64 = 0;
 recursive fn Usb__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -59,6 +60,7 @@ recursive fn Usb__m_compareTo_1__pO(this: i64, p_componentInterface: i64) -> i64
         return 1;
     return 0;
 }
+// jnothis Usb__m_toString_0
 recursive fn Usb__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return Usb__uget_data(this);

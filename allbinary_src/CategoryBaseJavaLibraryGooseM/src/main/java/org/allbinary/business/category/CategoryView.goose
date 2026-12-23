@@ -17,6 +17,7 @@
 
 // jclass CategoryView extends Object implements DomNodeInterface
 // jfield CategoryView logUtil categoryInterface
+// jrefs CategoryView logUtil categoryInterface
 var CategoryView__sinit: i64 = 0;
 recursive fn CategoryView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -70,38 +71,38 @@ recursive fn CategoryView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 
         let jcond_N70976: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N70976) {
-            jm_putF_3__hSOS(CategoryView__uget_logUtil(this), jr_concat(jr_str("Number Of Children: "), jr_strOfLong(jm_size_0(l_childCategoryVector))), this, jr_str("toXmlNode"));
+            jm_putF_3__hSOS(CategoryView__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Number Of Children: "), jm_size_0(l_childCategoryVector)))), this, jr_str("toXmlNode"));
             if jexc != 0 { return 0; }
         }
         var l_size: i64 = jm_size_0(l_childCategoryVector);
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N71164 = true;
+            var jfirst_N71165 = true;
             loop {
-                if !jfirst_N71164 {
+                if !jfirst_N71165 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N71164 = false;
+                jfirst_N71165 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_anyType: i64 = jm_get_1__hI(l_childCategoryVector, l_i);
             if jexc != 0 { break; }
             var l_categoryPropertiesInterface: i64 = 0;
-            let jcond_N71266: i64 = InterfaceUtil__s_isImplemented_2__hSO(jr_str("CategoryPropertiesInterface"), l_anyType);
+            let jcond_N71267: i64 = InterfaceUtil__s_isImplemented_2__hSO(jr_str("CategoryPropertiesInterface"), l_anyType);
             if jexc != 0 { break; }
-            if jt(jcond_N71266) {
+            if jt(jcond_N71267) {
                 l_categoryPropertiesInterface = l_anyType;
             } else {
-            let jcond_N71304: i64 = InterfaceUtil__s_isImplemented_2__hSO(jr_str("CategoryInterface"), l_anyType);
+            let jcond_N71305: i64 = InterfaceUtil__s_isImplemented_2__hSO(jr_str("CategoryInterface"), l_anyType);
             if jexc != 0 { break; }
-            if jt(jcond_N71304) {
+            if jt(jcond_N71305) {
                 var l_categoryInterface: i64 = l_anyType;
                 jasg(l_categoryPropertiesInterface, jm_getProperties_0(l_categoryInterface));
                 if jexc != 0 { break; }
             } else {
                 var l_isImpl: i64 = InterfaceUtil__s_viewAll_2__hOS(jr_classNameOf(l_anyType), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
                 if jexc != 0 { break; }
-                jthrow(Exception__new_1(jr_concat(jr_concat(jr_str("CategoryView found unknown object.\n"), jr_str("Show Testing:")), l_isImpl)));
+                jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cbA(jr_cb(), "CategoryView found unknown object.\n"), "Show Testing:"), l_isImpl))));
                 if jexc != 0 { break; }
             }
             }

@@ -17,6 +17,7 @@
 
 // jclass TransactionType extends Object
 // jfield TransactionType name
+// jrefs TransactionType name
 var TransactionType__sinit: i64 = 0;
 recursive fn TransactionType__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -65,6 +66,7 @@ recursive fn TransactionType__m_isEqual_1__pO(this: i64, p_transactionType: i64)
         }
     return 0;
 }
+// jnothis TransactionType__m_toString_0
 recursive fn TransactionType__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return TransactionType__uget_name(this);

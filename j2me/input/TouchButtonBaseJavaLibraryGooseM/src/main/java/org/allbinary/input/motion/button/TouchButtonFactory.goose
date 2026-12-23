@@ -17,10 +17,11 @@
 
 // jclass TouchButtonFactory extends Object
 // jfield TouchButtonFactory LIST list savedList saved
+// jrefs TouchButtonFactory LIST list savedList
 var TouchButtonFactory__sinit: i64 = 0;
 var TouchButtonFactory__sv_SINGLETON: i64 = 0;
 recursive fn TouchButtonFactory__sget_SINGLETON() -> i64 { TouchButtonFactory__clinit(); return TouchButtonFactory__sv_SINGLETON; }
-recursive fn TouchButtonFactory__sset_SINGLETON(v: i64) -> i64 { TouchButtonFactory__clinit(); if jexc != 0 { return 0; } TouchButtonFactory__sv_SINGLETON = v; return v; }
+recursive fn TouchButtonFactory__sset_SINGLETON(v: i64) -> i64 { TouchButtonFactory__clinit(); if jexc != 0 { return 0; } TouchButtonFactory__sv_SINGLETON = jr_rcSwap(TouchButtonFactory__sv_SINGLETON, v); return v; }
 recursive fn TouchButtonFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TouchButtonFactory__sinit == 2 { return jr_noClassDef("TouchButtonFactory"); }
@@ -33,7 +34,7 @@ recursive fn TouchButtonFactory__clinit() -> i64 {
 recursive fn TouchButtonFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = TouchButtonFactory__new_0(); if jexc != 0 { return 0; } TouchButtonFactory__sv_SINGLETON = jv; }
+    if true { let jv: i64 = TouchButtonFactory__new_0(); if jexc != 0 { return 0; } TouchButtonFactory__sv_SINGLETON = jr_rcSwap(TouchButtonFactory__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn TouchButtonFactory__initFields(this: i64) -> i64 {

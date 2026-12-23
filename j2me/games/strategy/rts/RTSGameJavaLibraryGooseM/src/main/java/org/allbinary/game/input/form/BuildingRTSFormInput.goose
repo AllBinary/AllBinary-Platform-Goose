@@ -17,6 +17,7 @@
 
 // jclass BuildingRTSFormInput extends RTSFormInput
 // jfield BuildingRTSFormInput isUnitProducer buildOnPathGameNotificationEvent spotTakenGameNotificationEvent selectBuildSpotGameNotificationEvent roadCollisionGameNotificationEvent noMoneyGameNotificationEvent buildingCollisionGameNotificationEvent structureToCloseCollisionGameNotificationEvent buildingGameNotificationEvent mapEdgeGameNotificationEvent dropCellPositionHistory
+// jrefs BuildingRTSFormInput buildOnPathGameNotificationEvent spotTakenGameNotificationEvent selectBuildSpotGameNotificationEvent roadCollisionGameNotificationEvent noMoneyGameNotificationEvent buildingCollisionGameNotificationEvent structureToCloseCollisionGameNotificationEvent buildingGameNotificationEvent mapEdgeGameNotificationEvent dropCellPositionHistory
 var BuildingRTSFormInput__sinit: i64 = 0;
 recursive fn BuildingRTSFormInput__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -237,27 +238,27 @@ recursive fn BuildingRTSFormInput__m_attemptBuild_4__pOOOI(this: i64, p_rtsPlaye
     var l_layerManager: i64 = p_layerManager;
     var l_layerInterface: i64 = p_layerInterface;
     var l_itemIndex: i64 = p_itemIndex;
-        jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Layer: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_layerInterface))), this, jr_str("attemptBuild"));
+        jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Layer: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_layerInterface))), this, jr_str("attemptBuild"));
         if jexc != 0 { return 0; }
         var l_geographicMapCellPositionArea: i64 = jgetf_geographicMapCellPositionAreaBase(l_layerInterface);
         if jexc != 0 { return 0; }
         var l_occupyList: i64 = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea);
         if jexc != 0 { return 0; }
-        let jcond_N93865: i64 = jnot(jm_isBuildAttemptValid_2__hOO(this, l_rtsPlayerLayerInterface, l_layerInterface));
+        let jcond_N93866: i64 = jnot(jm_isBuildAttemptValid_2__hOO(this, l_rtsPlayerLayerInterface, l_layerInterface));
         if jexc != 0 { return 0; }
-        if jt(jcond_N93865) {
+        if jt(jcond_N93866) {
             return 0;
         }
         var l_geographicMapCellType: i64 = 0;
         if true {
             var l_index: i64 = ji(jm_size_0(l_occupyList) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N93959 = true;
+            var jfirst_N93960 = true;
             loop {
-                if !jfirst_N93959 {
+                if !jfirst_N93960 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N93959 = false;
+                jfirst_N93960 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_geographicMapCompositeInterface: i64 = l_layerManager;
             var l_geographicMapInterface: i64 = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0);
@@ -266,14 +267,14 @@ recursive fn BuildingRTSFormInput__m_attemptBuild_4__pOOOI(this: i64, p_rtsPlaye
             if jexc != 0 { break; }
             var l_raceTrackGeographicMapCellTypeFactory: i64 = jm_getGeographicMapCellTypeFactory_0(l_geographicMapInterface);
             if jexc != 0 { break; }
-            let jcond_N94252: i64 = jm_isPath_1__hO(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType);
+            let jcond_N94253: i64 = jm_isPath_1__hO(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType);
             if jexc != 0 { break; }
-            if jt(jcond_N94252) {
+            if jt(jcond_N94253) {
                 jm_add_1__hO(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
                 if jexc != 0 { break; }
-                let jcond_N94336: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
+                let jcond_N94337: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
                 if jexc != 0 { break; }
-                if jt(jcond_N94336) {
+                if jt(jcond_N94337) {
                     jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_roadCollisionGameNotificationEvent(this));
                     if jexc != 0 { break; }
                 }
@@ -286,25 +287,25 @@ recursive fn BuildingRTSFormInput__m_attemptBuild_4__pOOOI(this: i64, p_rtsPlaye
         if jexc != 0 { return 0; }
         var l_capital: i64 = jm_getCapital_0(l_rtsPlayerLayerInterface);
         if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("Trying to Build: "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Trying to Build: "));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_layerInterface));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getName_0(l_layerInterface));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str(" for: $"));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" for: $"));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, l_cost);
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_cost);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str(" with "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" with "));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, jm_getTotalMoney_0(l_capital));
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, jm_getTotalMoney_0(l_capital));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("attemptBuild"));
+        jown_stringBuffer = false; jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("attemptBuild"));
         if jexc != 0 { return 0; }
-        let jcond_N94973: i64 = jb(l_cost <= jm_getTotalMoney_0(l_capital));
+        let jcond_N94983: i64 = jb(l_cost <= jm_getTotalMoney_0(l_capital));
         if jexc != 0 { return 0; }
-        if jt(jcond_N94973) {
+        if jt(jcond_N94983) {
             jm_construct_1__hO(l_layerInterface, l_rtsPlayerLayerInterface);
             if jexc != 0 { return 0; }
             jr_aset(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this), l_itemIndex, CollidableDestroyableDamageableLayer__s_getNullInstance_0());
@@ -317,9 +318,9 @@ recursive fn BuildingRTSFormInput__m_attemptBuild_4__pOOOI(this: i64, p_rtsPlaye
         } else {
             jm_add_1__hO(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
             if jexc != 0 { return 0; }
-            let jcond_N95061: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
+            let jcond_N95071: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
             if jexc != 0 { return 0; }
-            if jt(jcond_N95061) {
+            if jt(jcond_N95071) {
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_noMoneyGameNotificationEvent(this));
                 if jexc != 0 { return 0; }
             }
@@ -335,40 +336,40 @@ recursive fn BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO(this: i64, p_rts
         if jexc != 0 { return 0; }
         var l_occupyList: i64 = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea);
         if jexc != 0 { return 0; }
-        let jcond_N95596: i64 = jm_anyCellPositionWithDrop_1__hO(BuildingRTSFormInput__uget_dropCellPositionHistory(this), l_occupyList);
+        let jcond_N95606: i64 = jm_anyCellPositionWithDrop_1__hO(BuildingRTSFormInput__uget_dropCellPositionHistory(this), l_occupyList);
         if jexc != 0 { return 0; }
-        if jt(jcond_N95596) {
+        if jt(jcond_N95606) {
             jm_add_1__hO(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
             if jexc != 0 { return 0; }
-            let jcond_N95684: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
+            let jcond_N95694: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
             if jexc != 0 { return 0; }
-            if jt(jcond_N95684) {
+            if jt(jcond_N95694) {
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_buildingCollisionGameNotificationEvent(this));
                 if jexc != 0 { return 0; }
             }
             return 0;
         }
-        let jcond_N95781: i64 = jb(jt(BuildingRTSFormInput__uget_isUnitProducer(this)) && jt(jm_anyCellPositionWithDrop_1__hO(BuildingRTSFormInput__uget_dropCellPositionHistory(this), jm_getSurroundingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea))));
+        let jcond_N95791: i64 = jb(jt(BuildingRTSFormInput__uget_isUnitProducer(this)) && jt(jm_anyCellPositionWithDrop_1__hO(BuildingRTSFormInput__uget_dropCellPositionHistory(this), jm_getSurroundingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N95781) {
+        if jt(jcond_N95791) {
             jm_add_1__hO(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
             if jexc != 0 { return 0; }
-            let jcond_N96083: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
+            let jcond_N96093: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
             if jexc != 0 { return 0; }
-            if jt(jcond_N96083) {
+            if jt(jcond_N96093) {
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_structureToCloseCollisionGameNotificationEvent(this));
                 if jexc != 0 { return 0; }
             }
             return 0;
         } else {
-            let jcond_N95855: i64 = jm_isSurroundingCellsOffMap_1__hO(this, l_layerInterface);
+            let jcond_N95865: i64 = jm_isSurroundingCellsOffMap_1__hO(this, l_layerInterface);
             if jexc != 0 { return 0; }
-            if jt(jcond_N95855) {
+            if jt(jcond_N95865) {
                 jm_add_1__hO(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
                 if jexc != 0 { return 0; }
-                let jcond_N95934: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
+                let jcond_N95944: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N95934) {
+                if jt(jcond_N95944) {
                     jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_mapEdgeGameNotificationEvent(this));
                     if jexc != 0 { return 0; }
                 }
@@ -397,9 +398,9 @@ recursive fn BuildingRTSFormInput__m_add_3__pOOO(this: i64, p_rtsPlayerLayerInte
         if jexc != 0 { return 0; }
         jm_add_1__hO(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0());
         if jexc != 0 { return 0; }
-        let jcond_N96640: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
+        let jcond_N96650: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
         if jexc != 0 { return 0; }
-        if jt(jcond_N96640) {
+        if jt(jcond_N96650) {
             jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_buildingGameNotificationEvent(this));
             if jexc != 0 { return 0; }
         }
@@ -418,21 +419,21 @@ recursive fn BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO(this: i64, p
         if jexc != 0 { return 0; }
         var l_surroundSize: i64 = jm_size_0(l_surroundList);
         if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("occupySize: "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("occupySize: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, l_occupySize);
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_occupySize);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str(" surroundSize: "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" surroundSize: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, l_surroundSize);
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_surroundSize);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str(" surroundList: "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" surroundList: "));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_surroundList));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_surroundList));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("isSurroundingCellsOffMap"));
+        jown_stringBuffer = false; jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("isSurroundingCellsOffMap"));
         if jexc != 0 { return 0; }
         var l_isSurroundOffMap: i64 = 0;
         if jt(jb(jt(jb(l_occupySize == 1)) && jt(jb(l_surroundSize != 8)))) {

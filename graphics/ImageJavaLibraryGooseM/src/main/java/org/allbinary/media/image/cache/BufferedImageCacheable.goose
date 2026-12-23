@@ -17,6 +17,7 @@
 
 // jclass BufferedImageCacheable extends Object implements CacheableInterface
 // jfield BufferedImageCacheable key bufferedImage
+// jrefs BufferedImageCacheable key bufferedImage
 var BufferedImageCacheable__sinit: i64 = 0;
 recursive fn BufferedImageCacheable__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass TouchButtonsListBuilder extends BaseTouchInput
 // jfield TouchButtonsListBuilder baseTouchInputList
+// jrefs TouchButtonsListBuilder baseTouchInputList
 var TouchButtonsListBuilder__sinit: i64 = 0;
 recursive fn TouchButtonsListBuilder__clinit() -> i64 {
     if jexc != 0 { return 0; }

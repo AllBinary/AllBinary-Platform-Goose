@@ -20,7 +20,7 @@
 var VelocityProperties__sinit: i64 = 0;
 var VelocityProperties__sv_NULL_VELOCITY_PROPERTIES: i64 = 0;
 recursive fn VelocityProperties__sget_NULL_VELOCITY_PROPERTIES() -> i64 { VelocityProperties__clinit(); return VelocityProperties__sv_NULL_VELOCITY_PROPERTIES; }
-recursive fn VelocityProperties__sset_NULL_VELOCITY_PROPERTIES(v: i64) -> i64 { VelocityProperties__clinit(); if jexc != 0 { return 0; } VelocityProperties__sv_NULL_VELOCITY_PROPERTIES = v; return v; }
+recursive fn VelocityProperties__sset_NULL_VELOCITY_PROPERTIES(v: i64) -> i64 { VelocityProperties__clinit(); if jexc != 0 { return 0; } VelocityProperties__sv_NULL_VELOCITY_PROPERTIES = jr_rcSwap(VelocityProperties__sv_NULL_VELOCITY_PROPERTIES, v); return v; }
 recursive fn VelocityProperties__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if VelocityProperties__sinit == 2 { return jr_noClassDef("VelocityProperties"); }
@@ -33,7 +33,7 @@ recursive fn VelocityProperties__clinit() -> i64 {
 recursive fn VelocityProperties__clinitBody() -> i64 {
     BasicVelocityProperties__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = VelocityProperties__new_2(0, 0); if jexc != 0 { return 0; } VelocityProperties__sv_NULL_VELOCITY_PROPERTIES = jv; }
+    if true { let jv: i64 = VelocityProperties__new_2(0, 0); if jexc != 0 { return 0; } VelocityProperties__sv_NULL_VELOCITY_PROPERTIES = jr_rcSwap(VelocityProperties__sv_NULL_VELOCITY_PROPERTIES, jv); }
     return 0;
 }
 recursive fn VelocityProperties__initFields(this: i64) -> i64 {

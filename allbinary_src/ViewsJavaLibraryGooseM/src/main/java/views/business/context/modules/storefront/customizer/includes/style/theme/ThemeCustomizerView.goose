@@ -17,6 +17,7 @@
 
 // jclass ThemeCustomizerView extends HttpStoreComponentView
 // jfield ThemeCustomizerView logUtil validationInterface
+// jrefs ThemeCustomizerView logUtil validationInterface
 var ThemeCustomizerView__sinit: i64 = 0;
 recursive fn ThemeCustomizerView__clinit() -> i64 {
     if jexc != 0 { return 0; }

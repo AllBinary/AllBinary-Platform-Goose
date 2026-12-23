@@ -17,6 +17,7 @@
 
 // jclass DownloadableItem extends Object
 // jfield DownloadableItem id basicItemId enabled system platform specialName version changes licenseFile file size validTime retries
+// jrefs DownloadableItem id basicItemId enabled system platform specialName version changes licenseFile file size validTime retries
 var DownloadableItem__sinit: i64 = 0;
 recursive fn DownloadableItem__clinit() -> i64 {
     if jexc != 0 { return 0; }

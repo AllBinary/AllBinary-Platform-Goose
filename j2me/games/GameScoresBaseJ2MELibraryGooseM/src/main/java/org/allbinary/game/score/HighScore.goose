@@ -17,6 +17,7 @@
 
 // jclass HighScore extends Object
 // jfield HighScore id name gameInfo score scoreString
+// jrefs HighScore name gameInfo scoreString
 var HighScore__sinit: i64 = 0;
 recursive fn HighScore__clinit() -> i64 {
     if jexc != 0 { return 0; }

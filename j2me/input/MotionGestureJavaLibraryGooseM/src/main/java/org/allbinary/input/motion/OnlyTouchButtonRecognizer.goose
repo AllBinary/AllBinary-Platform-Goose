@@ -17,6 +17,7 @@
 
 // jclass OnlyTouchButtonRecognizer extends MotionRecognizer
 // jfield OnlyTouchButtonRecognizer touchButtonRecognizer touchButtonProcessing
+// jrefs OnlyTouchButtonRecognizer touchButtonRecognizer
 var OnlyTouchButtonRecognizer__sinit: i64 = 0;
 recursive fn OnlyTouchButtonRecognizer__clinit() -> i64 {
     if jexc != 0 { return 0; }

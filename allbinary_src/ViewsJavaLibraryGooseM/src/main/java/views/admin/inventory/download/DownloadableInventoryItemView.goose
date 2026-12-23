@@ -17,6 +17,7 @@
 
 // jclass DownloadableInventoryItemView extends HttpStoreComponentView implements RequestMapInterface
 // jfield DownloadableInventoryItemView logUtil basicItemData request id itemInterface downloadableItem requestHashMap
+// jrefs DownloadableInventoryItemView logUtil basicItemData request id itemInterface downloadableItem requestHashMap
 var DownloadableInventoryItemView__sinit: i64 = 0;
 var DownloadableInventoryItemView__sv_TYPE_ID: i64 = 0;
 recursive fn DownloadableInventoryItemView__sget_TYPE_ID() -> i64 { DownloadableInventoryItemView__clinit(); return DownloadableInventoryItemView__sv_TYPE_ID; }
@@ -99,13 +100,13 @@ recursive fn DownloadableInventoryItemView__m_getFormData_0(this: i64) -> i64 {
 }
 recursive fn DownloadableInventoryItemView__m_addDomNodeInterfaces_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        var l_vector: i64 = BasicArrayListD__new_0();
+        var l_vector: i64 = BasicArrayListD__new_0(); var jown_vector: bool = true; defer jr_freeIf(l_vector, jown_vector);
         if jexc != 0 { return 0; }
         if jt(jb(DownloadableInventoryItemView__uget_downloadableItem(this) != 0)) {
-            jm_add_1__hO(l_vector, DownloadableItemView__new_1(DownloadableInventoryItemView__uget_downloadableItem(this)));
+            jown_vector = false; jm_add_1__hO(l_vector, jr_dropArg(DownloadableItemView__new_1(DownloadableInventoryItemView__uget_downloadableItem(this))));
             if jexc != 0 { return 0; }
         }
-        jm_addDomNodeInterface_1__hO(this, BasicItemView__new_2(DownloadableInventoryItemView__uget_itemInterface(this), l_vector));
+        jown_vector = false; jm_addDomNodeInterface_1__hO(this, jr_dropArg(BasicItemView__new_2(DownloadableInventoryItemView__uget_itemInterface(this), l_vector)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -120,9 +121,9 @@ recursive fn DownloadableInventoryItemView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77424: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77430: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77424) {
+            if jt(jcond_N77430) {
                 jm_put_4__hSOSO(DownloadableInventoryItemView__uget_logUtil(this), jgetf_EXCEPTION(DownloadableInventoryItemView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -143,15 +144,15 @@ recursive fn DownloadableInventoryItemView__m_processFile_1__pO(this: i64, p_fil
         if jexc != 0 { return 0; }
         jm_mkdir_0(l_itemResourceFile);
         if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, l_fullPath);
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_fullPath);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, l_fileName);
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_fileName);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(DownloadableInventoryItemView__uget_logUtil(this), jr_concat(jr_str("FileName: "), l_fileName), this, jr_str("processFile()"));
+        jm_putF_3__hSOS(DownloadableInventoryItemView__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "FileName: "), l_fileName))), this, jr_str("processFile()"));
         if jexc != 0 { return 0; }
-        var l_file: i64 = AbFile__s_createAbFile_1__hS(jm_toString_0(l_stringBuffer));
+        jown_stringBuffer = false; var l_file: i64 = AbFile__s_createAbFile_1__hS(jm_toString_0(l_stringBuffer));
         if jexc != 0 { return 0; }
         jm_putF_3__hSOS(DownloadableInventoryItemView__uget_logUtil(this), jm_getPath_0(l_file), this, jr_str("processFiles()"));
         if jexc != 0 { return 0; }
@@ -170,15 +171,15 @@ recursive fn DownloadableInventoryItemView__m_unzip_1__pO(this: i64, p_fileItem:
         if jexc != 0 { return 0; }
         var l_fullPath: i64 = jm_getItemFilePath_0(this);
         if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, l_fullPath);
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_fullPath);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, l_fileName);
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_fileName);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(DownloadableInventoryItemView__uget_logUtil(this), jr_concat(jr_str("FileName: "), l_fileName), this, jr_str("unzip()"));
+        jm_putF_3__hSOS(DownloadableInventoryItemView__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "FileName: "), l_fileName))), this, jr_str("unzip()"));
         if jexc != 0 { return 0; }
-        var l_file: i64 = AbFile__s_createAbFile_1__hS(jm_toString_0(l_stringBuffer));
+        jown_stringBuffer = false; var l_file: i64 = AbFile__s_createAbFile_1__hS(jm_toString_0(l_stringBuffer));
         if jexc != 0 { return 0; }
         jm_putF_3__hSOS(DownloadableInventoryItemView__uget_logUtil(this), jm_getPath_0(l_file), this, jr_str("unzip()"));
         if jexc != 0 { return 0; }

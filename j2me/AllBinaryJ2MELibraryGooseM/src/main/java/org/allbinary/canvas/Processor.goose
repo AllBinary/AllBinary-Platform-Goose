@@ -19,7 +19,7 @@
 var Processor__sinit: i64 = 0;
 var Processor__sv_SINGLETON: i64 = 0;
 recursive fn Processor__sget_SINGLETON() -> i64 { Processor__clinit(); return Processor__sv_SINGLETON; }
-recursive fn Processor__sset_SINGLETON(v: i64) -> i64 { Processor__clinit(); if jexc != 0 { return 0; } Processor__sv_SINGLETON = v; return v; }
+recursive fn Processor__sset_SINGLETON(v: i64) -> i64 { Processor__clinit(); if jexc != 0 { return 0; } Processor__sv_SINGLETON = jr_rcSwap(Processor__sv_SINGLETON, v); return v; }
 recursive fn Processor__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if Processor__sinit == 2 { return jr_noClassDef("Processor"); }
@@ -32,7 +32,7 @@ recursive fn Processor__clinit() -> i64 {
 recursive fn Processor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = Processor__new_0(); if jexc != 0 { return 0; } Processor__sv_SINGLETON = jv; }
+    if true { let jv: i64 = Processor__new_0(); if jexc != 0 { return 0; } Processor__sv_SINGLETON = jr_rcSwap(Processor__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn Processor__initFields(this: i64) -> i64 {

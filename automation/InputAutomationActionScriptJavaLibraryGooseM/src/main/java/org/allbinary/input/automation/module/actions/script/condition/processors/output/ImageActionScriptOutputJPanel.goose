@@ -17,6 +17,7 @@
 
 // jclass ImageActionScriptOutputJPanel extends JPanel
 // jfield ImageActionScriptOutputJPanel logUtil commonStrings capturedImageActionScriptOutputInterface capturedImageActionJButton capturedImageActionJDialog displayJCheckBox itemTypesJList jLabel1 jScrollPane1 okJButton saveJCheckBox titleJLabel
+// jrefs ImageActionScriptOutputJPanel logUtil commonStrings capturedImageActionScriptOutputInterface capturedImageActionJButton capturedImageActionJDialog displayJCheckBox itemTypesJList jLabel1 jScrollPane1 okJButton saveJCheckBox titleJLabel
 var ImageActionScriptOutputJPanel__sinit: i64 = 0;
 recursive fn ImageActionScriptOutputJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -71,18 +72,18 @@ recursive fn ImageActionScriptOutputJPanel__m_set_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_vector: i64 = jm_getVector_0(l_imageTypes);
         if jexc != 0 { return 0; }
-        var l_selectedArray: i64 = jr_newArray(jm_size_0(l_vector));
+        var l_selectedArray: i64 = jr_newArray(jm_size_0(l_vector)); var jown_selectedArray: bool = true; defer jr_freeIf(l_selectedArray, jown_selectedArray);
         if jexc != 0 { return 0; }
         var l_size: i64 = jm_size_0(l_vector);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69385 = true;
+            var jfirst_N69388 = true;
             loop {
-                if !jfirst_N69385 {
+                if !jfirst_N69388 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69385 = false;
+                jfirst_N69388 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_imageType: i64 = jm_get_1__hI(l_vector, l_index);
             if jexc != 0 { break; }
@@ -91,17 +92,17 @@ recursive fn ImageActionScriptOutputJPanel__m_set_0(this: i64) -> i64 {
             }
         }
         if jexc != 0 { return 0; }
-        jm_setSelectedIndices_1__hA(ImageActionScriptOutputJPanel__uget_itemTypesJList(this), l_selectedArray);
+        jown_selectedArray = false; jm_setSelectedIndices_1__hA(ImageActionScriptOutputJPanel__uget_itemTypesJList(this), l_selectedArray);
         if jexc != 0 { return 0; }
-        let jcond_N69643: i64 = jm_isSaved_0(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this));
+        let jcond_N69647: i64 = jm_isSaved_0(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N69643) {
+        if jt(jcond_N69647) {
             jm_setSelected_1__hZ(ImageActionScriptOutputJPanel__uget_saveJCheckBox(this), 1);
             if jexc != 0 { return 0; }
         }
-        let jcond_N69712: i64 = jm_isSaved_0(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this));
+        let jcond_N69716: i64 = jm_isSaved_0(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N69712) {
+        if jt(jcond_N69716) {
             jm_setSelected_1__hZ(ImageActionScriptOutputJPanel__uget_displayJCheckBox(this), 1);
             if jexc != 0 { return 0; }
         }
@@ -117,18 +118,18 @@ recursive fn ImageActionScriptOutputJPanel__m_update_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setImageTypes_1__hO(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this), l_imageTypes);
         if jexc != 0 { return 0; }
-        let jcond_N69994: i64 = jm_isSelected_0(ImageActionScriptOutputJPanel__uget_saveJCheckBox(this));
+        let jcond_N69998: i64 = jm_isSelected_0(ImageActionScriptOutputJPanel__uget_saveJCheckBox(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N69994) {
+        if jt(jcond_N69998) {
             jm_setSaved_1__hZ(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this), 1);
             if jexc != 0 { return 0; }
         } else {
             jm_setSaved_1__hZ(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this), 0);
             if jexc != 0 { return 0; }
         }
-        let jcond_N70105: i64 = jm_isSelected_0(ImageActionScriptOutputJPanel__uget_displayJCheckBox(this));
+        let jcond_N70109: i64 = jm_isSelected_0(ImageActionScriptOutputJPanel__uget_displayJCheckBox(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N70105) {
+        if jt(jcond_N70109) {
             jm_setDisplay_1__hZ(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this), 1);
             if jexc != 0 { return 0; }
         } else {
@@ -149,12 +150,12 @@ recursive fn ImageActionScriptOutputJPanel__m_setImageTypeJlistModel_0(this: i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70415 = true;
+            var jfirst_N70419 = true;
             loop {
-                if !jfirst_N70415 {
+                if !jfirst_N70419 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70415 = false;
+                jfirst_N70419 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_imageType: i64 = jm_get_1__hI(l_vector, l_index);
             if jexc != 0 { break; }
@@ -274,6 +275,7 @@ recursive fn ImageActionScriptOutputJPanel__m_capturedImageActionJButtonActionPe
 
 // jclass ImageActionScriptOutputJPanel_1 extends ActionListener
 // jfield ImageActionScriptOutputJPanel_1 jouter
+// jrefs ImageActionScriptOutputJPanel_1 jouter
 // jouter ImageActionScriptOutputJPanel_1 ImageActionScriptOutputJPanel
 fn ImageActionScriptOutputJPanel_1__clinit() -> i64 { return 0; }
 recursive fn ImageActionScriptOutputJPanel_1__initFields(this: i64) -> i64 {
@@ -299,6 +301,7 @@ recursive fn ImageActionScriptOutputJPanel_1__m_actionPerformed_1__pO(this: i64,
 
 // jclass ImageActionScriptOutputJPanel_2 extends ActionListener
 // jfield ImageActionScriptOutputJPanel_2 jouter
+// jrefs ImageActionScriptOutputJPanel_2 jouter
 // jouter ImageActionScriptOutputJPanel_2 ImageActionScriptOutputJPanel
 fn ImageActionScriptOutputJPanel_2__clinit() -> i64 { return 0; }
 recursive fn ImageActionScriptOutputJPanel_2__initFields(this: i64) -> i64 {
@@ -324,10 +327,11 @@ recursive fn ImageActionScriptOutputJPanel_2__m_actionPerformed_1__pO(this: i64,
 
 // jclass ImageActionScriptOutputJPanel_3 extends AbstractListModel
 // jfield ImageActionScriptOutputJPanel_3 jouter strings
+// jrefs ImageActionScriptOutputJPanel_3 jouter strings
 // jouter ImageActionScriptOutputJPanel_3 ImageActionScriptOutputJPanel
 fn ImageActionScriptOutputJPanel_3__clinit() -> i64 { return 0; }
 recursive fn ImageActionScriptOutputJPanel_3__initFields(this: i64) -> i64 {
-    ImageActionScriptOutputJPanel_3__uset_strings(this, jr_arrayOf([jr_str("Item 1"), jr_str("Item 2"), jr_str("Item 3"), jr_str("Item 4"), jr_str("Item 5")]));
+    ImageActionScriptOutputJPanel_3__uset_strings(this, jr_arrayOfR([jr_str("Item 1"), jr_str("Item 2"), jr_str("Item 3"), jr_str("Item 4"), jr_str("Item 5")]));
     return 0;
 }
 recursive fn ImageActionScriptOutputJPanel_3__new_1(p_jouter: i64) -> i64 {
@@ -354,6 +358,7 @@ recursive fn ImageActionScriptOutputJPanel_3__m_getElementAt_1__pI(this: i64, p_
 
 // jclass ImageActionScriptOutputJPanel_4 extends ActionListener
 // jfield ImageActionScriptOutputJPanel_4 jouter
+// jrefs ImageActionScriptOutputJPanel_4 jouter
 // jouter ImageActionScriptOutputJPanel_4 ImageActionScriptOutputJPanel
 fn ImageActionScriptOutputJPanel_4__clinit() -> i64 { return 0; }
 recursive fn ImageActionScriptOutputJPanel_4__initFields(this: i64) -> i64 {

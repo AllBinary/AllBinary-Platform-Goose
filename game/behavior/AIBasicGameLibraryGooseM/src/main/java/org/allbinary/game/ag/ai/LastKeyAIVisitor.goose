@@ -17,6 +17,7 @@
 
 // jclass LastKeyAIVisitor extends Visitor
 // jfield LastKeyAIVisitor logUtil TRUE
+// jrefs LastKeyAIVisitor logUtil TRUE
 var LastKeyAIVisitor__sinit: i64 = 0;
 recursive fn LastKeyAIVisitor__clinit() -> i64 {
     if jexc != 0 { return 0; }

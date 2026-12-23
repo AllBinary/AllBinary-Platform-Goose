@@ -17,6 +17,7 @@
 
 // jclass BasicOptionItemsTag extends TableTag
 // jfield BasicOptionItemsTag propertiesHashMap
+// jrefs BasicOptionItemsTag propertiesHashMap
 var BasicOptionItemsTag__sinit: i64 = 0;
 recursive fn BasicOptionItemsTag__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -41,9 +42,9 @@ recursive fn BasicOptionItemsTag__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     BasicOptionItemsTag__initFields(this);
     if jexc != 0 { return 0; }
-        jm_setTagHelperFactory_1__hO(this, BasicOptionItemsHelperFactory__new_0());
+        jm_setTagHelperFactory_1__hO(this, jr_dropArg(BasicOptionItemsHelperFactory__new_0()));
         if jexc != 0 { return 0; }
-        jm_setTagRequestHelperFactory_1__hO(this, BasicOptionItemsRequestHelperFactory__new_0());
+        jm_setTagRequestHelperFactory_1__hO(this, jr_dropArg(BasicOptionItemsRequestHelperFactory__new_0()));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -17,6 +17,7 @@
 
 // jclass AboutPaintable extends Paintable implements UpdateMyFontInterface
 // jfield AboutPaintable displayInfoSingleton ABOUT info developers paintableArray myFontProcessor charHeight aboutBeginWidth infoBeginWidth developersBeginWidth anchor
+// jrefs AboutPaintable displayInfoSingleton ABOUT info developers paintableArray myFontProcessor infoBeginWidth developersBeginWidth
 var AboutPaintable__sinit: i64 = 0;
 recursive fn AboutPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -37,7 +38,7 @@ recursive fn AboutPaintable__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     AboutPaintable__uset_ABOUT(this, jgetf_ABOUT(CanvasStrings__s_getInstance_0()));
     if jexc != 0 { return 0; }
-    AboutPaintable__uset_paintableArray(this, jr_arrayOf([this]));
+    AboutPaintable__uset_paintableArray(this, jr_arrayOfR([this]));
     AboutPaintable__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
     if jexc != 0 { return 0; }
     AboutPaintable__uset_anchor(this, Anchor__sget_TOP_LEFT());

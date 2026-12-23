@@ -19,13 +19,13 @@
 var TempInputRobotNames__sinit: i64 = 0;
 var TempInputRobotNames__sv_LOW_NAME: i64 = 0;
 recursive fn TempInputRobotNames__sget_LOW_NAME() -> i64 { TempInputRobotNames__clinit(); return TempInputRobotNames__sv_LOW_NAME; }
-recursive fn TempInputRobotNames__sset_LOW_NAME(v: i64) -> i64 { TempInputRobotNames__clinit(); if jexc != 0 { return 0; } TempInputRobotNames__sv_LOW_NAME = v; return v; }
+recursive fn TempInputRobotNames__sset_LOW_NAME(v: i64) -> i64 { TempInputRobotNames__clinit(); if jexc != 0 { return 0; } TempInputRobotNames__sv_LOW_NAME = jr_rcSwap(TempInputRobotNames__sv_LOW_NAME, v); return v; }
 var TempInputRobotNames__sv_SYS_NAME: i64 = 0;
 recursive fn TempInputRobotNames__sget_SYS_NAME() -> i64 { TempInputRobotNames__clinit(); return TempInputRobotNames__sv_SYS_NAME; }
-recursive fn TempInputRobotNames__sset_SYS_NAME(v: i64) -> i64 { TempInputRobotNames__clinit(); if jexc != 0 { return 0; } TempInputRobotNames__sv_SYS_NAME = v; return v; }
+recursive fn TempInputRobotNames__sset_SYS_NAME(v: i64) -> i64 { TempInputRobotNames__clinit(); if jexc != 0 { return 0; } TempInputRobotNames__sv_SYS_NAME = jr_rcSwap(TempInputRobotNames__sv_SYS_NAME, v); return v; }
 var TempInputRobotNames__sv_DX_NAME: i64 = 0;
 recursive fn TempInputRobotNames__sget_DX_NAME() -> i64 { TempInputRobotNames__clinit(); return TempInputRobotNames__sv_DX_NAME; }
-recursive fn TempInputRobotNames__sset_DX_NAME(v: i64) -> i64 { TempInputRobotNames__clinit(); if jexc != 0 { return 0; } TempInputRobotNames__sv_DX_NAME = v; return v; }
+recursive fn TempInputRobotNames__sset_DX_NAME(v: i64) -> i64 { TempInputRobotNames__clinit(); if jexc != 0 { return 0; } TempInputRobotNames__sv_DX_NAME = jr_rcSwap(TempInputRobotNames__sv_DX_NAME, v); return v; }
 recursive fn TempInputRobotNames__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TempInputRobotNames__sinit == 2 { return jr_noClassDef("TempInputRobotNames"); }
@@ -38,9 +38,9 @@ recursive fn TempInputRobotNames__clinit() -> i64 {
 recursive fn TempInputRobotNames__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    TempInputRobotNames__sv_LOW_NAME = jr_str("Low Level");
-    TempInputRobotNames__sv_SYS_NAME = jr_str("System Drivers");
-    TempInputRobotNames__sv_DX_NAME = jr_str("DirectX");
+    TempInputRobotNames__sv_LOW_NAME = jr_rcSwap(TempInputRobotNames__sv_LOW_NAME, jr_str("Low Level"));
+    TempInputRobotNames__sv_SYS_NAME = jr_rcSwap(TempInputRobotNames__sv_SYS_NAME, jr_str("System Drivers"));
+    TempInputRobotNames__sv_DX_NAME = jr_rcSwap(TempInputRobotNames__sv_DX_NAME, jr_str("DirectX"));
     return 0;
 }
 recursive fn TempInputRobotNames__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass ShippingHelper extends TagHelper
 // jfield ShippingHelper logUtil weblisketSession storeFrontInterface propertiesHashMap pageContext request shippingType
+// jrefs ShippingHelper logUtil weblisketSession storeFrontInterface propertiesHashMap pageContext request shippingType
 var ShippingHelper__sinit: i64 = 0;
 recursive fn ShippingHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

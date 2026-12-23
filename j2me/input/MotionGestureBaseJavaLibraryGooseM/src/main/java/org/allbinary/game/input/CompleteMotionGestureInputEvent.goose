@@ -17,6 +17,7 @@
 
 // jclass CompleteMotionGestureInputEvent extends AllBinaryEventObject implements CompleteMotionGestureInputInterface
 // jfield CompleteMotionGestureInputEvent logUtil name motionGestureInput
+// jrefs CompleteMotionGestureInputEvent logUtil name motionGestureInput
 var CompleteMotionGestureInputEvent__sinit: i64 = 0;
 recursive fn CompleteMotionGestureInputEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

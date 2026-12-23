@@ -17,6 +17,7 @@
 
 // jclass IndexedBasicArrayListCache extends BaseBasicArrayListCache implements CacheInterface
 // jfield IndexedBasicArrayListCache commonStrings size index
+// jrefs IndexedBasicArrayListCache commonStrings
 var IndexedBasicArrayListCache__sinit: i64 = 0;
 recursive fn IndexedBasicArrayListCache__clinit() -> i64 {
     if jexc != 0 { return 0; }

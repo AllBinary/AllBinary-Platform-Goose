@@ -17,6 +17,7 @@
 
 // jclass MotionEventCircularPool extends Object
 // jfield MotionEventCircularPool MIN eventPool
+// jrefs MotionEventCircularPool eventPool
 var MotionEventCircularPool__sinit: i64 = 0;
 recursive fn MotionEventCircularPool__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -53,7 +54,7 @@ recursive fn MotionEventCircularPool__init_1(this: i64, p_id: i64) -> i64 {
     if jexc != 0 { return 0; }
     MotionEventCircularPool__initFields(this);
     if jexc != 0 { return 0; }
-        jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id));
+        jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(this), jr_dropArg(MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id)));
         if jexc != 0 { return 0; }
     return 0;
 }

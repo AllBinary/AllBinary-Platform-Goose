@@ -56,7 +56,7 @@ recursive fn AutomaticCacheInterfaceFactory__s_getInstance_3__pOOO(p_cacheableIn
     var l_cacheableInterfaceFactoryInterface: i64 = p_cacheableInterfaceFactoryInterface;
     var l_cacheType: i64 = p_cacheType;
     var l_cachePolicy: i64 = p_cachePolicy;
-        jthrow(Exception__new_1(jr_concat(jr_str("No such "), jm_toString_0(l_cacheType))));
+        jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "No such "), jm_toString_0(l_cacheType)))));
         if jexc != 0 { return 0; }
     return 0;
 }

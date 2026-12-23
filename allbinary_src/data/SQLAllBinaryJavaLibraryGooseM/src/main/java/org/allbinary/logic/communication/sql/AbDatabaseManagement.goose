@@ -9,6 +9,7 @@
 
 // jclass AbDatabaseManagement extends AbSqlBean
 // jfield AbDatabaseManagement logUtil commonStrings sqlCommandLog GRANT_ALL DOT_STAR TO AT_LOCALHOST IDENTIFIED_BY WITH_GRANT_OPTION FAILED GET_HOST_NAME METHOD_ADD_USER METHOD_ADD_USERS METHOD_ADD_DB METHOD_ADD_DATABASES METHOD_ADD_TABLES UNABLE_TO_CREATE_USER UNABLE_TO_CREATE_DATABASE UNABLE_TO_CREATE_TABLES ADD_TABLES_RESULTS_LABEL
+// jrefs AbDatabaseManagement logUtil commonStrings sqlCommandLog GRANT_ALL DOT_STAR TO AT_LOCALHOST IDENTIFIED_BY WITH_GRANT_OPTION FAILED GET_HOST_NAME METHOD_ADD_USER METHOD_ADD_USERS METHOD_ADD_DB METHOD_ADD_DATABASES METHOD_ADD_TABLES UNABLE_TO_CREATE_USER UNABLE_TO_CREATE_DATABASE UNABLE_TO_CREATE_TABLES ADD_TABLES_RESULTS_LABEL
 var AbDatabaseManagement__sinit: i64 = 0;
 recursive fn AbDatabaseManagement__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -108,27 +109,27 @@ recursive fn AbDatabaseManagement__m_addDbUser_4__pSSSS(this: i64, p_hostName: i
     var l_db: i64 = p_db;
     var l_userName: i64 = p_userName;
     var l_password: i64 = p_password;
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_GRANT_ALL(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_GRANT_ALL(this));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, l_db);
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_db);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_DOT_STAR(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_DOT_STAR(this));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_TO(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_TO(this));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, l_userName);
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_userName);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, l_hostName);
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_hostName);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_IDENTIFIED_BY(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_IDENTIFIED_BY(this));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, l_password);
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_password);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_WITH_GRANT_OPTION(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_WITH_GRANT_OPTION(this));
         if jexc != 0 { return 0; }
-        var l_sqlStatement: i64 = jm_toString_0(l_stringBuffer);
+        jown_stringBuffer = false; var l_sqlStatement: i64 = jm_toString_0(l_stringBuffer);
         if jexc != 0 { return 0; }
         jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), l_sqlStatement);
         if jexc != 0 { return 0; }
@@ -159,7 +160,7 @@ recursive fn AbDatabaseManagement__m_addDbUser_3__pSSS(this: i64, p_db: i64, p_u
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSO(AbDatabaseManagement__uget_logUtil(this), jr_concat(AbDatabaseManagement__uget_UNABLE_TO_CREATE_USER(this), l_userName), this, AbDatabaseManagement__uget_METHOD_ADD_USER(this), l_e);
+            jm_put_4__hSOSO(AbDatabaseManagement__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), AbDatabaseManagement__uget_UNABLE_TO_CREATE_USER(this)), l_userName)), this, AbDatabaseManagement__uget_METHOD_ADD_USER(this), l_e);
             if jexc != 0 { return 0; }
             return 0;
         }
@@ -170,7 +171,7 @@ recursive fn AbDatabaseManagement__m_addDb_1__pS(this: i64, p_db: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_db: i64 = p_db;
         loop {
-            var l_sqlStatement: i64 = jr_concat(jgetf_CREATE_DATABASE(AbDatabaseManagement__uget_sqlStrings(this)), l_db);
+            var l_sqlStatement: i64 = jr_cbE(jr_cbS(jr_cbS(jr_cb(), jgetf_CREATE_DATABASE(AbDatabaseManagement__uget_sqlStrings(this))), l_db)); defer jr_drop(l_sqlStatement);
             if jexc != 0 { break; }
             jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), l_sqlStatement);
             if jexc != 0 { break; }
@@ -184,7 +185,7 @@ recursive fn AbDatabaseManagement__m_addDb_1__pS(this: i64, p_db: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSO(AbDatabaseManagement__uget_logUtil(this), jr_concat(AbDatabaseManagement__uget_UNABLE_TO_CREATE_DATABASE(this), l_db), this, AbDatabaseManagement__uget_METHOD_ADD_DB(this), l_e);
+            jm_put_4__hSOSO(AbDatabaseManagement__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), AbDatabaseManagement__uget_UNABLE_TO_CREATE_DATABASE(this)), l_db)), this, AbDatabaseManagement__uget_METHOD_ADD_DB(this), l_e);
             if jexc != 0 { return 0; }
             return Boolean__s_valueOf_1(0);
         }

@@ -17,6 +17,7 @@
 
 // jclass PooledImageArrayRotationAnimationFactory extends Object implements AnimationInterfaceFactoryInterface
 // jfield PooledImageArrayRotationAnimationFactory allBinaryImageRotationAnimationInfo animationBehaviorFactory
+// jrefs PooledImageArrayRotationAnimationFactory allBinaryImageRotationAnimationInfo animationBehaviorFactory
 var PooledImageArrayRotationAnimationFactory__sinit: i64 = 0;
 recursive fn PooledImageArrayRotationAnimationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

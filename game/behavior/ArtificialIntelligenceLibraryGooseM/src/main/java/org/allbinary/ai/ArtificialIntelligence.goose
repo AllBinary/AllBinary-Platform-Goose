@@ -22,7 +22,7 @@ recursive fn ArtificialIntelligence__sget_AI_ID() -> i64 { ArtificialIntelligenc
 recursive fn ArtificialIntelligence__sset_AI_ID(v: i64) -> i64 { ArtificialIntelligence__clinit(); if jexc != 0 { return 0; } ArtificialIntelligence__sv_AI_ID = v; return v; }
 var ArtificialIntelligence__sv_instance: i64 = 0;
 recursive fn ArtificialIntelligence__sget_instance() -> i64 { ArtificialIntelligence__clinit(); return ArtificialIntelligence__sv_instance; }
-recursive fn ArtificialIntelligence__sset_instance(v: i64) -> i64 { ArtificialIntelligence__clinit(); if jexc != 0 { return 0; } ArtificialIntelligence__sv_instance = v; return v; }
+recursive fn ArtificialIntelligence__sset_instance(v: i64) -> i64 { ArtificialIntelligence__clinit(); if jexc != 0 { return 0; } ArtificialIntelligence__sv_instance = jr_rcSwap(ArtificialIntelligence__sv_instance, v); return v; }
 recursive fn ArtificialIntelligence__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ArtificialIntelligence__sinit == 2 { return jr_noClassDef("ArtificialIntelligence"); }
@@ -36,7 +36,7 @@ recursive fn ArtificialIntelligence__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     ArtificialIntelligence__sv_AI_ID = 2;
-    if true { let jv: i64 = ArtificialIntelligence__new_0(); if jexc != 0 { return 0; } ArtificialIntelligence__sv_instance = jv; }
+    if true { let jv: i64 = ArtificialIntelligence__new_0(); if jexc != 0 { return 0; } ArtificialIntelligence__sv_instance = jr_rcSwap(ArtificialIntelligence__sv_instance, jv); }
     return 0;
 }
 recursive fn ArtificialIntelligence__initFields(this: i64) -> i64 {

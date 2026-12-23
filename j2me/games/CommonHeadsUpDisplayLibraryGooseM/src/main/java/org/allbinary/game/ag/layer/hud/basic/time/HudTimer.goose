@@ -17,6 +17,7 @@
 
 // jclass HudTimer extends Object
 // jfield HudTimer startTime hundredthTime maxTime modifier hundrethsString totalDigits primitiveLongUtil MAX gameTickTimeDelayHelper
+// jrefs HudTimer hundrethsString primitiveLongUtil MAX gameTickTimeDelayHelper
 var HudTimer__sinit: i64 = 0;
 recursive fn HudTimer__clinit() -> i64 {
     if jexc != 0 { return 0; }

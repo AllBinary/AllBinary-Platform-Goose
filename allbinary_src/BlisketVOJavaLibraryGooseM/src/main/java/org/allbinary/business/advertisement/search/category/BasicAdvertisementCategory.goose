@@ -17,6 +17,7 @@
 
 // jclass BasicAdvertisementCategory extends Object implements AdvertisementCategoryInterface
 // jfield BasicAdvertisementCategory categoryId
+// jrefs BasicAdvertisementCategory categoryId
 var BasicAdvertisementCategory__sinit: i64 = 0;
 recursive fn BasicAdvertisementCategory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -53,6 +54,7 @@ recursive fn BasicAdvertisementCategory__new_1(p_categoryId: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
+// jnothis BasicAdvertisementCategory__m_toString_0
 recursive fn BasicAdvertisementCategory__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return BasicAdvertisementCategory__uget_categoryId(this);

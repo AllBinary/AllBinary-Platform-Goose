@@ -17,6 +17,7 @@
 
 // jclass ContextConfigurationTableMapping extends Object implements TableMappingInterface
 // jfield ContextConfigurationTableMapping contextConfigurationInterface
+// jrefs ContextConfigurationTableMapping contextConfigurationInterface
 var ContextConfigurationTableMapping__sinit: i64 = 0;
 recursive fn ContextConfigurationTableMapping__clinit() -> i64 {
     if jexc != 0 { return 0; }

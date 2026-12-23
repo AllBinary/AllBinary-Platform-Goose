@@ -17,10 +17,11 @@
 
 // jclass VisibleCellPositionsSingleton extends Object implements BuildingEventListenerInterface ScrollMapEventListenerInterface
 // jfield VisibleCellPositionsSingleton stationaryVisibleCellPositions visibleCellPositions currentlyVisibleCellPositions ALL_VISIBLE_TILEDLAYER simpleTiledLayer paintSimpleTiledLayer currentIndex
+// jrefs VisibleCellPositionsSingleton stationaryVisibleCellPositions visibleCellPositions currentlyVisibleCellPositions ALL_VISIBLE_TILEDLAYER simpleTiledLayer paintSimpleTiledLayer
 var VisibleCellPositionsSingleton__sinit: i64 = 0;
 var VisibleCellPositionsSingleton__sv_instance: i64 = 0;
 recursive fn VisibleCellPositionsSingleton__sget_instance() -> i64 { VisibleCellPositionsSingleton__clinit(); return VisibleCellPositionsSingleton__sv_instance; }
-recursive fn VisibleCellPositionsSingleton__sset_instance(v: i64) -> i64 { VisibleCellPositionsSingleton__clinit(); if jexc != 0 { return 0; } VisibleCellPositionsSingleton__sv_instance = v; return v; }
+recursive fn VisibleCellPositionsSingleton__sset_instance(v: i64) -> i64 { VisibleCellPositionsSingleton__clinit(); if jexc != 0 { return 0; } VisibleCellPositionsSingleton__sv_instance = jr_rcSwap(VisibleCellPositionsSingleton__sv_instance, v); return v; }
 recursive fn VisibleCellPositionsSingleton__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if VisibleCellPositionsSingleton__sinit == 2 { return jr_noClassDef("VisibleCellPositionsSingleton"); }
@@ -33,7 +34,7 @@ recursive fn VisibleCellPositionsSingleton__clinit() -> i64 {
 recursive fn VisibleCellPositionsSingleton__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = VisibleCellPositionsSingleton__new_0(); if jexc != 0 { return 0; } VisibleCellPositionsSingleton__sv_instance = jv; }
+    if true { let jv: i64 = VisibleCellPositionsSingleton__new_0(); if jexc != 0 { return 0; } VisibleCellPositionsSingleton__sv_instance = jr_rcSwap(VisibleCellPositionsSingleton__sv_instance, jv); }
     return 0;
 }
 recursive fn VisibleCellPositionsSingleton__initFields(this: i64) -> i64 {

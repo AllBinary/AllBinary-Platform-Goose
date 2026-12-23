@@ -17,6 +17,7 @@
 
 // jclass AdvertisementAreaView extends HttpStoreComponentView implements DomNodeInterface
 // jfield AdvertisementAreaView logUtil advertisementAreaName
+// jrefs AdvertisementAreaView logUtil advertisementAreaName
 var AdvertisementAreaView__sinit: i64 = 0;
 recursive fn AdvertisementAreaView__clinit() -> i64 {
     if jexc != 0 { return 0; }

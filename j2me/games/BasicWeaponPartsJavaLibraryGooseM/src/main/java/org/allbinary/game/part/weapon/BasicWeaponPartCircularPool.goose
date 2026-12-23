@@ -17,10 +17,11 @@
 
 // jclass BasicWeaponPartCircularPool extends Object
 // jfield BasicWeaponPartCircularPool basicWeaponPart
+// jrefs BasicWeaponPartCircularPool basicWeaponPart
 var BasicWeaponPartCircularPool__sinit: i64 = 0;
 var BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL: i64 = 0;
 recursive fn BasicWeaponPartCircularPool__sget_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL() -> i64 { BasicWeaponPartCircularPool__clinit(); return BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL; }
-recursive fn BasicWeaponPartCircularPool__sset_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL(v: i64) -> i64 { BasicWeaponPartCircularPool__clinit(); if jexc != 0 { return 0; } BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = v; return v; }
+recursive fn BasicWeaponPartCircularPool__sset_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL(v: i64) -> i64 { BasicWeaponPartCircularPool__clinit(); if jexc != 0 { return 0; } BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = jr_rcSwap(BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL, v); return v; }
 recursive fn BasicWeaponPartCircularPool__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicWeaponPartCircularPool__sinit == 2 { return jr_noClassDef("BasicWeaponPartCircularPool"); }
@@ -33,7 +34,7 @@ recursive fn BasicWeaponPartCircularPool__clinit() -> i64 {
 recursive fn BasicWeaponPartCircularPool__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicWeaponPartCircularPool__new_0(); if jexc != 0 { return 0; } BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = jv; }
+    if true { let jv: i64 = BasicWeaponPartCircularPool__new_0(); if jexc != 0 { return 0; } BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = jr_rcSwap(BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL, jv); }
     return 0;
 }
 recursive fn BasicWeaponPartCircularPool__initFields(this: i64) -> i64 {

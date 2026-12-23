@@ -17,10 +17,11 @@
 
 // jclass FeaturedResourceRelativeRelationshipFactory extends FeaturedResourceFactory
 // jfield FeaturedResourceRelativeRelationshipFactory basicArrayListUtil
+// jrefs FeaturedResourceRelativeRelationshipFactory basicArrayListUtil
 var FeaturedResourceRelativeRelationshipFactory__sinit: i64 = 0;
 var FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE: i64 = 0;
 recursive fn FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE() -> i64 { FeaturedResourceRelativeRelationshipFactory__clinit(); return FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE; }
-recursive fn FeaturedResourceRelativeRelationshipFactory__sset_INSTANCE(v: i64) -> i64 { FeaturedResourceRelativeRelationshipFactory__clinit(); if jexc != 0 { return 0; } FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE = v; return v; }
+recursive fn FeaturedResourceRelativeRelationshipFactory__sset_INSTANCE(v: i64) -> i64 { FeaturedResourceRelativeRelationshipFactory__clinit(); if jexc != 0 { return 0; } FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE = jr_rcSwap(FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE, v); return v; }
 recursive fn FeaturedResourceRelativeRelationshipFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if FeaturedResourceRelativeRelationshipFactory__sinit == 2 { return jr_noClassDef("FeaturedResourceRelativeRelationshipFactory"); }
@@ -33,7 +34,7 @@ recursive fn FeaturedResourceRelativeRelationshipFactory__clinit() -> i64 {
 recursive fn FeaturedResourceRelativeRelationshipFactory__clinitBody() -> i64 {
     FeaturedResourceFactory__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = FeaturedResourceRelativeRelationshipFactory__new_0(); if jexc != 0 { return 0; } FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE = jv; }
+    if true { let jv: i64 = FeaturedResourceRelativeRelationshipFactory__new_0(); if jexc != 0 { return 0; } FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE = jr_rcSwap(FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE, jv); }
     return 0;
 }
 recursive fn FeaturedResourceRelativeRelationshipFactory__initFields(this: i64) -> i64 {
@@ -96,7 +97,7 @@ recursive fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelations
             }
         }
         if jexc != 0 { return 0; }
-        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Not available for current feature selection or Resource: ")), l_resource))));
+        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Not available for current feature selection or Resource: ")), l_resource))));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -112,16 +113,16 @@ recursive fn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(thi
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70558 = true;
+            var jfirst_N70559 = true;
             loop {
-                if !jfirst_N70558 {
+                if !jfirst_N70559 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70558 = false;
+                jfirst_N70559 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_relativeRelationship: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
-            jm_add_1__hO(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
+            jm_add_1__hO(l_newList, jr_dropArg(RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))));
             if jexc != 0 { break; }
             }
         }

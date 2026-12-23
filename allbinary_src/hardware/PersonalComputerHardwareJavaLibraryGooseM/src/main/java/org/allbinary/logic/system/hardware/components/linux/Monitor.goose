@@ -17,6 +17,7 @@
 
 // jclass Monitor extends Object implements HardwareComponentInterface MonitorInterface
 // jfield Monitor data
+// jrefs Monitor data
 var Monitor__sinit: i64 = 0;
 recursive fn Monitor__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -59,6 +60,7 @@ recursive fn Monitor__m_compareTo_1__pO(this: i64, p_componentInterface: i64) ->
         return 1;
     return 0;
 }
+// jnothis Monitor__m_toString_0
 recursive fn Monitor__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return Monitor__uget_data(this);

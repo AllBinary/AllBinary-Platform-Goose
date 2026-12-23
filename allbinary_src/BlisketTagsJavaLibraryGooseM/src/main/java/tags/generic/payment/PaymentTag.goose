@@ -78,7 +78,7 @@ recursive fn PaymentTag__m_doStartTag_0(this: i64) -> i64 {
                 if jt(jcond_N67944) {
                     return /* junknown CONVERT */ PaymentTag__uget_EVAL_BODY_INCLUDE(this);
                 } else {
-                    jthrow(Exception__new_1(jr_concat(jr_str("No Such View Command: "), jm_getCommand_0(this))));
+                    jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "No Such View Command: "), jm_getCommand_0(this)))));
                     if jexc != 0 { break; }
                 }
                 }

@@ -17,6 +17,7 @@
 
 // jclass CollisionHelper extends Object
 // jfield CollisionHelper sourceLayerInterface
+// jrefs CollisionHelper sourceLayerInterface
 var CollisionHelper__sinit: i64 = 0;
 recursive fn CollisionHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

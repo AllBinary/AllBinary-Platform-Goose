@@ -17,6 +17,7 @@
 
 // jclass CssProperty extends Object implements DomNodeInterface
 // jfield CssProperty logUtil propertyName cssPropertyValues
+// jrefs CssProperty logUtil propertyName cssPropertyValues
 var CssProperty__sinit: i64 = 0;
 recursive fn CssProperty__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -71,7 +72,7 @@ recursive fn CssProperty__init_b_1(this: i64, p_node: i64) -> i64 {
         let jcond_N71477: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N71477) {
-            jm_putF_3__hSOS(CssProperty__uget_logUtil(this), jr_concat(jr_str("Name: "), jm_getName_0(this)), this, jr_str("CssProperty()"));
+            jm_putF_3__hSOS(CssProperty__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Name: "), jm_getName_0(this)))), this, jr_str("CssProperty()"));
             if jexc != 0 { return 0; }
         }
         var l_propertyValuesNode: i64 = DomSearchHelper__s_getNode_2__hSO(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node));
@@ -107,10 +108,10 @@ recursive fn CssProperty__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
     var l_document: i64 = p_document;
         var l_hashMap: i64 = jm_toHashMap_0(this);
         if jexc != 0 { return 0; }
-        let jcond_N72087: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N72088: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72087) {
-            jm_putF_3__hSOS(CssProperty__uget_logUtil(this), jr_concat(jr_str("CssView HashMap: "), jm_toString_0(l_hashMap)), this, jr_str("toXmlNode()"));
+        if jt(jcond_N72088) {
+            jm_putF_3__hSOS(CssProperty__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "CssView HashMap: "), jm_toString_0(l_hashMap)))), this, jr_str("toXmlNode()"));
             if jexc != 0 { return 0; }
         }
         var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(CssPropertyData__s_getInstance_0()), CssProperty__uget_propertyName(this));

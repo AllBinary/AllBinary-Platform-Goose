@@ -17,6 +17,7 @@
 
 // jclass PlayerType extends Object
 // jfield PlayerType id name
+// jrefs PlayerType name
 var PlayerType__sinit: i64 = 0;
 recursive fn PlayerType__clinit() -> i64 {
     if jexc != 0 { return 0; }

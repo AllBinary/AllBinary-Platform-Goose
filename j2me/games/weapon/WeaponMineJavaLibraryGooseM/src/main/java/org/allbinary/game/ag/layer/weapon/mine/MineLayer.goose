@@ -17,10 +17,11 @@
 
 // jclass MineLayer extends SimpleWeaponLayer
 // jfield MineLayer viewPositionEventHandler
+// jrefs MineLayer viewPositionEventHandler
 var MineLayer__sinit: i64 = 0;
 var MineLayer__sv_NAME: i64 = 0;
 recursive fn MineLayer__sget_NAME() -> i64 { MineLayer__clinit(); return MineLayer__sv_NAME; }
-recursive fn MineLayer__sset_NAME(v: i64) -> i64 { MineLayer__clinit(); if jexc != 0 { return 0; } MineLayer__sv_NAME = v; return v; }
+recursive fn MineLayer__sset_NAME(v: i64) -> i64 { MineLayer__clinit(); if jexc != 0 { return 0; } MineLayer__sv_NAME = jr_rcSwap(MineLayer__sv_NAME, v); return v; }
 recursive fn MineLayer__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if MineLayer__sinit == 2 { return jr_noClassDef("MineLayer"); }
@@ -33,7 +34,7 @@ recursive fn MineLayer__clinit() -> i64 {
 recursive fn MineLayer__clinitBody() -> i64 {
     SimpleWeaponLayer__clinit();
     if jexc != 0 { return 0; }
-    MineLayer__sv_NAME = jr_str("MineLayer");
+    MineLayer__sv_NAME = jr_rcSwap(MineLayer__sv_NAME, jr_str("MineLayer"));
     return 0;
 }
 recursive fn MineLayer__initFields(this: i64) -> i64 {

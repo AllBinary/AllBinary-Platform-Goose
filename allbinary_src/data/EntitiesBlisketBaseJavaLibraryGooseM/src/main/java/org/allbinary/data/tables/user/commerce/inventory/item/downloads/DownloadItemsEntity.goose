@@ -17,6 +17,7 @@
 
 // jclass DownloadItemsEntity extends AbSqlBean implements DownloadItemsEntityInterface
 // jfield DownloadItemsEntity logUtil basicItemData tableName
+// jrefs DownloadItemsEntity logUtil basicItemData tableName
 var DownloadItemsEntity__sinit: i64 = 0;
 recursive fn DownloadItemsEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -143,15 +144,15 @@ recursive fn DownloadItemsEntity__m_getForItem_1__pS(this: i64, p_id: i64) -> i6
                 if !jt(jb(l_index < l_size)) { break; }
             var l_hashMap: i64 = jm_get_1__hI(l_vector, l_index);
             if jexc != 0 { break; }
-            jm_add_1__hO(l_returnVector, DownloadableItem__new_b_1(l_hashMap));
+            jm_add_1__hO(l_returnVector, jr_dropArg(DownloadableItem__new_b_1(l_hashMap)));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        let jcond_N75000: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N75001: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75000) {
-            jm_putF_3__hSOS(DownloadItemsEntity__uget_logUtil(this), jr_concat(jr_str("Found: "), jr_strOfLong(l_size)), this, jr_str("getForItem"));
+        if jt(jcond_N75001) {
+            jm_putF_3__hSOS(DownloadItemsEntity__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Found: "), l_size))), this, jr_str("getForItem"));
             if jexc != 0 { return 0; }
         }
         return l_returnVector;
@@ -175,24 +176,24 @@ recursive fn DownloadItemsEntity__m_getForItem_2__pSS(this: i64, p_id: i64, p_do
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N75514 = true;
+            var jfirst_N75516 = true;
             loop {
-                if !jfirst_N75514 {
+                if !jfirst_N75516 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N75514 = false;
+                jfirst_N75516 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_hashMap: i64 = jm_get_1__hI(l_vector, l_index);
             if jexc != 0 { break; }
-            jm_add_1__hO(l_returnVector, DownloadableItem__new_b_1(l_hashMap));
+            jm_add_1__hO(l_returnVector, jr_dropArg(DownloadableItem__new_b_1(l_hashMap)));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        let jcond_N75724: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N75727: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75724) {
-            jm_putF_3__hSOS(DownloadItemsEntity__uget_logUtil(this), jr_concat(jr_str("Found: "), jr_strOfLong(l_size)), this, jr_str("getForItem"));
+        if jt(jcond_N75727) {
+            jm_putF_3__hSOS(DownloadItemsEntity__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Found: "), l_size))), this, jr_str("getForItem"));
             if jexc != 0 { return 0; }
         }
         return l_returnVector;

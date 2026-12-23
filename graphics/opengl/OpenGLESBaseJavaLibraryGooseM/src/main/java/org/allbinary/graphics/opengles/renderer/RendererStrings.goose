@@ -17,10 +17,11 @@
 
 // jclass RendererStrings extends Object
 // jfield RendererStrings ON_SURFACE_CREATED ON_SURFACE_CHANGED ON_DRAW_FRAME ON_DRAW_FRAME_THREED ON_DRAW_FRAME_2D
+// jrefs RendererStrings ON_SURFACE_CREATED ON_SURFACE_CHANGED ON_DRAW_FRAME ON_DRAW_FRAME_THREED ON_DRAW_FRAME_2D
 var RendererStrings__sinit: i64 = 0;
 var RendererStrings__sv_instance: i64 = 0;
 recursive fn RendererStrings__sget_instance() -> i64 { RendererStrings__clinit(); return RendererStrings__sv_instance; }
-recursive fn RendererStrings__sset_instance(v: i64) -> i64 { RendererStrings__clinit(); if jexc != 0 { return 0; } RendererStrings__sv_instance = v; return v; }
+recursive fn RendererStrings__sset_instance(v: i64) -> i64 { RendererStrings__clinit(); if jexc != 0 { return 0; } RendererStrings__sv_instance = jr_rcSwap(RendererStrings__sv_instance, v); return v; }
 recursive fn RendererStrings__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if RendererStrings__sinit == 2 { return jr_noClassDef("RendererStrings"); }
@@ -33,7 +34,7 @@ recursive fn RendererStrings__clinit() -> i64 {
 recursive fn RendererStrings__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = RendererStrings__new_0(); if jexc != 0 { return 0; } RendererStrings__sv_instance = jv; }
+    if true { let jv: i64 = RendererStrings__new_0(); if jexc != 0 { return 0; } RendererStrings__sv_instance = jr_rcSwap(RendererStrings__sv_instance, jv); }
     return 0;
 }
 recursive fn RendererStrings__initFields(this: i64) -> i64 {

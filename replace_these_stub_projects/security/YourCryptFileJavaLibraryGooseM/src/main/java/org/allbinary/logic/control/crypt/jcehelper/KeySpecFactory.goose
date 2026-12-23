@@ -19,10 +19,10 @@
 var KeySpecFactory__sinit: i64 = 0;
 var KeySpecFactory__sv_DES: i64 = 0;
 recursive fn KeySpecFactory__sget_DES() -> i64 { KeySpecFactory__clinit(); return KeySpecFactory__sv_DES; }
-recursive fn KeySpecFactory__sset_DES(v: i64) -> i64 { KeySpecFactory__clinit(); if jexc != 0 { return 0; } KeySpecFactory__sv_DES = v; return v; }
+recursive fn KeySpecFactory__sset_DES(v: i64) -> i64 { KeySpecFactory__clinit(); if jexc != 0 { return 0; } KeySpecFactory__sv_DES = jr_rcSwap(KeySpecFactory__sv_DES, v); return v; }
 var KeySpecFactory__sv_DESEDE: i64 = 0;
 recursive fn KeySpecFactory__sget_DESEDE() -> i64 { KeySpecFactory__clinit(); return KeySpecFactory__sv_DESEDE; }
-recursive fn KeySpecFactory__sset_DESEDE(v: i64) -> i64 { KeySpecFactory__clinit(); if jexc != 0 { return 0; } KeySpecFactory__sv_DESEDE = v; return v; }
+recursive fn KeySpecFactory__sset_DESEDE(v: i64) -> i64 { KeySpecFactory__clinit(); if jexc != 0 { return 0; } KeySpecFactory__sv_DESEDE = jr_rcSwap(KeySpecFactory__sv_DESEDE, v); return v; }
 recursive fn KeySpecFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if KeySpecFactory__sinit == 2 { return jr_noClassDef("KeySpecFactory"); }
@@ -35,8 +35,8 @@ recursive fn KeySpecFactory__clinit() -> i64 {
 recursive fn KeySpecFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    KeySpecFactory__sv_DES = jr_str("DES");
-    KeySpecFactory__sv_DESEDE = jr_str("DESede");
+    KeySpecFactory__sv_DES = jr_rcSwap(KeySpecFactory__sv_DES, jr_str("DES"));
+    KeySpecFactory__sv_DESEDE = jr_rcSwap(KeySpecFactory__sv_DESEDE, jr_str("DESede"));
     return 0;
 }
 recursive fn KeySpecFactory__initFields(this: i64) -> i64 {

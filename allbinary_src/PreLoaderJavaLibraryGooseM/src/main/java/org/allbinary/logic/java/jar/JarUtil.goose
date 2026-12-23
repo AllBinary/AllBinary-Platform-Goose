@@ -17,6 +17,7 @@
 
 // jclass JarUtil extends Object
 // jfield JarUtil jarURL
+// jrefs JarUtil jarURL
 var JarUtil__sinit: i64 = 0;
 recursive fn JarUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -72,20 +73,20 @@ recursive fn JarUtil__m_show_0(this: i64) -> i64 {
                         var l_offset: i64 = 0;
                         var l_i: i64 = 0;
                         loop {
-                            let jcond_N67702: i64 = jb((jasg(l_i, jm_read_3__hAII(l_jis, l_cache, l_offset, ji(jr_alen(l_cache) - l_offset)))) != (-1)); if jexc != 0 || !jt(jcond_N67702) { break; }
+                            let jcond_N67706: i64 = jb((jasg(l_i, jm_read_3__hAII(l_jis, l_cache, l_offset, ji(jr_alen(l_cache) - l_offset)))) != (-1)); if jexc != 0 || !jt(jcond_N67706) { break; }
                             l_offset = ji(l_offset + l_i);
                             let jcond_N67462: i64 = jb(l_offset >= jr_alen(l_cache));
                             if jexc != 0 { break; }
                             if jt(jcond_N67462) {
-                                var l_newcache: i64 = jr_newArray(ji(jr_alen(l_cache) + 1024));
+                                var l_newcache: i64 = jr_newArray(ji(jr_alen(l_cache) + 1024)); var jown_newcache: bool = true; defer jr_freeIf(l_newcache, jown_newcache);
                                 if jexc != 0 { break; }
                                 jr_arraycopy(l_cache, 0, l_newcache, 0, jr_alen(l_cache));
                                 if jexc != 0 { break; }
-                                l_cache = l_newcache;
+                                jown_newcache = false; l_cache = l_newcache;
                             }
                         }
                         if jexc != 0 { break; }
-                        var l_tmp: i64 = jr_newArray(l_offset);
+                        var l_tmp: i64 = jr_newArray(l_offset); defer jr_free(l_tmp);
                         if jexc != 0 { break; }
                         jr_arraycopy(l_cache, 0, l_tmp, 0, l_offset);
                         if jexc != 0 { break; }
@@ -114,7 +115,7 @@ recursive fn JarUtil__s_main_1__pA(p_args: i64) -> i64 {
     JarUtil__clinit();
     if jexc != 0 { return 0; }
     var l_args: i64 = p_args;
-        jm_show_0(JarUtil__new_1(URL__new_1(jr_str("file:///G:/mnt/bc/mydev/working/j2me/MiniSpaceWars/MiniSpaceWars/dist/MiniSpaceWars.jar"))));
+        jm_show_0(jr_dropArg(JarUtil__new_1(URL__new_1(jr_str("file:///G:/mnt/bc/mydev/working/j2me/MiniSpaceWars/MiniSpaceWars/dist/MiniSpaceWars.jar")))));
         if jexc != 0 { return 0; }
     return 0;
 }

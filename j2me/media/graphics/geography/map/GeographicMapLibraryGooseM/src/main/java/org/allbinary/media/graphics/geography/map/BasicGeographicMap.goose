@@ -17,10 +17,11 @@
 
 // jclass BasicGeographicMap extends SimpleGeographicMap implements GeographicMapInterface
 // jfield BasicGeographicMap mathUtil geographicMapCellPositionFactory geographicMapCellPositionFactoryInterface geographicMapCellTypeFactory
+// jrefs BasicGeographicMap mathUtil geographicMapCellPositionFactory geographicMapCellPositionFactoryInterface geographicMapCellTypeFactory
 var BasicGeographicMap__sinit: i64 = 0;
 var BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY: i64 = 0;
 recursive fn BasicGeographicMap__sget_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY() -> i64 { BasicGeographicMap__clinit(); return BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY; }
-recursive fn BasicGeographicMap__sset_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY(v: i64) -> i64 { BasicGeographicMap__clinit(); if jexc != 0 { return 0; } BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = v; return v; }
+recursive fn BasicGeographicMap__sset_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY(v: i64) -> i64 { BasicGeographicMap__clinit(); if jexc != 0 { return 0; } BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = jr_rcSwap(BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY, v); return v; }
 recursive fn BasicGeographicMap__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicGeographicMap__sinit == 2 { return jr_noClassDef("BasicGeographicMap"); }
@@ -33,7 +34,7 @@ recursive fn BasicGeographicMap__clinit() -> i64 {
 recursive fn BasicGeographicMap__clinitBody() -> i64 {
     SimpleGeographicMap__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jr_newArray(0); if jexc != 0 { return 0; } BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = jv; }
+    if true { let jv: i64 = jr_newArrayR(0); if jexc != 0 { return 0; } BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = jr_rcSwap(BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY, jv); }
     return 0;
 }
 recursive fn BasicGeographicMap__initFields(this: i64) -> i64 {
@@ -197,7 +198,7 @@ recursive fn BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII(this: i64, 
             }
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e: i64 = jexc;
-                jexc = 0;
+                jexc = 0; defer jr_freeCaught(l_e, true);
                 return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION();
             }
             if jexc != 0 { return 0; }
@@ -215,9 +216,9 @@ recursive fn BasicGeographicMap__m_isOnMap_1__pO(this: i64, p_geographicMapCellP
         if jexc != 0 { return 0; }
         var l_i_row: i64 = jm_getRow_0(l_geographicMapCellPosition);
         if jexc != 0 { return 0; }
-        let jcond_N72425: i64 = jb(jt(jb(jm_getColumns_0(l_allBinaryTiledLayer) > l_i_column)) && jt(jb(jm_getRows_0(l_allBinaryTiledLayer) > l_i_row)));
+        let jcond_N72426: i64 = jb(jt(jb(jm_getColumns_0(l_allBinaryTiledLayer) > l_i_column)) && jt(jb(jm_getRows_0(l_allBinaryTiledLayer) > l_i_row)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72425) {
+        if jt(jcond_N72426) {
             return 1;
         } else {
             return 0;
@@ -245,25 +246,25 @@ recursive fn BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO(this: i64,
         if jexc != 0 { return 0; }
         if true {
             var l_columnIndex: i64 = l_i_columnMin;
-            var jfirst_N73085 = true;
+            var jfirst_N73086 = true;
             loop {
-                if !jfirst_N73085 {
+                if !jfirst_N73086 {
                     l_columnIndex = ji(l_columnIndex + 1);
                 }
-                jfirst_N73085 = false;
+                jfirst_N73086 = false;
                 if !jt(jb(l_columnIndex < l_i_columnMax)) { break; }
             if true {
                 var l_rowIndex: i64 = l_i_rowMin;
-                var jfirst_N73093 = true;
+                var jfirst_N73094 = true;
                 loop {
-                    if !jfirst_N73093 {
+                    if !jfirst_N73094 {
                         l_rowIndex = ji(l_rowIndex + 1);
                     }
-                    jfirst_N73093 = false;
+                    jfirst_N73094 = false;
                     if !jt(jb(l_rowIndex < l_i_rowMax)) { break; }
-                let jcond_N73101: i64 = jb(jt(jb(jm_getColumns_0(l_allBinaryTiledLayer) > l_columnIndex)) && jt(jb(jm_getRows_0(l_allBinaryTiledLayer) > l_rowIndex)));
+                let jcond_N73102: i64 = jb(jt(jb(jm_getColumns_0(l_allBinaryTiledLayer) > l_columnIndex)) && jt(jb(jm_getRows_0(l_allBinaryTiledLayer) > l_rowIndex)));
                 if jexc != 0 { break; }
-                if jt(jcond_N73101) {
+                if jt(jcond_N73102) {
                     jm_add_1__hO(l_geographicMapCellPositionList, jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), l_columnIndex, l_rowIndex));
                     if jexc != 0 { break; }
                 }
@@ -292,29 +293,29 @@ recursive fn BasicGeographicMap__m_getCellPositionsAt_3__pOAA(this: i64, p_layer
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73894 = true;
+            var jfirst_N73895 = true;
             loop {
-                if !jfirst_N73894 {
+                if !jfirst_N73895 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73894 = false;
+                jfirst_N73895 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N73902 = true;
+                var jfirst_N73903 = true;
                 loop {
-                    if !jfirst_N73902 {
+                    if !jfirst_N73903 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N73902 = false;
+                    jfirst_N73903 = false;
                     if !jt(jb(l_index2 < l_size2)) { break; }
                 var l_x: i64 = ji(l_xPortion * l_index);
                 var l_y: i64 = ji(l_yPortion * l_index);
                 jr_aset(jr_aget(l_cellPositionArray, l_index), l_index2, jm_getCellPositionAtXY_2__hII(this, l_x, l_y));
                 if jexc != 0 { break; }
-                let jcond_N74107: i64 = jb(jr_aget(jr_aget(l_currentCellPositionArray, l_index), l_index2) != jr_aget(jr_aget(l_cellPositionArray, l_index), l_index2));
+                let jcond_N74108: i64 = jb(jr_aget(jr_aget(l_currentCellPositionArray, l_index), l_index2) != jr_aget(jr_aget(l_cellPositionArray, l_index), l_index2));
                 if jexc != 0 { break; }
-                if jt(jcond_N74107) {
+                if jt(jcond_N74108) {
                     l_hasChanged = 1;
                 }
                 }

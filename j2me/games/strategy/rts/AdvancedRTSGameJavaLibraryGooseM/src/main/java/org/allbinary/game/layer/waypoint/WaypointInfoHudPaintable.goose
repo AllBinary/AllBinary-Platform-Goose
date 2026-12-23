@@ -17,6 +17,7 @@
 
 // jclass WaypointInfoHudPaintable extends SelectionHudPaintable
 // jfield WaypointInfoHudPaintable keyvalueDrawString rtsLayerP textLine2Y
+// jrefs WaypointInfoHudPaintable keyvalueDrawString rtsLayerP
 var WaypointInfoHudPaintable__sinit: i64 = 0;
 recursive fn WaypointInfoHudPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

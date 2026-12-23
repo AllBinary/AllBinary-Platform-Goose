@@ -17,6 +17,7 @@
 
 // jclass AbEmail extends Object implements EmailInterface
 // jfield AbEmail email
+// jrefs AbEmail email
 var AbEmail__sinit: i64 = 0;
 recursive fn AbEmail__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -3,6 +3,7 @@
 
 // jclass OpenGLProcessor extends Object
 // jfield OpenGLProcessor logUtil commonStrings
+// jrefs OpenGLProcessor logUtil commonStrings
 var OpenGLProcessor__sinit: i64 = 0;
 recursive fn OpenGLProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

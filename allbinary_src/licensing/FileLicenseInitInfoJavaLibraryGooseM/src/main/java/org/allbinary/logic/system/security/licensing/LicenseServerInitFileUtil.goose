@@ -17,6 +17,7 @@
 
 // jclass LicenseServerInitFileUtil extends Object
 // jfield LicenseServerInitFileUtil logUtil commonStrings NULL_OUTPUT_STREAM
+// jrefs LicenseServerInitFileUtil logUtil commonStrings NULL_OUTPUT_STREAM
 var LicenseServerInitFileUtil__sinit: i64 = 0;
 recursive fn LicenseServerInitFileUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -111,7 +112,7 @@ recursive fn LicenseServerInitFileUtil__m_write_0(this: i64) -> i64 {
                 l_index = ji(l_index + 1);
             }
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(LicenseServerInitFileUtil__uget_logUtil(this), jr_concat(jr_str("Wrote Bytes: "), jr_strOfLong(l_index)), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)));
+            jm_putF_3__hSOS(LicenseServerInitFileUtil__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Wrote Bytes: "), l_index))), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)));
             if jexc != 0 { break; }
             jm_flush_0(l_fileOutputStream);
             if jexc != 0 { break; }

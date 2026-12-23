@@ -17,6 +17,7 @@
 
 // jclass BillingAddressHelper extends Table
 // jfield BillingAddressHelper logUtil stringUtil weblisketSession request userName streetAddress portion
+// jrefs BillingAddressHelper logUtil stringUtil weblisketSession request userName streetAddress portion
 var BillingAddressHelper__sinit: i64 = 0;
 recursive fn BillingAddressHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

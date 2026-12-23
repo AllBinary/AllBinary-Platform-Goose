@@ -17,6 +17,7 @@
 
 // jclass AllBinaryFlickerAndroidImageRotationAnimation extends ImageBaseRotationAnimation
 // jfield AllBinaryFlickerAndroidImageRotationAnimation imageModifierUtil androidImageUtil matrix halfWidth halfHeight increment originalImage
+// jrefs AllBinaryFlickerAndroidImageRotationAnimation imageModifierUtil androidImageUtil matrix originalImage
 var AllBinaryFlickerAndroidImageRotationAnimation__sinit: i64 = 0;
 recursive fn AllBinaryFlickerAndroidImageRotationAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -19,10 +19,10 @@
 var GenericProfileActionScriptOutputData__sinit: i64 = 0;
 var GenericProfileActionScriptOutputData__sv_NAME: i64 = 0;
 recursive fn GenericProfileActionScriptOutputData__sget_NAME() -> i64 { GenericProfileActionScriptOutputData__clinit(); return GenericProfileActionScriptOutputData__sv_NAME; }
-recursive fn GenericProfileActionScriptOutputData__sset_NAME(v: i64) -> i64 { GenericProfileActionScriptOutputData__clinit(); if jexc != 0 { return 0; } GenericProfileActionScriptOutputData__sv_NAME = v; return v; }
+recursive fn GenericProfileActionScriptOutputData__sset_NAME(v: i64) -> i64 { GenericProfileActionScriptOutputData__clinit(); if jexc != 0 { return 0; } GenericProfileActionScriptOutputData__sv_NAME = jr_rcSwap(GenericProfileActionScriptOutputData__sv_NAME, v); return v; }
 var GenericProfileActionScriptOutputData__sv_TYPE: i64 = 0;
 recursive fn GenericProfileActionScriptOutputData__sget_TYPE() -> i64 { GenericProfileActionScriptOutputData__clinit(); return GenericProfileActionScriptOutputData__sv_TYPE; }
-recursive fn GenericProfileActionScriptOutputData__sset_TYPE(v: i64) -> i64 { GenericProfileActionScriptOutputData__clinit(); if jexc != 0 { return 0; } GenericProfileActionScriptOutputData__sv_TYPE = v; return v; }
+recursive fn GenericProfileActionScriptOutputData__sset_TYPE(v: i64) -> i64 { GenericProfileActionScriptOutputData__clinit(); if jexc != 0 { return 0; } GenericProfileActionScriptOutputData__sv_TYPE = jr_rcSwap(GenericProfileActionScriptOutputData__sv_TYPE, v); return v; }
 recursive fn GenericProfileActionScriptOutputData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GenericProfileActionScriptOutputData__sinit == 2 { return jr_noClassDef("GenericProfileActionScriptOutputData"); }
@@ -35,8 +35,8 @@ recursive fn GenericProfileActionScriptOutputData__clinit() -> i64 {
 recursive fn GenericProfileActionScriptOutputData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    GenericProfileActionScriptOutputData__sv_NAME = jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_OUTPUT_NAME");
-    GenericProfileActionScriptOutputData__sv_TYPE = jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_OUTPUT_TYPE");
+    GenericProfileActionScriptOutputData__sv_NAME = jr_rcSwap(GenericProfileActionScriptOutputData__sv_NAME, jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_OUTPUT_NAME"));
+    GenericProfileActionScriptOutputData__sv_TYPE = jr_rcSwap(GenericProfileActionScriptOutputData__sv_TYPE, jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_OUTPUT_TYPE"));
     return 0;
 }
 recursive fn GenericProfileActionScriptOutputData__initFields(this: i64) -> i64 {

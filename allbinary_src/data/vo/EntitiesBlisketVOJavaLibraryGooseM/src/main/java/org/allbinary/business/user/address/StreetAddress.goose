@@ -17,6 +17,7 @@
 
 // jclass StreetAddress extends Object
 // jfield StreetAddress logUtil id name street city state code country isDefault
+// jrefs StreetAddress logUtil id name street city state code country
 var StreetAddress__sinit: i64 = 0;
 recursive fn StreetAddress__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -242,7 +243,7 @@ recursive fn StreetAddress__m_log_0(this: i64) -> i64 {
         let jcond_N75434: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N75434) {
-            jm_putF_3__hSOS(StreetAddress__uget_logUtil(this), jr_concat(jr_str("Created Address: \n"), jr_strOf(jm_toHashMap_0(this))), this, jr_str("log"));
+            jm_putF_3__hSOS(StreetAddress__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Created Address: \n"), jm_toHashMap_0(this)))), this, jr_str("log"));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -333,9 +334,9 @@ recursive fn StreetAddress__m_isEmpty_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_EMPTY_STRING: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        let jcond_N76584: i64 = jb(((((((((((jt(jb(jm_getName_0(this) == 0)) && jt(jb(jm_compareTo_1__hS__xString(jm_getName_0(this), l_EMPTY_STRING) == 0))) && jt(jb(jm_getStreet_0(this) == 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getStreet_0(this), l_EMPTY_STRING) == 0))) && jt(jb(jm_getCity_0(this) == 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCity_0(this), l_EMPTY_STRING) == 0))) && jt(jb(jm_getState_0(this) == 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getState_0(this), l_EMPTY_STRING) == 0))) && jt(jb(jm_getCode_0(this) == 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCode_0(this), l_EMPTY_STRING) == 0))) && jt(jb(jm_getCountry_0(this) == 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCountry_0(this), l_EMPTY_STRING) == 0)));
+        let jcond_N76585: i64 = jb(((((((((((jt(jb(jm_getName_0(this) == 0)) && jt(jb(jm_compareTo_1__hS__xString(jm_getName_0(this), l_EMPTY_STRING) == 0))) && jt(jb(jm_getStreet_0(this) == 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getStreet_0(this), l_EMPTY_STRING) == 0))) && jt(jb(jm_getCity_0(this) == 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCity_0(this), l_EMPTY_STRING) == 0))) && jt(jb(jm_getState_0(this) == 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getState_0(this), l_EMPTY_STRING) == 0))) && jt(jb(jm_getCode_0(this) == 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCode_0(this), l_EMPTY_STRING) == 0))) && jt(jb(jm_getCountry_0(this) == 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCountry_0(this), l_EMPTY_STRING) == 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76584) {
+        if jt(jcond_N76585) {
             return Boolean__s_valueOf_1(1);
         }
         return Boolean__s_valueOf_1(0);
@@ -345,9 +346,9 @@ recursive fn StreetAddress__m_isValid_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_EMPTY_STRING: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        let jcond_N77258: i64 = jb(((((((((((jt(jb(jm_getName_0(this) == 0)) || jt(jb(jm_compareTo_1__hS__xString(jm_getName_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_getStreet_0(this) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getStreet_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_getCity_0(this) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getCity_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_getState_0(this) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getState_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_getCode_0(this) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getCode_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_getCountry_0(this) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getCountry_0(this), l_EMPTY_STRING) == 0)));
+        let jcond_N77259: i64 = jb(((((((((((jt(jb(jm_getName_0(this) == 0)) || jt(jb(jm_compareTo_1__hS__xString(jm_getName_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_getStreet_0(this) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getStreet_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_getCity_0(this) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getCity_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_getState_0(this) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getState_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_getCode_0(this) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getCode_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_getCountry_0(this) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getCountry_0(this), l_EMPTY_STRING) == 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N77258) {
+        if jt(jcond_N77259) {
             return Boolean__s_valueOf_1(0);
         }
         return Boolean__s_valueOf_1(1);
@@ -361,49 +362,49 @@ recursive fn StreetAddress__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N77998: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getName_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()));
+        let jcond_N77999: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getName_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N77998) {
+        if jt(jcond_N77999) {
             jm_append_1__hS(l_stringBuffer, jr_str("Please enter a valid name"));
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("<br></br>"));
             if jexc != 0 { return 0; }
         }
-        let jcond_N78149: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getStreet_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()));
+        let jcond_N78150: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getStreet_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N78149) {
+        if jt(jcond_N78150) {
             jm_append_1__hS(l_stringBuffer, jr_str("Please enter a valid street"));
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("<br></br>"));
             if jexc != 0 { return 0; }
         }
-        let jcond_N78300: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getCity_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()));
+        let jcond_N78301: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getCity_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N78300) {
+        if jt(jcond_N78301) {
             jm_append_1__hS(l_stringBuffer, jr_str("Please enter a valid city"));
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("<br></br>"));
             if jexc != 0 { return 0; }
         }
-        let jcond_N78451: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getState_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()));
+        let jcond_N78452: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getState_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N78451) {
+        if jt(jcond_N78452) {
             jm_append_1__hS(l_stringBuffer, jr_str("Please enter a valid state"));
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("<br></br>"));
             if jexc != 0 { return 0; }
         }
-        let jcond_N78602: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getCode_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()));
+        let jcond_N78603: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getCode_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N78602) {
+        if jt(jcond_N78603) {
             jm_append_1__hS(l_stringBuffer, jr_str("Please enter a valid zipcode"));
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("<br></br>"));
             if jexc != 0 { return 0; }
         }
-        let jcond_N78753: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getCountry_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()));
+        let jcond_N78754: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getCountry_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N78753) {
+        if jt(jcond_N78754) {
             jm_append_1__hS(l_stringBuffer, jr_str("Please enter a valid country"));
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("<br></br>"));
@@ -431,9 +432,9 @@ recursive fn StreetAddress__m_toValidationInfoNode_1__pO(this: i64, p_document: 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N79151: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N79152: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N79151) {
+            if jt(jcond_N79152) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 jm_put_4__hSOSO(StreetAddress__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("toValidationInfoNode"), l_e);
@@ -482,12 +483,12 @@ recursive fn StreetAddress__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N80245 = true;
+            var jfirst_N80246 = true;
             loop {
-                if !jfirst_N80245 {
+                if !jfirst_N80246 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N80245 = false;
+                jfirst_N80246 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_name: i64 = jr_aget(l_keyArray, l_i);
             if jexc != 0 { break; }

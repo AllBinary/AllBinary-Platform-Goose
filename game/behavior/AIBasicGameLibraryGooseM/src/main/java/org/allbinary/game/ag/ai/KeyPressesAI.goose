@@ -17,6 +17,7 @@
 
 // jclass KeyPressesAI extends BasicAI
 // jfield KeyPressesAI on keys
+// jrefs KeyPressesAI keys
 var KeyPressesAI__sinit: i64 = 0;
 recursive fn KeyPressesAI__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -45,7 +46,7 @@ recursive fn KeyPressesAI__init_3(this: i64, p_hashtable: i64, p_ownerLayerInter
         if jexc != 0 { return 0; }
         KeyPressesAI__initFields(this);
         if jexc != 0 { return 0; }
-        KeyPressesAI__uset_keys(this, jr_newArray(jm_size_0(l_hashtable)));
+        KeyPressesAI__uset_keys(this, jr_newArrayR(jm_size_0(l_hashtable)));
         if jexc != 0 { return 0; }
         var l_objectArray: i64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
         if jexc != 0 { return 0; }

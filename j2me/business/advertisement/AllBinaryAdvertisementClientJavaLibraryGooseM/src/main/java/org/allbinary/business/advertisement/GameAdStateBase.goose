@@ -17,6 +17,7 @@
 
 // jclass GameAdStateBase extends Object
 // jfield GameAdStateBase adConfigurationP advertisementsP okayToShowAdsP
+// jrefs GameAdStateBase adConfigurationP advertisementsP
 var GameAdStateBase__sinit: i64 = 0;
 recursive fn GameAdStateBase__clinit() -> i64 {
     if jexc != 0 { return 0; }

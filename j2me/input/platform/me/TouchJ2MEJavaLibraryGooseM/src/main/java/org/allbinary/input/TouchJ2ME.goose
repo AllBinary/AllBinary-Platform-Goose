@@ -17,6 +17,7 @@
 
 // jclass TouchJ2ME extends Object
 // jfield TouchJ2ME logUtil DEVICE_ID motionRecognizer
+// jrefs TouchJ2ME logUtil motionRecognizer
 var TouchJ2ME__sinit: i64 = 0;
 recursive fn TouchJ2ME__clinit() -> i64 {
     if jexc != 0 { return 0; }

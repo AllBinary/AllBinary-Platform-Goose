@@ -17,6 +17,7 @@
 
 // jclass WorkflowProperties extends Object
 // jfield WorkflowProperties logUtil commonStrings propertiesHashMap
+// jrefs WorkflowProperties logUtil commonStrings propertiesHashMap
 var WorkflowProperties__sinit: i64 = 0;
 recursive fn WorkflowProperties__clinit() -> i64 {
     if jexc != 0 { return 0; }

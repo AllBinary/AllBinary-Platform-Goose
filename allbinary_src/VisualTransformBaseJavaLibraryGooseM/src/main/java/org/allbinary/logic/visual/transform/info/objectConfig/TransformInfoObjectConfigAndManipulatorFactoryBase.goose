@@ -17,6 +17,7 @@
 
 // jclass TransformInfoObjectConfigAndManipulatorFactoryBase extends Object implements TransformInfoObjectConfigAndManipulatorFactoryInterface
 // jfield TransformInfoObjectConfigAndManipulatorFactoryBase commonStrings
+// jrefs TransformInfoObjectConfigAndManipulatorFactoryBase commonStrings
 var TransformInfoObjectConfigAndManipulatorFactoryBase__sinit: i64 = 0;
 recursive fn TransformInfoObjectConfigAndManipulatorFactoryBase__clinit() -> i64 {
     if jexc != 0 { return 0; }

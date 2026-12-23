@@ -17,13 +17,14 @@
 
 // jclass AllBinaryGameLayerManager extends AllBinaryLayerManager
 // jfield AllBinaryGameLayerManager backgroundBasicColor foregroundBasicColor gameInfo playerGameInputCompositeInterface
+// jrefs AllBinaryGameLayerManager backgroundBasicColor foregroundBasicColor gameInfo playerGameInputCompositeInterface
 var AllBinaryGameLayerManager__sinit: i64 = 0;
 var AllBinaryGameLayerManager__sv_NULL_ALLBINARY_LAYER_MANAGER: i64 = 0;
 recursive fn AllBinaryGameLayerManager__sget_NULL_ALLBINARY_LAYER_MANAGER() -> i64 { AllBinaryGameLayerManager__clinit(); return AllBinaryGameLayerManager__sv_NULL_ALLBINARY_LAYER_MANAGER; }
-recursive fn AllBinaryGameLayerManager__sset_NULL_ALLBINARY_LAYER_MANAGER(v: i64) -> i64 { AllBinaryGameLayerManager__clinit(); if jexc != 0 { return 0; } AllBinaryGameLayerManager__sv_NULL_ALLBINARY_LAYER_MANAGER = v; return v; }
+recursive fn AllBinaryGameLayerManager__sset_NULL_ALLBINARY_LAYER_MANAGER(v: i64) -> i64 { AllBinaryGameLayerManager__clinit(); if jexc != 0 { return 0; } AllBinaryGameLayerManager__sv_NULL_ALLBINARY_LAYER_MANAGER = jr_rcSwap(AllBinaryGameLayerManager__sv_NULL_ALLBINARY_LAYER_MANAGER, v); return v; }
 var AllBinaryGameLayerManager__sv_ID: i64 = 0;
 recursive fn AllBinaryGameLayerManager__sget_ID() -> i64 { AllBinaryGameLayerManager__clinit(); return AllBinaryGameLayerManager__sv_ID; }
-recursive fn AllBinaryGameLayerManager__sset_ID(v: i64) -> i64 { AllBinaryGameLayerManager__clinit(); if jexc != 0 { return 0; } AllBinaryGameLayerManager__sv_ID = v; return v; }
+recursive fn AllBinaryGameLayerManager__sset_ID(v: i64) -> i64 { AllBinaryGameLayerManager__clinit(); if jexc != 0 { return 0; } AllBinaryGameLayerManager__sv_ID = jr_rcSwap(AllBinaryGameLayerManager__sv_ID, v); return v; }
 recursive fn AllBinaryGameLayerManager__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AllBinaryGameLayerManager__sinit == 2 { return jr_noClassDef("AllBinaryGameLayerManager"); }
@@ -36,8 +37,8 @@ recursive fn AllBinaryGameLayerManager__clinit() -> i64 {
 recursive fn AllBinaryGameLayerManager__clinitBody() -> i64 {
     AllBinaryLayerManager__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } AllBinaryGameLayerManager__sv_NULL_ALLBINARY_LAYER_MANAGER = jv; }
-    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 22); if jexc != 0 { return 0; } AllBinaryGameLayerManager__sv_ID = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } AllBinaryGameLayerManager__sv_NULL_ALLBINARY_LAYER_MANAGER = jr_rcSwap(AllBinaryGameLayerManager__sv_NULL_ALLBINARY_LAYER_MANAGER, jv); }
+    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 22); if jexc != 0 { return 0; } AllBinaryGameLayerManager__sv_ID = jr_rcSwap(AllBinaryGameLayerManager__sv_ID, jv); }
     return 0;
 }
 recursive fn AllBinaryGameLayerManager__initFields(this: i64) -> i64 {
@@ -134,25 +135,25 @@ recursive fn AllBinaryGameLayerManager__m_setGameInfo_1__pO(this: i64, p_gameInf
 recursive fn AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO(this: i64, p_list: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_list: i64 = p_list;
-        var l_layerProcessorInterfaceArray: i64 = jr_newArray(jm_size_0(l_list));
+        var l_layerProcessorInterfaceArray: i64 = jr_newArrayR(jm_size_0(l_list)); var jown_layerProcessorInterfaceArray: bool = true; defer jr_freeIf(l_layerProcessorInterfaceArray, jown_layerProcessorInterfaceArray);
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_layerProcessorInterfaceArray);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71464 = true;
+            var jfirst_N71467 = true;
             loop {
-                if !jfirst_N71464 {
+                if !jfirst_N71467 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71464 = false;
+                jfirst_N71467 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_layerProcessorInterfaceArray, l_index, jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        jm_setLayerProcessorArray_1__hA(this, l_layerProcessorInterfaceArray);
+        jown_layerProcessorInterfaceArray = false; jm_setLayerProcessorArray_1__hA(this, l_layerProcessorInterfaceArray);
         if jexc != 0 { return 0; }
     return 0;
 }

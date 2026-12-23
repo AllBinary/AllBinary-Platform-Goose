@@ -3,6 +3,7 @@
 
 // jclass LayerManager extends Object
 // jfield LayerManager logUtil commonStrings systemWrapper tsUtil layerManagerLogging list anyType
+// jrefs LayerManager logUtil commonStrings systemWrapper tsUtil layerManagerLogging list anyType
 var LayerManager__sinit: i64 = 0;
 recursive fn LayerManager__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass HardDriveController extends Object implements HardwareComponentInterface HardDriveControllerInterface
 // jfield HardDriveController data
+// jrefs HardDriveController data
 var HardDriveController__sinit: i64 = 0;
 recursive fn HardDriveController__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -59,6 +60,7 @@ recursive fn HardDriveController__m_compareTo_1__pO(this: i64, p_componentInterf
         return 1;
     return 0;
 }
+// jnothis HardDriveController__m_toString_0
 recursive fn HardDriveController__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return HardDriveController__uget_data(this);

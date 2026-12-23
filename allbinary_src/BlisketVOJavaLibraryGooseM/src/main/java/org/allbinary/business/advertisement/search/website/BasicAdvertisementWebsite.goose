@@ -17,6 +17,7 @@
 
 // jclass BasicAdvertisementWebsite extends Object implements AdvertisementWebsiteInterface
 // jfield BasicAdvertisementWebsite websiteId
+// jrefs BasicAdvertisementWebsite websiteId
 var BasicAdvertisementWebsite__sinit: i64 = 0;
 recursive fn BasicAdvertisementWebsite__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -53,6 +54,7 @@ recursive fn BasicAdvertisementWebsite__new_1(p_websiteId: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
+// jnothis BasicAdvertisementWebsite__m_toString_0
 recursive fn BasicAdvertisementWebsite__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return BasicAdvertisementWebsite__uget_websiteId(this);

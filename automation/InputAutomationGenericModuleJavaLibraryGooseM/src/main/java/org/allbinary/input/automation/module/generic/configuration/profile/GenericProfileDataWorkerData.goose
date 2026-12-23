@@ -19,7 +19,7 @@
 var GenericProfileDataWorkerData__sinit: i64 = 0;
 var GenericProfileDataWorkerData__sv_NAME: i64 = 0;
 recursive fn GenericProfileDataWorkerData__sget_NAME() -> i64 { GenericProfileDataWorkerData__clinit(); return GenericProfileDataWorkerData__sv_NAME; }
-recursive fn GenericProfileDataWorkerData__sset_NAME(v: i64) -> i64 { GenericProfileDataWorkerData__clinit(); if jexc != 0 { return 0; } GenericProfileDataWorkerData__sv_NAME = v; return v; }
+recursive fn GenericProfileDataWorkerData__sset_NAME(v: i64) -> i64 { GenericProfileDataWorkerData__clinit(); if jexc != 0 { return 0; } GenericProfileDataWorkerData__sv_NAME = jr_rcSwap(GenericProfileDataWorkerData__sv_NAME, v); return v; }
 recursive fn GenericProfileDataWorkerData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GenericProfileDataWorkerData__sinit == 2 { return jr_noClassDef("GenericProfileDataWorkerData"); }
@@ -32,7 +32,7 @@ recursive fn GenericProfileDataWorkerData__clinit() -> i64 {
 recursive fn GenericProfileDataWorkerData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    GenericProfileDataWorkerData__sv_NAME = jr_str("GENERIC_PROFILE_DATA_WORKER_NAME");
+    GenericProfileDataWorkerData__sv_NAME = jr_rcSwap(GenericProfileDataWorkerData__sv_NAME, jr_str("GENERIC_PROFILE_DATA_WORKER_NAME"));
     return 0;
 }
 recursive fn GenericProfileDataWorkerData__initFields(this: i64) -> i64 {

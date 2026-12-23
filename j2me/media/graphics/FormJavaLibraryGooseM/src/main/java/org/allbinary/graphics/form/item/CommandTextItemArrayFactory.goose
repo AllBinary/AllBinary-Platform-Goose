@@ -17,6 +17,7 @@
 
 // jclass CommandTextItemArrayFactory extends Object
 // jfield CommandTextItemArrayFactory list visitorInterface
+// jrefs CommandTextItemArrayFactory list visitorInterface
 var CommandTextItemArrayFactory__sinit: i64 = 0;
 recursive fn CommandTextItemArrayFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -104,7 +105,7 @@ recursive fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vec
             }
         }
         if jexc != 0 { return 0; }
-        var l_textItemArray: i64 = jr_newArray(jm_size_0(CommandTextItemArrayFactory__uget_list(this)));
+        var l_textItemArray: i64 = jr_newArrayR(jm_size_0(CommandTextItemArrayFactory__uget_list(this)));
         if jexc != 0 { return 0; }
         var l_size2: i64 = jr_alen(l_textItemArray);
         if jexc != 0 { return 0; }

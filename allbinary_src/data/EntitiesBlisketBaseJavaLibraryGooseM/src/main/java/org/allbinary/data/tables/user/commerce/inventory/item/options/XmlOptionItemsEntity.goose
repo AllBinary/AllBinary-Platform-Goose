@@ -17,6 +17,7 @@
 
 // jclass XmlOptionItemsEntity extends AbSqlBean implements XmlOptionItemsEntityInterface
 // jfield XmlOptionItemsEntity logUtil basicItemData tableName
+// jrefs XmlOptionItemsEntity logUtil basicItemData tableName
 var XmlOptionItemsEntity__sinit: i64 = 0;
 recursive fn XmlOptionItemsEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }

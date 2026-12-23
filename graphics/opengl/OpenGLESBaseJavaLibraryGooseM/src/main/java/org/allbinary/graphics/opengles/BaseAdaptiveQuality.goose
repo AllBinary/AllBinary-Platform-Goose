@@ -3,6 +3,7 @@
 
 // jclass BaseAdaptiveQuality extends Object
 // jfield BaseAdaptiveQuality QUALITY CACHED START_METHOD MEASURED SCENE DEMO AVERAGE_MS TARGET_MS LATE_PERCENT STABLE NEXT_LAUNCH MEASURE_METHOD sampler source tag saved qualityLevel reportedStable lastScene pendingLegacy
+// jrefs BaseAdaptiveQuality QUALITY CACHED START_METHOD MEASURED SCENE DEMO AVERAGE_MS TARGET_MS LATE_PERCENT STABLE NEXT_LAUNCH MEASURE_METHOD sampler source tag
 var BaseAdaptiveQuality__sinit: i64 = 0;
 recursive fn BaseAdaptiveQuality__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -86,15 +87,15 @@ recursive fn BaseAdaptiveQuality__m_start_1__pI(this: i64, p_maximum: i64) -> i6
         if jexc != 0 { return 0; }
         BaseAdaptiveQuality__uset_lastScene(this, FrameQuality__sget_NONE());
         BaseAdaptiveQuality__uset_reportedStable(this, 0);
-        jm_putF_3__hSOS(LogUtil__s_getInstance_0(), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BaseAdaptiveQuality__uget_tag(this)), BaseAdaptiveQuality__uget_QUALITY(this)), FrameQuality__s_name_1__hI(BaseAdaptiveQuality__uget_qualityLevel(this))), BaseAdaptiveQuality__uget_CACHED(this)), jb(BaseAdaptiveQuality__uget_saved(this) == BaseAdaptiveQuality__uget_qualityLevel(this)))), this, BaseAdaptiveQuality__uget_START_METHOD(this));
+        jm_putF_3__hSOS(LogUtil__s_getInstance_0(), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), BaseAdaptiveQuality__uget_tag(this)), BaseAdaptiveQuality__uget_QUALITY(this)), FrameQuality__s_name_1__hI(BaseAdaptiveQuality__uget_qualityLevel(this))), BaseAdaptiveQuality__uget_CACHED(this)), jb(BaseAdaptiveQuality__uget_saved(this) == BaseAdaptiveQuality__uget_qualityLevel(this)))), this, BaseAdaptiveQuality__uget_START_METHOD(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BaseAdaptiveQuality__m_samplingDemo_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N69049: i64 = jb(jm_scene_0(BaseAdaptiveQuality__uget_source(this)) == FrameQuality__sget_DEMO());
+        let jcond_N69050: i64 = jb(jm_scene_0(BaseAdaptiveQuality__uget_source(this)) == FrameQuality__sget_DEMO());
         if jexc != 0 { return 0; }
-        if jt(jcond_N69049) {
+        if jt(jcond_N69050) {
             return 1;
         }
         if jt(jb(BaseAdaptiveQuality__uget_lastScene(this) != FrameQuality__sget_NONE())) {
@@ -111,9 +112,9 @@ recursive fn BaseAdaptiveQuality__m_measure_3__pLZZ(this: i64, p_now: i64, p_dre
     var l_now: i64 = p_now;
     var l_drewScene: i64 = p_drewScene;
     var l_canRestartDemo: i64 = p_canRestartDemo;
-        let jcond_N69301: i64 = jb(jt(jm_legacy_0(this)) || jt(BaseAdaptiveQuality__uget_pendingLegacy(this)));
+        let jcond_N69302: i64 = jb(jt(jm_legacy_0(this)) || jt(BaseAdaptiveQuality__uget_pendingLegacy(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N69301) {
+        if jt(jcond_N69302) {
             return 0;
         }
         var l_scene: i64 = (if jt(l_drewScene) { jm_scene_0(BaseAdaptiveQuality__uget_source(this)) } else { FrameQuality__sget_NONE() });
@@ -140,7 +141,7 @@ recursive fn BaseAdaptiveQuality__m_measure_3__pLZZ(this: i64, p_now: i64, p_dre
         }
         BaseAdaptiveQuality__uset_reportedStable(this, l_stable);
         BaseAdaptiveQuality__uset_pendingLegacy(this, jb(jt(jb(l_result == FrameQuality__sget_LEGACY())) && jt(jnot(l_canRestartDemo))));
-        jm_putF_3__hSOS(LogUtil__s_getInstance_0(), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BaseAdaptiveQuality__uget_tag(this)), BaseAdaptiveQuality__uget_MEASURED(this)), FrameQuality__s_name_1__hI(BaseAdaptiveQuality__uget_qualityLevel(this))), BaseAdaptiveQuality__uget_SCENE(this)), BaseAdaptiveQuality__uget_DEMO(this)), BaseAdaptiveQuality__uget_AVERAGE_MS(this)), jm_averageMs_0(BaseAdaptiveQuality__uget_sampler(this))), BaseAdaptiveQuality__uget_TARGET_MS(this)), l_target), BaseAdaptiveQuality__uget_LATE_PERCENT(this)), jm_latePercent_0(BaseAdaptiveQuality__uget_sampler(this))), BaseAdaptiveQuality__uget_QUALITY(this)), FrameQuality__s_name_1__hI(l_result)), BaseAdaptiveQuality__uget_STABLE(this)), l_stable), BaseAdaptiveQuality__uget_NEXT_LAUNCH(this)), BaseAdaptiveQuality__uget_pendingLegacy(this))), this, BaseAdaptiveQuality__uget_MEASURE_METHOD(this));
+        jm_putF_3__hSOS(LogUtil__s_getInstance_0(), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), BaseAdaptiveQuality__uget_tag(this)), BaseAdaptiveQuality__uget_MEASURED(this)), FrameQuality__s_name_1__hI(BaseAdaptiveQuality__uget_qualityLevel(this))), BaseAdaptiveQuality__uget_SCENE(this)), BaseAdaptiveQuality__uget_DEMO(this)), BaseAdaptiveQuality__uget_AVERAGE_MS(this)), jm_averageMs_0(BaseAdaptiveQuality__uget_sampler(this))), BaseAdaptiveQuality__uget_TARGET_MS(this)), l_target), BaseAdaptiveQuality__uget_LATE_PERCENT(this)), jm_latePercent_0(BaseAdaptiveQuality__uget_sampler(this))), BaseAdaptiveQuality__uget_QUALITY(this)), FrameQuality__s_name_1__hI(l_result)), BaseAdaptiveQuality__uget_STABLE(this)), l_stable), BaseAdaptiveQuality__uget_NEXT_LAUNCH(this)), BaseAdaptiveQuality__uget_pendingLegacy(this))), this, BaseAdaptiveQuality__uget_MEASURE_METHOD(this));
         if jexc != 0 { return 0; }
         if jt(jb(l_result != BaseAdaptiveQuality__uget_saved(this))) {
             jm_save_1__hI(this, l_result);

@@ -17,10 +17,11 @@
 
 // jclass CommandForm extends Form implements MyCommandInterface MenuListener
 // jfield CommandForm logUtil commonStrings repaintProcessor commandStack
+// jrefs CommandForm logUtil commonStrings repaintProcessor commandStack
 var CommandForm__sinit: i64 = 0;
 var CommandForm__sv_NULL_COMMAND_FORM: i64 = 0;
 recursive fn CommandForm__sget_NULL_COMMAND_FORM() -> i64 { CommandForm__clinit(); return CommandForm__sv_NULL_COMMAND_FORM; }
-recursive fn CommandForm__sset_NULL_COMMAND_FORM(v: i64) -> i64 { CommandForm__clinit(); if jexc != 0 { return 0; } CommandForm__sv_NULL_COMMAND_FORM = v; return v; }
+recursive fn CommandForm__sset_NULL_COMMAND_FORM(v: i64) -> i64 { CommandForm__clinit(); if jexc != 0 { return 0; } CommandForm__sv_NULL_COMMAND_FORM = jr_rcSwap(CommandForm__sv_NULL_COMMAND_FORM, v); return v; }
 recursive fn CommandForm__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CommandForm__sinit == 2 { return jr_noClassDef("CommandForm"); }
@@ -33,7 +34,7 @@ recursive fn CommandForm__clinit() -> i64 {
 recursive fn CommandForm__clinitBody() -> i64 {
     Form__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } CommandForm__sv_NULL_COMMAND_FORM = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } CommandForm__sv_NULL_COMMAND_FORM = jr_rcSwap(CommandForm__sv_NULL_COMMAND_FORM, jv); }
     return 0;
 }
 recursive fn CommandForm__initFields(this: i64) -> i64 {

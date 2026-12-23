@@ -17,6 +17,7 @@
 
 // jclass GameInput extends Object
 // jfield GameInput logUtil commonStrings gameKeyEventList removalGameKeyEventList isRemoveDuplicateKeyPresses
+// jrefs GameInput logUtil commonStrings gameKeyEventList removalGameKeyEventList
 var GameInput__sinit: i64 = 0;
 recursive fn GameInput__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass StoreAppClientInformation extends AbeClientInformation implements LongArrayIdentifierInterface
 // jfield StoreAppClientInformation longArrayIdentifier
+// jrefs StoreAppClientInformation longArrayIdentifier
 var StoreAppClientInformation__sinit: i64 = 0;
 recursive fn StoreAppClientInformation__clinit() -> i64 {
     if jexc != 0 { return 0; }

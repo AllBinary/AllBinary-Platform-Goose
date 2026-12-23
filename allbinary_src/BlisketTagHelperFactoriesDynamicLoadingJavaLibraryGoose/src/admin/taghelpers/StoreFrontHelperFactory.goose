@@ -19,10 +19,10 @@
 var StoreFrontHelperFactory__sinit: i64 = 0;
 var StoreFrontHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn StoreFrontHelperFactory__sget_CLASSNAME() -> i64 { StoreFrontHelperFactory__clinit(); return StoreFrontHelperFactory__sv_CLASSNAME; }
-recursive fn StoreFrontHelperFactory__sset_CLASSNAME(v: i64) -> i64 { StoreFrontHelperFactory__clinit(); if jexc != 0 { return 0; } StoreFrontHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn StoreFrontHelperFactory__sset_CLASSNAME(v: i64) -> i64 { StoreFrontHelperFactory__clinit(); if jexc != 0 { return 0; } StoreFrontHelperFactory__sv_CLASSNAME = jr_rcSwap(StoreFrontHelperFactory__sv_CLASSNAME, v); return v; }
 var StoreFrontHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn StoreFrontHelperFactory__sget_FACTORYNAME() -> i64 { StoreFrontHelperFactory__clinit(); return StoreFrontHelperFactory__sv_FACTORYNAME; }
-recursive fn StoreFrontHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { StoreFrontHelperFactory__clinit(); if jexc != 0 { return 0; } StoreFrontHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn StoreFrontHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { StoreFrontHelperFactory__clinit(); if jexc != 0 { return 0; } StoreFrontHelperFactory__sv_FACTORYNAME = jr_rcSwap(StoreFrontHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn StoreFrontHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if StoreFrontHelperFactory__sinit == 2 { return jr_noClassDef("StoreFrontHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn StoreFrontHelperFactory__clinit() -> i64 {
 recursive fn StoreFrontHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    StoreFrontHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.StoreFrontHelper");
-    StoreFrontHelperFactory__sv_FACTORYNAME = jr_str("StoreFrontHelperFactory");
+    StoreFrontHelperFactory__sv_CLASSNAME = jr_rcSwap(StoreFrontHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.StoreFrontHelper"));
+    StoreFrontHelperFactory__sv_FACTORYNAME = jr_rcSwap(StoreFrontHelperFactory__sv_FACTORYNAME, jr_str("StoreFrontHelperFactory"));
     return 0;
 }
 recursive fn StoreFrontHelperFactory__initFields(this: i64) -> i64 {

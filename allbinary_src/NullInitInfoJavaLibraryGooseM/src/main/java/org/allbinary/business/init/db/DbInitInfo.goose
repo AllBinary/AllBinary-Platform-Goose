@@ -56,7 +56,7 @@ recursive fn DbInitInfo__m_getUrl_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_url: i64 = DbConnectionInfo__m_getUrl_0(this);
         if jexc != 0 { return 0; }
-        PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("Url: "), l_url), this, jr_str("getUrl"));
+        PreLogUtil__s_put_3__hSOS(jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Url: "), l_url))), this, jr_str("getUrl"));
         if jexc != 0 { return 0; }
         return l_url;
     return 0;

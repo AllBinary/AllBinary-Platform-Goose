@@ -17,6 +17,7 @@
 
 // jclass Media extends Object implements HardwareComponentInterface MediaInterface
 // jfield Media data
+// jrefs Media data
 var Media__sinit: i64 = 0;
 recursive fn Media__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -59,6 +60,7 @@ recursive fn Media__m_compareTo_1__pO(this: i64, p_componentInterface: i64) -> i
         return 1;
     return 0;
 }
+// jnothis Media__m_toString_0
 recursive fn Media__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return Media__uget_data(this);

@@ -17,6 +17,7 @@
 
 // jclass TransformInfoHttpComposite extends Object
 // jfield TransformInfoHttpComposite logUtil commonStrings transformInfoInterface
+// jrefs TransformInfoHttpComposite logUtil commonStrings transformInfoInterface
 var TransformInfoHttpComposite__sinit: i64 = 0;
 recursive fn TransformInfoHttpComposite__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -49,7 +50,7 @@ recursive fn TransformInfoHttpComposite__init_1(this: i64, p_transformInfoInterf
         let jcond_N69769: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N69769) {
-            jm_putF_3__hSOS(TransformInfoHttpComposite__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(TransformInfoHttpComposite__uget_commonStrings(this)));
+            jm_putF_3__hSOS(TransformInfoHttpComposite__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "View Name: "), jm_getName_0(l_transformInfoInterface)))), this, jgetf_CONSTRUCTOR(TransformInfoHttpComposite__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
         TransformInfoHttpComposite__uset_transformInfoInterface(this, l_transformInfoInterface);

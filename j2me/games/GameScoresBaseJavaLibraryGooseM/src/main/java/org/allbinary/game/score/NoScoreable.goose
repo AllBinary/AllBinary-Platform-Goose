@@ -19,7 +19,7 @@
 var NoScoreable__sinit: i64 = 0;
 var NoScoreable__sv_SINGLETON: i64 = 0;
 recursive fn NoScoreable__sget_SINGLETON() -> i64 { NoScoreable__clinit(); return NoScoreable__sv_SINGLETON; }
-recursive fn NoScoreable__sset_SINGLETON(v: i64) -> i64 { NoScoreable__clinit(); if jexc != 0 { return 0; } NoScoreable__sv_SINGLETON = v; return v; }
+recursive fn NoScoreable__sset_SINGLETON(v: i64) -> i64 { NoScoreable__clinit(); if jexc != 0 { return 0; } NoScoreable__sv_SINGLETON = jr_rcSwap(NoScoreable__sv_SINGLETON, v); return v; }
 recursive fn NoScoreable__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NoScoreable__sinit == 2 { return jr_noClassDef("NoScoreable"); }
@@ -32,7 +32,7 @@ recursive fn NoScoreable__clinit() -> i64 {
 recursive fn NoScoreable__clinitBody() -> i64 {
     Scoreable__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = NoScoreable__new_0(); if jexc != 0 { return 0; } NoScoreable__sv_SINGLETON = jv; }
+    if true { let jv: i64 = NoScoreable__new_0(); if jexc != 0 { return 0; } NoScoreable__sv_SINGLETON = jr_rcSwap(NoScoreable__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn NoScoreable__initFields(this: i64) -> i64 {

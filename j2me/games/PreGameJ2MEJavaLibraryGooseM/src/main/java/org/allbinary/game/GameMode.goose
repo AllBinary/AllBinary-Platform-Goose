@@ -17,16 +17,17 @@
 
 // jclass GameMode extends Object
 // jfield GameMode name
+// jrefs GameMode name
 var GameMode__sinit: i64 = 0;
 var GameMode__sv_NONE: i64 = 0;
 recursive fn GameMode__sget_NONE() -> i64 { GameMode__clinit(); return GameMode__sv_NONE; }
-recursive fn GameMode__sset_NONE(v: i64) -> i64 { GameMode__clinit(); if jexc != 0 { return 0; } GameMode__sv_NONE = v; return v; }
+recursive fn GameMode__sset_NONE(v: i64) -> i64 { GameMode__clinit(); if jexc != 0 { return 0; } GameMode__sv_NONE = jr_rcSwap(GameMode__sv_NONE, v); return v; }
 var GameMode__sv_SERVER: i64 = 0;
 recursive fn GameMode__sget_SERVER() -> i64 { GameMode__clinit(); return GameMode__sv_SERVER; }
-recursive fn GameMode__sset_SERVER(v: i64) -> i64 { GameMode__clinit(); if jexc != 0 { return 0; } GameMode__sv_SERVER = v; return v; }
+recursive fn GameMode__sset_SERVER(v: i64) -> i64 { GameMode__clinit(); if jexc != 0 { return 0; } GameMode__sv_SERVER = jr_rcSwap(GameMode__sv_SERVER, v); return v; }
 var GameMode__sv_CLIENT: i64 = 0;
 recursive fn GameMode__sget_CLIENT() -> i64 { GameMode__clinit(); return GameMode__sv_CLIENT; }
-recursive fn GameMode__sset_CLIENT(v: i64) -> i64 { GameMode__clinit(); if jexc != 0 { return 0; } GameMode__sv_CLIENT = v; return v; }
+recursive fn GameMode__sset_CLIENT(v: i64) -> i64 { GameMode__clinit(); if jexc != 0 { return 0; } GameMode__sv_CLIENT = jr_rcSwap(GameMode__sv_CLIENT, v); return v; }
 recursive fn GameMode__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameMode__sinit == 2 { return jr_noClassDef("GameMode"); }
@@ -39,9 +40,9 @@ recursive fn GameMode__clinit() -> i64 {
 recursive fn GameMode__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GameMode__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())); if jexc != 0 { return 0; } GameMode__sv_NONE = jv; }
-    if true { let jv: i64 = GameMode__new_1(jr_str("Server")); if jexc != 0 { return 0; } GameMode__sv_SERVER = jv; }
-    if true { let jv: i64 = GameMode__new_1(jr_str("Client")); if jexc != 0 { return 0; } GameMode__sv_CLIENT = jv; }
+    if true { let jv: i64 = GameMode__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())); if jexc != 0 { return 0; } GameMode__sv_NONE = jr_rcSwap(GameMode__sv_NONE, jv); }
+    if true { let jv: i64 = GameMode__new_1(jr_str("Server")); if jexc != 0 { return 0; } GameMode__sv_SERVER = jr_rcSwap(GameMode__sv_SERVER, jv); }
+    if true { let jv: i64 = GameMode__new_1(jr_str("Client")); if jexc != 0 { return 0; } GameMode__sv_CLIENT = jr_rcSwap(GameMode__sv_CLIENT, jv); }
     return 0;
 }
 recursive fn GameMode__initFields(this: i64) -> i64 {

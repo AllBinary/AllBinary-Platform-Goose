@@ -17,10 +17,11 @@
 
 // jclass BasicGameResources extends Object
 // jfield BasicGameResources logUtil RESOURCE RESOURCE_DESTROY
+// jrefs BasicGameResources logUtil RESOURCE RESOURCE_DESTROY
 var BasicGameResources__sinit: i64 = 0;
 var BasicGameResources__sv_stringBuffer: i64 = 0;
 recursive fn BasicGameResources__sget_stringBuffer() -> i64 { BasicGameResources__clinit(); return BasicGameResources__sv_stringBuffer; }
-recursive fn BasicGameResources__sset_stringBuffer(v: i64) -> i64 { BasicGameResources__clinit(); if jexc != 0 { return 0; } BasicGameResources__sv_stringBuffer = v; return v; }
+recursive fn BasicGameResources__sset_stringBuffer(v: i64) -> i64 { BasicGameResources__clinit(); if jexc != 0 { return 0; } BasicGameResources__sv_stringBuffer = jr_rcSwap(BasicGameResources__sv_stringBuffer, v); return v; }
 recursive fn BasicGameResources__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicGameResources__sinit == 2 { return jr_noClassDef("BasicGameResources"); }
@@ -33,7 +34,7 @@ recursive fn BasicGameResources__clinit() -> i64 {
 recursive fn BasicGameResources__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = StringMaker__new_0(); if jexc != 0 { return 0; } BasicGameResources__sv_stringBuffer = jv; }
+    if true { let jv: i64 = StringMaker__new_0(); if jexc != 0 { return 0; } BasicGameResources__sv_stringBuffer = jr_rcSwap(BasicGameResources__sv_stringBuffer, jv); }
     return 0;
 }
 recursive fn BasicGameResources__initFields(this: i64) -> i64 {
@@ -74,7 +75,7 @@ recursive fn BasicGameResources__m_init_2__pSA(this: i64, p_ROOT: i64, p_SIZE: i
                 jm_append_2__hSS(this, l_ROOT, jr_aget(l_SIZE, ji(l_scale - 1)));
                 if jexc != 0 { break; }
             } else {
-                jthrow(Exception__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Invalid Value: ")), l_scale))));
+                jthrow(Exception__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Invalid Value: ")), l_scale))));
                 if jexc != 0 { break; }
             }
             break;

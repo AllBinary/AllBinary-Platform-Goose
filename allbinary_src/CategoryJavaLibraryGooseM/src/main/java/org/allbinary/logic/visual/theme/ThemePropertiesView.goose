@@ -17,6 +17,7 @@
 
 // jclass ThemePropertiesView extends Object implements DomNodeInterface
 // jfield ThemePropertiesView themeInterface
+// jrefs ThemePropertiesView themeInterface
 var ThemePropertiesView__sinit: i64 = 0;
 recursive fn ThemePropertiesView__clinit() -> i64 {
     if jexc != 0 { return 0; }

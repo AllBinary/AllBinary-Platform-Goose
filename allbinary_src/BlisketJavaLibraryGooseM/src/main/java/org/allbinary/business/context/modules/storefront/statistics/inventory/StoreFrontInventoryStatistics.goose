@@ -17,6 +17,7 @@
 
 // jclass StoreFrontInventoryStatistics extends Object implements StoreFrontInventoryStatisticsInterface
 // jfield StoreFrontInventoryStatistics totalNumberOfItems totalInventorySaleValueMoney
+// jrefs StoreFrontInventoryStatistics totalInventorySaleValueMoney
 var StoreFrontInventoryStatistics__sinit: i64 = 0;
 recursive fn StoreFrontInventoryStatistics__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -19,7 +19,7 @@
 var NullAIFactory__sinit: i64 = 0;
 var NullAIFactory__sv_NULL_AI: i64 = 0;
 recursive fn NullAIFactory__sget_NULL_AI() -> i64 { NullAIFactory__clinit(); return NullAIFactory__sv_NULL_AI; }
-recursive fn NullAIFactory__sset_NULL_AI(v: i64) -> i64 { NullAIFactory__clinit(); if jexc != 0 { return 0; } NullAIFactory__sv_NULL_AI = v; return v; }
+recursive fn NullAIFactory__sset_NULL_AI(v: i64) -> i64 { NullAIFactory__clinit(); if jexc != 0 { return 0; } NullAIFactory__sv_NULL_AI = jr_rcSwap(NullAIFactory__sv_NULL_AI, v); return v; }
 recursive fn NullAIFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NullAIFactory__sinit == 2 { return jr_noClassDef("NullAIFactory"); }
@@ -32,7 +32,7 @@ recursive fn NullAIFactory__clinit() -> i64 {
 recursive fn NullAIFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = NullAI__new_0(); if jexc != 0 { return 0; } NullAIFactory__sv_NULL_AI = jv; }
+    if true { let jv: i64 = NullAI__new_0(); if jexc != 0 { return 0; } NullAIFactory__sv_NULL_AI = jr_rcSwap(NullAIFactory__sv_NULL_AI, jv); }
     return 0;
 }
 recursive fn NullAIFactory__initFields(this: i64) -> i64 {

@@ -17,10 +17,11 @@
 
 // jclass LayerManagerLogging extends LayerManagerLoggingBase
 // jfield LayerManagerLogging logUtil stringBuilder APPEND APPEND_ _AT_ ATTEMPT_REMOVE_ REMOVE_ REMOVE DID_NOT_REMOVE CLEAR
+// jrefs LayerManagerLogging logUtil stringBuilder APPEND APPEND_ _AT_ ATTEMPT_REMOVE_ REMOVE_ REMOVE DID_NOT_REMOVE CLEAR
 var LayerManagerLogging__sinit: i64 = 0;
 var LayerManagerLogging__sv_instance: i64 = 0;
 recursive fn LayerManagerLogging__sget_instance() -> i64 { LayerManagerLogging__clinit(); return LayerManagerLogging__sv_instance; }
-recursive fn LayerManagerLogging__sset_instance(v: i64) -> i64 { LayerManagerLogging__clinit(); if jexc != 0 { return 0; } LayerManagerLogging__sv_instance = v; return v; }
+recursive fn LayerManagerLogging__sset_instance(v: i64) -> i64 { LayerManagerLogging__clinit(); if jexc != 0 { return 0; } LayerManagerLogging__sv_instance = jr_rcSwap(LayerManagerLogging__sv_instance, v); return v; }
 var LayerManagerLogging__sv_removeFailed: i64 = 0;
 recursive fn LayerManagerLogging__sget_removeFailed() -> i64 { LayerManagerLogging__clinit(); return LayerManagerLogging__sv_removeFailed; }
 recursive fn LayerManagerLogging__sset_removeFailed(v: i64) -> i64 { LayerManagerLogging__clinit(); if jexc != 0 { return 0; } LayerManagerLogging__sv_removeFailed = v; return v; }
@@ -36,7 +37,7 @@ recursive fn LayerManagerLogging__clinit() -> i64 {
 recursive fn LayerManagerLogging__clinitBody() -> i64 {
     LayerManagerLoggingBase__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = LayerManagerLogging__new_0(); if jexc != 0 { return 0; } LayerManagerLogging__sv_instance = jv; }
+    if true { let jv: i64 = LayerManagerLogging__new_0(); if jexc != 0 { return 0; } LayerManagerLogging__sv_instance = jr_rcSwap(LayerManagerLogging__sv_instance, jv); }
     LayerManagerLogging__sv_removeFailed = 0;
     return 0;
 }

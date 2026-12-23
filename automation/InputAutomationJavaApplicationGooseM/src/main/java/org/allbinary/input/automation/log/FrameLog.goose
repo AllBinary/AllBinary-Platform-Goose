@@ -17,16 +17,17 @@
 
 // jclass FrameLog extends Object
 // jfield FrameLog frame infoStringBuffer actionsStringBuffer
+// jrefs FrameLog frame infoStringBuffer actionsStringBuffer
 var FrameLog__sinit: i64 = 0;
 var FrameLog__sv_frameBytes: i64 = 0;
 recursive fn FrameLog__sget_frameBytes() -> i64 { FrameLog__clinit(); return FrameLog__sv_frameBytes; }
-recursive fn FrameLog__sset_frameBytes(v: i64) -> i64 { FrameLog__clinit(); if jexc != 0 { return 0; } FrameLog__sv_frameBytes = v; return v; }
+recursive fn FrameLog__sset_frameBytes(v: i64) -> i64 { FrameLog__clinit(); if jexc != 0 { return 0; } FrameLog__sv_frameBytes = jr_rcSwap(FrameLog__sv_frameBytes, v); return v; }
 var FrameLog__sv_info: i64 = 0;
 recursive fn FrameLog__sget_info() -> i64 { FrameLog__clinit(); return FrameLog__sv_info; }
-recursive fn FrameLog__sset_info(v: i64) -> i64 { FrameLog__clinit(); if jexc != 0 { return 0; } FrameLog__sv_info = v; return v; }
+recursive fn FrameLog__sset_info(v: i64) -> i64 { FrameLog__clinit(); if jexc != 0 { return 0; } FrameLog__sv_info = jr_rcSwap(FrameLog__sv_info, v); return v; }
 var FrameLog__sv_actions: i64 = 0;
 recursive fn FrameLog__sget_actions() -> i64 { FrameLog__clinit(); return FrameLog__sv_actions; }
-recursive fn FrameLog__sset_actions(v: i64) -> i64 { FrameLog__clinit(); if jexc != 0 { return 0; } FrameLog__sv_actions = v; return v; }
+recursive fn FrameLog__sset_actions(v: i64) -> i64 { FrameLog__clinit(); if jexc != 0 { return 0; } FrameLog__sv_actions = jr_rcSwap(FrameLog__sv_actions, v); return v; }
 recursive fn FrameLog__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if FrameLog__sinit == 2 { return jr_noClassDef("FrameLog"); }
@@ -39,9 +40,9 @@ recursive fn FrameLog__clinit() -> i64 {
 recursive fn FrameLog__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jm_getBytes_0(jr_newString1(jr_str("Frame: "))); if jexc != 0 { return 0; } FrameLog__sv_frameBytes = jv; }
-    if true { let jv: i64 = jm_getBytes_0(jr_newString1(jr_str("Info: \n"))); if jexc != 0 { return 0; } FrameLog__sv_info = jv; }
-    if true { let jv: i64 = jm_getBytes_0(jr_newString1(jr_str("Actions: \n"))); if jexc != 0 { return 0; } FrameLog__sv_actions = jv; }
+    if true { let jv: i64 = jm_getBytes_0(jr_newString1(jr_str("Frame: "))); if jexc != 0 { return 0; } FrameLog__sv_frameBytes = jr_rcSwap(FrameLog__sv_frameBytes, jv); }
+    if true { let jv: i64 = jm_getBytes_0(jr_newString1(jr_str("Info: \n"))); if jexc != 0 { return 0; } FrameLog__sv_info = jr_rcSwap(FrameLog__sv_info, jv); }
+    if true { let jv: i64 = jm_getBytes_0(jr_newString1(jr_str("Actions: \n"))); if jexc != 0 { return 0; } FrameLog__sv_actions = jr_rcSwap(FrameLog__sv_actions, jv); }
     return 0;
 }
 recursive fn FrameLog__initFields(this: i64) -> i64 {
@@ -108,15 +109,15 @@ recursive fn FrameLog__m_addAction_1__pS(this: i64, p_action: i64) -> i64 {
 }
 recursive fn FrameLog__m_write_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        var l_filePathStringBuffer: i64 = StringMaker__new_0();
+        var l_filePathStringBuffer: i64 = StringMaker__new_0(); var jown_filePathStringBuffer: bool = true; defer jr_freeIf(l_filePathStringBuffer, jown_filePathStringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_filePathStringBuffer, ImageOutputData__sget_SAVE_PATH());
+        jown_filePathStringBuffer = false; jm_append_1__hS(l_filePathStringBuffer, ImageOutputData__sget_SAVE_PATH());
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS(jm_toString_0(FrameLog__uget_frame(this))));
+        jown_filePathStringBuffer = false; jm_append_1__hS(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS(jm_toString_0(FrameLog__uget_frame(this))));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_filePathStringBuffer, jr_str(".txt"));
+        jown_filePathStringBuffer = false; jm_append_1__hS(l_filePathStringBuffer, jr_str(".txt"));
         if jexc != 0 { return 0; }
-        var l_filePath: i64 = jm_toString_0(l_filePathStringBuffer);
+        jown_filePathStringBuffer = false; var l_filePath: i64 = jm_toString_0(l_filePathStringBuffer);
         if jexc != 0 { return 0; }
         var l_fileOutputStream: i64 = FileOutputStream__new_1(File__new_1(l_filePath));
         if jexc != 0 { return 0; }

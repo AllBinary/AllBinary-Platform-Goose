@@ -19,7 +19,7 @@
 var AdvertisementCampaignInternalEntityFactory__sinit: i64 = 0;
 var AdvertisementCampaignInternalEntityFactory__sv_CLASSNAME: i64 = 0;
 recursive fn AdvertisementCampaignInternalEntityFactory__sget_CLASSNAME() -> i64 { AdvertisementCampaignInternalEntityFactory__clinit(); return AdvertisementCampaignInternalEntityFactory__sv_CLASSNAME; }
-recursive fn AdvertisementCampaignInternalEntityFactory__sset_CLASSNAME(v: i64) -> i64 { AdvertisementCampaignInternalEntityFactory__clinit(); if jexc != 0 { return 0; } AdvertisementCampaignInternalEntityFactory__sv_CLASSNAME = v; return v; }
+recursive fn AdvertisementCampaignInternalEntityFactory__sset_CLASSNAME(v: i64) -> i64 { AdvertisementCampaignInternalEntityFactory__clinit(); if jexc != 0 { return 0; } AdvertisementCampaignInternalEntityFactory__sv_CLASSNAME = jr_rcSwap(AdvertisementCampaignInternalEntityFactory__sv_CLASSNAME, v); return v; }
 recursive fn AdvertisementCampaignInternalEntityFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AdvertisementCampaignInternalEntityFactory__sinit == 2 { return jr_noClassDef("AdvertisementCampaignInternalEntityFactory"); }
@@ -32,7 +32,7 @@ recursive fn AdvertisementCampaignInternalEntityFactory__clinit() -> i64 {
 recursive fn AdvertisementCampaignInternalEntityFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    AdvertisementCampaignInternalEntityFactory__sv_CLASSNAME = jr_str("org.allbinary.data.tables.AdvertisementCampaignEntity");
+    AdvertisementCampaignInternalEntityFactory__sv_CLASSNAME = jr_rcSwap(AdvertisementCampaignInternalEntityFactory__sv_CLASSNAME, jr_str("org.allbinary.data.tables.AdvertisementCampaignEntity"));
     return 0;
 }
 recursive fn AdvertisementCampaignInternalEntityFactory__initFields(this: i64) -> i64 {

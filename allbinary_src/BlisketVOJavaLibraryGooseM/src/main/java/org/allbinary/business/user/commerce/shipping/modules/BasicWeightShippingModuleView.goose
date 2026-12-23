@@ -17,6 +17,7 @@
 
 // jclass BasicWeightShippingModuleView extends BasicWeightShippingModule implements DomNodeInterface
 // jfield BasicWeightShippingModuleView logUtil
+// jrefs BasicWeightShippingModuleView logUtil
 var BasicWeightShippingModuleView__sinit: i64 = 0;
 recursive fn BasicWeightShippingModuleView__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass SelectedRTSLayersPlayerGameInputProcessor extends GameInputProcessor
 // jfield SelectedRTSLayersPlayerGameInputProcessor selectedRTSLayersPlayerGameInput
+// jrefs SelectedRTSLayersPlayerGameInputProcessor selectedRTSLayersPlayerGameInput
 var SelectedRTSLayersPlayerGameInputProcessor__sinit: i64 = 0;
 recursive fn SelectedRTSLayersPlayerGameInputProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

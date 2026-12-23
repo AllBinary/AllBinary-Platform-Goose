@@ -17,6 +17,7 @@
 
 // jclass NumberStringHud extends BasicHud implements PaintableInterface
 // jfield NumberStringHud primitiveLongUtil prependString PREPEND_STRING value max offset valueString valueTotalDigits
+// jrefs NumberStringHud primitiveLongUtil prependString PREPEND_STRING valueString
 var NumberStringHud__sinit: i64 = 0;
 recursive fn NumberStringHud__clinit() -> i64 {
     if jexc != 0 { return 0; }

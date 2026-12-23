@@ -61,7 +61,7 @@ recursive fn TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0(this: i
                 jindex_N67091++;
             var l_util: i64 = TestableTimeTypeUtil__new_1(l_h);
             if jexc != 0 { break; }
-            Assertions__s_assertTrue_2__hZS(jm_isNight_0(l_util), jr_concat(jr_str("Expected night for hour="), jr_strOfLong(l_h)));
+            Assertions__s_assertTrue_2__hZS(jm_isNight_0(l_util), jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Expected night for hour="), l_h)));
             if jexc != 0 { break; }
             }
         }
@@ -78,7 +78,7 @@ recursive fn TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0(thi
                 jindex_N67340++;
             var l_util: i64 = TestableTimeTypeUtil__new_1(l_h);
             if jexc != 0 { break; }
-            Assertions__s_assertTrue_2__hZS(jm_isNight_0(l_util), jr_concat(jr_str("Expected night for hour="), jr_strOfLong(l_h)));
+            Assertions__s_assertTrue_2__hZS(jm_isNight_0(l_util), jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Expected night for hour="), l_h)));
             if jexc != 0 { break; }
             }
         }
@@ -95,7 +95,7 @@ recursive fn TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0(
                 jindex_N67584++;
             var l_util: i64 = TestableTimeTypeUtil__new_1(l_h);
             if jexc != 0 { break; }
-            Assertions__s_assertFalse_2__hZS(jm_isNight_0(l_util), jr_concat(jr_str("Expected day for boundary hour="), jr_strOfLong(l_h)));
+            Assertions__s_assertFalse_2__hZS(jm_isNight_0(l_util), jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Expected day for boundary hour="), l_h)));
             if jexc != 0 { break; }
             }
         }
@@ -126,7 +126,7 @@ recursive fn TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0(th
                 jindex_N68133++;
             var l_millis: i64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             if jexc != 0 { break; }
-            Assertions__s_assertEquals_3__hIIS(l_h, jm_getHourOfDay_1__hL(l_util, l_millis), jr_concat(jr_str("Hour mismatch for h="), jr_strOfLong(l_h)));
+            Assertions__s_assertEquals_3__hIIS(l_h, jm_getHourOfDay_1__hL(l_util, l_millis), jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Hour mismatch for h="), l_h)));
             if jexc != 0 { break; }
             }
         }
@@ -145,7 +145,7 @@ recursive fn TimeTypeTest__m_isNight_long_expected_ranges_0(this: i64) -> i64 {
                 jindex_N68443++;
             var l_millis: i64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             if jexc != 0 { break; }
-            Assertions__s_assertTrue_2__hZS(jm_isNight_1__hL(l_util, l_millis), jr_concat(jr_str("Expected night for hour="), jr_strOfLong(l_h)));
+            Assertions__s_assertTrue_2__hZS(jm_isNight_1__hL(l_util, l_millis), jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Expected night for hour="), l_h)));
             if jexc != 0 { break; }
             }
         }
@@ -158,7 +158,7 @@ recursive fn TimeTypeTest__m_isNight_long_expected_ranges_0(this: i64) -> i64 {
                 jindex_N68692++;
             var l_millis: i64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             if jexc != 0 { break; }
-            Assertions__s_assertFalse_2__hZS(jm_isNight_1__hL(l_util, l_millis), jr_concat(jr_str("Expected day for hour="), jr_strOfLong(l_h)));
+            Assertions__s_assertFalse_2__hZS(jm_isNight_1__hL(l_util, l_millis), jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Expected day for hour="), l_h)));
             if jexc != 0 { break; }
             }
         }

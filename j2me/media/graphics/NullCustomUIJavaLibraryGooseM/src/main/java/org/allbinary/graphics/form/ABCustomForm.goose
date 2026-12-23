@@ -3,6 +3,7 @@
 
 // jclass ABCustomForm extends CustomScreen
 // jfield ABCustomForm logUtil commonStrings
+// jrefs ABCustomForm logUtil commonStrings
 var ABCustomForm__sinit: i64 = 0;
 recursive fn ABCustomForm__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -47,7 +48,7 @@ recursive fn ABCustomForm__new_4(p_title: i64, p_items: i64, p_backgroundBasicCo
 }
 recursive fn ABCustomForm__m_getAllitems_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        return jr_newArray(0);
+        return jr_newArrayR(0);
     return 0;
 }
 recursive fn ABCustomForm__m_size_0(this: i64) -> i64 {

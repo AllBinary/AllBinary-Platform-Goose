@@ -17,6 +17,7 @@
 
 // jclass StoreFrontComponent extends HttpStoreComponentView
 // jfield StoreFrontComponent logUtil newStoreFrontInterface
+// jrefs StoreFrontComponent logUtil newStoreFrontInterface
 var StoreFrontComponent__sinit: i64 = 0;
 recursive fn StoreFrontComponent__clinit() -> i64 {
     if jexc != 0 { return 0; }

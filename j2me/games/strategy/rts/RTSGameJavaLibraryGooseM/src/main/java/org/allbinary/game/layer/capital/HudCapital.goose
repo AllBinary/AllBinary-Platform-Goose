@@ -17,6 +17,7 @@
 
 // jclass HudCapital extends Capital
 // jfield HudCapital capitalGraphic
+// jrefs HudCapital capitalGraphic
 var HudCapital__sinit: i64 = 0;
 recursive fn HudCapital__clinit() -> i64 {
     if jexc != 0 { return 0; }

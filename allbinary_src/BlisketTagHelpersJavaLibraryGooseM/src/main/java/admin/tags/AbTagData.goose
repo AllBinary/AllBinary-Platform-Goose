@@ -19,7 +19,7 @@
 var AbTagData__sinit: i64 = 0;
 var AbTagData__sv_PARENT: i64 = 0;
 recursive fn AbTagData__sget_PARENT() -> i64 { AbTagData__clinit(); return AbTagData__sv_PARENT; }
-recursive fn AbTagData__sset_PARENT(v: i64) -> i64 { AbTagData__clinit(); if jexc != 0 { return 0; } AbTagData__sv_PARENT = v; return v; }
+recursive fn AbTagData__sset_PARENT(v: i64) -> i64 { AbTagData__clinit(); if jexc != 0 { return 0; } AbTagData__sv_PARENT = jr_rcSwap(AbTagData__sv_PARENT, v); return v; }
 recursive fn AbTagData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AbTagData__sinit == 2 { return jr_noClassDef("AbTagData"); }
@@ -32,7 +32,7 @@ recursive fn AbTagData__clinit() -> i64 {
 recursive fn AbTagData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    AbTagData__sv_PARENT = jr_str("TAG_PARENT");
+    AbTagData__sv_PARENT = jr_rcSwap(AbTagData__sv_PARENT, jr_str("TAG_PARENT"));
     return 0;
 }
 recursive fn AbTagData__initFields(this: i64) -> i64 {

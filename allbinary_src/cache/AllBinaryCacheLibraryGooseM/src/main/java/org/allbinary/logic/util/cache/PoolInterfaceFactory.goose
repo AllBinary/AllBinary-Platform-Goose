@@ -56,7 +56,7 @@ recursive fn PoolInterfaceFactory__s_getInstance_3__pOOO(p_cacheableInterfaceFac
     var l_cacheableInterfaceFactoryInterface: i64 = p_cacheableInterfaceFactoryInterface;
     var l_poolType: i64 = p_poolType;
     var l_cachePolicy: i64 = p_cachePolicy;
-        jthrow(Exception__new_1(jr_concat(jr_str("No Such PoolType: "), jm_toString_0(l_poolType))));
+        jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "No Such PoolType: "), jm_toString_0(l_poolType)))));
         if jexc != 0 { return 0; }
     return 0;
 }

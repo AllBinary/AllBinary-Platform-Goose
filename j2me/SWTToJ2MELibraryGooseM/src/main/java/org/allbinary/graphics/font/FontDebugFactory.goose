@@ -19,7 +19,7 @@
 var FontDebugFactory__sinit: i64 = 0;
 var FontDebugFactory__sv_instance: i64 = 0;
 recursive fn FontDebugFactory__sget_instance() -> i64 { FontDebugFactory__clinit(); return FontDebugFactory__sv_instance; }
-recursive fn FontDebugFactory__sset_instance(v: i64) -> i64 { FontDebugFactory__clinit(); if jexc != 0 { return 0; } FontDebugFactory__sv_instance = v; return v; }
+recursive fn FontDebugFactory__sset_instance(v: i64) -> i64 { FontDebugFactory__clinit(); if jexc != 0 { return 0; } FontDebugFactory__sv_instance = jr_rcSwap(FontDebugFactory__sv_instance, v); return v; }
 recursive fn FontDebugFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if FontDebugFactory__sinit == 2 { return jr_noClassDef("FontDebugFactory"); }
@@ -32,7 +32,7 @@ recursive fn FontDebugFactory__clinit() -> i64 {
 recursive fn FontDebugFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = FontDebugFactory__new_0(); if jexc != 0 { return 0; } FontDebugFactory__sv_instance = jv; }
+    if true { let jv: i64 = FontDebugFactory__new_0(); if jexc != 0 { return 0; } FontDebugFactory__sv_instance = jr_rcSwap(FontDebugFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn FontDebugFactory__initFields(this: i64) -> i64 {

@@ -17,13 +17,14 @@
 
 // jclass UpGameKeyEventHandler extends UpGameKeyEventHandlerBase
 // jfield UpGameKeyEventHandler playerInputIdFactory
+// jrefs UpGameKeyEventHandler playerInputIdFactory
 var UpGameKeyEventHandler__sinit: i64 = 0;
 var UpGameKeyEventHandler__sv_instance: i64 = 0;
 recursive fn UpGameKeyEventHandler__sget_instance() -> i64 { UpGameKeyEventHandler__clinit(); return UpGameKeyEventHandler__sv_instance; }
-recursive fn UpGameKeyEventHandler__sset_instance(v: i64) -> i64 { UpGameKeyEventHandler__clinit(); if jexc != 0 { return 0; } UpGameKeyEventHandler__sv_instance = v; return v; }
+recursive fn UpGameKeyEventHandler__sset_instance(v: i64) -> i64 { UpGameKeyEventHandler__clinit(); if jexc != 0 { return 0; } UpGameKeyEventHandler__sv_instance = jr_rcSwap(UpGameKeyEventHandler__sv_instance, v); return v; }
 var UpGameKeyEventHandler__sv_instanceArray: i64 = 0;
 recursive fn UpGameKeyEventHandler__sget_instanceArray() -> i64 { UpGameKeyEventHandler__clinit(); return UpGameKeyEventHandler__sv_instanceArray; }
-recursive fn UpGameKeyEventHandler__sset_instanceArray(v: i64) -> i64 { UpGameKeyEventHandler__clinit(); if jexc != 0 { return 0; } UpGameKeyEventHandler__sv_instanceArray = v; return v; }
+recursive fn UpGameKeyEventHandler__sset_instanceArray(v: i64) -> i64 { UpGameKeyEventHandler__clinit(); if jexc != 0 { return 0; } UpGameKeyEventHandler__sv_instanceArray = jr_rcSwap(UpGameKeyEventHandler__sv_instanceArray, v); return v; }
 recursive fn UpGameKeyEventHandler__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UpGameKeyEventHandler__sinit == 2 { return jr_noClassDef("UpGameKeyEventHandler"); }
@@ -36,8 +37,8 @@ recursive fn UpGameKeyEventHandler__clinit() -> i64 {
 recursive fn UpGameKeyEventHandler__clinitBody() -> i64 {
     UpGameKeyEventHandlerBase__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = UpGameKeyEventHandler__new_0(); if jexc != 0 { return 0; } UpGameKeyEventHandler__sv_instance = jv; }
-    if true { let jv: i64 = jr_arrayOf([UpGameKeyEventHandlerBase__new_0(), UpGameKeyEventHandlerBase__new_0(), UpGameKeyEventHandlerBase__new_0(), UpGameKeyEventHandlerBase__new_0(), UpGameKeyEventHandlerBase__new_0(), UpGameKeyEventHandlerBase__new_0()]); if jexc != 0 { return 0; } UpGameKeyEventHandler__sv_instanceArray = jv; }
+    if true { let jv: i64 = UpGameKeyEventHandler__new_0(); if jexc != 0 { return 0; } UpGameKeyEventHandler__sv_instance = jr_rcSwap(UpGameKeyEventHandler__sv_instance, jv); }
+    if true { let jv: i64 = jr_arrayOfR([UpGameKeyEventHandlerBase__new_0(), UpGameKeyEventHandlerBase__new_0(), UpGameKeyEventHandlerBase__new_0(), UpGameKeyEventHandlerBase__new_0(), UpGameKeyEventHandlerBase__new_0(), UpGameKeyEventHandlerBase__new_0()]); if jexc != 0 { return 0; } UpGameKeyEventHandler__sv_instanceArray = jr_rcSwap(UpGameKeyEventHandler__sv_instanceArray, jv); }
     return 0;
 }
 recursive fn UpGameKeyEventHandler__initFields(this: i64) -> i64 {

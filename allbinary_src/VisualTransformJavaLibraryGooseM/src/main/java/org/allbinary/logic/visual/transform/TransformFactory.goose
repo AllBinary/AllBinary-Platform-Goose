@@ -17,10 +17,11 @@
 
 // jclass TransformFactory extends Object
 // jfield TransformFactory logUtil commonStrings
+// jrefs TransformFactory logUtil commonStrings
 var TransformFactory__sinit: i64 = 0;
 var TransformFactory__sv_instance: i64 = 0;
 recursive fn TransformFactory__sget_instance() -> i64 { TransformFactory__clinit(); return TransformFactory__sv_instance; }
-recursive fn TransformFactory__sset_instance(v: i64) -> i64 { TransformFactory__clinit(); if jexc != 0 { return 0; } TransformFactory__sv_instance = v; return v; }
+recursive fn TransformFactory__sset_instance(v: i64) -> i64 { TransformFactory__clinit(); if jexc != 0 { return 0; } TransformFactory__sv_instance = jr_rcSwap(TransformFactory__sv_instance, v); return v; }
 recursive fn TransformFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TransformFactory__sinit == 2 { return jr_noClassDef("TransformFactory"); }
@@ -33,7 +34,7 @@ recursive fn TransformFactory__clinit() -> i64 {
 recursive fn TransformFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = TransformFactory__new_0(); if jexc != 0 { return 0; } TransformFactory__sv_instance = jv; }
+    if true { let jv: i64 = TransformFactory__new_0(); if jexc != 0 { return 0; } TransformFactory__sv_instance = jr_rcSwap(TransformFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn TransformFactory__initFields(this: i64) -> i64 {
@@ -74,7 +75,7 @@ recursive fn TransformFactory__m_getInstance_3__pOSO(this: i64, p_abeClientInfor
             let jcond_N73487: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
             if jt(jcond_N73487) {
-                jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_str("Creating Transform: "), l_viewName), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)));
+                jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Creating Transform: "), l_viewName))), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
             var l_ownerTransformInfoHttpInterface: i64 = l_ownerTransformInfoInterface;
@@ -83,17 +84,17 @@ recursive fn TransformFactory__m_getInstance_3__pOSO(this: i64, p_abeClientInfor
             var l_transformInfoInterface: i64 = jm_get_3__hSOO(l_transformInfoEntity, l_viewName, jm_getPropertiesHashMap_0(l_ownerTransformInfoHttpInterface), jm_getPageContext_0(l_ownerTransformInfoHttpInterface));
             if jexc != 0 { break; }
             if jt(jb(l_transformInfoInterface == 0)) {
-                jthrow(Exception__new_1(jr_concat(jr_str("No Such View In DB: "), l_viewName)));
+                jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "No Such View In DB: "), l_viewName))));
                 if jexc != 0 { break; }
             }
             jm_setChild_0(l_transformInfoInterface);
             if jexc != 0 { break; }
             var l_anyType: i64 = jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface);
             if jexc != 0 { break; }
-            let jcond_N74017: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74018: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N74017) {
-                jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_str("Created Transform: "), l_viewName), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)));
+            if jt(jcond_N74018) {
+                jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Created Transform: "), l_viewName))), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
             return l_anyType;
@@ -102,9 +103,9 @@ recursive fn TransformFactory__m_getInstance_3__pOSO(this: i64, p_abeClientInfor
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74208: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74210: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74208) {
+            if jt(jcond_N74210) {
                 jm_put_4__hSOSO(TransformFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -122,10 +123,10 @@ recursive fn TransformFactory__m_getInstance_3__pOOO(this: i64, p_abeClientInfor
         loop {
             var l_transformInfoData: i64 = TransformInfoData__s_getInstance_0();
             if jexc != 0 { break; }
-            let jcond_N74588: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74590: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N74588) {
-                jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_str("Creating Transform: "), jr_strOf(jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(l_transformInfoData)))), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)));
+            if jt(jcond_N74590) {
+                jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Creating Transform: "), jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(l_transformInfoData))))), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
             var l_transformInfoEntity: i64 = TransformInfoEntityBuilder__s_getInstance_0();
@@ -141,10 +142,10 @@ recursive fn TransformFactory__m_getInstance_3__pOOO(this: i64, p_abeClientInfor
             }
             var l_anyType: i64 = jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface);
             if jexc != 0 { break; }
-            let jcond_N75187: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75190: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N75187) {
-                jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_str("Created Transform: "), jr_strOf(jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(l_transformInfoData)))), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)));
+            if jt(jcond_N75190) {
+                jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Created Transform: "), jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(l_transformInfoData))))), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
             return l_anyType;
@@ -153,18 +154,18 @@ recursive fn TransformFactory__m_getInstance_3__pOOO(this: i64, p_abeClientInfor
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N75412: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75416: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75412) {
-                var l_stringBuffer: i64 = StringMaker__new_0();
+            if jt(jcond_N75416) {
+                var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
                 if jexc != 0 { return 0; }
-                jm_append_1__hS(l_stringBuffer, jr_str("Failed To Get Instance: "));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Failed To Get Instance: "));
                 if jexc != 0 { return 0; }
-                jm_append_1__hS(l_stringBuffer, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(TransformInfoData__s_getInstance_0())));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(TransformInfoData__s_getInstance_0())));
                 if jexc != 0 { return 0; }
-                jm_append_1__hS(l_stringBuffer, jr_str("->TransformFactory"));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("->TransformFactory"));
                 if jexc != 0 { return 0; }
-                jm_put_4__hSOSO(TransformFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)), l_e);
+                jown_stringBuffer = false; jm_put_4__hSOSO(TransformFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);
@@ -178,18 +179,18 @@ recursive fn TransformFactory__m_getInstance_2__pOO(this: i64, p_abeClientInform
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
         loop {
-            let jcond_N75931: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75941: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N75931) {
-                jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_str("Creating Transform: "), jm_getName_0(l_transformInfoInterface)), this, jr_str("getInstance(TransformInfoInterface)"));
+            if jt(jcond_N75941) {
+                jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Creating Transform: "), jm_getName_0(l_transformInfoInterface)))), this, jr_str("getInstance(TransformInfoInterface)"));
                 if jexc != 0 { break; }
             }
             var l_anyType: i64 = jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface);
             if jexc != 0 { break; }
-            let jcond_N76160: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76171: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N76160) {
-                jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_str("Created Transform: "), jm_getName_0(l_transformInfoInterface)), this, jr_str("getInstance(TransformInfoInterface)"));
+            if jt(jcond_N76171) {
+                jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Created Transform: "), jm_getName_0(l_transformInfoInterface)))), this, jr_str("getInstance(TransformInfoInterface)"));
                 if jexc != 0 { break; }
             }
             return l_anyType;
@@ -198,9 +199,9 @@ recursive fn TransformFactory__m_getInstance_2__pOO(this: i64, p_abeClientInform
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N76344: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76356: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76344) {
+            if jt(jcond_N76356) {
                 jm_put_4__hSOSO(TransformFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformFactory__uget_commonStrings(this)), this, jr_str("getInstance(TransformInfoInterface)"), l_e);
                 if jexc != 0 { return 0; }
             }

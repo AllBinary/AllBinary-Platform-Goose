@@ -17,6 +17,7 @@
 
 // jclass NewWorkAreaJDialog extends JDialog
 // jfield NewWorkAreaJDialog parent dimension xSizeJTextField ySizeJTextField nameJTextField
+// jrefs NewWorkAreaJDialog parent dimension xSizeJTextField ySizeJTextField nameJTextField
 var NewWorkAreaJDialog__sinit: i64 = 0;
 recursive fn NewWorkAreaJDialog__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -62,7 +63,7 @@ recursive fn NewWorkAreaJDialog__init_4(this: i64, p_parent: i64, p_modal: i64, 
             if jexc != 0 { break; }
             jm_setSize_2__hII(this, 150, 100);
             if jexc != 0 { break; }
-            jm_setLayout_1__hO(jm_getContentPane_0(this), GridLayout__new_2(5, 2));
+            jm_setLayout_1__hO(jm_getContentPane_0(this), jr_dropArg(GridLayout__new_2(5, 2)));
             if jexc != 0 { break; }
             jm_add_1__hO__xComponent(jm_getContentPane_0(this), JLabel__new_1(jr_str("Please enter")));
             if jexc != 0 { break; }
@@ -118,7 +119,7 @@ recursive fn NewWorkAreaJDialog__m_disposeNewDialog_0(this: i64) -> i64 {
             }
             var l_workAreaJPanel: i64 = WorkAreaJPanel__new_4(l_newName, NewWorkAreaJDialog__uget_dimension(this), jm_intValue_0(l_canvasWidth), jm_intValue_0(l_canvasHeight));
             if jexc != 0 { break; }
-            jm_setLayout_1__hO(l_workAreaJPanel, GridLayout__new_2(1, 1));
+            jm_setLayout_1__hO(l_workAreaJPanel, jr_dropArg(GridLayout__new_2(1, 1)));
             if jexc != 0 { break; }
             jm_add_1__hO__xWorkAreaJPanelInterface(NewWorkAreaJDialog__uget_parent(this), l_workAreaJPanel);
             if jexc != 0 { break; }
@@ -163,7 +164,7 @@ recursive fn NewWorkAreaJDialog__s_main_1__pA(p_args: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
         }
         if jexc != 0 { return 0; }
     return 0;
@@ -171,6 +172,7 @@ recursive fn NewWorkAreaJDialog__s_main_1__pA(p_args: i64) -> i64 {
 
 // jclass NewWorkAreaJDialog_1 extends ActionListener
 // jfield NewWorkAreaJDialog_1 jouter
+// jrefs NewWorkAreaJDialog_1 jouter
 // jouter NewWorkAreaJDialog_1 NewWorkAreaJDialog
 fn NewWorkAreaJDialog_1__clinit() -> i64 { return 0; }
 recursive fn NewWorkAreaJDialog_1__initFields(this: i64) -> i64 {
@@ -204,6 +206,7 @@ recursive fn NewWorkAreaJDialog_1__m_actionPerformed_1__pO(this: i64, p_evt: i64
 
 // jclass NewWorkAreaJDialog_2 extends WindowAdapter
 // jfield NewWorkAreaJDialog_2 jouter
+// jrefs NewWorkAreaJDialog_2 jouter
 // jouter NewWorkAreaJDialog_2 NewWorkAreaJDialog
 fn NewWorkAreaJDialog_2__clinit() -> i64 { return 0; }
 recursive fn NewWorkAreaJDialog_2__initFields(this: i64) -> i64 {

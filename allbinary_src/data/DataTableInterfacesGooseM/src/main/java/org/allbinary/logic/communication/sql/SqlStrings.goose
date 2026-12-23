@@ -3,10 +3,11 @@
 
 // jclass SqlStrings extends Object
 // jfield SqlStrings CREATE_DATABASE DROP_TABLE CREATE_TABLE START SELECT FROM SELECT_ALL WHERE AND UPDATE SET SELECT_ALL_FROM DELETE LIKE_QUOTE INSERT_INTO VALUES ORDER_BY COUNT ASC DESC PRIMARY_KEY END EQUAL_QUOTE CLOSE_QUOTE EQUAL_QUOTE_NO_SPACE ESCAPE DOUBLE_ESCAPE MORE_THAN_QUOTE LESS_THAN_QUOTE SINGLE_QUOTE_COMMA_SEP ID SQL_STATEMENT_LABEL COLUMN_VALUE CREATE_RETURN FIELD_VALUE
+// jrefs SqlStrings CREATE_DATABASE DROP_TABLE CREATE_TABLE START SELECT FROM SELECT_ALL WHERE AND UPDATE SET SELECT_ALL_FROM DELETE LIKE_QUOTE INSERT_INTO VALUES ORDER_BY COUNT ASC DESC PRIMARY_KEY END EQUAL_QUOTE CLOSE_QUOTE EQUAL_QUOTE_NO_SPACE ESCAPE DOUBLE_ESCAPE MORE_THAN_QUOTE LESS_THAN_QUOTE SINGLE_QUOTE_COMMA_SEP ID SQL_STATEMENT_LABEL COLUMN_VALUE CREATE_RETURN FIELD_VALUE
 var SqlStrings__sinit: i64 = 0;
 var SqlStrings__sv_instance: i64 = 0;
 recursive fn SqlStrings__sget_instance() -> i64 { SqlStrings__clinit(); return SqlStrings__sv_instance; }
-recursive fn SqlStrings__sset_instance(v: i64) -> i64 { SqlStrings__clinit(); if jexc != 0 { return 0; } SqlStrings__sv_instance = v; return v; }
+recursive fn SqlStrings__sset_instance(v: i64) -> i64 { SqlStrings__clinit(); if jexc != 0 { return 0; } SqlStrings__sv_instance = jr_rcSwap(SqlStrings__sv_instance, v); return v; }
 recursive fn SqlStrings__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if SqlStrings__sinit == 2 { return jr_noClassDef("SqlStrings"); }
@@ -19,7 +20,7 @@ recursive fn SqlStrings__clinit() -> i64 {
 recursive fn SqlStrings__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = SqlStrings__new_0(); if jexc != 0 { return 0; } SqlStrings__sv_instance = jv; }
+    if true { let jv: i64 = SqlStrings__new_0(); if jexc != 0 { return 0; } SqlStrings__sv_instance = jr_rcSwap(SqlStrings__sv_instance, jv); }
     return 0;
 }
 recursive fn SqlStrings__initFields(this: i64) -> i64 {
@@ -34,7 +35,7 @@ recursive fn SqlStrings__initFields(this: i64) -> i64 {
     SqlStrings__uset_AND(this, jr_str(" AND "));
     SqlStrings__uset_UPDATE(this, jr_str("UPDATE "));
     SqlStrings__uset_SET(this, jr_str(" SET "));
-    SqlStrings__uset_SELECT_ALL_FROM(this, jr_concat(SqlStrings__uget_SELECT_ALL(this), SqlStrings__uget_FROM(this)));
+    SqlStrings__uset_SELECT_ALL_FROM(this, jr_cbE(jr_cbS(jr_cbS(jr_cb(), SqlStrings__uget_SELECT_ALL(this)), SqlStrings__uget_FROM(this))));
     SqlStrings__uset_DELETE(this, jr_str("DELETE"));
     SqlStrings__uset_LIKE_QUOTE(this, jr_str(" LIKE \""));
     SqlStrings__uset_INSERT_INTO(this, jr_str("INSERT INTO "));

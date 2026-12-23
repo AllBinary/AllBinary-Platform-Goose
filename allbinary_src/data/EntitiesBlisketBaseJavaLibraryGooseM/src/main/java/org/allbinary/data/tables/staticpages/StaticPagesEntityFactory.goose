@@ -17,10 +17,11 @@
 
 // jclass StaticPagesEntityFactory extends Object
 // jfield StaticPagesEntityFactory logUtil
+// jrefs StaticPagesEntityFactory logUtil
 var StaticPagesEntityFactory__sinit: i64 = 0;
 var StaticPagesEntityFactory__sv_instance: i64 = 0;
 recursive fn StaticPagesEntityFactory__sget_instance() -> i64 { StaticPagesEntityFactory__clinit(); return StaticPagesEntityFactory__sv_instance; }
-recursive fn StaticPagesEntityFactory__sset_instance(v: i64) -> i64 { StaticPagesEntityFactory__clinit(); if jexc != 0 { return 0; } StaticPagesEntityFactory__sv_instance = v; return v; }
+recursive fn StaticPagesEntityFactory__sset_instance(v: i64) -> i64 { StaticPagesEntityFactory__clinit(); if jexc != 0 { return 0; } StaticPagesEntityFactory__sv_instance = jr_rcSwap(StaticPagesEntityFactory__sv_instance, v); return v; }
 recursive fn StaticPagesEntityFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if StaticPagesEntityFactory__sinit == 2 { return jr_noClassDef("StaticPagesEntityFactory"); }
@@ -33,7 +34,7 @@ recursive fn StaticPagesEntityFactory__clinit() -> i64 {
 recursive fn StaticPagesEntityFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = StaticPagesEntityFactory__new_0(); if jexc != 0 { return 0; } StaticPagesEntityFactory__sv_instance = jv; }
+    if true { let jv: i64 = StaticPagesEntityFactory__new_0(); if jexc != 0 { return 0; } StaticPagesEntityFactory__sv_instance = jr_rcSwap(StaticPagesEntityFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn StaticPagesEntityFactory__initFields(this: i64) -> i64 {

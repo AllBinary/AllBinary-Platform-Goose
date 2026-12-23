@@ -55,11 +55,11 @@ recursive fn RTSScrollSelectionFormFactory__s_getInstance_2__pSA(p_formLabel: i6
     var l_items: i64 = p_items;
         var l_basicColorFactory: i64 = BasicColorFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_touchButtonLocationHelper: i64 = TouchButtonLocationHelper__new_0();
+        var l_touchButtonLocationHelper: i64 = TouchButtonLocationHelper__new_0(); var jown_touchButtonLocationHelper: bool = true; defer jr_freeIf(l_touchButtonLocationHelper, jown_touchButtonLocationHelper);
         if jexc != 0 { return 0; }
         var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_menuX: i64 = ji(jgetf_STANDARD_BUTTON_SIZE(CommonButtons__s_getInstance_0()) + jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper));
+        jown_touchButtonLocationHelper = false; var l_menuX: i64 = ji(jgetf_STANDARD_BUTTON_SIZE(CommonButtons__s_getInstance_0()) + jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper));
         if jexc != 0 { return 0; }
         var l_width: i64 = ji(jm_getLastWidth_0(l_displayInfo) - (ji(l_menuX * 2)));
         if jexc != 0 { return 0; }

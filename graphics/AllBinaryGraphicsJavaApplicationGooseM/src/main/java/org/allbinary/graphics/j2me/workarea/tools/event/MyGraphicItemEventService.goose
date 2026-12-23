@@ -19,22 +19,22 @@
 var MyGraphicItemEventService__sinit: i64 = 0;
 var MyGraphicItemEventService__sv_listenerList: i64 = 0;
 recursive fn MyGraphicItemEventService__sget_listenerList() -> i64 { MyGraphicItemEventService__clinit(); return MyGraphicItemEventService__sv_listenerList; }
-recursive fn MyGraphicItemEventService__sset_listenerList(v: i64) -> i64 { MyGraphicItemEventService__clinit(); if jexc != 0 { return 0; } MyGraphicItemEventService__sv_listenerList = v; return v; }
+recursive fn MyGraphicItemEventService__sset_listenerList(v: i64) -> i64 { MyGraphicItemEventService__clinit(); if jexc != 0 { return 0; } MyGraphicItemEventService__sv_listenerList = jr_rcSwap(MyGraphicItemEventService__sv_listenerList, v); return v; }
 var MyGraphicItemEventService__sv_DELETE: i64 = 0;
 recursive fn MyGraphicItemEventService__sget_DELETE() -> i64 { MyGraphicItemEventService__clinit(); return MyGraphicItemEventService__sv_DELETE; }
-recursive fn MyGraphicItemEventService__sset_DELETE(v: i64) -> i64 { MyGraphicItemEventService__clinit(); if jexc != 0 { return 0; } MyGraphicItemEventService__sv_DELETE = v; return v; }
+recursive fn MyGraphicItemEventService__sset_DELETE(v: i64) -> i64 { MyGraphicItemEventService__clinit(); if jexc != 0 { return 0; } MyGraphicItemEventService__sv_DELETE = jr_rcSwap(MyGraphicItemEventService__sv_DELETE, v); return v; }
 var MyGraphicItemEventService__sv_DESELECT: i64 = 0;
 recursive fn MyGraphicItemEventService__sget_DESELECT() -> i64 { MyGraphicItemEventService__clinit(); return MyGraphicItemEventService__sv_DESELECT; }
-recursive fn MyGraphicItemEventService__sset_DESELECT(v: i64) -> i64 { MyGraphicItemEventService__clinit(); if jexc != 0 { return 0; } MyGraphicItemEventService__sv_DESELECT = v; return v; }
+recursive fn MyGraphicItemEventService__sset_DESELECT(v: i64) -> i64 { MyGraphicItemEventService__clinit(); if jexc != 0 { return 0; } MyGraphicItemEventService__sv_DESELECT = jr_rcSwap(MyGraphicItemEventService__sv_DESELECT, v); return v; }
 var MyGraphicItemEventService__sv_SELECT: i64 = 0;
 recursive fn MyGraphicItemEventService__sget_SELECT() -> i64 { MyGraphicItemEventService__clinit(); return MyGraphicItemEventService__sv_SELECT; }
-recursive fn MyGraphicItemEventService__sset_SELECT(v: i64) -> i64 { MyGraphicItemEventService__clinit(); if jexc != 0 { return 0; } MyGraphicItemEventService__sv_SELECT = v; return v; }
+recursive fn MyGraphicItemEventService__sset_SELECT(v: i64) -> i64 { MyGraphicItemEventService__clinit(); if jexc != 0 { return 0; } MyGraphicItemEventService__sv_SELECT = jr_rcSwap(MyGraphicItemEventService__sv_SELECT, v); return v; }
 var MyGraphicItemEventService__sv_DUPLICATE: i64 = 0;
 recursive fn MyGraphicItemEventService__sget_DUPLICATE() -> i64 { MyGraphicItemEventService__clinit(); return MyGraphicItemEventService__sv_DUPLICATE; }
-recursive fn MyGraphicItemEventService__sset_DUPLICATE(v: i64) -> i64 { MyGraphicItemEventService__clinit(); if jexc != 0 { return 0; } MyGraphicItemEventService__sv_DUPLICATE = v; return v; }
+recursive fn MyGraphicItemEventService__sset_DUPLICATE(v: i64) -> i64 { MyGraphicItemEventService__clinit(); if jexc != 0 { return 0; } MyGraphicItemEventService__sv_DUPLICATE = jr_rcSwap(MyGraphicItemEventService__sv_DUPLICATE, v); return v; }
 var MyGraphicItemEventService__sv_ROTATE: i64 = 0;
 recursive fn MyGraphicItemEventService__sget_ROTATE() -> i64 { MyGraphicItemEventService__clinit(); return MyGraphicItemEventService__sv_ROTATE; }
-recursive fn MyGraphicItemEventService__sset_ROTATE(v: i64) -> i64 { MyGraphicItemEventService__clinit(); if jexc != 0 { return 0; } MyGraphicItemEventService__sv_ROTATE = v; return v; }
+recursive fn MyGraphicItemEventService__sset_ROTATE(v: i64) -> i64 { MyGraphicItemEventService__clinit(); if jexc != 0 { return 0; } MyGraphicItemEventService__sv_ROTATE = jr_rcSwap(MyGraphicItemEventService__sv_ROTATE, v); return v; }
 recursive fn MyGraphicItemEventService__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if MyGraphicItemEventService__sinit == 2 { return jr_noClassDef("MyGraphicItemEventService"); }
@@ -47,12 +47,12 @@ recursive fn MyGraphicItemEventService__clinit() -> i64 {
 recursive fn MyGraphicItemEventService__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = EventListenerList__new_0(); if jexc != 0 { return 0; } MyGraphicItemEventService__sv_listenerList = jv; }
-    MyGraphicItemEventService__sv_DELETE = jr_str("delete");
-    MyGraphicItemEventService__sv_DESELECT = jr_str("deselect");
-    MyGraphicItemEventService__sv_SELECT = jr_str("select");
-    MyGraphicItemEventService__sv_DUPLICATE = jr_str("duplicate");
-    MyGraphicItemEventService__sv_ROTATE = jr_str("rotate");
+    if true { let jv: i64 = EventListenerList__new_0(); if jexc != 0 { return 0; } MyGraphicItemEventService__sv_listenerList = jr_rcSwap(MyGraphicItemEventService__sv_listenerList, jv); }
+    MyGraphicItemEventService__sv_DELETE = jr_rcSwap(MyGraphicItemEventService__sv_DELETE, jr_str("delete"));
+    MyGraphicItemEventService__sv_DESELECT = jr_rcSwap(MyGraphicItemEventService__sv_DESELECT, jr_str("deselect"));
+    MyGraphicItemEventService__sv_SELECT = jr_rcSwap(MyGraphicItemEventService__sv_SELECT, jr_str("select"));
+    MyGraphicItemEventService__sv_DUPLICATE = jr_rcSwap(MyGraphicItemEventService__sv_DUPLICATE, jr_str("duplicate"));
+    MyGraphicItemEventService__sv_ROTATE = jr_rcSwap(MyGraphicItemEventService__sv_ROTATE, jr_str("rotate"));
     return 0;
 }
 recursive fn MyGraphicItemEventService__initFields(this: i64) -> i64 {

@@ -133,7 +133,7 @@ recursive fn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_ini
         if jexc != 0 { return 0; }
         jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonBlankResourceImage, jgetf_RESOURCE(l_touchButtonBlankResource));
         if jexc != 0 { return 0; }
-        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonBlankResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonBlankResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonBlankResource), jr_dropArg(OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonBlankResourceImage, AnimationBehaviorFactory__s_getInstance_0())));
         if jexc != 0 { return 0; }
         jm_add_2__hSO(this, jgetf_HINT(l_touchButtonBlankResource), l_nullAnimationFactory);
         if jexc != 0 { return 0; }
@@ -141,7 +141,7 @@ recursive fn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_ini
         if jexc != 0 { return 0; }
         jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonGenericActionResourceImage, jgetf_RESOURCE(l_touchButtonGenericActionResource));
         if jexc != 0 { return 0; }
-        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonGenericActionResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonGenericActionResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonGenericActionResource), jr_dropArg(OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonGenericActionResourceImage, AnimationBehaviorFactory__s_getInstance_0())));
         if jexc != 0 { return 0; }
         jm_add_2__hSO(this, jgetf_HINT(l_touchButtonGenericActionResource), l_nullAnimationFactory);
         if jexc != 0 { return 0; }
@@ -149,13 +149,13 @@ recursive fn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_ini
         if jexc != 0 { return 0; }
         jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonStartResourceImage, jgetf_RESOURCE(l_touchButtonStartResource));
         if jexc != 0 { return 0; }
-        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonStartResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonStartResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonStartResource), jr_dropArg(OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonStartResourceImage, AnimationBehaviorFactory__s_getInstance_0())));
         if jexc != 0 { return 0; }
         jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, jr_postinc(l_index));
         if jexc != 0 { return 0; }
         jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonUpResourceImage, jgetf_RESOURCE(l_touchButtonUpResource));
         if jexc != 0 { return 0; }
-        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonUpResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonUpResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonUpResource), jr_dropArg(OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonUpResourceImage, AnimationBehaviorFactory__s_getInstance_0())));
         if jexc != 0 { return 0; }
         jm_add_2__hSO(this, jgetf_HINT(l_touchButtonUpResource), l_nullAnimationFactory);
         if jexc != 0 { return 0; }
@@ -163,7 +163,7 @@ recursive fn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_ini
         if jexc != 0 { return 0; }
         jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonDownResourceImage, jgetf_RESOURCE(l_touchButtonDownResource));
         if jexc != 0 { return 0; }
-        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonDownResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonDownResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonDownResource), jr_dropArg(OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonDownResourceImage, AnimationBehaviorFactory__s_getInstance_0())));
         if jexc != 0 { return 0; }
         jm_add_2__hSO(this, jgetf_HINT(l_touchButtonDownResource), l_nullAnimationFactory);
         if jexc != 0 { return 0; }
@@ -171,7 +171,7 @@ recursive fn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_ini
         if jexc != 0 { return 0; }
         jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonTurnLeftResourceImage, jgetf_RESOURCE(l_touchButtonTurnLeftResource));
         if jexc != 0 { return 0; }
-        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonTurnLeftResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonTurnLeftResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonTurnLeftResource), jr_dropArg(OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonTurnLeftResourceImage, AnimationBehaviorFactory__s_getInstance_0())));
         if jexc != 0 { return 0; }
         jm_add_2__hSO(this, jgetf_HINT(l_touchButtonTurnLeftResource), l_nullAnimationFactory);
         if jexc != 0 { return 0; }
@@ -179,7 +179,7 @@ recursive fn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_ini
         if jexc != 0 { return 0; }
         jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonTurnRightResourceImage, jgetf_RESOURCE(l_touchButtonTurnRightResource));
         if jexc != 0 { return 0; }
-        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonTurnRightResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonTurnRightResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonTurnRightResource), jr_dropArg(OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonTurnRightResourceImage, AnimationBehaviorFactory__s_getInstance_0())));
         if jexc != 0 { return 0; }
         jm_add_2__hSO(this, jgetf_HINT(l_touchButtonTurnRightResource), l_nullAnimationFactory);
         if jexc != 0 { return 0; }
@@ -187,7 +187,7 @@ recursive fn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_ini
         if jexc != 0 { return 0; }
         jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonStrafeLeftResourceImage, jgetf_RESOURCE(l_touchButtonStrafeLeftResource));
         if jexc != 0 { return 0; }
-        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonStrafeLeftResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonStrafeLeftResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonStrafeLeftResource), jr_dropArg(OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonStrafeLeftResourceImage, AnimationBehaviorFactory__s_getInstance_0())));
         if jexc != 0 { return 0; }
         jm_add_2__hSO(this, jgetf_HINT(l_touchButtonStrafeLeftResource), l_nullAnimationFactory);
         if jexc != 0 { return 0; }
@@ -195,16 +195,16 @@ recursive fn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_ini
         if jexc != 0 { return 0; }
         jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonStrafeRightResourceImage, jgetf_RESOURCE(l_touchButtonStrafeRightResource));
         if jexc != 0 { return 0; }
-        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonStrafeRightResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonStrafeRightResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+        jm_add_2__hSO(this, jgetf_RESOURCE(l_touchButtonStrafeRightResource), jr_dropArg(OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonStrafeRightResourceImage, AnimationBehaviorFactory__s_getInstance_0())));
         if jexc != 0 { return 0; }
         jm_add_2__hSO(this, jgetf_HINT(l_touchButtonStrafeRightResource), l_nullAnimationFactory);
         if jexc != 0 { return 0; }
-        let jcond_N89061: i64 = jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()));
+        let jcond_N89070: i64 = jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N89061) {
+        if jt(jcond_N89070) {
             var l_touchButtonStartHintResource: i64 = jm_getWithKey_1__hS(l_imageCache, jgetf_HINT(TouchButtonStartResource__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            jm_add_2__hSO(this, jgetf_HINT(l_touchButtonStartResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonStartHintResource, AnimationBehaviorFactory__s_getInstance_0()));
+            jm_add_2__hSO(this, jgetf_HINT(l_touchButtonStartResource), jr_dropArg(OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOO(l_touchButtonStartHintResource, AnimationBehaviorFactory__s_getInstance_0())));
             if jexc != 0 { return 0; }
         } else {
             jm_add_2__hSO(this, jgetf_HINT(l_touchButtonStartResource), l_nullAnimationFactory);
@@ -219,9 +219,9 @@ recursive fn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isL
     var l_level: i64 = p_level;
         var l_resourceLoadingLevelFactory: i64 = ResourceLoadingLevelFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N89526: i64 = jb(l_level == jm_getLevel_0(jgetf_LOAD_TOUCH(l_resourceLoadingLevelFactory)));
+        let jcond_N89536: i64 = jb(l_level == jm_getLevel_0(jgetf_LOAD_TOUCH(l_resourceLoadingLevelFactory)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N89526) {
+        if jt(jcond_N89536) {
             return 1;
         } else {
             return BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__hI(this, l_level);
@@ -230,9 +230,9 @@ recursive fn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isL
 }
 recursive fn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isFeature_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N89688: i64 = jnot(jm_isDefault_1__hO(Features__s_getInstance_0(), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())));
+        let jcond_N89698: i64 = jnot(jm_isDefault_1__hO(Features__s_getInstance_0(), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())));
         if jexc != 0 { return 0; }
-        if jt(jcond_N89688) {
+        if jt(jcond_N89698) {
             return 1;
         } else {
             return 0;

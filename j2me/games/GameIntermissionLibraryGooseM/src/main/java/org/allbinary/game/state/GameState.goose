@@ -17,6 +17,7 @@
 
 // jclass GameState extends Object
 // jfield GameState name
+// jrefs GameState name
 var GameState__sinit: i64 = 0;
 recursive fn GameState__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -54,6 +55,7 @@ recursive fn GameState__new_2(p_name: i64, p_state: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
+// jnothis GameState__m_toString_0
 recursive fn GameState__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return GameState__uget_name(this);

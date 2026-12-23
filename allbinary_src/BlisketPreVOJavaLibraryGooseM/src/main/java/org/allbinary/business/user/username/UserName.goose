@@ -17,10 +17,11 @@
 
 // jclass UserName extends Object
 // jfield UserName logUtil userName
+// jrefs UserName logUtil userName
 var UserName__sinit: i64 = 0;
 var UserName__sv_instance: i64 = 0;
 recursive fn UserName__sget_instance() -> i64 { UserName__clinit(); return UserName__sv_instance; }
-recursive fn UserName__sset_instance(v: i64) -> i64 { UserName__clinit(); if jexc != 0 { return 0; } UserName__sv_instance = v; return v; }
+recursive fn UserName__sset_instance(v: i64) -> i64 { UserName__clinit(); if jexc != 0 { return 0; } UserName__sv_instance = jr_rcSwap(UserName__sv_instance, v); return v; }
 recursive fn UserName__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UserName__sinit == 2 { return jr_noClassDef("UserName"); }
@@ -33,7 +34,7 @@ recursive fn UserName__clinit() -> i64 {
 recursive fn UserName__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = UserName__new_0(); if jexc != 0 { return 0; } UserName__sv_instance = jv; }
+    if true { let jv: i64 = UserName__new_0(); if jexc != 0 { return 0; } UserName__sv_instance = jr_rcSwap(UserName__sv_instance, jv); }
     return 0;
 }
 recursive fn UserName__initFields(this: i64) -> i64 {
@@ -120,15 +121,15 @@ recursive fn UserName__m_isValid_1__pS(this: i64, p_aUserName: i64) -> i64 {
             let jcond_N69582: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
             if jt(jcond_N69582) {
-                jm_putF_3__hSOS(UserName__uget_logUtil(this), jr_concat(jr_str("UserName: "), l_aUserName), this, jgetf_IS_VALID(l_commonStrings));
+                jm_putF_3__hSOS(UserName__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "UserName: "), l_aUserName))), this, jgetf_IS_VALID(l_commonStrings));
                 if jexc != 0 { break; }
             }
-            let jcond_N69727: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_aUserName, 5, UserData__sget_MAXLEN()));
+            let jcond_N69728: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_aUserName, 5, UserData__sget_MAXLEN()));
             if jexc != 0 { break; }
-            if jt(jcond_N69727) {
-                let jcond_N69806: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N69728) {
+                let jcond_N69807: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N69806) {
+                if jt(jcond_N69807) {
                     jm_putF_3__hSOS(UserName__uget_logUtil(this), jr_str("UserName is invalid"), this, jgetf_IS_VALID(l_commonStrings));
                     if jexc != 0 { break; }
                 }
@@ -141,9 +142,9 @@ recursive fn UserName__m_isValid_1__pS(this: i64, p_aUserName: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N70003: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70004: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70003) {
+            if jt(jcond_N70004) {
                 jm_put_4__hSOSO(UserName__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(l_commonStrings), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -156,9 +157,9 @@ recursive fn UserName__s_getValidationInfo_1__pS(p_aUserName: i64) -> i64 {
     UserName__clinit();
     if jexc != 0 { return 0; }
     var l_aUserName: i64 = p_aUserName;
-        let jcond_N70237: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_aUserName, 5, UserData__sget_MAXLEN()));
+        let jcond_N70238: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_aUserName, 5, UserData__sget_MAXLEN()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N70237) {
+        if jt(jcond_N70238) {
             return jr_str("Please enter a User Name with more than 5 characters.<br/>");
         }
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());

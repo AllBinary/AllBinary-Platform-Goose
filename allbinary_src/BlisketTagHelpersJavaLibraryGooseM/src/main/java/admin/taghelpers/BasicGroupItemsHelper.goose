@@ -17,6 +17,7 @@
 
 // jclass BasicGroupItemsHelper extends BasicTable
 // jfield BasicGroupItemsHelper logUtil portion
+// jrefs BasicGroupItemsHelper logUtil portion
 var BasicGroupItemsHelper__sinit: i64 = 0;
 recursive fn BasicGroupItemsHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

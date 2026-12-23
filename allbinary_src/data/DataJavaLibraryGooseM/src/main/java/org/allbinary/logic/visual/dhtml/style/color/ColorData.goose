@@ -17,10 +17,11 @@
 
 // jclass ColorData extends Object
 // jfield ColorData NAME
+// jrefs ColorData NAME
 var ColorData__sinit: i64 = 0;
 var ColorData__sv_instance: i64 = 0;
 recursive fn ColorData__sget_instance() -> i64 { ColorData__clinit(); return ColorData__sv_instance; }
-recursive fn ColorData__sset_instance(v: i64) -> i64 { ColorData__clinit(); if jexc != 0 { return 0; } ColorData__sv_instance = v; return v; }
+recursive fn ColorData__sset_instance(v: i64) -> i64 { ColorData__clinit(); if jexc != 0 { return 0; } ColorData__sv_instance = jr_rcSwap(ColorData__sv_instance, v); return v; }
 recursive fn ColorData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ColorData__sinit == 2 { return jr_noClassDef("ColorData"); }
@@ -33,7 +34,7 @@ recursive fn ColorData__clinit() -> i64 {
 recursive fn ColorData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ColorData__new_0(); if jexc != 0 { return 0; } ColorData__sv_instance = jv; }
+    if true { let jv: i64 = ColorData__new_0(); if jexc != 0 { return 0; } ColorData__sv_instance = jr_rcSwap(ColorData__sv_instance, jv); }
     return 0;
 }
 recursive fn ColorData__initFields(this: i64) -> i64 {

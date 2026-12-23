@@ -17,10 +17,11 @@
 
 // jclass NullGameCanvasRunnable extends Object implements GameCanvasRunnableInterface
 // jfield NullGameCanvasRunnable gameStateFactory
+// jrefs NullGameCanvasRunnable gameStateFactory
 var NullGameCanvasRunnable__sinit: i64 = 0;
 var NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE: i64 = 0;
 recursive fn NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE() -> i64 { NullGameCanvasRunnable__clinit(); return NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE; }
-recursive fn NullGameCanvasRunnable__sset_NULL_GAME_CANVAS_RUNNABLE(v: i64) -> i64 { NullGameCanvasRunnable__clinit(); if jexc != 0 { return 0; } NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE = v; return v; }
+recursive fn NullGameCanvasRunnable__sset_NULL_GAME_CANVAS_RUNNABLE(v: i64) -> i64 { NullGameCanvasRunnable__clinit(); if jexc != 0 { return 0; } NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE = jr_rcSwap(NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE, v); return v; }
 recursive fn NullGameCanvasRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NullGameCanvasRunnable__sinit == 2 { return jr_noClassDef("NullGameCanvasRunnable"); }
@@ -33,7 +34,7 @@ recursive fn NullGameCanvasRunnable__clinit() -> i64 {
 recursive fn NullGameCanvasRunnable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = NullGameCanvasRunnable__new_0(); if jexc != 0 { return 0; } NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE = jv; }
+    if true { let jv: i64 = NullGameCanvasRunnable__new_0(); if jexc != 0 { return 0; } NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE = jr_rcSwap(NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE, jv); }
     return 0;
 }
 recursive fn NullGameCanvasRunnable__initFields(this: i64) -> i64 {

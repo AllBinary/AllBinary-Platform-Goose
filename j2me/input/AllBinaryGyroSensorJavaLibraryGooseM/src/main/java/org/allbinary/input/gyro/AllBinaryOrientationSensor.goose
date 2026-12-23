@@ -17,10 +17,11 @@
 
 // jclass AllBinaryOrientationSensor extends AllBinarySensor
 // jfield AllBinaryOrientationSensor sensorDataFloatArray listener
+// jrefs AllBinaryOrientationSensor sensorDataFloatArray listener
 var AllBinaryOrientationSensor__sinit: i64 = 0;
 var AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR: i64 = 0;
 recursive fn AllBinaryOrientationSensor__sget_NULL_ALLBINARY_ORIENTATION_SENSOR() -> i64 { AllBinaryOrientationSensor__clinit(); return AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR; }
-recursive fn AllBinaryOrientationSensor__sset_NULL_ALLBINARY_ORIENTATION_SENSOR(v: i64) -> i64 { AllBinaryOrientationSensor__clinit(); if jexc != 0 { return 0; } AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR = v; return v; }
+recursive fn AllBinaryOrientationSensor__sset_NULL_ALLBINARY_ORIENTATION_SENSOR(v: i64) -> i64 { AllBinaryOrientationSensor__clinit(); if jexc != 0 { return 0; } AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR = jr_rcSwap(AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR, v); return v; }
 recursive fn AllBinaryOrientationSensor__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AllBinaryOrientationSensor__sinit == 2 { return jr_noClassDef("AllBinaryOrientationSensor"); }
@@ -33,7 +34,7 @@ recursive fn AllBinaryOrientationSensor__clinit() -> i64 {
 recursive fn AllBinaryOrientationSensor__clinitBody() -> i64 {
     AllBinarySensor__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AllBinaryOrientationSensor__new_0(); if jexc != 0 { return 0; } AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR = jv; }
+    if true { let jv: i64 = AllBinaryOrientationSensor__new_0(); if jexc != 0 { return 0; } AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR = jr_rcSwap(AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR, jv); }
     return 0;
 }
 recursive fn AllBinaryOrientationSensor__initFields(this: i64) -> i64 {

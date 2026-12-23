@@ -17,6 +17,7 @@
 
 // jclass CompoundIndexedAnimation extends IndexedAnimation implements CompoundAnimationInterface
 // jfield CompoundIndexedAnimation circularIndexUtil animationInterfaceArray
+// jrefs CompoundIndexedAnimation circularIndexUtil animationInterfaceArray
 var CompoundIndexedAnimation__sinit: i64 = 0;
 recursive fn CompoundIndexedAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

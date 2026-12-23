@@ -17,6 +17,7 @@
 
 // jclass BasicPersitance extends Object
 // jfield BasicPersitance logUtil commonStrings persistanceStrings platformRecordIdUtil recordId valueList idList
+// jrefs BasicPersitance logUtil commonStrings persistanceStrings platformRecordIdUtil recordId valueList idList
 var BasicPersitance__sinit: i64 = 0;
 recursive fn BasicPersitance__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -104,7 +105,7 @@ recursive fn BasicPersitance__m_delete_2__pOI(this: i64, p_abeClientInformation:
         var l_recordStore: i64 = NullRecordStore__sget_NULL_RECORD_STORE();
         if jexc != 0 { return 0; }
         loop {
-            jm_putF_3__hSOS(BasicPersitance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_DELETING_WITH_ID(BasicPersitance__uget_persistanceStrings(this))), l_deleteId)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this)));
+            jm_putF_3__hSOS(BasicPersitance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_DELETING_WITH_ID(BasicPersitance__uget_persistanceStrings(this))), l_deleteId)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this)));
             if jexc != 0 { break; }
             jasg(l_recordStore, RecordStore__s_openRecordStore_2__hSZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1));
             if jexc != 0 { break; }

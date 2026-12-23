@@ -17,10 +17,11 @@
 
 // jclass BasicItemData extends Object
 // jfield BasicItemData ITEM TOTAL ID NUMBER INBASKETS WEIGHT NEWORUSED SUMMARY DISTRIBUTOR IDUSEDBYDISTRIBUTOR PRODUCEDBY PRODUCTIONDATE STARTPRODUCTIONDATE DESCRIPTION KEYWORDS CATEGORY TYPE IMAGE SMALLIMAGE MEDIUMIMAGE LARGEIMAGE PRICE COMMENT CUSTOMS DOWNLOADS GROUPS OPTIONS PERMISSIONS SPECIALS
+// jrefs BasicItemData ITEM TOTAL ID NUMBER INBASKETS WEIGHT NEWORUSED SUMMARY DISTRIBUTOR IDUSEDBYDISTRIBUTOR PRODUCEDBY PRODUCTIONDATE STARTPRODUCTIONDATE DESCRIPTION KEYWORDS CATEGORY TYPE IMAGE SMALLIMAGE MEDIUMIMAGE LARGEIMAGE PRICE COMMENT CUSTOMS DOWNLOADS GROUPS OPTIONS PERMISSIONS SPECIALS
 var BasicItemData__sinit: i64 = 0;
 var BasicItemData__sv_instance: i64 = 0;
 recursive fn BasicItemData__sget_instance() -> i64 { BasicItemData__clinit(); return BasicItemData__sv_instance; }
-recursive fn BasicItemData__sset_instance(v: i64) -> i64 { BasicItemData__clinit(); if jexc != 0 { return 0; } BasicItemData__sv_instance = v; return v; }
+recursive fn BasicItemData__sset_instance(v: i64) -> i64 { BasicItemData__clinit(); if jexc != 0 { return 0; } BasicItemData__sv_instance = jr_rcSwap(BasicItemData__sv_instance, v); return v; }
 recursive fn BasicItemData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicItemData__sinit == 2 { return jr_noClassDef("BasicItemData"); }
@@ -33,7 +34,7 @@ recursive fn BasicItemData__clinit() -> i64 {
 recursive fn BasicItemData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicItemData__new_0(); if jexc != 0 { return 0; } BasicItemData__sv_instance = jv; }
+    if true { let jv: i64 = BasicItemData__new_0(); if jexc != 0 { return 0; } BasicItemData__sv_instance = jr_rcSwap(BasicItemData__sv_instance, jv); }
     return 0;
 }
 recursive fn BasicItemData__initFields(this: i64) -> i64 {

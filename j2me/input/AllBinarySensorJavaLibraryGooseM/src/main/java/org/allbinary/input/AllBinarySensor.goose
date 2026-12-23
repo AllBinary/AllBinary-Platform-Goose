@@ -17,10 +17,11 @@
 
 // jclass AllBinarySensor extends Object implements AllBinarySensorListener
 // jfield AllBinarySensor logUtil commonStrings
+// jrefs AllBinarySensor logUtil commonStrings
 var AllBinarySensor__sinit: i64 = 0;
 var AllBinarySensor__sv_NULL_ALLBINARY_SENSOR: i64 = 0;
 recursive fn AllBinarySensor__sget_NULL_ALLBINARY_SENSOR() -> i64 { AllBinarySensor__clinit(); return AllBinarySensor__sv_NULL_ALLBINARY_SENSOR; }
-recursive fn AllBinarySensor__sset_NULL_ALLBINARY_SENSOR(v: i64) -> i64 { AllBinarySensor__clinit(); if jexc != 0 { return 0; } AllBinarySensor__sv_NULL_ALLBINARY_SENSOR = v; return v; }
+recursive fn AllBinarySensor__sset_NULL_ALLBINARY_SENSOR(v: i64) -> i64 { AllBinarySensor__clinit(); if jexc != 0 { return 0; } AllBinarySensor__sv_NULL_ALLBINARY_SENSOR = jr_rcSwap(AllBinarySensor__sv_NULL_ALLBINARY_SENSOR, v); return v; }
 var AllBinarySensor__sv_max: i64 = 0;
 recursive fn AllBinarySensor__sget_max() -> i64 { AllBinarySensor__clinit(); return AllBinarySensor__sv_max; }
 recursive fn AllBinarySensor__sset_max(v: i64) -> i64 { AllBinarySensor__clinit(); if jexc != 0 { return 0; } AllBinarySensor__sv_max = v; return v; }
@@ -36,7 +37,7 @@ recursive fn AllBinarySensor__clinit() -> i64 {
 recursive fn AllBinarySensor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AllBinarySensor__new_0(); if jexc != 0 { return 0; } AllBinarySensor__sv_NULL_ALLBINARY_SENSOR = jv; }
+    if true { let jv: i64 = AllBinarySensor__new_0(); if jexc != 0 { return 0; } AllBinarySensor__sv_NULL_ALLBINARY_SENSOR = jr_rcSwap(AllBinarySensor__sv_NULL_ALLBINARY_SENSOR, jv); }
     AllBinarySensor__sv_max = 100;
     return 0;
 }

@@ -17,6 +17,7 @@
 
 // jclass LockableFeature extends Object
 // jfield LockableFeature name
+// jrefs LockableFeature name
 var LockableFeature__sinit: i64 = 0;
 recursive fn LockableFeature__clinit() -> i64 {
     if jexc != 0 { return 0; }

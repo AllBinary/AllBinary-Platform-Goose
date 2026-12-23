@@ -17,6 +17,7 @@
 
 // jclass ImageCacheable extends Object
 // jfield ImageCacheable name
+// jrefs ImageCacheable name
 var ImageCacheable__sinit: i64 = 0;
 recursive fn ImageCacheable__clinit() -> i64 {
     if jexc != 0 { return 0; }

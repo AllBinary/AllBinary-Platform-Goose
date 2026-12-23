@@ -17,6 +17,7 @@
 
 // jclass EditValidationView extends WorkFlowView implements ValidationComponentInterface
 // jfield EditValidationView logUtil workFlowName
+// jrefs EditValidationView logUtil workFlowName
 var EditValidationView__sinit: i64 = 0;
 recursive fn EditValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass BuildingScrollTouchButtonsBuilder extends BaseTouchInput
 // jfield BuildingScrollTouchButtonsBuilder logUtil
+// jrefs BuildingScrollTouchButtonsBuilder logUtil
 var BuildingScrollTouchButtonsBuilder__sinit: i64 = 0;
 recursive fn BuildingScrollTouchButtonsBuilder__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -58,15 +59,15 @@ recursive fn BuildingScrollTouchButtonsBuilder__m_getList_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_list: i64 = BasicArrayListD__new_0();
             if jexc != 0 { break; }
-            var l_touchButtonLocationHelper: i64 = TouchButtonLocationHelper__new_0();
+            var l_touchButtonLocationHelper: i64 = TouchButtonLocationHelper__new_0(); var jown_touchButtonLocationHelper: bool = true; defer jr_freeIf(l_touchButtonLocationHelper, jown_touchButtonLocationHelper);
             if jexc != 0 { break; }
             var l_commonButtons: i64 = CommonButtons__s_getInstance_0();
             if jexc != 0 { break; }
             var l_basicTouchButtonCellPositionFactory: i64 = BasicTouchButtonCellPositionFactory__new_0();
             if jexc != 0 { break; }
-            var l_LEFT: i64 = TouchButton__s_createButton_6__hOOOOII(jgetf_LEFT(BasicTouchInputFactory__s_getInstance_0()), TouchButtonStrafeLeftResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_TOP_LEFT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
+            jown_touchButtonLocationHelper = false; var l_LEFT: i64 = TouchButton__s_createButton_6__hOOOOII(jgetf_LEFT(BasicTouchInputFactory__s_getInstance_0()), TouchButtonStrafeLeftResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_TOP_LEFT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
             if jexc != 0 { break; }
-            var l_RIGHT: i64 = TouchButton__s_createButton_6__hOOOOII(jgetf_RIGHT(BasicTouchInputFactory__s_getInstance_0()), TouchButtonStrafeRightResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_TOP_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
+            jown_touchButtonLocationHelper = false; var l_RIGHT: i64 = TouchButton__s_createButton_6__hOOOOII(jgetf_RIGHT(BasicTouchInputFactory__s_getInstance_0()), TouchButtonStrafeRightResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_TOP_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
             if jexc != 0 { break; }
             jm_add_1__hO(l_list, l_LEFT);
             if jexc != 0 { break; }

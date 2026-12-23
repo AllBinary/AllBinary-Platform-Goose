@@ -17,6 +17,7 @@
 
 // jclass RaceTrackInfo extends Object
 // jfield RaceTrackInfo id name raceTrackFrictionProperties foregroundBasicColor backgroundBasicColor qualifyTime worstContinuePosition totalLaps
+// jrefs RaceTrackInfo id name raceTrackFrictionProperties foregroundBasicColor backgroundBasicColor
 var RaceTrackInfo__sinit: i64 = 0;
 recursive fn RaceTrackInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }

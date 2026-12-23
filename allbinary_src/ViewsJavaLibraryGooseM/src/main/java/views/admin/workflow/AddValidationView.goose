@@ -17,6 +17,7 @@
 
 // jclass AddValidationView extends WorkFlowView implements ValidationComponentInterface
 // jfield AddValidationView logUtil abeClientInformation
+// jrefs AddValidationView logUtil abeClientInformation
 var AddValidationView__sinit: i64 = 0;
 recursive fn AddValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

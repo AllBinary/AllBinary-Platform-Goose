@@ -17,6 +17,7 @@
 
 // jclass NullCompleteMotionGestureReceiver extends Object implements CompleteMotionGestureListenerInterface
 // jfield NullCompleteMotionGestureReceiver logUtil
+// jrefs NullCompleteMotionGestureReceiver logUtil
 var NullCompleteMotionGestureReceiver__sinit: i64 = 0;
 recursive fn NullCompleteMotionGestureReceiver__clinit() -> i64 {
     if jexc != 0 { return 0; }

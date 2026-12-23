@@ -65,13 +65,13 @@ recursive fn DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__
         if jexc != 0 { return 0; }
         jm_startBackground_1__hZ(l_progressCanvas, l_background);
         if jexc != 0 { return 0; }
-        var l_paintableArray: i64 = jr_newArray(2);
+        var l_paintableArray: i64 = jr_newArrayR(2); var jown_paintableArray: bool = true; defer jr_freeIf(l_paintableArray, jown_paintableArray);
         if jexc != 0 { return 0; }
         jr_aset(l_paintableArray, 0, l_progressCanvas);
         if jexc != 0 { return 0; }
         jr_aset(l_paintableArray, 1, jm_getDefaultPaintableInterface_0(l_demoCanvas));
         if jexc != 0 { return 0; }
-        jm_setDefaultPaintableInterface_1__hO(l_demoCanvas, PaintableComposite__new_1(l_paintableArray));
+        jown_paintableArray = false; jm_setDefaultPaintableInterface_1__hO(l_demoCanvas, jr_dropArg(PaintableComposite__new_1(l_paintableArray)));
         if jexc != 0 { return 0; }
         jm_setPaintableInterface_1__hO(l_demoCanvas, jm_getDefaultPaintableInterface_0(l_demoCanvas));
         if jexc != 0 { return 0; }

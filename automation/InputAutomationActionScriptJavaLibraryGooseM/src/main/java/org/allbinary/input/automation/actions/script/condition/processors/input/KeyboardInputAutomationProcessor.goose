@@ -58,7 +58,7 @@ recursive fn KeyboardInputAutomationProcessor__s_process_1__pO(p_keyActionScript
         if jexc != 0 { return 0; }
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3__hSSS(l_logUtil, jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jm_toString_0(l_keyActionScriptInputInterface)), jr_str("KeyInputAutomationProcessor"), jgetf_PROCESS(l_commonStrings));
+        jm_putF_3__hSSS(l_logUtil, jr_cbE(jr_cbS(jr_cbS(jr_cb(), jgetf_START(CommonLabels__s_getInstance_0())), jm_toString_0(l_keyActionScriptInputInterface))), jr_str("KeyInputAutomationProcessor"), jgetf_PROCESS(l_commonStrings));
         if jexc != 0 { return 0; }
         var l_inputRobotInterface: i64 = jm_getInputRobotInterface_0(l_keyActionScriptInputInterface);
         if jexc != 0 { return 0; }

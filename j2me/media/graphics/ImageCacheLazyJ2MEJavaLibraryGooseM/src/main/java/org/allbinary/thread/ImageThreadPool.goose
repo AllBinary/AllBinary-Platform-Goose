@@ -17,10 +17,11 @@
 
 // jclass ImageThreadPool extends ThreadPool
 // jfield ImageThreadPool logUtil
+// jrefs ImageThreadPool logUtil
 var ImageThreadPool__sinit: i64 = 0;
 var ImageThreadPool__sv_instance: i64 = 0;
 recursive fn ImageThreadPool__sget_instance() -> i64 { ImageThreadPool__clinit(); return ImageThreadPool__sv_instance; }
-recursive fn ImageThreadPool__sset_instance(v: i64) -> i64 { ImageThreadPool__clinit(); if jexc != 0 { return 0; } ImageThreadPool__sv_instance = v; return v; }
+recursive fn ImageThreadPool__sset_instance(v: i64) -> i64 { ImageThreadPool__clinit(); if jexc != 0 { return 0; } ImageThreadPool__sv_instance = jr_rcSwap(ImageThreadPool__sv_instance, v); return v; }
 recursive fn ImageThreadPool__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImageThreadPool__sinit == 2 { return jr_noClassDef("ImageThreadPool"); }
@@ -33,7 +34,7 @@ recursive fn ImageThreadPool__clinit() -> i64 {
 recursive fn ImageThreadPool__clinitBody() -> i64 {
     ThreadPool__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ImageThreadPool__new_3(jr_str("ImageLoader"), 1, ThreadPool__sget_NORMAL_PRIORITY()); if jexc != 0 { return 0; } ImageThreadPool__sv_instance = jv; }
+    if true { let jv: i64 = ImageThreadPool__new_3(jr_str("ImageLoader"), 1, ThreadPool__sget_NORMAL_PRIORITY()); if jexc != 0 { return 0; } ImageThreadPool__sv_instance = jr_rcSwap(ImageThreadPool__sv_instance, jv); }
     return 0;
 }
 recursive fn ImageThreadPool__initFields(this: i64) -> i64 {

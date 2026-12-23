@@ -19,10 +19,10 @@
 var XmlOptionItemsHelperFactory__sinit: i64 = 0;
 var XmlOptionItemsHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn XmlOptionItemsHelperFactory__sget_CLASSNAME() -> i64 { XmlOptionItemsHelperFactory__clinit(); return XmlOptionItemsHelperFactory__sv_CLASSNAME; }
-recursive fn XmlOptionItemsHelperFactory__sset_CLASSNAME(v: i64) -> i64 { XmlOptionItemsHelperFactory__clinit(); if jexc != 0 { return 0; } XmlOptionItemsHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn XmlOptionItemsHelperFactory__sset_CLASSNAME(v: i64) -> i64 { XmlOptionItemsHelperFactory__clinit(); if jexc != 0 { return 0; } XmlOptionItemsHelperFactory__sv_CLASSNAME = jr_rcSwap(XmlOptionItemsHelperFactory__sv_CLASSNAME, v); return v; }
 var XmlOptionItemsHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn XmlOptionItemsHelperFactory__sget_FACTORYNAME() -> i64 { XmlOptionItemsHelperFactory__clinit(); return XmlOptionItemsHelperFactory__sv_FACTORYNAME; }
-recursive fn XmlOptionItemsHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { XmlOptionItemsHelperFactory__clinit(); if jexc != 0 { return 0; } XmlOptionItemsHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn XmlOptionItemsHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { XmlOptionItemsHelperFactory__clinit(); if jexc != 0 { return 0; } XmlOptionItemsHelperFactory__sv_FACTORYNAME = jr_rcSwap(XmlOptionItemsHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn XmlOptionItemsHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if XmlOptionItemsHelperFactory__sinit == 2 { return jr_noClassDef("XmlOptionItemsHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn XmlOptionItemsHelperFactory__clinit() -> i64 {
 recursive fn XmlOptionItemsHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    XmlOptionItemsHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.XmlOptionItemsHelper");
-    XmlOptionItemsHelperFactory__sv_FACTORYNAME = jr_str("XmlOptionHelperFactory");
+    XmlOptionItemsHelperFactory__sv_CLASSNAME = jr_rcSwap(XmlOptionItemsHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.XmlOptionItemsHelper"));
+    XmlOptionItemsHelperFactory__sv_FACTORYNAME = jr_rcSwap(XmlOptionItemsHelperFactory__sv_FACTORYNAME, jr_str("XmlOptionHelperFactory"));
     return 0;
 }
 recursive fn XmlOptionItemsHelperFactory__initFields(this: i64) -> i64 {

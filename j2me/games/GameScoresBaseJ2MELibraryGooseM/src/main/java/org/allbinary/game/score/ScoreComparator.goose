@@ -17,6 +17,7 @@
 
 // jclass ScoreComparator extends Object implements RecordComparator
 // jfield ScoreComparator logUtil isHighestBest
+// jrefs ScoreComparator logUtil
 var ScoreComparator__sinit: i64 = 0;
 recursive fn ScoreComparator__clinit() -> i64 {
     if jexc != 0 { return 0; }

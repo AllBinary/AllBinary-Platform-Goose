@@ -17,6 +17,7 @@
 
 // jclass AbstractInputAutomationFactory extends InputAutomationModuleFactoryInterface
 // jfield AbstractInputAutomationFactory name jPanel helpSet
+// jrefs AbstractInputAutomationFactory name jPanel helpSet
 var AbstractInputAutomationFactory__sinit: i64 = 0;
 recursive fn AbstractInputAutomationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

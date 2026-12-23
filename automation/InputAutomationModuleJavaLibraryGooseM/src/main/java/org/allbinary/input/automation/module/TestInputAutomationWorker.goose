@@ -17,6 +17,7 @@
 
 // jclass TestInputAutomationWorker extends Object
 // jfield TestInputAutomationWorker captureWorker imageComparisonWorker motionRectanglesWorker changedPixelsImageComparisonResultsWorker saveMotionRectanglesAsImagesWorker moveMouseToFirstMotionRectanglesResultsWorker
+// jrefs TestInputAutomationWorker captureWorker imageComparisonWorker motionRectanglesWorker changedPixelsImageComparisonResultsWorker saveMotionRectanglesAsImagesWorker moveMouseToFirstMotionRectanglesResultsWorker
 var TestInputAutomationWorker__sinit: i64 = 0;
 recursive fn TestInputAutomationWorker__clinit() -> i64 {
     if jexc != 0 { return 0; }

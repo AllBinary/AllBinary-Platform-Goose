@@ -17,10 +17,11 @@
 
 // jclass LinuxHardware extends Object implements HardwareInterface
 // jfield LinuxHardware logUtil commonStrings componentInterfaceVector videoInterfaceVector hardDriveControllerInterfaceVector cpuInterfaceVector usbInterfaceVector ethernetInterfaceVector multimediaInterfaceVector fireWireInterfaceVector bridgeInterfaceVector hardDriveInterfaceVector macInterfaceVector monitorInterfaceVector NAME MINHARDWARE
+// jrefs LinuxHardware logUtil commonStrings componentInterfaceVector videoInterfaceVector hardDriveControllerInterfaceVector cpuInterfaceVector usbInterfaceVector ethernetInterfaceVector multimediaInterfaceVector fireWireInterfaceVector bridgeInterfaceVector hardDriveInterfaceVector macInterfaceVector monitorInterfaceVector NAME
 var LinuxHardware__sinit: i64 = 0;
 var LinuxHardware__sv_PCIFILE: i64 = 0;
 recursive fn LinuxHardware__sget_PCIFILE() -> i64 { LinuxHardware__clinit(); return LinuxHardware__sv_PCIFILE; }
-recursive fn LinuxHardware__sset_PCIFILE(v: i64) -> i64 { LinuxHardware__clinit(); if jexc != 0 { return 0; } LinuxHardware__sv_PCIFILE = v; return v; }
+recursive fn LinuxHardware__sset_PCIFILE(v: i64) -> i64 { LinuxHardware__clinit(); if jexc != 0 { return 0; } LinuxHardware__sv_PCIFILE = jr_rcSwap(LinuxHardware__sv_PCIFILE, v); return v; }
 recursive fn LinuxHardware__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LinuxHardware__sinit == 2 { return jr_noClassDef("LinuxHardware"); }
@@ -33,7 +34,7 @@ recursive fn LinuxHardware__clinit() -> i64 {
 recursive fn LinuxHardware__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    LinuxHardware__sv_PCIFILE = jr_str("/proc/pci");
+    LinuxHardware__sv_PCIFILE = jr_rcSwap(LinuxHardware__sv_PCIFILE, jr_str("/proc/pci"));
     return 0;
 }
 recursive fn LinuxHardware__initFields(this: i64) -> i64 {
@@ -89,7 +90,7 @@ recursive fn LinuxHardware__init_0(this: i64) -> i64 {
         let jcond_N90941: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N90941) {
-            jm_putF_3__hSOS(LinuxHardware__uget_logUtil(this), jr_concat(jr_str("Hardware Data: "), jm_toString_0(this)), this, jgetf_CONSTRUCTOR(LinuxHardware__uget_commonStrings(this)));
+            jm_putF_3__hSOS(LinuxHardware__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Hardware Data: "), jm_toString_0(this)))), this, jgetf_CONSTRUCTOR(LinuxHardware__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -114,10 +115,10 @@ recursive fn LinuxHardware__m_init_1__pS(this: i64, p_filePath: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N91220: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N91221: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N91220) {
-                jm_put_4__hSOSO(LinuxHardware__uget_logUtil(this), jr_concat(jr_str("Hardware Data: "), jm_toString_0(this)), this, jgetf_CONSTRUCTOR(LinuxHardware__uget_commonStrings(this)), l_e);
+            if jt(jcond_N91221) {
+                jm_put_4__hSOSO(LinuxHardware__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Hardware Data: "), jm_toString_0(this)))), this, jgetf_CONSTRUCTOR(LinuxHardware__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);
@@ -162,9 +163,9 @@ recursive fn LinuxHardware__m_init_2__pOS(this: i64, p_lineNumberReader: i64, p_
             if jt(jb(l_lineNumberReader == 0)) {
                 var l_fileVector: i64 = jm_search_2__hSO__xString_AbFile(SubDirectory__s_getInstance_0(), l_filePath, AbFile__s_createAbFile_1__hS(jgetf_PATH_START(FilePathData__s_getInstance_0())));
                 if jexc != 0 { break; }
-                let jcond_N92256: i64 = jnot(jm_isEmpty_0(l_fileVector));
+                let jcond_N92258: i64 = jnot(jm_isEmpty_0(l_fileVector));
                 if jexc != 0 { break; }
-                if jt(jcond_N92256) {
+                if jt(jcond_N92258) {
                     var l_file: i64 = jm_get_1__hI(l_fileVector, 0);
                     if jexc != 0 { break; }
                     jasg(l_lineNumberReader, LineNumberReader__new_1(FileReader__new_1(jm_getPath_0(l_file))));
@@ -176,18 +177,18 @@ recursive fn LinuxHardware__m_init_2__pOS(this: i64, p_lineNumberReader: i64, p_
                 }
             }
             if jt(jb(l_lineNumberReader != 0)) {
-                let jcond_N92678: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N92680: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N92678) {
+                if jt(jcond_N92680) {
                     jm_putF_3__hSOS(LinuxHardware__uget_logUtil(this), jr_str("PCI File Found"), this, jgetf_CONSTRUCTOR(LinuxHardware__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }
                 var l_nextLine: i64 = jm_readLine_0(l_lineNumberReader);
                 if jexc != 0 { break; }
                 while jt(jb(l_nextLine != 0)) {
-                    let jcond_N92870: i64 = jm_isNextHardware_1__hS(this, l_nextLine);
+                    let jcond_N92872: i64 = jm_isNextHardware_1__hS(this, l_nextLine);
                     if jexc != 0 { break; }
-                    if jt(jcond_N92870) {
+                    if jt(jcond_N92872) {
                         break;
                     }
                     jasg(l_nextLine, jm_readLine_0(l_lineNumberReader));
@@ -195,38 +196,38 @@ recursive fn LinuxHardware__m_init_2__pOS(this: i64, p_lineNumberReader: i64, p_
                 }
                 if jexc != 0 { break; }
                 loop {
-                    let jcond_N93781: i64 = jm_isNextHardware_1__hS(this, l_nextLine); if jexc != 0 || !jt(jcond_N93781) { break; }
-                    var l_componentData: i64 = StringMaker__new_0();
+                    let jcond_N93791: i64 = jm_isNextHardware_1__hS(this, l_nextLine); if jexc != 0 || !jt(jcond_N93791) { break; }
+                    var l_componentData: i64 = StringMaker__new_0(); var jown_componentData: bool = true; defer jr_freeIf(l_componentData, jown_componentData);
                     if jexc != 0 { break; }
-                    let jcond_N93032: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()));
+                    let jcond_N93036: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N93032) {
-                        jm_putF_3__hSOS(LinuxHardware__uget_logUtil(this), jr_concat(jr_str("Found Hardware Device: "), jr_strOfLong(jm_size_0(LinuxHardware__uget_componentInterfaceVector(this)))), this, jgetf_CONSTRUCTOR(LinuxHardware__uget_commonStrings(this)));
+                    if jt(jcond_N93036) {
+                        jm_putF_3__hSOS(LinuxHardware__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Found Hardware Device: "), jm_size_0(LinuxHardware__uget_componentInterfaceVector(this))))), this, jgetf_CONSTRUCTOR(LinuxHardware__uget_commonStrings(this)));
                         if jexc != 0 { break; }
                     }
-                    jm_append_1__hS(l_componentData, l_nextLine);
+                    jown_componentData = false; jm_append_1__hS(l_componentData, l_nextLine);
                     if jexc != 0 { break; }
-                    jm_append_1__hS(l_componentData, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+                    jown_componentData = false; jm_append_1__hS(l_componentData, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
                     if jexc != 0 { break; }
                     jasg(l_nextLine, jm_readLine_0(l_lineNumberReader));
                     if jexc != 0 { break; }
                     var l_componentType: i64 = jm_getComponentType_1__hS(PCComponentFactory__s_getInstance_0(), l_nextLine);
                     if jexc != 0 { break; }
                     while jt(1) {
-                        jm_append_1__hS(l_componentData, l_nextLine);
+                        jown_componentData = false; jm_append_1__hS(l_componentData, l_nextLine);
                         if jexc != 0 { break; }
-                        jm_append_1__hS(l_componentData, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+                        jown_componentData = false; jm_append_1__hS(l_componentData, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
                         if jexc != 0 { break; }
                         jasg(l_nextLine, jm_readLine_0(l_lineNumberReader));
                         if jexc != 0 { break; }
-                        let jcond_N93537: i64 = jb(jt(jb(l_nextLine == 0)) || jt(jm_isNextHardware_1__hS(this, l_nextLine)));
+                        let jcond_N93546: i64 = jb(jt(jb(l_nextLine == 0)) || jt(jm_isNextHardware_1__hS(this, l_nextLine)));
                         if jexc != 0 { break; }
-                        if jt(jcond_N93537) {
+                        if jt(jcond_N93546) {
                             break;
                         }
                     }
                     if jexc != 0 { break; }
-                    var l_componentInterface: i64 = jm_getInstance_2__hSS(PCComponentFactory__s_getInstance_0(), l_componentType, jm_toString_0(l_componentData));
+                    jown_componentData = false; var l_componentInterface: i64 = jm_getInstance_2__hSS(PCComponentFactory__s_getInstance_0(), l_componentType, jm_toString_0(l_componentData));
                     if jexc != 0 { break; }
                     if jt(jb(l_componentInterface != 0)) {
                         jm_add_1__hO(LinuxHardware__uget_componentInterfaceVector(this), l_componentInterface);
@@ -235,9 +236,9 @@ recursive fn LinuxHardware__m_init_2__pOS(this: i64, p_lineNumberReader: i64, p_
                 }
                 if jexc != 0 { break; }
             } else {
-                let jcond_N92537: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N92539: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N92537) {
+                if jt(jcond_N92539) {
                     jm_putF_3__hSOS(LinuxHardware__uget_logUtil(this), jr_str("Could not load PCI File"), this, jgetf_CONSTRUCTOR(LinuxHardware__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }
@@ -247,13 +248,13 @@ recursive fn LinuxHardware__m_init_2__pOS(this: i64, p_lineNumberReader: i64, p_
             break;
         }
         if true {
-            let jsave_N91475 = jexc;
+            let jsave_N91477 = jexc;
             jexc = 0;
             if jt(jb(l_lineNumberReader != 0)) {
                 jm_close_0(l_lineNumberReader);
             if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N91475; }
+            if jexc == 0 { jexc = jsave_N91477; }
         }
         if jexc != 0 { return 0; }
     return 0;
@@ -338,12 +339,12 @@ recursive fn LinuxHardware__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N95218 = true;
+            var jfirst_N95228 = true;
             loop {
-                if !jfirst_N95218 {
+                if !jfirst_N95228 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N95218 = false;
+                jfirst_N95228 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_componentInterface: i64 = jm_get_1__hI(LinuxHardware__uget_componentInterfaceVector(this), l_index);
             if jexc != 0 { break; }

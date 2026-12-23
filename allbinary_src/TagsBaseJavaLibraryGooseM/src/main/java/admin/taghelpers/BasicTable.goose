@@ -17,6 +17,7 @@
 
 // jclass BasicTable extends Object implements BasicTableInterface
 // jfield BasicTable commonStrings
+// jrefs BasicTable commonStrings
 var BasicTable__sinit: i64 = 0;
 recursive fn BasicTable__clinit() -> i64 {
     if jexc != 0 { return 0; }

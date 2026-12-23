@@ -3,6 +3,7 @@
 
 // jclass TerrainEventListener extends Object implements TerrainEventListenerInterface
 // jfield TerrainEventListener list
+// jrefs TerrainEventListener list
 var TerrainEventListener__sinit: i64 = 0;
 recursive fn TerrainEventListener__clinit() -> i64 {
     if jexc != 0 { return 0; }

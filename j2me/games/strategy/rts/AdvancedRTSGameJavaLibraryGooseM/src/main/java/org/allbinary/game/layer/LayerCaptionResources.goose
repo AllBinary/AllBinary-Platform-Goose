@@ -17,10 +17,11 @@
 
 // jclass LayerCaptionResources extends Object
 // jfield LayerCaptionResources RESOURCE
+// jrefs LayerCaptionResources RESOURCE
 var LayerCaptionResources__sinit: i64 = 0;
 var LayerCaptionResources__sv_instance: i64 = 0;
 recursive fn LayerCaptionResources__sget_instance() -> i64 { LayerCaptionResources__clinit(); return LayerCaptionResources__sv_instance; }
-recursive fn LayerCaptionResources__sset_instance(v: i64) -> i64 { LayerCaptionResources__clinit(); if jexc != 0 { return 0; } LayerCaptionResources__sv_instance = v; return v; }
+recursive fn LayerCaptionResources__sset_instance(v: i64) -> i64 { LayerCaptionResources__clinit(); if jexc != 0 { return 0; } LayerCaptionResources__sv_instance = jr_rcSwap(LayerCaptionResources__sv_instance, v); return v; }
 recursive fn LayerCaptionResources__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LayerCaptionResources__sinit == 2 { return jr_noClassDef("LayerCaptionResources"); }
@@ -33,7 +34,7 @@ recursive fn LayerCaptionResources__clinit() -> i64 {
 recursive fn LayerCaptionResources__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = LayerCaptionResources__new_0(); if jexc != 0 { return 0; } LayerCaptionResources__sv_instance = jv; }
+    if true { let jv: i64 = LayerCaptionResources__new_0(); if jexc != 0 { return 0; } LayerCaptionResources__sv_instance = jr_rcSwap(LayerCaptionResources__sv_instance, jv); }
     return 0;
 }
 recursive fn LayerCaptionResources__initFields(this: i64) -> i64 {

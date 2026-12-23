@@ -17,6 +17,7 @@
 
 // jclass ShippingHelperFactory extends TagHelperFactory
 // jfield ShippingHelperFactory logUtil
+// jrefs ShippingHelperFactory logUtil
 var ShippingHelperFactory__sinit: i64 = 0;
 recursive fn ShippingHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

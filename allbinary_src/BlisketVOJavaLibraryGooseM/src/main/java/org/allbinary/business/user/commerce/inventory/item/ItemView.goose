@@ -17,6 +17,7 @@
 
 // jclass ItemView extends Object
 // jfield ItemView itemInterface vector
+// jrefs ItemView itemInterface vector
 var ItemView__sinit: i64 = 0;
 recursive fn ItemView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -64,9 +65,9 @@ recursive fn ItemView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_node: i64 = jm_createElement_1__hS(l_document, ItemData__sget_ITEM());
         if jexc != 0 { return 0; }
-        var l_basicItemView: i64 = BasicItemView__new_2(ItemView__uget_itemInterface(this), ItemView__uget_vector(this));
+        var l_basicItemView: i64 = BasicItemView__new_2(ItemView__uget_itemInterface(this), ItemView__uget_vector(this)); var jown_basicItemView: bool = true; defer jr_freeIf(l_basicItemView, jown_basicItemView);
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(l_basicItemView, l_document));
+        jown_basicItemView = false; jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(l_basicItemView, l_document));
         if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -76,12 +77,12 @@ recursive fn ItemView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70785 = true;
+            var jfirst_N70788 = true;
             loop {
-                if !jfirst_N70785 {
+                if !jfirst_N70788 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70785 = false;
+                jfirst_N70788 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_name: i64 = jr_aget(l_nameArray, l_index);
             if jexc != 0 { break; }

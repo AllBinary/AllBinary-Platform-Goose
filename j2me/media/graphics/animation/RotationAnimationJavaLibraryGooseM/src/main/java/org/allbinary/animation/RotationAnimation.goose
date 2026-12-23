@@ -17,6 +17,7 @@
 
 // jclass RotationAnimation extends IndexedAnimation implements RotationAnimationInterface
 // jfield RotationAnimation frameUtil directionUtil angleInfo circularIndexUtil
+// jrefs RotationAnimation frameUtil directionUtil angleInfo circularIndexUtil
 var RotationAnimation__sinit: i64 = 0;
 recursive fn RotationAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

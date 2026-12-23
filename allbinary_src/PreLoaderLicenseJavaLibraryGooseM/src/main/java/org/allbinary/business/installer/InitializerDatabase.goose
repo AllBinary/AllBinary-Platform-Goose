@@ -17,6 +17,7 @@
 
 // jclass InitializerDatabase extends Object
 // jfield InitializerDatabase logUtil adminDbUserName adminDbPassword adminJdbcDriver adminSchema adminServer adminPort initDb
+// jrefs InitializerDatabase logUtil adminDbUserName adminDbPassword adminJdbcDriver adminSchema adminServer adminPort initDb
 var InitializerDatabase__sinit: i64 = 0;
 var InitializerDatabase__sv_MAXDB: i64 = 0;
 recursive fn InitializerDatabase__sget_MAXDB() -> i64 { InitializerDatabase__clinit(); return InitializerDatabase__sv_MAXDB; }
@@ -61,7 +62,7 @@ recursive fn InitializerDatabase__init_2(this: i64, p_abeClientInformation: i64,
     if jexc != 0 { return 0; }
     InitializerDatabase__initFields(this);
     if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
         var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
@@ -73,12 +74,12 @@ recursive fn InitializerDatabase__init_2(this: i64, p_abeClientInformation: i64,
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71964 = true;
+            var jfirst_N71966 = true;
             loop {
-                if !jfirst_N71964 {
+                if !jfirst_N71966 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71964 = false;
+                jfirst_N71966 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_key: i64 = jr_aget(l_keyArray, l_index);
             if jexc != 0 { break; }
@@ -86,17 +87,17 @@ recursive fn InitializerDatabase__init_2(this: i64, p_abeClientInformation: i64,
             if jexc != 0 { break; }
             jm_put_2__hSS(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
             if jexc != 0 { break; }
-            jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+            jown_stringBuffer = false; jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, jr_str("key: "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("key: "));
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, l_key);
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_key);
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, jr_str(" Value: "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" Value: "));
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, jr_aget(l_values, 0));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_aget(l_values, 0));
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(InitializerDatabase__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("getFormData()"));
+            jown_stringBuffer = false; jm_putF_3__hSOS(InitializerDatabase__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("getFormData()"));
             if jexc != 0 { break; }
             }
         }
@@ -152,25 +153,25 @@ recursive fn InitializerDatabase__m_getFormData_2__pOO(this: i64, p_abeClientInf
             if jexc != 0 { break; }
             jm_setAdminPort_1__hS(this, jm_get_1__hS(l_hashMap, jgetf_ADMINPORT(l_initializerData)));
             if jexc != 0 { break; }
-            var l_dbConnectionInfo: i64 = DbConnectionInfo__new_0();
+            var l_dbConnectionInfo: i64 = DbConnectionInfo__new_0(); var jown_dbConnectionInfo: bool = true; defer jr_freeIf(l_dbConnectionInfo, jown_dbConnectionInfo);
             if jexc != 0 { break; }
             var l_adminDbName: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
             if jexc != 0 { break; }
-            jm_setJdbcDriver_1__hS(l_dbConnectionInfo, InitializerDatabase__u_getAdminJdbcDriver_0(this));
+            jown_dbConnectionInfo = false; jm_setJdbcDriver_1__hS(l_dbConnectionInfo, InitializerDatabase__u_getAdminJdbcDriver_0(this));
             if jexc != 0 { break; }
-            jm_setName_1__hS(l_dbConnectionInfo, l_adminDbName);
+            jown_dbConnectionInfo = false; jm_setName_1__hS(l_dbConnectionInfo, l_adminDbName);
             if jexc != 0 { break; }
-            jm_setUserName_1__hS(l_dbConnectionInfo, InitializerDatabase__u_getAdminDbUserName_0(this));
+            jown_dbConnectionInfo = false; jm_setUserName_1__hS(l_dbConnectionInfo, InitializerDatabase__u_getAdminDbUserName_0(this));
             if jexc != 0 { break; }
-            jm_setPassword_1__hS(l_dbConnectionInfo, InitializerDatabase__u_getAdminDbPassword_0(this));
+            jown_dbConnectionInfo = false; jm_setPassword_1__hS(l_dbConnectionInfo, InitializerDatabase__u_getAdminDbPassword_0(this));
             if jexc != 0 { break; }
-            jm_setSchema_1__hS(l_dbConnectionInfo, InitializerDatabase__u_getAdminSchema_0(this));
+            jown_dbConnectionInfo = false; jm_setSchema_1__hS(l_dbConnectionInfo, InitializerDatabase__u_getAdminSchema_0(this));
             if jexc != 0 { break; }
-            jm_setServer_1__hS(l_dbConnectionInfo, InitializerDatabase__u_getAdminServer_0(this));
+            jown_dbConnectionInfo = false; jm_setServer_1__hS(l_dbConnectionInfo, InitializerDatabase__u_getAdminServer_0(this));
             if jexc != 0 { break; }
-            jm_setPort_1__hS(l_dbConnectionInfo, InitializerDatabase__u_getAdminPort_0(this));
+            jown_dbConnectionInfo = false; jm_setPort_1__hS(l_dbConnectionInfo, InitializerDatabase__u_getAdminPort_0(this));
             if jexc != 0 { break; }
-            InitializerDatabase__uset_initDb(this, DynamicInitDb__new_2(l_abeClientInformation, l_dbConnectionInfo));
+            jown_dbConnectionInfo = false; InitializerDatabase__uset_initDb(this, DynamicInitDb__new_2(l_abeClientInformation, l_dbConnectionInfo));
             if jexc != 0 { break; }
             break;
         }
@@ -195,9 +196,9 @@ recursive fn InitializerDatabase__m_isJdbcDriverValid_1__pS(this: i64, p_jdbcDri
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73981: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73999: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73981) {
+            if jt(jcond_N73999) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 jm_put_4__hSOSO(InitializerDatabase__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_IS_VALID(l_commonStrings), l_e);
@@ -211,21 +212,21 @@ recursive fn InitializerDatabase__m_isJdbcDriverValid_1__pS(this: i64, p_jdbcDri
 recursive fn InitializerDatabase__m_isValid_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_isValid: i64 = 1;
-        let jcond_N74296: i64 = jnot(jm_isJdbcDriverValid_1__hS(this, InitializerDatabase__uget_adminJdbcDriver(this)));
+        let jcond_N74314: i64 = jnot(jm_isJdbcDriverValid_1__hS(this, InitializerDatabase__uget_adminJdbcDriver(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74296) {
+        if jt(jcond_N74314) {
             l_isValid = 0;
         }
         var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N74417: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbUserName(this), InitializerDatabase__sget_MIN(), InitializerDatabase__sget_MAX()));
+        let jcond_N74435: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbUserName(this), InitializerDatabase__sget_MIN(), InitializerDatabase__sget_MAX()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74417) {
+        if jt(jcond_N74435) {
             l_isValid = 0;
         }
-        let jcond_N74528: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbPassword(this), InitializerDatabase__sget_MINPASSWORD(), InitializerDatabase__sget_MAX()));
+        let jcond_N74546: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbPassword(this), InitializerDatabase__sget_MINPASSWORD(), InitializerDatabase__sget_MAX()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74528) {
+        if jt(jcond_N74546) {
             l_isValid = 0;
         }
         return l_isValid;
@@ -251,25 +252,25 @@ recursive fn InitializerDatabase__m_getInvalidInfo_0(this: i64) -> i64 {
         var l_isJdbcDriversValid: i64 = 1;
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        let jcond_N74996: i64 = jnot(jm_isJdbcDriverValid_1__hS(this, InitializerDatabase__uget_adminJdbcDriver(this)));
+        let jcond_N75014: i64 = jnot(jm_isJdbcDriverValid_1__hS(this, InitializerDatabase__uget_adminJdbcDriver(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74996) {
+        if jt(jcond_N75014) {
             l_isJdbcDriversValid = 0;
             jm_append_1__hS(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, jm_getAdminJdbcDriver_0(this)));
             if jexc != 0 { return 0; }
         }
         var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N75176: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbUserName(this), InitializerDatabase__sget_MIN(), InitializerDatabase__sget_MAX()));
+        let jcond_N75194: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbUserName(this), InitializerDatabase__sget_MIN(), InitializerDatabase__sget_MAX()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75176) {
-            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Admin username should be < "), jr_strOfLong(InitializerDatabase__sget_MAX())), jr_str(" and > ")), jr_strOfLong(InitializerDatabase__sget_MIN())), jr_str(" characters in length.<br />")));
+        if jt(jcond_N75194) {
+            jm_append_1__hS(l_stringBuffer, jr_dropArg(jr_cbE(jr_cbA(jr_cbL(jr_cbA(jr_cbL(jr_cbA(jr_cb(), "Admin username should be < "), InitializerDatabase__sget_MAX()), " and > "), InitializerDatabase__sget_MIN()), " characters in length.<br />"))));
             if jexc != 0 { return 0; }
         }
-        let jcond_N75362: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbPassword(this), InitializerDatabase__sget_MINPASSWORD(), InitializerDatabase__sget_MAX()));
+        let jcond_N75381: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbPassword(this), InitializerDatabase__sget_MINPASSWORD(), InitializerDatabase__sget_MAX()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75362) {
-            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Admin password should be < "), jr_strOfLong(InitializerDatabase__sget_MAX())), jr_str(" and > ")), jr_strOfLong(InitializerDatabase__sget_MINPASSWORD())), jr_str(" characters in length.<br />")));
+        if jt(jcond_N75381) {
+            jm_append_1__hS(l_stringBuffer, jr_dropArg(jr_cbE(jr_cbA(jr_cbL(jr_cbA(jr_cbL(jr_cbA(jr_cb(), "Admin password should be < "), InitializerDatabase__sget_MAX()), " and > "), InitializerDatabase__sget_MINPASSWORD()), " characters in length.<br />"))));
             if jexc != 0 { return 0; }
         }
         if jt(jnot(l_isJdbcDriversValid)) {

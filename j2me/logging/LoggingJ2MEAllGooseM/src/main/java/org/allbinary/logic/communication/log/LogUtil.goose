@@ -17,10 +17,11 @@
 
 // jclass LogUtil extends Object
 // jfield LogUtil logFormatUtil LOG_SUCCESS
+// jrefs LogUtil logFormatUtil LOG_SUCCESS
 var LogUtil__sinit: i64 = 0;
 var LogUtil__sv_instance: i64 = 0;
 recursive fn LogUtil__sget_instance() -> i64 { LogUtil__clinit(); return LogUtil__sv_instance; }
-recursive fn LogUtil__sset_instance(v: i64) -> i64 { LogUtil__clinit(); if jexc != 0 { return 0; } LogUtil__sv_instance = v; return v; }
+recursive fn LogUtil__sset_instance(v: i64) -> i64 { LogUtil__clinit(); if jexc != 0 { return 0; } LogUtil__sv_instance = jr_rcSwap(LogUtil__sv_instance, v); return v; }
 recursive fn LogUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LogUtil__sinit == 2 { return jr_noClassDef("LogUtil"); }
@@ -33,7 +34,7 @@ recursive fn LogUtil__clinit() -> i64 {
 recursive fn LogUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = LogUtil__new_0(); if jexc != 0 { return 0; } LogUtil__sv_instance = jv; }
+    if true { let jv: i64 = LogUtil__new_0(); if jexc != 0 { return 0; } LogUtil__sv_instance = jr_rcSwap(LogUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn LogUtil__initFields(this: i64) -> i64 {
@@ -89,7 +90,7 @@ recursive fn LogUtil__m_putF_3__pSOS(this: i64, p_specialMessage: i64, p_anyType
         let jcond_N68778: i64 = jb(jr_classNameOf(l_anyType) != 0);
         if jexc != 0 { return 0; }
         if jt(jcond_N68778) {
-            jasg(l_className, jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType))))));
+            jasg(l_className, jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType))))));
             if jexc != 0 { return 0; }
         }
         var l_message: i64 = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage);
@@ -121,14 +122,14 @@ recursive fn LogUtil__m_put_4__pSOSO(this: i64, p_specialMessage: i64, p_anyType
     var l_exception: i64 = p_exception;
         var l_className: i64 = jgetf_EMPTY(CommonStrings__s_getInstance_0());
         if jexc != 0 { return 0; }
-        let jcond_N69724: i64 = jb(jr_classNameOf(l_anyType) != 0);
+        let jcond_N69725: i64 = jb(jr_classNameOf(l_anyType) != 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N69724) {
+        if jt(jcond_N69725) {
             var l_hashCodeValue: i64 = jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType);
             if jexc != 0 { return 0; }
             var l_hexString: i64 = Integer__s_toHexString_1__hI(l_hashCodeValue);
             if jexc != 0 { return 0; }
-            jasg(l_className, jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString))));
+            jasg(l_className, jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString))));
             if jexc != 0 { return 0; }
         }
         var l_message: i64 = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);

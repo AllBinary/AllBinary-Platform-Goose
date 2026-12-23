@@ -17,6 +17,7 @@
 
 // jclass AdvertisementCampaigns extends Object implements AdvertisementCampaignsInterface
 // jfield AdvertisementCampaigns advertisementsVector
+// jrefs AdvertisementCampaigns advertisementsVector
 var AdvertisementCampaigns__sinit: i64 = 0;
 recursive fn AdvertisementCampaigns__clinit() -> i64 {
     if jexc != 0 { return 0; }

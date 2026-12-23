@@ -17,6 +17,7 @@
 
 // jclass CustomItemsHelper extends BasicTable
 // jfield CustomItemsHelper logUtil portion
+// jrefs CustomItemsHelper logUtil portion
 var CustomItemsHelper__sinit: i64 = 0;
 recursive fn CustomItemsHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

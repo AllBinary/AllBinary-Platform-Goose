@@ -17,6 +17,7 @@
 
 // jclass EmailsNotUsed extends Object implements DomNodeInterface
 // jfield EmailsNotUsed logUtil commonStrings emailInfoVector
+// jrefs EmailsNotUsed logUtil commonStrings emailInfoVector
 var EmailsNotUsed__sinit: i64 = 0;
 recursive fn EmailsNotUsed__clinit() -> i64 {
     if jexc != 0 { return 0; }

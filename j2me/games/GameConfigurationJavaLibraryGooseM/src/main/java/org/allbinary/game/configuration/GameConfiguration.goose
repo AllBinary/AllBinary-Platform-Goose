@@ -17,10 +17,11 @@
 
 // jclass GameConfiguration extends Object
 // jfield GameConfiguration name defaultValue value minValue maxValue modifiable
+// jrefs GameConfiguration name defaultValue value minValue maxValue modifiable
 var GameConfiguration__sinit: i64 = 0;
 var GameConfiguration__sv_MIN_VALUE: i64 = 0;
 recursive fn GameConfiguration__sget_MIN_VALUE() -> i64 { GameConfiguration__clinit(); return GameConfiguration__sv_MIN_VALUE; }
-recursive fn GameConfiguration__sset_MIN_VALUE(v: i64) -> i64 { GameConfiguration__clinit(); if jexc != 0 { return 0; } GameConfiguration__sv_MIN_VALUE = v; return v; }
+recursive fn GameConfiguration__sset_MIN_VALUE(v: i64) -> i64 { GameConfiguration__clinit(); if jexc != 0 { return 0; } GameConfiguration__sv_MIN_VALUE = jr_rcSwap(GameConfiguration__sv_MIN_VALUE, v); return v; }
 recursive fn GameConfiguration__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameConfiguration__sinit == 2 { return jr_noClassDef("GameConfiguration"); }
@@ -33,7 +34,7 @@ recursive fn GameConfiguration__clinit() -> i64 {
 recursive fn GameConfiguration__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = Integer__new_1(Integer__sget_MIN_VALUE()); if jexc != 0 { return 0; } GameConfiguration__sv_MIN_VALUE = jv; }
+    if true { let jv: i64 = Integer__new_1(Integer__sget_MIN_VALUE()); if jexc != 0 { return 0; } GameConfiguration__sv_MIN_VALUE = jr_rcSwap(GameConfiguration__sv_MIN_VALUE, jv); }
     return 0;
 }
 recursive fn GameConfiguration__initFields(this: i64) -> i64 {
@@ -87,7 +88,7 @@ recursive fn GameConfiguration__m_setValue_1__pO(this: i64, p_value: i64) -> i64
         if jt(jb(GameConfiguration__uget_value(this) != l_value)) {
             var l_oldValue: i64 = GameConfiguration__uget_value(this);
             GameConfiguration__uset_value(this, l_value);
-            jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(this)), jr_str(" value: from: ")), jm_intValue_0(l_oldValue)), jr_str(" to ")), jm_intValue_0(GameConfiguration__uget_value(this))))));
+            jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), jr_dropArg(GameFeatureEvent__new_2(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), GameConfiguration__uget_name(this)), jr_str(" value: from: ")), jm_intValue_0(l_oldValue)), jr_str(" to ")), jm_intValue_0(GameConfiguration__uget_value(this)))))));
             if jexc != 0 { return 0; }
         }
     return 0;

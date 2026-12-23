@@ -17,6 +17,7 @@
 
 // jclass ColorsView extends Object implements DomNodeInterface
 // jfield ColorsView commonPhoneStrings HEXRADIX MAX delta
+// jrefs ColorsView commonPhoneStrings
 var ColorsView__sinit: i64 = 0;
 recursive fn ColorsView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -62,27 +63,27 @@ recursive fn ColorsView__m_getColorNode_4__pOIII(this: i64, p_document: i64, p_r
     var l_redIndex: i64 = p_redIndex;
     var l_greenIndex: i64 = p_greenIndex;
     var l_blueIndex: i64 = p_blueIndex;
-        var l_hexColorStringBuffer: i64 = StringMaker__new_0();
+        var l_hexColorStringBuffer: i64 = StringMaker__new_0(); var jown_hexColorStringBuffer: bool = true; defer jr_freeIf(l_hexColorStringBuffer, jown_hexColorStringBuffer);
         if jexc != 0 { return 0; }
         if jt(jb(l_redIndex < ColorsView__uget_HEXRADIX(this))) {
-            jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)));
+            jown_hexColorStringBuffer = false; jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)));
             if jexc != 0 { return 0; }
         }
-        jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_redIndex, ColorsView__uget_HEXRADIX(this)));
+        jown_hexColorStringBuffer = false; jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_redIndex, ColorsView__uget_HEXRADIX(this)));
         if jexc != 0 { return 0; }
         if jt(jb(l_greenIndex < ColorsView__uget_HEXRADIX(this))) {
-            jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)));
+            jown_hexColorStringBuffer = false; jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)));
             if jexc != 0 { return 0; }
         }
-        jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_greenIndex, ColorsView__uget_HEXRADIX(this)));
+        jown_hexColorStringBuffer = false; jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_greenIndex, ColorsView__uget_HEXRADIX(this)));
         if jexc != 0 { return 0; }
         if jt(jb(l_blueIndex < ColorsView__uget_HEXRADIX(this))) {
-            jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)));
+            jown_hexColorStringBuffer = false; jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)));
             if jexc != 0 { return 0; }
         }
-        jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_blueIndex, ColorsView__uget_HEXRADIX(this)));
+        jown_hexColorStringBuffer = false; jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_blueIndex, ColorsView__uget_HEXRADIX(this)));
         if jexc != 0 { return 0; }
-        var l_colorNode: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer));
+        jown_hexColorStringBuffer = false; var l_colorNode: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer));
         if jexc != 0 { return 0; }
         return l_colorNode;
     return 0;
@@ -98,34 +99,34 @@ recursive fn ColorsView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69573 = true;
+            var jfirst_N69582 = true;
             loop {
-                if !jfirst_N69573 {
+                if !jfirst_N69582 {
                     l_index = ji(l_index + ColorsView__uget_delta(this));
                 }
-                jfirst_N69573 = false;
+                jfirst_N69582 = false;
                 if !jt(jb(l_index < ColorsView__uget_MAX(this))) { break; }
-            var l_hexColorStringBuffer: i64 = StringMaker__new_0();
+            var l_hexColorStringBuffer: i64 = StringMaker__new_0(); var jown_hexColorStringBuffer: bool = true; defer jr_freeIf(l_hexColorStringBuffer, jown_hexColorStringBuffer);
             if jexc != 0 { break; }
             if jt(jb(l_index < ColorsView__uget_HEXRADIX(this))) {
-                jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)));
+                jown_hexColorStringBuffer = false; jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)));
                 if jexc != 0 { break; }
             }
-            jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_index, ColorsView__uget_HEXRADIX(this)));
+            jown_hexColorStringBuffer = false; jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_index, ColorsView__uget_HEXRADIX(this)));
             if jexc != 0 { break; }
             if jt(jb(l_index < ColorsView__uget_HEXRADIX(this))) {
-                jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)));
+                jown_hexColorStringBuffer = false; jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)));
                 if jexc != 0 { break; }
             }
-            jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_index, ColorsView__uget_HEXRADIX(this)));
+            jown_hexColorStringBuffer = false; jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_index, ColorsView__uget_HEXRADIX(this)));
             if jexc != 0 { break; }
             if jt(jb(l_index < ColorsView__uget_HEXRADIX(this))) {
-                jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)));
+                jown_hexColorStringBuffer = false; jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)));
                 if jexc != 0 { break; }
             }
-            jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_index, ColorsView__uget_HEXRADIX(this)));
+            jown_hexColorStringBuffer = false; jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_index, ColorsView__uget_HEXRADIX(this)));
             if jexc != 0 { break; }
-            var l_colorNode: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer));
+            jown_hexColorStringBuffer = false; var l_colorNode: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer));
             if jexc != 0 { break; }
             jm_appendChild_1__hO(l_node, l_colorNode);
             if jexc != 0 { break; }
@@ -139,31 +140,31 @@ recursive fn ColorsView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if true {
             var l_blueIndex: i64 = jidiv(ColorsView__uget_MAX(this), 2);
             if jexc != 0 { return 0; }
-            var jfirst_N70461 = true;
+            var jfirst_N70479 = true;
             loop {
-                if !jfirst_N70461 {
+                if !jfirst_N70479 {
                     l_blueIndex = ji(l_blueIndex + ColorsView__uget_delta(this));
                 }
-                jfirst_N70461 = false;
+                jfirst_N70479 = false;
                 if !jt(jb(l_blueIndex < ColorsView__uget_MAX(this))) { break; }
             if true {
                 var l_greenIndex: i64 = 0;
-                var jfirst_N70469 = true;
+                var jfirst_N70487 = true;
                 loop {
-                    if !jfirst_N70469 {
+                    if !jfirst_N70487 {
                         l_greenIndex = ji(l_greenIndex + ColorsView__uget_delta(this));
                     }
-                    jfirst_N70469 = false;
-                    let jcond_N70670: i64 = jb(l_greenIndex < jidiv(ColorsView__uget_MAX(this), 2)); if jexc != 0 || !jt(jcond_N70670) { break; }
+                    jfirst_N70487 = false;
+                    let jcond_N70688: i64 = jb(l_greenIndex < jidiv(ColorsView__uget_MAX(this), 2)); if jexc != 0 || !jt(jcond_N70688) { break; }
                 if true {
                     var l_redIndex: i64 = 0;
-                    var jfirst_N70477 = true;
+                    var jfirst_N70495 = true;
                     loop {
-                        if !jfirst_N70477 {
+                        if !jfirst_N70495 {
                             l_redIndex = ji(l_redIndex + ColorsView__uget_delta(this));
                         }
-                        jfirst_N70477 = false;
-                        let jcond_N70567: i64 = jb(l_redIndex < jidiv(ColorsView__uget_MAX(this), 2)); if jexc != 0 || !jt(jcond_N70567) { break; }
+                        jfirst_N70495 = false;
+                        let jcond_N70585: i64 = jb(l_redIndex < jidiv(ColorsView__uget_MAX(this), 2)); if jexc != 0 || !jt(jcond_N70585) { break; }
                     jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this, l_document, l_redIndex, l_greenIndex, l_blueIndex));
                     if jexc != 0 { break; }
                     }
@@ -178,31 +179,31 @@ recursive fn ColorsView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if true {
             var l_redIndex: i64 = jidiv(ColorsView__uget_MAX(this), 2);
             if jexc != 0 { return 0; }
-            var jfirst_N70889 = true;
+            var jfirst_N70907 = true;
             loop {
-                if !jfirst_N70889 {
+                if !jfirst_N70907 {
                     l_redIndex = ji(l_redIndex + ColorsView__uget_delta(this));
                 }
-                jfirst_N70889 = false;
+                jfirst_N70907 = false;
                 if !jt(jb(l_redIndex < ColorsView__uget_MAX(this))) { break; }
             if true {
                 var l_greenIndex: i64 = 0;
-                var jfirst_N70897 = true;
+                var jfirst_N70915 = true;
                 loop {
-                    if !jfirst_N70897 {
+                    if !jfirst_N70915 {
                         l_greenIndex = ji(l_greenIndex + ColorsView__uget_delta(this));
                     }
-                    jfirst_N70897 = false;
-                    let jcond_N71098: i64 = jb(l_greenIndex < jidiv(ColorsView__uget_MAX(this), 2)); if jexc != 0 || !jt(jcond_N71098) { break; }
+                    jfirst_N70915 = false;
+                    let jcond_N71116: i64 = jb(l_greenIndex < jidiv(ColorsView__uget_MAX(this), 2)); if jexc != 0 || !jt(jcond_N71116) { break; }
                 if true {
                     var l_blueIndex: i64 = 0;
-                    var jfirst_N70905 = true;
+                    var jfirst_N70923 = true;
                     loop {
-                        if !jfirst_N70905 {
+                        if !jfirst_N70923 {
                             l_blueIndex = ji(l_blueIndex + ColorsView__uget_delta(this));
                         }
-                        jfirst_N70905 = false;
-                        let jcond_N70995: i64 = jb(l_blueIndex < jidiv(ColorsView__uget_MAX(this), 2)); if jexc != 0 || !jt(jcond_N70995) { break; }
+                        jfirst_N70923 = false;
+                        let jcond_N71013: i64 = jb(l_blueIndex < jidiv(ColorsView__uget_MAX(this), 2)); if jexc != 0 || !jt(jcond_N71013) { break; }
                     jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this, l_document, l_redIndex, l_greenIndex, l_blueIndex));
                     if jexc != 0 { break; }
                     }
@@ -217,31 +218,31 @@ recursive fn ColorsView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if true {
             var l_greenIndex: i64 = jidiv(ColorsView__uget_MAX(this), 2);
             if jexc != 0 { return 0; }
-            var jfirst_N71317 = true;
+            var jfirst_N71335 = true;
             loop {
-                if !jfirst_N71317 {
+                if !jfirst_N71335 {
                     l_greenIndex = ji(l_greenIndex + ColorsView__uget_delta(this));
                 }
-                jfirst_N71317 = false;
+                jfirst_N71335 = false;
                 if !jt(jb(l_greenIndex < ColorsView__uget_MAX(this))) { break; }
             if true {
                 var l_redIndex: i64 = 0;
-                var jfirst_N71325 = true;
+                var jfirst_N71343 = true;
                 loop {
-                    if !jfirst_N71325 {
+                    if !jfirst_N71343 {
                         l_redIndex = ji(l_redIndex + ColorsView__uget_delta(this));
                     }
-                    jfirst_N71325 = false;
-                    let jcond_N71526: i64 = jb(l_redIndex < jidiv(ColorsView__uget_MAX(this), 2)); if jexc != 0 || !jt(jcond_N71526) { break; }
+                    jfirst_N71343 = false;
+                    let jcond_N71544: i64 = jb(l_redIndex < jidiv(ColorsView__uget_MAX(this), 2)); if jexc != 0 || !jt(jcond_N71544) { break; }
                 if true {
                     var l_blueIndex: i64 = 0;
-                    var jfirst_N71333 = true;
+                    var jfirst_N71351 = true;
                     loop {
-                        if !jfirst_N71333 {
+                        if !jfirst_N71351 {
                             l_blueIndex = ji(l_blueIndex + ColorsView__uget_delta(this));
                         }
-                        jfirst_N71333 = false;
-                        let jcond_N71423: i64 = jb(l_blueIndex < jidiv(ColorsView__uget_MAX(this), 2)); if jexc != 0 || !jt(jcond_N71423) { break; }
+                        jfirst_N71351 = false;
+                        let jcond_N71441: i64 = jb(l_blueIndex < jidiv(ColorsView__uget_MAX(this), 2)); if jexc != 0 || !jt(jcond_N71441) { break; }
                     jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this, l_document, l_redIndex, l_greenIndex, l_blueIndex));
                     if jexc != 0 { break; }
                     }
@@ -255,30 +256,30 @@ recursive fn ColorsView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_greenIndex: i64 = 0;
-            var jfirst_N71745 = true;
+            var jfirst_N71763 = true;
             loop {
-                if !jfirst_N71745 {
+                if !jfirst_N71763 {
                     l_greenIndex = ji(l_greenIndex + ji(2 * ColorsView__uget_delta(this)));
                 }
-                jfirst_N71745 = false;
+                jfirst_N71763 = false;
                 if !jt(jb(l_greenIndex < ColorsView__uget_MAX(this))) { break; }
             if true {
                 var l_redIndex: i64 = 0;
-                var jfirst_N71753 = true;
+                var jfirst_N71771 = true;
                 loop {
-                    if !jfirst_N71753 {
+                    if !jfirst_N71771 {
                         l_redIndex = ji(l_redIndex + ji(2 * ColorsView__uget_delta(this)));
                     }
-                    jfirst_N71753 = false;
+                    jfirst_N71771 = false;
                     if !jt(jb(l_redIndex < ColorsView__uget_MAX(this))) { break; }
                 if true {
                     var l_blueIndex: i64 = 0;
-                    var jfirst_N71761 = true;
+                    var jfirst_N71779 = true;
                     loop {
-                        if !jfirst_N71761 {
+                        if !jfirst_N71779 {
                             l_blueIndex = ji(l_blueIndex + ji(2 * ColorsView__uget_delta(this)));
                         }
-                        jfirst_N71761 = false;
+                        jfirst_N71779 = false;
                         if !jt(jb(l_blueIndex < ColorsView__uget_MAX(this))) { break; }
                     jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this, l_document, l_redIndex, l_greenIndex, l_blueIndex));
                     if jexc != 0 { break; }

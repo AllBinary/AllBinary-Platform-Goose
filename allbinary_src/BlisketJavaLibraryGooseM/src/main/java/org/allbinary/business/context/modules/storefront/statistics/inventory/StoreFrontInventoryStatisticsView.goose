@@ -17,6 +17,7 @@
 
 // jclass StoreFrontInventoryStatisticsView extends Object implements DomNodeInterface
 // jfield StoreFrontInventoryStatisticsView storeFrontInventoryStatisticsInterface
+// jrefs StoreFrontInventoryStatisticsView storeFrontInventoryStatisticsInterface
 var StoreFrontInventoryStatisticsView__sinit: i64 = 0;
 recursive fn StoreFrontInventoryStatisticsView__clinit() -> i64 {
     if jexc != 0 { return 0; }

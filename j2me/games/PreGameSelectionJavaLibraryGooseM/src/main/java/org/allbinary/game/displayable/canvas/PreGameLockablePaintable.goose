@@ -17,6 +17,7 @@
 
 // jclass PreGameLockablePaintable extends LockablePaintable
 // jfield PreGameLockablePaintable halfWidth paintableForm
+// jrefs PreGameLockablePaintable paintableForm
 var PreGameLockablePaintable__sinit: i64 = 0;
 recursive fn PreGameLockablePaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

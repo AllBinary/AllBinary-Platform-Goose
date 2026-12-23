@@ -17,6 +17,7 @@
 
 // jclass GeographicMapCellPositionArea extends GeographicMapCellPositionAreaBase
 // jfield GeographicMapCellPositionArea cellPositionsUtil layerCoveringCellPositionsUtil reusableOccupyingGeographicMapCellPositionList reusableSurroundingGeographicMapCellPositionList surroundingCircularIndexUtil layerInterface LIST occupyingGeographicMapCellPositionList surroundingGeographicMapCellPositionList
+// jrefs GeographicMapCellPositionArea cellPositionsUtil layerCoveringCellPositionsUtil reusableOccupyingGeographicMapCellPositionList reusableSurroundingGeographicMapCellPositionList surroundingCircularIndexUtil layerInterface LIST occupyingGeographicMapCellPositionList surroundingGeographicMapCellPositionList
 var GeographicMapCellPositionArea__sinit: i64 = 0;
 recursive fn GeographicMapCellPositionArea__clinit() -> i64 {
     if jexc != 0 { return 0; }

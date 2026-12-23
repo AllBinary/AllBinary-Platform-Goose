@@ -17,6 +17,7 @@
 
 // jclass ColorFillBasePaintable extends Paintable implements ColorCompositeInterface
 // jfield ColorFillBasePaintable basicColor colorP
+// jrefs ColorFillBasePaintable basicColor
 var ColorFillBasePaintable__sinit: i64 = 0;
 recursive fn ColorFillBasePaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

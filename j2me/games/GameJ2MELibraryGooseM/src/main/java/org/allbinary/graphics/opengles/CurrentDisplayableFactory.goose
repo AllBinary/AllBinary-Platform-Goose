@@ -17,10 +17,11 @@
 
 // jclass CurrentDisplayableFactory extends Object
 // jfield CurrentDisplayableFactory commonStrings canvasStrings stringUtil SET_DISPLAYABLE SET_RUNNABLE CLEAR_RUNNABLE SET_USED_RUNNABLE RUNNABLE RUNNABLE_WAS_ALREADY_IN_USE DEFAULT_CHILD_NAME_LIST displayable openGlReadydisplayable runnable usedRunnable
+// jrefs CurrentDisplayableFactory commonStrings canvasStrings stringUtil SET_DISPLAYABLE SET_RUNNABLE CLEAR_RUNNABLE SET_USED_RUNNABLE RUNNABLE RUNNABLE_WAS_ALREADY_IN_USE DEFAULT_CHILD_NAME_LIST displayable openGlReadydisplayable runnable usedRunnable
 var CurrentDisplayableFactory__sinit: i64 = 0;
 var CurrentDisplayableFactory__sv_instance: i64 = 0;
 recursive fn CurrentDisplayableFactory__sget_instance() -> i64 { CurrentDisplayableFactory__clinit(); return CurrentDisplayableFactory__sv_instance; }
-recursive fn CurrentDisplayableFactory__sset_instance(v: i64) -> i64 { CurrentDisplayableFactory__clinit(); if jexc != 0 { return 0; } CurrentDisplayableFactory__sv_instance = v; return v; }
+recursive fn CurrentDisplayableFactory__sset_instance(v: i64) -> i64 { CurrentDisplayableFactory__clinit(); if jexc != 0 { return 0; } CurrentDisplayableFactory__sv_instance = jr_rcSwap(CurrentDisplayableFactory__sv_instance, v); return v; }
 recursive fn CurrentDisplayableFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CurrentDisplayableFactory__sinit == 2 { return jr_noClassDef("CurrentDisplayableFactory"); }
@@ -33,7 +34,7 @@ recursive fn CurrentDisplayableFactory__clinit() -> i64 {
 recursive fn CurrentDisplayableFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CurrentDisplayableFactory__new_0(); if jexc != 0 { return 0; } CurrentDisplayableFactory__sv_instance = jv; }
+    if true { let jv: i64 = CurrentDisplayableFactory__new_0(); if jexc != 0 { return 0; } CurrentDisplayableFactory__sv_instance = jr_rcSwap(CurrentDisplayableFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn CurrentDisplayableFactory__initFields(this: i64) -> i64 {
@@ -100,7 +101,7 @@ recursive fn CurrentDisplayableFactory__m_setMyCanvas_1__pO(this: i64, p_display
             let jcond_N89987: i64 = jm_hasChild_1__hO(l_displayable, CurrentDisplayableFactory__uget_displayable(this));
             if jexc != 0 { return 0; }
             if jt(jcond_N89987) {
-                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Child Displayable is already set for: ")), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_displayable))), this, CurrentDisplayableFactory__uget_SET_DISPLAYABLE(this));
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Child Displayable is already set for: ")), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_displayable))), this, CurrentDisplayableFactory__uget_SET_DISPLAYABLE(this));
                 if jexc != 0 { return 0; }
                 return 0;
             }
@@ -133,21 +134,21 @@ recursive fn CurrentDisplayableFactory__m_getOpenGlReadydisplayable_0(this: i64)
 recursive fn CurrentDisplayableFactory__m_setRunnable_1__pO(this: i64, p_runnable: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_runnable: i64 = p_runnable;
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(this));
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(this));
         if jexc != 0 { return 0; }
         CurrentDisplayableFactory__uset_runnable(this, l_runnable);
         if jt(jb(CurrentDisplayableFactory__uget_usedRunnable(this) != CurrentDisplayableFactory__uget_runnable(this))) {
             jm_update_0(this);
             if jexc != 0 { return 0; }
         } else {
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(this));
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(this));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn CurrentDisplayableFactory__m_clearRunnable_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, CurrentDisplayableFactory__uget_CLEAR_RUNNABLE(this));
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, CurrentDisplayableFactory__uget_CLEAR_RUNNABLE(this));
         if jexc != 0 { return 0; }
         jm_setUsedRunnable_1__hO(this, NullWaitGameRunnable__s_getInstance_0());
         if jexc != 0 { return 0; }
@@ -160,35 +161,35 @@ recursive fn CurrentDisplayableFactory__m_update_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             var l_features: i64 = Features__s_getInstance_0();
             if jexc != 0 { return 0; }
-            var l_stringMaker: i64 = StringMaker__new_0();
+            var l_stringMaker: i64 = StringMaker__new_0(); var jown_stringMaker: bool = true; defer jr_freeIf(l_stringMaker, jown_stringMaker);
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringMaker, jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_openGlReadydisplayable(this)));
+            jown_stringMaker = false; jm_append_1__hS(l_stringMaker, jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_openGlReadydisplayable(this)));
             if jexc != 0 { return 0; }
-            let jcond_N91434: i64 = jb(jt(SWTUtil__sget_isSWT()) && jt(jnot(jm_isDefault_1__hO(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))));
+            let jcond_N91441: i64 = jb(jt(SWTUtil__sget_isSWT()) && jt(jnot(jm_isDefault_1__hO(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))));
             if jexc != 0 { return 0; }
-            if jt(jcond_N91434) {
-                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_SPACE(l_commonSeps)), SWTUtil__sget_SWT()), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)));
+            if jt(jcond_N91441) {
+                jown_stringMaker = false; PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_SPACE(l_commonSeps)), SWTUtil__sget_SWT()), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
                 jm_setUsedRunnable_1__hO(this, NullWaitGameRunnable__s_getInstance_0());
                 if jexc != 0 { return 0; }
             } else {
-            let jcond_N91520: i64 = J2MEUtil__s_isHTML_0();
+            let jcond_N91527: i64 = J2MEUtil__s_isHTML_0();
             if jexc != 0 { return 0; }
-            if jt(jcond_N91520) {
-                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_SPACE(l_commonSeps)), jgetf_HTML(GraphicsStrings__s_getInstance_0())), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this)))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)));
+            if jt(jcond_N91527) {
+                jown_stringMaker = false; PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_SPACE(l_commonSeps)), jgetf_HTML(GraphicsStrings__s_getInstance_0())), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this)))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
                 jm_setUsedRunnable_1__hO(this, CurrentDisplayableFactory__uget_runnable(this));
                 if jexc != 0 { return 0; }
             } else {
-            let jcond_N91541: i64 = jb((jt(jb(jisa(jclass(CurrentDisplayableFactory__uget_openGlReadydisplayable(this)), jcid_DemoCanvas))) || jt(jb(jisa(jclass(CurrentDisplayableFactory__uget_openGlReadydisplayable(this)), jcid_AllBinaryGameCanvas)))) || jt(jm_isDefault_1__hO(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))));
+            let jcond_N91548: i64 = jb((jt(jb(jisa(jclass(CurrentDisplayableFactory__uget_openGlReadydisplayable(this)), jcid_DemoCanvas))) || jt(jb(jisa(jclass(CurrentDisplayableFactory__uget_openGlReadydisplayable(this)), jcid_AllBinaryGameCanvas)))) || jt(jm_isDefault_1__hO(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))));
             if jexc != 0 { return 0; }
-            if jt(jcond_N91541) {
-                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_SPACE(l_commonSeps)), jm_toString_0(jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this)))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)));
+            if jt(jcond_N91548) {
+                jown_stringMaker = false; PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_SPACE(l_commonSeps)), jm_toString_0(jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this)))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
                 jm_setUsedRunnable_1__hO(this, CurrentDisplayableFactory__uget_runnable(this));
                 if jexc != 0 { return 0; }
             } else {
-                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)));
+                jown_stringMaker = false; PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
                 jm_setUsedRunnable_1__hO(this, NullWaitGameRunnable__s_getInstance_0());
                 if jexc != 0 { return 0; }
@@ -211,7 +212,7 @@ recursive fn CurrentDisplayableFactory__m_getUsedRunnable_0(this: i64) -> i64 {
 recursive fn CurrentDisplayableFactory__m_setUsedRunnable_1__pO(this: i64, p_usedRunnable: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_usedRunnable: i64 = p_usedRunnable;
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this))), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_usedRunnable))), this, CurrentDisplayableFactory__uget_SET_USED_RUNNABLE(this));
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this))), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_usedRunnable))), this, CurrentDisplayableFactory__uget_SET_USED_RUNNABLE(this));
         if jexc != 0 { return 0; }
         CurrentDisplayableFactory__uset_usedRunnable(this, l_usedRunnable);
     return 0;

@@ -55,7 +55,7 @@ recursive fn BaseSoundsFactory__m_init_0(this: i64) -> i64 {
 }
 recursive fn BaseSoundsFactory__m_getSoundInterfaceArray_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        return jr_newArray(0);
+        return jr_newArrayR(0);
     return 0;
 }
 recursive fn BaseSoundsFactory__m_setInitialized_1__pZ(this: i64, p_initialized: i64) -> i64 {

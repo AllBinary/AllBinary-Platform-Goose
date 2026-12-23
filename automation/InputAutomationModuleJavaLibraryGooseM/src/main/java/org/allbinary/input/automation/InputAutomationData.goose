@@ -19,10 +19,10 @@
 var InputAutomationData__sinit: i64 = 0;
 var InputAutomationData__sv_NAME: i64 = 0;
 recursive fn InputAutomationData__sget_NAME() -> i64 { InputAutomationData__clinit(); return InputAutomationData__sv_NAME; }
-recursive fn InputAutomationData__sset_NAME(v: i64) -> i64 { InputAutomationData__clinit(); if jexc != 0 { return 0; } InputAutomationData__sv_NAME = v; return v; }
+recursive fn InputAutomationData__sset_NAME(v: i64) -> i64 { InputAutomationData__clinit(); if jexc != 0 { return 0; } InputAutomationData__sv_NAME = jr_rcSwap(InputAutomationData__sv_NAME, v); return v; }
 var InputAutomationData__sv_INSTALLATION: i64 = 0;
 recursive fn InputAutomationData__sget_INSTALLATION() -> i64 { InputAutomationData__clinit(); return InputAutomationData__sv_INSTALLATION; }
-recursive fn InputAutomationData__sset_INSTALLATION(v: i64) -> i64 { InputAutomationData__clinit(); if jexc != 0 { return 0; } InputAutomationData__sv_INSTALLATION = v; return v; }
+recursive fn InputAutomationData__sset_INSTALLATION(v: i64) -> i64 { InputAutomationData__clinit(); if jexc != 0 { return 0; } InputAutomationData__sv_INSTALLATION = jr_rcSwap(InputAutomationData__sv_INSTALLATION, v); return v; }
 recursive fn InputAutomationData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InputAutomationData__sinit == 2 { return jr_noClassDef("InputAutomationData"); }
@@ -35,8 +35,8 @@ recursive fn InputAutomationData__clinit() -> i64 {
 recursive fn InputAutomationData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    InputAutomationData__sv_NAME = jr_str("INPUT_AUTOMATION");
-    InputAutomationData__sv_INSTALLATION = jr_str("INPUT_AUTOMATION_INSTALLATION");
+    InputAutomationData__sv_NAME = jr_rcSwap(InputAutomationData__sv_NAME, jr_str("INPUT_AUTOMATION"));
+    InputAutomationData__sv_INSTALLATION = jr_rcSwap(InputAutomationData__sv_INSTALLATION, jr_str("INPUT_AUTOMATION_INSTALLATION"));
     return 0;
 }
 recursive fn InputAutomationData__initFields(this: i64) -> i64 {

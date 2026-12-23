@@ -17,6 +17,7 @@
 
 // jclass CssPropertyView extends Object implements DomNodeInterface
 // jfield CssPropertyView commonStrings cssProperty
+// jrefs CssPropertyView commonStrings cssProperty
 var CssPropertyView__sinit: i64 = 0;
 recursive fn CssPropertyView__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass MotionRectanglesResultsFrameCacheable extends Object implements CacheableInterface
 // jfield MotionRectanglesResultsFrameCacheable motionRectangles frame
+// jrefs MotionRectanglesResultsFrameCacheable motionRectangles frame
 var MotionRectanglesResultsFrameCacheable__sinit: i64 = 0;
 recursive fn MotionRectanglesResultsFrameCacheable__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,10 +17,11 @@
 
 // jclass CustomItemUtil extends Object
 // jfield CustomItemUtil CUSTOM_ITEM_ARRAY
+// jrefs CustomItemUtil CUSTOM_ITEM_ARRAY
 var CustomItemUtil__sinit: i64 = 0;
 var CustomItemUtil__sv_instance: i64 = 0;
 recursive fn CustomItemUtil__sget_instance() -> i64 { CustomItemUtil__clinit(); return CustomItemUtil__sv_instance; }
-recursive fn CustomItemUtil__sset_instance(v: i64) -> i64 { CustomItemUtil__clinit(); if jexc != 0 { return 0; } CustomItemUtil__sv_instance = v; return v; }
+recursive fn CustomItemUtil__sset_instance(v: i64) -> i64 { CustomItemUtil__clinit(); if jexc != 0 { return 0; } CustomItemUtil__sv_instance = jr_rcSwap(CustomItemUtil__sv_instance, v); return v; }
 recursive fn CustomItemUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CustomItemUtil__sinit == 2 { return jr_noClassDef("CustomItemUtil"); }
@@ -33,11 +34,11 @@ recursive fn CustomItemUtil__clinit() -> i64 {
 recursive fn CustomItemUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CustomItemUtil__new_0(); if jexc != 0 { return 0; } CustomItemUtil__sv_instance = jv; }
+    if true { let jv: i64 = CustomItemUtil__new_0(); if jexc != 0 { return 0; } CustomItemUtil__sv_instance = jr_rcSwap(CustomItemUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn CustomItemUtil__initFields(this: i64) -> i64 {
-    CustomItemUtil__uset_CUSTOM_ITEM_ARRAY(this, jr_newArray(0));
+    CustomItemUtil__uset_CUSTOM_ITEM_ARRAY(this, jr_newArrayR(0));
     if jexc != 0 { return 0; }
     return 0;
 }

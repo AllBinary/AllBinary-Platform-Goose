@@ -17,10 +17,11 @@
 
 // jclass CapturedBufferedImagesCacheSingleton extends Object
 // jfield CapturedBufferedImagesCacheSingleton logUtil
+// jrefs CapturedBufferedImagesCacheSingleton logUtil
 var CapturedBufferedImagesCacheSingleton__sinit: i64 = 0;
 var CapturedBufferedImagesCacheSingleton__sv_cacheInterface: i64 = 0;
 recursive fn CapturedBufferedImagesCacheSingleton__sget_cacheInterface() -> i64 { CapturedBufferedImagesCacheSingleton__clinit(); return CapturedBufferedImagesCacheSingleton__sv_cacheInterface; }
-recursive fn CapturedBufferedImagesCacheSingleton__sset_cacheInterface(v: i64) -> i64 { CapturedBufferedImagesCacheSingleton__clinit(); if jexc != 0 { return 0; } CapturedBufferedImagesCacheSingleton__sv_cacheInterface = v; return v; }
+recursive fn CapturedBufferedImagesCacheSingleton__sset_cacheInterface(v: i64) -> i64 { CapturedBufferedImagesCacheSingleton__clinit(); if jexc != 0 { return 0; } CapturedBufferedImagesCacheSingleton__sv_cacheInterface = jr_rcSwap(CapturedBufferedImagesCacheSingleton__sv_cacheInterface, v); return v; }
 recursive fn CapturedBufferedImagesCacheSingleton__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CapturedBufferedImagesCacheSingleton__sinit == 2 { return jr_noClassDef("CapturedBufferedImagesCacheSingleton"); }
@@ -33,7 +34,7 @@ recursive fn CapturedBufferedImagesCacheSingleton__clinit() -> i64 {
 recursive fn CapturedBufferedImagesCacheSingleton__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    CapturedBufferedImagesCacheSingleton__sv_cacheInterface = 0;
+    CapturedBufferedImagesCacheSingleton__sv_cacheInterface = jr_rcSwap(CapturedBufferedImagesCacheSingleton__sv_cacheInterface, 0);
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();

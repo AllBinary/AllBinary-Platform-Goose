@@ -17,6 +17,7 @@
 
 // jclass CanvasTreeLabel extends Object
 // jfield CanvasTreeLabel label
+// jrefs CanvasTreeLabel label
 var CanvasTreeLabel__sinit: i64 = 0;
 recursive fn CanvasTreeLabel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -53,6 +54,7 @@ recursive fn CanvasTreeLabel__new_1(p_str: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
+// jnothis CanvasTreeLabel__m_toString_0
 recursive fn CanvasTreeLabel__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return CanvasTreeLabel__uget_label(this);

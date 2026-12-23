@@ -68,7 +68,7 @@ recursive fn TopUBoundBounceAIFactory__m_getInstance_3__pOOO(this: i64, p_hashta
         if jexc != 0 { return 0; }
         var l_rectangle: i64 = Rectangle__new_3(l_point, (ji(ji(jm_getLastWidth_0(l_displayInfo) - l_halfWidth) - jm_getX_0(l_point))), (ji(ji(jm_getLastHeight_0(l_displayInfo) - l_halfHeight) - jm_getY_0(l_point))));
         if jexc != 0 { return 0; }
-        return BoundBounceAI__new_4(l_ownerLayerInterface, l_gameInput, TopULayerBounds__new_1(l_rectangle), ReverseVelocityBoundsVisitor__new_1(l_ownerLayerInterface));
+        return BoundBounceAI__new_4(l_ownerLayerInterface, l_gameInput, jr_dropArg(TopULayerBounds__new_1(l_rectangle)), jr_dropArg(ReverseVelocityBoundsVisitor__new_1(l_ownerLayerInterface)));
     return 0;
 }
 

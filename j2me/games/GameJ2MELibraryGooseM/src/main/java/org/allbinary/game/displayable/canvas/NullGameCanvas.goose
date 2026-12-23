@@ -20,10 +20,10 @@
 var NullGameCanvas__sinit: i64 = 0;
 var NullGameCanvas__sv_instance: i64 = 0;
 recursive fn NullGameCanvas__sget_instance() -> i64 { NullGameCanvas__clinit(); return NullGameCanvas__sv_instance; }
-recursive fn NullGameCanvas__sset_instance(v: i64) -> i64 { NullGameCanvas__clinit(); if jexc != 0 { return 0; } NullGameCanvas__sv_instance = v; return v; }
+recursive fn NullGameCanvas__sset_instance(v: i64) -> i64 { NullGameCanvas__clinit(); if jexc != 0 { return 0; } NullGameCanvas__sv_instance = jr_rcSwap(NullGameCanvas__sv_instance, v); return v; }
 var NullGameCanvas__sv_NO_GAME: i64 = 0;
 recursive fn NullGameCanvas__sget_NO_GAME() -> i64 { NullGameCanvas__clinit(); return NullGameCanvas__sv_NO_GAME; }
-recursive fn NullGameCanvas__sset_NO_GAME(v: i64) -> i64 { NullGameCanvas__clinit(); if jexc != 0 { return 0; } NullGameCanvas__sv_NO_GAME = v; return v; }
+recursive fn NullGameCanvas__sset_NO_GAME(v: i64) -> i64 { NullGameCanvas__clinit(); if jexc != 0 { return 0; } NullGameCanvas__sv_NO_GAME = jr_rcSwap(NullGameCanvas__sv_NO_GAME, v); return v; }
 var NullGameCanvas__sv_TYPE: i64 = 0;
 recursive fn NullGameCanvas__sget_TYPE() -> i64 { NullGameCanvas__clinit(); return NullGameCanvas__sv_TYPE; }
 recursive fn NullGameCanvas__sset_TYPE(v: i64) -> i64 { NullGameCanvas__clinit(); if jexc != 0 { return 0; } NullGameCanvas__sv_TYPE = v; return v; }
@@ -39,8 +39,8 @@ recursive fn NullGameCanvas__clinit() -> i64 {
 recursive fn NullGameCanvas__clinitBody() -> i64 {
     AllBinaryGameCanvas__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } NullGameCanvas__sv_instance = jv; }
-    NullGameCanvas__sv_NO_GAME = jr_str("No Background Game");
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } NullGameCanvas__sv_instance = jr_rcSwap(NullGameCanvas__sv_instance, jv); }
+    NullGameCanvas__sv_NO_GAME = jr_rcSwap(NullGameCanvas__sv_NO_GAME, jr_str("No Background Game"));
     NullGameCanvas__sv_TYPE = 1;
     return 0;
 }

@@ -17,13 +17,14 @@
 
 // jclass AllBinaryPreloaderActivator extends Object implements BundleActivator
 // jfield AllBinaryPreloaderActivator logUtil commonStrings
+// jrefs AllBinaryPreloaderActivator logUtil commonStrings
 var AllBinaryPreloaderActivator__sinit: i64 = 0;
 var AllBinaryPreloaderActivator__sv_context: i64 = 0;
 recursive fn AllBinaryPreloaderActivator__sget_context() -> i64 { AllBinaryPreloaderActivator__clinit(); return AllBinaryPreloaderActivator__sv_context; }
-recursive fn AllBinaryPreloaderActivator__sset_context(v: i64) -> i64 { AllBinaryPreloaderActivator__clinit(); if jexc != 0 { return 0; } AllBinaryPreloaderActivator__sv_context = v; return v; }
+recursive fn AllBinaryPreloaderActivator__sset_context(v: i64) -> i64 { AllBinaryPreloaderActivator__clinit(); if jexc != 0 { return 0; } AllBinaryPreloaderActivator__sv_context = jr_rcSwap(AllBinaryPreloaderActivator__sv_context, v); return v; }
 var AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME: i64 = 0;
 recursive fn AllBinaryPreloaderActivator__sget_CRYPT_REGISTRY_NAME() -> i64 { AllBinaryPreloaderActivator__clinit(); return AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME; }
-recursive fn AllBinaryPreloaderActivator__sset_CRYPT_REGISTRY_NAME(v: i64) -> i64 { AllBinaryPreloaderActivator__clinit(); if jexc != 0 { return 0; } AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME = v; return v; }
+recursive fn AllBinaryPreloaderActivator__sset_CRYPT_REGISTRY_NAME(v: i64) -> i64 { AllBinaryPreloaderActivator__clinit(); if jexc != 0 { return 0; } AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME = jr_rcSwap(AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME, v); return v; }
 recursive fn AllBinaryPreloaderActivator__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AllBinaryPreloaderActivator__sinit == 2 { return jr_noClassDef("AllBinaryPreloaderActivator"); }
@@ -36,7 +37,7 @@ recursive fn AllBinaryPreloaderActivator__clinit() -> i64 {
 recursive fn AllBinaryPreloaderActivator__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME = jr_str("bundle.abcs.logic.system.loader.CryptService");
+    AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME = jr_rcSwap(AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME, jr_str("bundle.abcs.logic.system.loader.CryptService"));
     return 0;
 }
 recursive fn AllBinaryPreloaderActivator__initFields(this: i64) -> i64 {

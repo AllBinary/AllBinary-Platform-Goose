@@ -19,7 +19,7 @@
 var RemoteErrorHighScoresSingletonFactory__sinit: i64 = 0;
 var RemoteErrorHighScoresSingletonFactory__sv_SINGLETON: i64 = 0;
 recursive fn RemoteErrorHighScoresSingletonFactory__sget_SINGLETON() -> i64 { RemoteErrorHighScoresSingletonFactory__clinit(); return RemoteErrorHighScoresSingletonFactory__sv_SINGLETON; }
-recursive fn RemoteErrorHighScoresSingletonFactory__sset_SINGLETON(v: i64) -> i64 { RemoteErrorHighScoresSingletonFactory__clinit(); if jexc != 0 { return 0; } RemoteErrorHighScoresSingletonFactory__sv_SINGLETON = v; return v; }
+recursive fn RemoteErrorHighScoresSingletonFactory__sset_SINGLETON(v: i64) -> i64 { RemoteErrorHighScoresSingletonFactory__clinit(); if jexc != 0 { return 0; } RemoteErrorHighScoresSingletonFactory__sv_SINGLETON = jr_rcSwap(RemoteErrorHighScoresSingletonFactory__sv_SINGLETON, v); return v; }
 recursive fn RemoteErrorHighScoresSingletonFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if RemoteErrorHighScoresSingletonFactory__sinit == 2 { return jr_noClassDef("RemoteErrorHighScoresSingletonFactory"); }
@@ -32,7 +32,7 @@ recursive fn RemoteErrorHighScoresSingletonFactory__clinit() -> i64 {
 recursive fn RemoteErrorHighScoresSingletonFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = HighScores__new_3(jgetf_LOADING(CommonStrings__s_getInstance_0()), jr_str("Remote High Scores Did Not Load"), jgetf_PERIODS(CommonStrings__s_getInstance_0())); if jexc != 0 { return 0; } RemoteErrorHighScoresSingletonFactory__sv_SINGLETON = jv; }
+    if true { let jv: i64 = HighScores__new_3(jgetf_LOADING(CommonStrings__s_getInstance_0()), jr_str("Remote High Scores Did Not Load"), jgetf_PERIODS(CommonStrings__s_getInstance_0())); if jexc != 0 { return 0; } RemoteErrorHighScoresSingletonFactory__sv_SINGLETON = jr_rcSwap(RemoteErrorHighScoresSingletonFactory__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn RemoteErrorHighScoresSingletonFactory__initFields(this: i64) -> i64 {

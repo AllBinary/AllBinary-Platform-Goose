@@ -17,10 +17,11 @@
 
 // jclass CanvasDrawLineString extends Object implements UpdateMyFontInterface
 // jfield CanvasDrawLineString drawStringUtil myFontProcessor x y fontHeight
+// jrefs CanvasDrawLineString drawStringUtil myFontProcessor
 var CanvasDrawLineString__sinit: i64 = 0;
 var CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING: i64 = 0;
 recursive fn CanvasDrawLineString__sget_NULL_CANVAS_DRAW_LINE_STRING() -> i64 { CanvasDrawLineString__clinit(); return CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING; }
-recursive fn CanvasDrawLineString__sset_NULL_CANVAS_DRAW_LINE_STRING(v: i64) -> i64 { CanvasDrawLineString__clinit(); if jexc != 0 { return 0; } CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = v; return v; }
+recursive fn CanvasDrawLineString__sset_NULL_CANVAS_DRAW_LINE_STRING(v: i64) -> i64 { CanvasDrawLineString__clinit(); if jexc != 0 { return 0; } CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = jr_rcSwap(CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING, v); return v; }
 recursive fn CanvasDrawLineString__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CanvasDrawLineString__sinit == 2 { return jr_noClassDef("CanvasDrawLineString"); }
@@ -33,7 +34,7 @@ recursive fn CanvasDrawLineString__clinit() -> i64 {
 recursive fn CanvasDrawLineString__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CanvasDrawLineString__new_2(0, 0); if jexc != 0 { return 0; } CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = jv; }
+    if true { let jv: i64 = CanvasDrawLineString__new_2(0, 0); if jexc != 0 { return 0; } CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = jr_rcSwap(CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING, jv); }
     return 0;
 }
 recursive fn CanvasDrawLineString__initFields(this: i64) -> i64 {

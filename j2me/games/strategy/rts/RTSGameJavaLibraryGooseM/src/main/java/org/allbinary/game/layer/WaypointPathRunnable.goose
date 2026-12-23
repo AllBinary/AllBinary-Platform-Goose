@@ -17,6 +17,7 @@
 
 // jclass WaypointPathRunnable extends WaypointPathRunnableBase
 // jfield WaypointPathRunnable logUtil
+// jrefs WaypointPathRunnable logUtil
 var WaypointPathRunnable__sinit: i64 = 0;
 recursive fn WaypointPathRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }

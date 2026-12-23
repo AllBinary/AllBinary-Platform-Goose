@@ -17,6 +17,7 @@
 
 // jclass LevelHudWidget extends BasicHud implements PaintableInterface
 // jfield LevelHudWidget level maxlevel levelString levelNumberCharArray levelNumberTotalDigits offset primitiveLongUtil
+// jrefs LevelHudWidget levelString levelNumberCharArray primitiveLongUtil
 var LevelHudWidget__sinit: i64 = 0;
 recursive fn LevelHudWidget__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -57,7 +58,7 @@ recursive fn LevelHudWidget__init_3(this: i64, p_maxlevel: i64, p_location: i64,
         if jexc != 0 { return 0; }
         LevelHudWidget__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(1000));
         if jexc != 0 { return 0; }
-        var l_LEVEL: i64 = jr_str("Lv ");
+        var l_LEVEL: i64 = jr_str("Lv "); defer jr_free(l_LEVEL);
         LevelHudWidget__uset_levelString(this, jm_toCharArray_0(l_LEVEL));
         if jexc != 0 { return 0; }
         LevelHudWidget__uset_maxlevel(this, l_maxlevel);

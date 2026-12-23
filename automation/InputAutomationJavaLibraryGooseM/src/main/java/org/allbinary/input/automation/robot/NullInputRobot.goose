@@ -17,13 +17,14 @@
 
 // jclass NullInputRobot extends AbstractInputRobot implements InputRobotInterface
 // jfield NullInputRobot logUtil
+// jrefs NullInputRobot logUtil
 var NullInputRobot__sinit: i64 = 0;
 var NullInputRobot__sv_LIBRARY_NAME: i64 = 0;
 recursive fn NullInputRobot__sget_LIBRARY_NAME() -> i64 { NullInputRobot__clinit(); return NullInputRobot__sv_LIBRARY_NAME; }
-recursive fn NullInputRobot__sset_LIBRARY_NAME(v: i64) -> i64 { NullInputRobot__clinit(); if jexc != 0 { return 0; } NullInputRobot__sv_LIBRARY_NAME = v; return v; }
+recursive fn NullInputRobot__sset_LIBRARY_NAME(v: i64) -> i64 { NullInputRobot__clinit(); if jexc != 0 { return 0; } NullInputRobot__sv_LIBRARY_NAME = jr_rcSwap(NullInputRobot__sv_LIBRARY_NAME, v); return v; }
 var NullInputRobot__sv_NAME: i64 = 0;
 recursive fn NullInputRobot__sget_NAME() -> i64 { NullInputRobot__clinit(); return NullInputRobot__sv_NAME; }
-recursive fn NullInputRobot__sset_NAME(v: i64) -> i64 { NullInputRobot__clinit(); if jexc != 0 { return 0; } NullInputRobot__sv_NAME = v; return v; }
+recursive fn NullInputRobot__sset_NAME(v: i64) -> i64 { NullInputRobot__clinit(); if jexc != 0 { return 0; } NullInputRobot__sv_NAME = jr_rcSwap(NullInputRobot__sv_NAME, v); return v; }
 recursive fn NullInputRobot__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NullInputRobot__sinit == 2 { return jr_noClassDef("NullInputRobot"); }
@@ -36,8 +37,8 @@ recursive fn NullInputRobot__clinit() -> i64 {
 recursive fn NullInputRobot__clinitBody() -> i64 {
     AbstractInputRobot__clinit();
     if jexc != 0 { return 0; }
-    NullInputRobot__sv_LIBRARY_NAME = jr_str("null");
-    NullInputRobot__sv_NAME = jr_str("NULL");
+    NullInputRobot__sv_LIBRARY_NAME = jr_rcSwap(NullInputRobot__sv_LIBRARY_NAME, jr_str("null"));
+    NullInputRobot__sv_NAME = jr_rcSwap(NullInputRobot__sv_NAME, jr_str("NULL"));
     return 0;
 }
 recursive fn NullInputRobot__initFields(this: i64) -> i64 {
@@ -79,14 +80,14 @@ recursive fn NullInputRobot__m_getMousePoint_0(this: i64) -> i64 {
 recursive fn NullInputRobot__m_keyPress_1__pO(this: i64, p_keycode: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_keycode: i64 = p_keycode;
-        jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str("KeyCode: "), jr_strOf(l_keycode)), this, jr_str("keyPress"));
+        jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "KeyCode: "), l_keycode))), this, jr_str("keyPress"));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullInputRobot__m_keyRelease_1__pO(this: i64, p_keycode: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_keycode: i64 = p_keycode;
-        jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str("KeyCode: "), jr_strOf(l_keycode)), this, jr_str("keyRelease"));
+        jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "KeyCode: "), l_keycode))), this, jr_str("keyRelease"));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -94,21 +95,21 @@ recursive fn NullInputRobot__m_mouseMove_2__pOO(this: i64, p_x: i64, p_y: i64) -
     if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str("X: "), jr_strOf(l_x)), jr_str(" Y: ")), jr_strOf(l_y)), this, jr_str("mouseMove"));
+        jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cbO(jr_cbA(jr_cb(), "X: "), l_x), " Y: "), l_y))), this, jr_str("mouseMove"));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullInputRobot__m_mousePress_1__pO(this: i64, p_buttons: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_buttons: i64 = p_buttons;
-        jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str("Buttons: "), jr_strOf(l_buttons)), this, jr_str("mousePress"));
+        jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Buttons: "), l_buttons))), this, jr_str("mousePress"));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullInputRobot__m_mouseRelease_1__pO(this: i64, p_buttons: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_buttons: i64 = p_buttons;
-        jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str("Buttons: "), jr_strOf(l_buttons)), this, jr_str("mouseRelease"));
+        jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Buttons: "), l_buttons))), this, jr_str("mouseRelease"));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -155,6 +156,8 @@ recursive fn NullInputRobot__m_setAutoWaitForIdle_1__pZ(this: i64, p_isOn: i64) 
     var l_isOn: i64 = p_isOn;
     return 0;
 }
+// jfreshret NullInputRobot__m_toString_0
+// jnothis NullInputRobot__m_toString_0
 recursive fn NullInputRobot__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return jr_str("DirectXWindowsInputRobot");

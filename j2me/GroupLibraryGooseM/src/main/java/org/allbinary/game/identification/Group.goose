@@ -17,6 +17,7 @@
 
 // jclass Group extends Object implements GroupInterface
 // jfield Group name teamId string
+// jrefs Group name string
 var Group__sinit: i64 = 0;
 recursive fn Group__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -71,17 +72,17 @@ recursive fn Group__m_setName_1__pS(this: i64, p_name: i64) -> i64 {
         Group__uset_name(this, l_name);
         var l_groupCommonFactory: i64 = GroupCommonFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jgetf_GROUP_NAME_LABEL(l_groupCommonFactory));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_GROUP_NAME_LABEL(l_groupCommonFactory));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, Group__uget_name(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, Group__uget_name(this));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jgetf_ID_LABEL(l_groupCommonFactory));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_ID_LABEL(l_groupCommonFactory));
         if jexc != 0 { return 0; }
-        jm_appendshort_1__hI(l_stringBuffer, Group__uget_teamId(this));
+        jown_stringBuffer = false; jm_appendshort_1__hI(l_stringBuffer, Group__uget_teamId(this));
         if jexc != 0 { return 0; }
-        Group__uset_string(this, jm_toString_0(l_stringBuffer));
+        jown_stringBuffer = false; Group__uset_string(this, jm_toString_0(l_stringBuffer));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -90,6 +91,7 @@ recursive fn Group__m_getGroupId_0(this: i64) -> i64 {
         return Group__uget_teamId(this);
     return 0;
 }
+// jnothis Group__m_toString_0
 recursive fn Group__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return Group__uget_string(this);

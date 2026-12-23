@@ -17,6 +17,7 @@
 
 // jclass HealthIncludingLifeBar extends Paintable implements HealthListenerInterface
 // jfield HealthIncludingLifeBar animationInterface life healthInterface allbinaryLayer
+// jrefs HealthIncludingLifeBar animationInterface life healthInterface allbinaryLayer
 var HealthIncludingLifeBar__sinit: i64 = 0;
 recursive fn HealthIncludingLifeBar__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -43,7 +44,7 @@ recursive fn HealthIncludingLifeBar__s_createHealthIncludingLifeBar_5__pOOOII(p_
     var l_healthInterface: i64 = p_healthInterface;
     var l_location: i64 = p_location;
     var l_direction: i64 = p_direction;
-        return HealthIncludingLifeBar__new_5(l_layerInterface, l_life, l_healthInterface, HealthBarTwodAnimation__new_2(l_layerInterface, l_location), l_direction);
+        return HealthIncludingLifeBar__new_5(l_layerInterface, l_life, l_healthInterface, jr_dropArg(HealthBarTwodAnimation__new_2(l_layerInterface, l_location)), l_direction);
     return 0;
 }
 recursive fn HealthIncludingLifeBar__init_5(this: i64, p_layerInterface: i64, p_life: i64, p_healthInterface: i64, p_animationInterface: i64, p_direction: i64) -> i64 {

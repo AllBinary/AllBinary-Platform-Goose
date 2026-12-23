@@ -17,6 +17,7 @@
 
 // jclass StoreFrontHelper extends TagHelper
 // jfield StoreFrontHelper storeFrontInterface currentLocation currentHomeLocation
+// jrefs StoreFrontHelper storeFrontInterface currentLocation currentHomeLocation
 var StoreFrontHelper__sinit: i64 = 0;
 recursive fn StoreFrontHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -48,9 +49,9 @@ recursive fn StoreFrontHelper__init_2(this: i64, p_hashMap: i64, p_pageContext: 
         if jt(jb(l_storeName != 0)) {
             StoreFrontHelper__uset_storeFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(l_storeName));
             if jexc != 0 { return 0; }
-            StoreFrontHelper__uset_currentLocation(this, jm_all_1__hS(Replace__new_2(jgetf_SPACE(CommonSeps__s_getInstance_0()), jr_str("%20")), jr_concat(jm_getCurrentHostName_0(StoreFrontHelper__uget_storeFrontInterface(this)), jm_getCurrentHostNamePath_0(StoreFrontHelper__uget_storeFrontInterface(this)))));
+            StoreFrontHelper__uset_currentLocation(this, jm_all_1__hS(jr_dropArg(Replace__new_2(jgetf_SPACE(CommonSeps__s_getInstance_0()), jr_str("%20"))), jr_cbE(jr_cbS(jr_cbS(jr_cb(), jm_getCurrentHostName_0(StoreFrontHelper__uget_storeFrontInterface(this))), jm_getCurrentHostNamePath_0(StoreFrontHelper__uget_storeFrontInterface(this))))));
             if jexc != 0 { return 0; }
-            StoreFrontHelper__uset_currentHomeLocation(this, jm_all_1__hS(Replace__new_2(jgetf_SPACE(CommonSeps__s_getInstance_0()), jr_str("%20")), jr_concat(jm_getCurrentHomeHostName_0(StoreFrontHelper__uget_storeFrontInterface(this)), jm_getCurrentHomeHostNamePath_0(StoreFrontHelper__uget_storeFrontInterface(this)))));
+            StoreFrontHelper__uset_currentHomeLocation(this, jm_all_1__hS(jr_dropArg(Replace__new_2(jgetf_SPACE(CommonSeps__s_getInstance_0()), jr_str("%20"))), jr_cbE(jr_cbS(jr_cbS(jr_cb(), jm_getCurrentHomeHostName_0(StoreFrontHelper__uget_storeFrontInterface(this))), jm_getCurrentHomeHostNamePath_0(StoreFrontHelper__uget_storeFrontInterface(this))))));
             if jexc != 0 { return 0; }
         } else {
             var l_stringUtil: i64 = StringUtil__s_getInstance_0();

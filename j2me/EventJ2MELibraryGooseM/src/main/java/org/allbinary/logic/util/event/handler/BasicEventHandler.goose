@@ -17,6 +17,7 @@
 
 // jclass BasicEventHandler extends Object implements BasicEventHandlerInterface
 // jfield BasicEventHandler logUtil commonStrings eventStrings eventListenerInterfaceList
+// jrefs BasicEventHandler logUtil commonStrings eventStrings eventListenerInterfaceList
 var BasicEventHandler__sinit: i64 = 0;
 recursive fn BasicEventHandler__clinit() -> i64 {
     if jexc != 0 { return 0; }

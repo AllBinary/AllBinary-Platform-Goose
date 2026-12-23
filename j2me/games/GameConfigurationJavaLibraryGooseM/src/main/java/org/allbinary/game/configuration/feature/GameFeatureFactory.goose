@@ -17,10 +17,11 @@
 
 // jclass GameFeatureFactory extends Object
 // jfield GameFeatureFactory SOUND MUSIC SCREEN_SHAKE POST_IMAGE_LOADING_MODIFICATION HEALTH_BARS DAMAGE_FLOATERS GAME_INPUT_LAYER_PROCESSOR ARTIFICIAL_INTELLEGENCE_PROCESSOR COLLIDABLE_INTERFACE_LAYER_PROCESSOR TICKABLE_LAYER_PROCESSOR CHEATING DROPPED_ITEMS DROPPED_ITEMS_FROM_DEATH TEST_DESTROYED_LAYER_PROCESSOR COLLISIONS_WITH_SOURCE COLLISIONS_FORCED_TWO_DIMENSIONAL
+// jrefs GameFeatureFactory SOUND MUSIC SCREEN_SHAKE POST_IMAGE_LOADING_MODIFICATION HEALTH_BARS DAMAGE_FLOATERS GAME_INPUT_LAYER_PROCESSOR ARTIFICIAL_INTELLEGENCE_PROCESSOR COLLIDABLE_INTERFACE_LAYER_PROCESSOR TICKABLE_LAYER_PROCESSOR CHEATING DROPPED_ITEMS DROPPED_ITEMS_FROM_DEATH TEST_DESTROYED_LAYER_PROCESSOR COLLISIONS_WITH_SOURCE COLLISIONS_FORCED_TWO_DIMENSIONAL
 var GameFeatureFactory__sinit: i64 = 0;
 var GameFeatureFactory__sv_instance: i64 = 0;
 recursive fn GameFeatureFactory__sget_instance() -> i64 { GameFeatureFactory__clinit(); return GameFeatureFactory__sv_instance; }
-recursive fn GameFeatureFactory__sset_instance(v: i64) -> i64 { GameFeatureFactory__clinit(); if jexc != 0 { return 0; } GameFeatureFactory__sv_instance = v; return v; }
+recursive fn GameFeatureFactory__sset_instance(v: i64) -> i64 { GameFeatureFactory__clinit(); if jexc != 0 { return 0; } GameFeatureFactory__sv_instance = jr_rcSwap(GameFeatureFactory__sv_instance, v); return v; }
 recursive fn GameFeatureFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameFeatureFactory__sinit == 2 { return jr_noClassDef("GameFeatureFactory"); }
@@ -33,7 +34,7 @@ recursive fn GameFeatureFactory__clinit() -> i64 {
 recursive fn GameFeatureFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GameFeatureFactory__new_0(); if jexc != 0 { return 0; } GameFeatureFactory__sv_instance = jv; }
+    if true { let jv: i64 = GameFeatureFactory__new_0(); if jexc != 0 { return 0; } GameFeatureFactory__sv_instance = jr_rcSwap(GameFeatureFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn GameFeatureFactory__initFields(this: i64) -> i64 {

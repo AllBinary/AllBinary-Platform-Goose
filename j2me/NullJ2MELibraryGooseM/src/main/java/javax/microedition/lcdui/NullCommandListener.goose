@@ -5,7 +5,7 @@
 var NullCommandListener__sinit: i64 = 0;
 var NullCommandListener__sv_NULL_COMMAND_LISTENER: i64 = 0;
 recursive fn NullCommandListener__sget_NULL_COMMAND_LISTENER() -> i64 { NullCommandListener__clinit(); return NullCommandListener__sv_NULL_COMMAND_LISTENER; }
-recursive fn NullCommandListener__sset_NULL_COMMAND_LISTENER(v: i64) -> i64 { NullCommandListener__clinit(); if jexc != 0 { return 0; } NullCommandListener__sv_NULL_COMMAND_LISTENER = v; return v; }
+recursive fn NullCommandListener__sset_NULL_COMMAND_LISTENER(v: i64) -> i64 { NullCommandListener__clinit(); if jexc != 0 { return 0; } NullCommandListener__sv_NULL_COMMAND_LISTENER = jr_rcSwap(NullCommandListener__sv_NULL_COMMAND_LISTENER, v); return v; }
 recursive fn NullCommandListener__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NullCommandListener__sinit == 2 { return jr_noClassDef("NullCommandListener"); }
@@ -18,7 +18,7 @@ recursive fn NullCommandListener__clinit() -> i64 {
 recursive fn NullCommandListener__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = NullCommandListener__new_0(); if jexc != 0 { return 0; } NullCommandListener__sv_NULL_COMMAND_LISTENER = jv; }
+    if true { let jv: i64 = NullCommandListener__new_0(); if jexc != 0 { return 0; } NullCommandListener__sv_NULL_COMMAND_LISTENER = jr_rcSwap(NullCommandListener__sv_NULL_COMMAND_LISTENER, jv); }
     return 0;
 }
 recursive fn NullCommandListener__initFields(this: i64) -> i64 {

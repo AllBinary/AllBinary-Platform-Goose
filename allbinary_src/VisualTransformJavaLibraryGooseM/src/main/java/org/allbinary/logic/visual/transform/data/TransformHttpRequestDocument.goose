@@ -17,13 +17,14 @@
 
 // jclass TransformHttpRequestDocument extends Object implements TransformDocumentInterface
 // jfield TransformHttpRequestDocument logUtil commonStrings baseNode document
+// jrefs TransformHttpRequestDocument logUtil commonStrings baseNode document
 var TransformHttpRequestDocument__sinit: i64 = 0;
 var TransformHttpRequestDocument__sv_language: i64 = 0;
 recursive fn TransformHttpRequestDocument__sget_language() -> i64 { TransformHttpRequestDocument__clinit(); return TransformHttpRequestDocument__sv_language; }
-recursive fn TransformHttpRequestDocument__sset_language(v: i64) -> i64 { TransformHttpRequestDocument__clinit(); if jexc != 0 { return 0; } TransformHttpRequestDocument__sv_language = v; return v; }
+recursive fn TransformHttpRequestDocument__sset_language(v: i64) -> i64 { TransformHttpRequestDocument__clinit(); if jexc != 0 { return 0; } TransformHttpRequestDocument__sv_language = jr_rcSwap(TransformHttpRequestDocument__sv_language, v); return v; }
 var TransformHttpRequestDocument__sv_local: i64 = 0;
 recursive fn TransformHttpRequestDocument__sget_local() -> i64 { TransformHttpRequestDocument__clinit(); return TransformHttpRequestDocument__sv_local; }
-recursive fn TransformHttpRequestDocument__sset_local(v: i64) -> i64 { TransformHttpRequestDocument__clinit(); if jexc != 0 { return 0; } TransformHttpRequestDocument__sv_local = v; return v; }
+recursive fn TransformHttpRequestDocument__sset_local(v: i64) -> i64 { TransformHttpRequestDocument__clinit(); if jexc != 0 { return 0; } TransformHttpRequestDocument__sv_local = jr_rcSwap(TransformHttpRequestDocument__sv_local, v); return v; }
 recursive fn TransformHttpRequestDocument__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TransformHttpRequestDocument__sinit == 2 { return jr_noClassDef("TransformHttpRequestDocument"); }
@@ -36,8 +37,8 @@ recursive fn TransformHttpRequestDocument__clinit() -> i64 {
 recursive fn TransformHttpRequestDocument__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    TransformHttpRequestDocument__sv_language = jr_str("en");
-    TransformHttpRequestDocument__sv_local = jr_str("US");
+    TransformHttpRequestDocument__sv_language = jr_rcSwap(TransformHttpRequestDocument__sv_language, jr_str("en"));
+    TransformHttpRequestDocument__sv_local = jr_rcSwap(TransformHttpRequestDocument__sv_local, jr_str("US"));
     return 0;
 }
 recursive fn TransformHttpRequestDocument__initFields(this: i64) -> i64 {

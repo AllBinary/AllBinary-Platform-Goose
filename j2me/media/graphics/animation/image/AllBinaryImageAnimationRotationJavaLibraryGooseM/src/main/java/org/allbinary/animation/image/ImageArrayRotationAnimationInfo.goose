@@ -17,6 +17,7 @@
 
 // jclass ImageArrayRotationAnimationInfo extends Object
 // jfield ImageArrayRotationAnimationInfo imageArray angleIncrement totalAngle dx dy
+// jrefs ImageArrayRotationAnimationInfo imageArray
 var ImageArrayRotationAnimationInfo__sinit: i64 = 0;
 recursive fn ImageArrayRotationAnimationInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }

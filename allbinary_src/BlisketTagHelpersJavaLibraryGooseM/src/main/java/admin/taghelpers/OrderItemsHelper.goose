@@ -17,6 +17,7 @@
 
 // jclass OrderItemsHelper extends BasicTable
 // jfield OrderItemsHelper logUtil portion
+// jrefs OrderItemsHelper logUtil portion
 var OrderItemsHelper__sinit: i64 = 0;
 recursive fn OrderItemsHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

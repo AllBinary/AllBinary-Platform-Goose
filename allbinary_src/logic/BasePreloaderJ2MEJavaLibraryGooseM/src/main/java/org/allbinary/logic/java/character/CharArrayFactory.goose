@@ -17,10 +17,11 @@
 
 // jclass CharArrayFactory extends Object
 // jfield CharArrayFactory zeroCharArray
+// jrefs CharArrayFactory zeroCharArray
 var CharArrayFactory__sinit: i64 = 0;
 var CharArrayFactory__sv_instance: i64 = 0;
 recursive fn CharArrayFactory__sget_instance() -> i64 { CharArrayFactory__clinit(); return CharArrayFactory__sv_instance; }
-recursive fn CharArrayFactory__sset_instance(v: i64) -> i64 { CharArrayFactory__clinit(); if jexc != 0 { return 0; } CharArrayFactory__sv_instance = v; return v; }
+recursive fn CharArrayFactory__sset_instance(v: i64) -> i64 { CharArrayFactory__clinit(); if jexc != 0 { return 0; } CharArrayFactory__sv_instance = jr_rcSwap(CharArrayFactory__sv_instance, v); return v; }
 recursive fn CharArrayFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CharArrayFactory__sinit == 2 { return jr_noClassDef("CharArrayFactory"); }
@@ -33,7 +34,7 @@ recursive fn CharArrayFactory__clinit() -> i64 {
 recursive fn CharArrayFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CharArrayFactory__new_0(); if jexc != 0 { return 0; } CharArrayFactory__sv_instance = jv; }
+    if true { let jv: i64 = CharArrayFactory__new_0(); if jexc != 0 { return 0; } CharArrayFactory__sv_instance = jr_rcSwap(CharArrayFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn CharArrayFactory__initFields(this: i64) -> i64 {

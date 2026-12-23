@@ -17,10 +17,11 @@
 
 // jclass IconLayer extends AllBinaryLayer
 // jfield IconLayer animationInterface
+// jrefs IconLayer animationInterface
 var IconLayer__sinit: i64 = 0;
 var IconLayer__sv_NULL_ICON_LAYER: i64 = 0;
 recursive fn IconLayer__sget_NULL_ICON_LAYER() -> i64 { IconLayer__clinit(); return IconLayer__sv_NULL_ICON_LAYER; }
-recursive fn IconLayer__sset_NULL_ICON_LAYER(v: i64) -> i64 { IconLayer__clinit(); if jexc != 0 { return 0; } IconLayer__sv_NULL_ICON_LAYER = v; return v; }
+recursive fn IconLayer__sset_NULL_ICON_LAYER(v: i64) -> i64 { IconLayer__clinit(); if jexc != 0 { return 0; } IconLayer__sv_NULL_ICON_LAYER = jr_rcSwap(IconLayer__sv_NULL_ICON_LAYER, v); return v; }
 recursive fn IconLayer__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if IconLayer__sinit == 2 { return jr_noClassDef("IconLayer"); }
@@ -33,7 +34,7 @@ recursive fn IconLayer__clinit() -> i64 {
 recursive fn IconLayer__clinitBody() -> i64 {
     AllBinaryLayer__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = IconLayer__new_3(jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0), 0, 0); if jexc != 0 { return 0; } IconLayer__sv_NULL_ICON_LAYER = jv; }
+    if true { let jv: i64 = IconLayer__new_3(jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0), 0, 0); if jexc != 0 { return 0; } IconLayer__sv_NULL_ICON_LAYER = jr_rcSwap(IconLayer__sv_NULL_ICON_LAYER, jv); }
     return 0;
 }
 recursive fn IconLayer__initFields(this: i64) -> i64 {
@@ -44,7 +45,7 @@ recursive fn IconLayer__init_3(this: i64, p_animationInterface: i64, p_width: i6
     var l_animationInterface: i64 = p_animationInterface;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
-        AllBinaryLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), l_width, l_height), ViewPosition__s_getInstanceD_0());
+        AllBinaryLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), l_width, l_height), jr_dropArg(ViewPosition__s_getInstanceD_0()));
         if jexc != 0 { return 0; }
         IconLayer__initFields(this);
         if jexc != 0 { return 0; }

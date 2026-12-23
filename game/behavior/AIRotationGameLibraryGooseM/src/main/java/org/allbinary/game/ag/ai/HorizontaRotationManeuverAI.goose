@@ -17,6 +17,7 @@
 
 // jclass HorizontaRotationManeuverAI extends BasicAI implements ArtificialIntelligenceTransitionInterface
 // jfield HorizontaRotationManeuverAI circularIndexUtil currentSpeedDivisor rotationAnimationInterface baseVelocityInterface velocityInterface
+// jrefs HorizontaRotationManeuverAI circularIndexUtil rotationAnimationInterface baseVelocityInterface velocityInterface
 var HorizontaRotationManeuverAI__sinit: i64 = 0;
 recursive fn HorizontaRotationManeuverAI__clinit() -> i64 {
     if jexc != 0 { return 0; }

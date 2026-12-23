@@ -19,10 +19,10 @@
 var BasicTextEmailHelperFactory__sinit: i64 = 0;
 var BasicTextEmailHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn BasicTextEmailHelperFactory__sget_CLASSNAME() -> i64 { BasicTextEmailHelperFactory__clinit(); return BasicTextEmailHelperFactory__sv_CLASSNAME; }
-recursive fn BasicTextEmailHelperFactory__sset_CLASSNAME(v: i64) -> i64 { BasicTextEmailHelperFactory__clinit(); if jexc != 0 { return 0; } BasicTextEmailHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn BasicTextEmailHelperFactory__sset_CLASSNAME(v: i64) -> i64 { BasicTextEmailHelperFactory__clinit(); if jexc != 0 { return 0; } BasicTextEmailHelperFactory__sv_CLASSNAME = jr_rcSwap(BasicTextEmailHelperFactory__sv_CLASSNAME, v); return v; }
 var BasicTextEmailHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn BasicTextEmailHelperFactory__sget_FACTORYNAME() -> i64 { BasicTextEmailHelperFactory__clinit(); return BasicTextEmailHelperFactory__sv_FACTORYNAME; }
-recursive fn BasicTextEmailHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { BasicTextEmailHelperFactory__clinit(); if jexc != 0 { return 0; } BasicTextEmailHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn BasicTextEmailHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { BasicTextEmailHelperFactory__clinit(); if jexc != 0 { return 0; } BasicTextEmailHelperFactory__sv_FACTORYNAME = jr_rcSwap(BasicTextEmailHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn BasicTextEmailHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicTextEmailHelperFactory__sinit == 2 { return jr_noClassDef("BasicTextEmailHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn BasicTextEmailHelperFactory__clinit() -> i64 {
 recursive fn BasicTextEmailHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    BasicTextEmailHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.BasicTextEmailHelper");
-    BasicTextEmailHelperFactory__sv_FACTORYNAME = jr_str("BasicTextEmailHelperFactory");
+    BasicTextEmailHelperFactory__sv_CLASSNAME = jr_rcSwap(BasicTextEmailHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.BasicTextEmailHelper"));
+    BasicTextEmailHelperFactory__sv_FACTORYNAME = jr_rcSwap(BasicTextEmailHelperFactory__sv_FACTORYNAME, jr_str("BasicTextEmailHelperFactory"));
     return 0;
 }
 recursive fn BasicTextEmailHelperFactory__initFields(this: i64) -> i64 {

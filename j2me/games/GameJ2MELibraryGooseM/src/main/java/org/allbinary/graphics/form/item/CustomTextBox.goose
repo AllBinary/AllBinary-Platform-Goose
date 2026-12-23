@@ -17,6 +17,7 @@
 
 // jclass CustomTextBox extends GameCommandCanvas implements RawKeyEventListener
 // jfield CustomTextBox textFieldItem inputFactory
+// jrefs CustomTextBox textFieldItem inputFactory
 var CustomTextBox__sinit: i64 = 0;
 recursive fn CustomTextBox__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -53,7 +54,7 @@ recursive fn CustomTextBox__init_8(this: i64, p_cmdListener: i64, p_label: i64, 
         if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_textFieldItem: i64 = ABTextFieldItem__new_10(this, TextItemVisitor__new_0(), jgetf_EMPTY_STRING(l_stringUtil), jgetf_EMPTY_STRING(l_stringUtil), l_maxSize, 0, jgetf_EMPTY_STRING(l_stringUtil), l_font, l_backgroundBasicColor, l_foregroundBasicColor);
+        var l_textFieldItem: i64 = ABTextFieldItem__new_10(this, jr_dropArg(TextItemVisitor__new_0()), jgetf_EMPTY_STRING(l_stringUtil), jgetf_EMPTY_STRING(l_stringUtil), l_maxSize, 0, jgetf_EMPTY_STRING(l_stringUtil), l_font, l_backgroundBasicColor, l_foregroundBasicColor);
         if jexc != 0 { return 0; }
         jm_setString_1__hS(l_textFieldItem, l_text);
         if jexc != 0 { return 0; }
@@ -79,7 +80,7 @@ recursive fn CustomTextBox__m_onEventRaw_3__pIIZ(this: i64, p_keyCode: i64, p_de
     var l_keyCode: i64 = p_keyCode;
     var l_deviceId: i64 = p_deviceId;
     var l_repeated: i64 = p_repeated;
-        jm_putF_3__hSOS(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(CustomTextBox__uget_commonStrings(this))), l_keyCode)), this, jr_str("onEvent"));
+        jm_putF_3__hSOS(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_START(CustomTextBox__uget_commonStrings(this))), l_keyCode)), this, jr_str("onEvent"));
         if jexc != 0 { return 0; }
         jm_keyPressedByDevice_2__hII(this, l_keyCode, l_deviceId);
         if jexc != 0 { return 0; }
@@ -111,15 +112,15 @@ recursive fn CustomTextBox__m_keyPressedByDevice_2__pII(this: i64, p_keyCode: i6
     var l_keyCode: i64 = p_keyCode;
     var l_deviceId: i64 = p_deviceId;
         loop {
-            jm_putF_3__hSOS(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)));
+            jm_putF_3__hSOS(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)));
             if jexc != 0 { break; }
             var l_platformKeyFactory: i64 = PlatformKeyFactory__s_getInstance_0();
             if jexc != 0 { break; }
             var l_input: i64 = jm_getInstanceById_1__hI(CustomTextBox__uget_inputFactory(this), l_keyCode);
             if jexc != 0 { break; }
-            let jcond_N84981: i64 = jm_isSubmission_1__hO(l_platformKeyFactory, l_input);
+            let jcond_N84984: i64 = jm_isSubmission_1__hO(l_platformKeyFactory, l_input);
             if jexc != 0 { break; }
-            if jt(jcond_N84981) {
+            if jt(jcond_N84984) {
                 jm_submit_0(this);
                 if jexc != 0 { break; }
             } else {
@@ -152,9 +153,9 @@ recursive fn CustomTextBox__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setColor_1__hI(l_graphics, CustomTextBox__uget_foregroundColor(this));
         if jexc != 0 { return 0; }
-        let jcond_N85534: i64 = jnot(J2MEUtil__s_isJ2ME_0());
+        let jcond_N85537: i64 = jnot(J2MEUtil__s_isJ2ME_0());
         if jexc != 0 { return 0; }
-        if jt(jcond_N85534) {
+        if jt(jcond_N85537) {
             jm_drawString_4__hSIII(l_graphics, jm_getTitle_0(this), 8, 1, 0);
             if jexc != 0 { return 0; }
         }

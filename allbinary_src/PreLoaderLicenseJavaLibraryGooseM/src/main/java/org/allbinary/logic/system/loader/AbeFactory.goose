@@ -17,10 +17,11 @@
 
 // jclass AbeFactory extends Object
 // jfield AbeFactory logUtil useCustomLoader
+// jrefs AbeFactory logUtil
 var AbeFactory__sinit: i64 = 0;
 var AbeFactory__sv_instance: i64 = 0;
 recursive fn AbeFactory__sget_instance() -> i64 { AbeFactory__clinit(); return AbeFactory__sv_instance; }
-recursive fn AbeFactory__sset_instance(v: i64) -> i64 { AbeFactory__clinit(); if jexc != 0 { return 0; } AbeFactory__sv_instance = v; return v; }
+recursive fn AbeFactory__sset_instance(v: i64) -> i64 { AbeFactory__clinit(); if jexc != 0 { return 0; } AbeFactory__sv_instance = jr_rcSwap(AbeFactory__sv_instance, v); return v; }
 recursive fn AbeFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AbeFactory__sinit == 2 { return jr_noClassDef("AbeFactory"); }
@@ -33,7 +34,7 @@ recursive fn AbeFactory__clinit() -> i64 {
 recursive fn AbeFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AbeFactory__new_0(); if jexc != 0 { return 0; } AbeFactory__sv_instance = jv; }
+    if true { let jv: i64 = AbeFactory__new_0(); if jexc != 0 { return 0; } AbeFactory__sv_instance = jr_rcSwap(AbeFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn AbeFactory__initFields(this: i64) -> i64 {
@@ -78,7 +79,7 @@ recursive fn AbeFactory__m_getInstance_2__pOS(this: i64, p_abeClientInformation:
             let jcond_N69594: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
             if jt(jcond_N69594) {
-                jm_put_4__hSOSO(AbeFactory__uget_logUtil(this), jr_concat(jr_str("Failure for: "), l_className), this, jr_str("getInstance(classname)"), l_e);
+                jm_put_4__hSOSO(AbeFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Failure for: "), l_className))), this, jr_str("getInstance(classname)"), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);
@@ -87,10 +88,10 @@ recursive fn AbeFactory__m_getInstance_2__pOS(this: i64, p_abeClientInformation:
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N69774: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N69775: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N69774) {
-                jm_put_4__hSOSO(AbeFactory__uget_logUtil(this), jr_concat(jr_str("Failure for: "), l_className), this, jr_str("getInstance(classname)"), l_e);
+            if jt(jcond_N69775) {
+                jm_put_4__hSOSO(AbeFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Failure for: "), l_className))), this, jr_str("getInstance(classname)"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;
@@ -128,9 +129,9 @@ recursive fn AbeFactory__m_getInstance_4__pOSAA(this: i64, p_abeClientInformatio
         if jexc != 0 && (jr_catch(jcid_LicensingException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N70586: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70588: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70586) {
+            if jt(jcond_N70588) {
                 var l_stringBuffer: i64 = StringMaker__new_0();
                 if jexc != 0 { return 0; }
                 jm_append_1__hS(l_stringBuffer, jr_str("Failure for: "));
@@ -150,9 +151,9 @@ recursive fn AbeFactory__m_getInstance_4__pOSAA(this: i64, p_abeClientInformatio
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71018: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71020: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71018) {
+            if jt(jcond_N71020) {
                 var l_stringBuffer: i64 = StringMaker__new_0();
                 if jexc != 0 { return 0; }
                 jm_append_1__hS(l_stringBuffer, jr_str("Failure for: "));
@@ -194,10 +195,10 @@ recursive fn AbeFactory__m_getClass_2__pOS(this: i64, p_abeClientInformation: i6
         if jexc != 0 && (jr_catch(jcid_LicensingException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71933: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71935: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71933) {
-                jm_put_4__hSOSO(AbeFactory__uget_logUtil(this), jr_concat(jr_str("Failure for: "), l_className), this, jr_str("getClass(className)"), l_e);
+            if jt(jcond_N71935) {
+                jm_put_4__hSOSO(AbeFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Failure for: "), l_className))), this, jr_str("getClass(className)"), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);
@@ -206,10 +207,10 @@ recursive fn AbeFactory__m_getClass_2__pOS(this: i64, p_abeClientInformation: i6
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N72113: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72116: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72113) {
-                jm_put_4__hSOSO(AbeFactory__uget_logUtil(this), jr_concat(jr_str("Failure for: "), l_className), this, jr_str("getClass(className)"), l_e);
+            if jt(jcond_N72116) {
+                jm_put_4__hSOSO(AbeFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Failure for: "), l_className))), this, jr_str("getClass(className)"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;

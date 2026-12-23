@@ -17,10 +17,11 @@
 
 // jclass AndroidSystemProperties extends Object
 // jfield AndroidSystemProperties commonStrings
+// jrefs AndroidSystemProperties commonStrings
 var AndroidSystemProperties__sinit: i64 = 0;
 var AndroidSystemProperties__sv_SINGLETON: i64 = 0;
 recursive fn AndroidSystemProperties__sget_SINGLETON() -> i64 { AndroidSystemProperties__clinit(); return AndroidSystemProperties__sv_SINGLETON; }
-recursive fn AndroidSystemProperties__sset_SINGLETON(v: i64) -> i64 { AndroidSystemProperties__clinit(); if jexc != 0 { return 0; } AndroidSystemProperties__sv_SINGLETON = v; return v; }
+recursive fn AndroidSystemProperties__sset_SINGLETON(v: i64) -> i64 { AndroidSystemProperties__clinit(); if jexc != 0 { return 0; } AndroidSystemProperties__sv_SINGLETON = jr_rcSwap(AndroidSystemProperties__sv_SINGLETON, v); return v; }
 recursive fn AndroidSystemProperties__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AndroidSystemProperties__sinit == 2 { return jr_noClassDef("AndroidSystemProperties"); }
@@ -33,7 +34,7 @@ recursive fn AndroidSystemProperties__clinit() -> i64 {
 recursive fn AndroidSystemProperties__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AndroidSystemProperties__new_1(jm_getContext_0(ResourceUtil__s_getInstance_0())); if jexc != 0 { return 0; } AndroidSystemProperties__sv_SINGLETON = jv; }
+    if true { let jv: i64 = AndroidSystemProperties__new_1(jm_getContext_0(ResourceUtil__s_getInstance_0())); if jexc != 0 { return 0; } AndroidSystemProperties__sv_SINGLETON = jr_rcSwap(AndroidSystemProperties__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn AndroidSystemProperties__initFields(this: i64) -> i64 {

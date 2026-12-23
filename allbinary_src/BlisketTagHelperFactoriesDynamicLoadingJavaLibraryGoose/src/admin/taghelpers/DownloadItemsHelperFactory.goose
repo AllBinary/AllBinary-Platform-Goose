@@ -19,10 +19,10 @@
 var DownloadItemsHelperFactory__sinit: i64 = 0;
 var DownloadItemsHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn DownloadItemsHelperFactory__sget_CLASSNAME() -> i64 { DownloadItemsHelperFactory__clinit(); return DownloadItemsHelperFactory__sv_CLASSNAME; }
-recursive fn DownloadItemsHelperFactory__sset_CLASSNAME(v: i64) -> i64 { DownloadItemsHelperFactory__clinit(); if jexc != 0 { return 0; } DownloadItemsHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn DownloadItemsHelperFactory__sset_CLASSNAME(v: i64) -> i64 { DownloadItemsHelperFactory__clinit(); if jexc != 0 { return 0; } DownloadItemsHelperFactory__sv_CLASSNAME = jr_rcSwap(DownloadItemsHelperFactory__sv_CLASSNAME, v); return v; }
 var DownloadItemsHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn DownloadItemsHelperFactory__sget_FACTORYNAME() -> i64 { DownloadItemsHelperFactory__clinit(); return DownloadItemsHelperFactory__sv_FACTORYNAME; }
-recursive fn DownloadItemsHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { DownloadItemsHelperFactory__clinit(); if jexc != 0 { return 0; } DownloadItemsHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn DownloadItemsHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { DownloadItemsHelperFactory__clinit(); if jexc != 0 { return 0; } DownloadItemsHelperFactory__sv_FACTORYNAME = jr_rcSwap(DownloadItemsHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn DownloadItemsHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if DownloadItemsHelperFactory__sinit == 2 { return jr_noClassDef("DownloadItemsHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn DownloadItemsHelperFactory__clinit() -> i64 {
 recursive fn DownloadItemsHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    DownloadItemsHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.DownloadItemsHelper");
-    DownloadItemsHelperFactory__sv_FACTORYNAME = jr_str("DownloadItemsHelperFactory");
+    DownloadItemsHelperFactory__sv_CLASSNAME = jr_rcSwap(DownloadItemsHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.DownloadItemsHelper"));
+    DownloadItemsHelperFactory__sv_FACTORYNAME = jr_rcSwap(DownloadItemsHelperFactory__sv_FACTORYNAME, jr_str("DownloadItemsHelperFactory"));
     return 0;
 }
 recursive fn DownloadItemsHelperFactory__initFields(this: i64) -> i64 {

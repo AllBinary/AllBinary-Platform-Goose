@@ -59,7 +59,7 @@ recursive fn InventoryTag__m_doStartTag_0(this: i64) -> i64 {
                 let jcond_N67760: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N67760) {
-                    jthrow(Exception__new_1(jr_concat(jr_str("No Such View Command: "), jm_getCommand_0(this))));
+                    jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "No Such View Command: "), jm_getCommand_0(this)))));
                     if jexc != 0 { break; }
                 } else {
                 let jcond_N67820: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT(InventoryTag__uget_commonStrings(this))) == 0);
@@ -102,7 +102,7 @@ recursive fn InventoryTag__m_doStartTag_0(this: i64) -> i64 {
                     jm_setObjectFile_1__hS(this, jr_str("views.admin.inventory.UpdateFileValidationView"));
                     if jexc != 0 { break; }
                 } else {
-                    jthrow(Exception__new_1(jr_concat(jr_str("No Such View Command: "), jm_getCommand_0(this))));
+                    jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "No Such View Command: "), jm_getCommand_0(this)))));
                     if jexc != 0 { break; }
                 }
                 }

@@ -17,6 +17,7 @@
 
 // jclass WorkFlowRequestHelper extends ModifyTable
 // jfield WorkFlowRequestHelper logUtil abeClientInformation workFlowInterface
+// jrefs WorkFlowRequestHelper logUtil abeClientInformation workFlowInterface
 var WorkFlowRequestHelper__sinit: i64 = 0;
 recursive fn WorkFlowRequestHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -66,7 +67,7 @@ recursive fn WorkFlowRequestHelper__m_delete_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_delete_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), jm_getName_0(WorkFlowRequestHelper__uget_workFlowInterface(this)), jgetf_EMPTY_STRING(l_stringUtil));
             if jexc != 0 { break; }
-            var l_success: i64 = jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Successfully Removed the workflow with "), jgetf_NAME(WorkFlowData__s_getInstance_0())), jr_str("= ")), jm_getName_0(WorkFlowRequestHelper__uget_workFlowInterface(this))), jr_str(" from "));
+            var l_success: i64 = jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Successfully Removed the workflow with "), jgetf_NAME(WorkFlowData__s_getInstance_0())), "= "), jm_getName_0(WorkFlowRequestHelper__uget_workFlowInterface(this))), " from "));
             if jexc != 0 { break; }
             let jcond_N70755: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
@@ -81,7 +82,7 @@ recursive fn WorkFlowRequestHelper__m_delete_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             loop {
-                var l_error: i64 = jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Failed to remove workflow with "), jgetf_NAME(WorkFlowData__s_getInstance_0())), jr_str("= ")), jm_getName_0(WorkFlowRequestHelper__uget_workFlowInterface(this))), jr_str(" from "));
+                var l_error: i64 = jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Failed to remove workflow with "), jgetf_NAME(WorkFlowData__s_getInstance_0())), "= "), jm_getName_0(WorkFlowRequestHelper__uget_workFlowInterface(this))), " from "));
                 if jexc != 0 { break; }
                 let jcond_N71036: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }

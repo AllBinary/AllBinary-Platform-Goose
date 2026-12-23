@@ -17,6 +17,7 @@
 
 // jclass LineAnimation extends Animation implements ColorCompositeInterface PositionInterface
 // jfield LineAnimation newLine tempLine line
+// jrefs LineAnimation newLine tempLine line
 var LineAnimation__sinit: i64 = 0;
 recursive fn LineAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

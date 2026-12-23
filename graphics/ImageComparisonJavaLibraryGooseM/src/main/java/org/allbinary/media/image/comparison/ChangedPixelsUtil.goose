@@ -31,7 +31,7 @@ recursive fn ChangedPixelsUtil__sget_SCAN_SIZE() -> i64 { ChangedPixelsUtil__cli
 recursive fn ChangedPixelsUtil__sset_SCAN_SIZE(v: i64) -> i64 { ChangedPixelsUtil__clinit(); if jexc != 0 { return 0; } ChangedPixelsUtil__sv_SCAN_SIZE = v; return v; }
 var ChangedPixelsUtil__sv_CLEAR_INT_ARRAY: i64 = 0;
 recursive fn ChangedPixelsUtil__sget_CLEAR_INT_ARRAY() -> i64 { ChangedPixelsUtil__clinit(); return ChangedPixelsUtil__sv_CLEAR_INT_ARRAY; }
-recursive fn ChangedPixelsUtil__sset_CLEAR_INT_ARRAY(v: i64) -> i64 { ChangedPixelsUtil__clinit(); if jexc != 0 { return 0; } ChangedPixelsUtil__sv_CLEAR_INT_ARRAY = v; return v; }
+recursive fn ChangedPixelsUtil__sset_CLEAR_INT_ARRAY(v: i64) -> i64 { ChangedPixelsUtil__clinit(); if jexc != 0 { return 0; } ChangedPixelsUtil__sv_CLEAR_INT_ARRAY = jr_rcSwap(ChangedPixelsUtil__sv_CLEAR_INT_ARRAY, v); return v; }
 recursive fn ChangedPixelsUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ChangedPixelsUtil__sinit == 2 { return jr_noClassDef("ChangedPixelsUtil"); }
@@ -48,7 +48,7 @@ recursive fn ChangedPixelsUtil__clinitBody() -> i64 {
     ChangedPixelsUtil__sv_START_Y = 0;
     ChangedPixelsUtil__sv_OFFSET = 0;
     ChangedPixelsUtil__sv_SCAN_SIZE = 0;
-    if true { let jv: i64 = jr_newArray(ji(1800 * 1600)); if jexc != 0 { return 0; } ChangedPixelsUtil__sv_CLEAR_INT_ARRAY = jv; }
+    if true { let jv: i64 = jr_newArray(ji(1800 * 1600)); if jexc != 0 { return 0; } ChangedPixelsUtil__sv_CLEAR_INT_ARRAY = jr_rcSwap(ChangedPixelsUtil__sv_CLEAR_INT_ARRAY, jv); }
     return 0;
 }
 recursive fn ChangedPixelsUtil__initFields(this: i64) -> i64 {
@@ -77,7 +77,7 @@ recursive fn ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO(p_image
         var l_bufferedImageCacheables: i64 = 0;
         var l_originalBufferedImage: i64 = jr_aget(jm_getBufferedImages_0(l_imageComparisonInfo), 0);
         if jexc != 0 { return 0; }
-        jasg(l_bufferedImageCacheables, jr_newArray(2));
+        jasg(l_bufferedImageCacheables, jr_newArrayR(2));
         if jexc != 0 { return 0; }
         var l_bufferedImageInfo: i64 = BufferedImageInfoFactory__s_getInstance_3__hIII(jgetf_imageWidth(l_imageComparisonInfo), jgetf_imageHeight(l_imageComparisonInfo), jm_getType_0(l_originalBufferedImage));
         if jexc != 0 { return 0; }

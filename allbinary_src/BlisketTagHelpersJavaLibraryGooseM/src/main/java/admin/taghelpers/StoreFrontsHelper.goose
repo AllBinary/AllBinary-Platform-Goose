@@ -17,13 +17,14 @@
 
 // jclass StoreFrontsHelper extends BasicTable
 // jfield StoreFrontsHelper logUtil portion commonPhoneStrings
+// jrefs StoreFrontsHelper logUtil portion commonPhoneStrings
 var StoreFrontsHelper__sinit: i64 = 0;
 var StoreFrontsHelper__sv_CLASS: i64 = 0;
 recursive fn StoreFrontsHelper__sget_CLASS() -> i64 { StoreFrontsHelper__clinit(); return StoreFrontsHelper__sv_CLASS; }
-recursive fn StoreFrontsHelper__sset_CLASS(v: i64) -> i64 { StoreFrontsHelper__clinit(); if jexc != 0 { return 0; } StoreFrontsHelper__sv_CLASS = v; return v; }
+recursive fn StoreFrontsHelper__sset_CLASS(v: i64) -> i64 { StoreFrontsHelper__clinit(); if jexc != 0 { return 0; } StoreFrontsHelper__sv_CLASS = jr_rcSwap(StoreFrontsHelper__sv_CLASS, v); return v; }
 var StoreFrontsHelper__sv_TEXT: i64 = 0;
 recursive fn StoreFrontsHelper__sget_TEXT() -> i64 { StoreFrontsHelper__clinit(); return StoreFrontsHelper__sv_TEXT; }
-recursive fn StoreFrontsHelper__sset_TEXT(v: i64) -> i64 { StoreFrontsHelper__clinit(); if jexc != 0 { return 0; } StoreFrontsHelper__sv_TEXT = v; return v; }
+recursive fn StoreFrontsHelper__sset_TEXT(v: i64) -> i64 { StoreFrontsHelper__clinit(); if jexc != 0 { return 0; } StoreFrontsHelper__sv_TEXT = jr_rcSwap(StoreFrontsHelper__sv_TEXT, v); return v; }
 recursive fn StoreFrontsHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if StoreFrontsHelper__sinit == 2 { return jr_noClassDef("StoreFrontsHelper"); }
@@ -36,8 +37,8 @@ recursive fn StoreFrontsHelper__clinit() -> i64 {
 recursive fn StoreFrontsHelper__clinitBody() -> i64 {
     BasicTable__clinit();
     if jexc != 0 { return 0; }
-    StoreFrontsHelper__sv_CLASS = jr_str("class");
-    StoreFrontsHelper__sv_TEXT = jr_str("text");
+    StoreFrontsHelper__sv_CLASS = jr_rcSwap(StoreFrontsHelper__sv_CLASS, jr_str("class"));
+    StoreFrontsHelper__sv_TEXT = jr_rcSwap(StoreFrontsHelper__sv_TEXT, jr_str("text"));
     return 0;
 }
 recursive fn StoreFrontsHelper__initFields(this: i64) -> i64 {
@@ -192,33 +193,33 @@ recursive fn StoreFrontsHelper__m_generateSelect_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_storeNamesVector: i64 = jm_getStoreFrontNames_0(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            var l_storeSelect: i64 = HtmlSelect__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_ONE(StoreFrontsHelper__uget_commonPhoneStrings(this)), jgetf_SELECTSTORENAME(StoreFrontData__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+            var l_storeSelect: i64 = HtmlSelect__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_ONE(StoreFrontsHelper__uget_commonPhoneStrings(this)), jgetf_SELECTSTORENAME(StoreFrontData__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())); var jown_storeSelect: bool = true; defer jr_freeIf(l_storeSelect, jown_storeSelect);
             if jexc != 0 { break; }
-            jm_addAttribute_2__hSS(l_storeSelect, StoreFrontsHelper__sget_CLASS(), StoreFrontsHelper__sget_TEXT());
+            jown_storeSelect = false; jm_addAttribute_2__hSS(l_storeSelect, StoreFrontsHelper__sget_CLASS(), StoreFrontsHelper__sget_TEXT());
             if jexc != 0 { break; }
             var l_size: i64 = jm_size_0(l_storeNamesVector);
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N73340 = true;
+                var jfirst_N73343 = true;
                 loop {
-                    if !jfirst_N73340 {
+                    if !jfirst_N73343 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N73340 = false;
+                    jfirst_N73343 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_storeName: i64 = jm_get_1__hI(l_storeNamesVector, l_index);
                 if jexc != 0 { break; }
-                jm_addOption_1__hS(l_storeSelect, l_storeName);
+                jown_storeSelect = false; jm_addOption_1__hS(l_storeSelect, l_storeName);
                 if jexc != 0 { break; }
                 }
             }
             if jexc != 0 { break; }
-            jasg(l_success, jr_concat(l_success, jr_strOf(l_storeSelect)));
+            jown_storeSelect = false; jasg(l_success, jr_cbE(jr_cbO(jr_cbS(jr_cb(), l_success), l_storeSelect)));
             if jexc != 0 { break; }
-            let jcond_N73562: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73567: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N73562) {
+            if jt(jcond_N73567) {
                 jm_putF_3__hSOS(StoreFrontsHelper__uget_logUtil(this), l_success, this, jr_str("generateSelect()"));
                 if jexc != 0 { break; }
             }
@@ -229,9 +230,9 @@ recursive fn StoreFrontsHelper__m_generateSelect_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to generate storefronts select");
-            let jcond_N73739: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73744: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73739) {
+            if jt(jcond_N73744) {
                 jm_put_4__hSOSO(StoreFrontsHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsHelper__uget_commonStrings(this)), this, jr_str("generateSelect()"), l_e);
                 if jexc != 0 { return 0; }
             }

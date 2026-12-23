@@ -17,6 +17,7 @@
 
 // jclass AllBinaryVisualDebugVibration extends AllBinaryVibrationME implements UpdateMyFontInterface
 // jfield AllBinaryVisualDebugVibration displayInfoSingleton timeDelayHelper VIBRATING myFontProcessor anchor width
+// jrefs AllBinaryVisualDebugVibration displayInfoSingleton timeDelayHelper VIBRATING myFontProcessor
 var AllBinaryVisualDebugVibration__sinit: i64 = 0;
 recursive fn AllBinaryVisualDebugVibration__clinit() -> i64 {
     if jexc != 0 { return 0; }

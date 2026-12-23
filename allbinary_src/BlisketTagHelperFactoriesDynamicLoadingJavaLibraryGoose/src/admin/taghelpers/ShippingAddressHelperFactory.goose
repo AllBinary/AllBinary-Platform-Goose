@@ -19,10 +19,10 @@
 var ShippingAddressHelperFactory__sinit: i64 = 0;
 var ShippingAddressHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn ShippingAddressHelperFactory__sget_CLASSNAME() -> i64 { ShippingAddressHelperFactory__clinit(); return ShippingAddressHelperFactory__sv_CLASSNAME; }
-recursive fn ShippingAddressHelperFactory__sset_CLASSNAME(v: i64) -> i64 { ShippingAddressHelperFactory__clinit(); if jexc != 0 { return 0; } ShippingAddressHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn ShippingAddressHelperFactory__sset_CLASSNAME(v: i64) -> i64 { ShippingAddressHelperFactory__clinit(); if jexc != 0 { return 0; } ShippingAddressHelperFactory__sv_CLASSNAME = jr_rcSwap(ShippingAddressHelperFactory__sv_CLASSNAME, v); return v; }
 var ShippingAddressHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn ShippingAddressHelperFactory__sget_FACTORYNAME() -> i64 { ShippingAddressHelperFactory__clinit(); return ShippingAddressHelperFactory__sv_FACTORYNAME; }
-recursive fn ShippingAddressHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { ShippingAddressHelperFactory__clinit(); if jexc != 0 { return 0; } ShippingAddressHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn ShippingAddressHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { ShippingAddressHelperFactory__clinit(); if jexc != 0 { return 0; } ShippingAddressHelperFactory__sv_FACTORYNAME = jr_rcSwap(ShippingAddressHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn ShippingAddressHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ShippingAddressHelperFactory__sinit == 2 { return jr_noClassDef("ShippingAddressHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn ShippingAddressHelperFactory__clinit() -> i64 {
 recursive fn ShippingAddressHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    ShippingAddressHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.ShippingAddressHelper");
-    ShippingAddressHelperFactory__sv_FACTORYNAME = jr_str("ShippingAddressHelperFactory");
+    ShippingAddressHelperFactory__sv_CLASSNAME = jr_rcSwap(ShippingAddressHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.ShippingAddressHelper"));
+    ShippingAddressHelperFactory__sv_FACTORYNAME = jr_rcSwap(ShippingAddressHelperFactory__sv_FACTORYNAME, jr_str("ShippingAddressHelperFactory"));
     return 0;
 }
 recursive fn ShippingAddressHelperFactory__initFields(this: i64) -> i64 {

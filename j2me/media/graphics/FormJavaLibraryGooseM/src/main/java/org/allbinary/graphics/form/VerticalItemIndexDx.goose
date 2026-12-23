@@ -17,6 +17,7 @@
 
 // jclass VerticalItemIndexDx extends ItemIndexDx
 // jfield VerticalItemIndexDx scrollCurrentSelectionForm
+// jrefs VerticalItemIndexDx scrollCurrentSelectionForm
 var VerticalItemIndexDx__sinit: i64 = 0;
 recursive fn VerticalItemIndexDx__clinit() -> i64 {
     if jexc != 0 { return 0; }

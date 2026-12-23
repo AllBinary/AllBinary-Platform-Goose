@@ -20,7 +20,7 @@
 var GPoint__sinit: i64 = 0;
 var GPoint__sv_POINT_LABEL: i64 = 0;
 recursive fn GPoint__sget_POINT_LABEL() -> i64 { GPoint__clinit(); return GPoint__sv_POINT_LABEL; }
-recursive fn GPoint__sset_POINT_LABEL(v: i64) -> i64 { GPoint__clinit(); if jexc != 0 { return 0; } GPoint__sv_POINT_LABEL = v; return v; }
+recursive fn GPoint__sset_POINT_LABEL(v: i64) -> i64 { GPoint__clinit(); if jexc != 0 { return 0; } GPoint__sv_POINT_LABEL = jr_rcSwap(GPoint__sv_POINT_LABEL, v); return v; }
 recursive fn GPoint__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GPoint__sinit == 2 { return jr_noClassDef("GPoint"); }
@@ -33,7 +33,7 @@ recursive fn GPoint__clinit() -> i64 {
 recursive fn GPoint__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    GPoint__sv_POINT_LABEL = jr_str("Point: ");
+    GPoint__sv_POINT_LABEL = jr_rcSwap(GPoint__sv_POINT_LABEL, jr_str("Point: "));
     return 0;
 }
 recursive fn GPoint__initFields(this: i64) -> i64 {

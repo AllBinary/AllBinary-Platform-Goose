@@ -17,6 +17,7 @@
 
 // jclass VectorRotationAnimationInterfaceFactory extends Object implements AnimationInterfaceFactoryInterface
 // jfield VectorRotationAnimationInterfaceFactory currentPoints basicColor animationBehaviorFactory
+// jrefs VectorRotationAnimationInterfaceFactory currentPoints basicColor animationBehaviorFactory
 var VectorRotationAnimationInterfaceFactory__sinit: i64 = 0;
 recursive fn VectorRotationAnimationInterfaceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass ThemeValidation extends Object implements ThemeInterface ValidationInterface DomNodeInterface CompositeTransformInfoInterface
 // jfield ThemeValidation logUtil commonStrings transformInfoInterface styleValidationInterface themeName themePreviewImageName webAppAbPath categoryAbPath fileAbPath
+// jrefs ThemeValidation logUtil commonStrings transformInfoInterface styleValidationInterface themeName themePreviewImageName webAppAbPath categoryAbPath fileAbPath
 var ThemeValidation__sinit: i64 = 0;
 recursive fn ThemeValidation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -92,21 +93,21 @@ recursive fn ThemeValidation__init_2(this: i64, p_transformInfoInterface: i64, p
         let jcond_N75667: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N75667) {
-            var l_stringBuffer: i64 = StringMaker__new_0();
+            var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jr_str("CategoryThemePath: "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("CategoryThemePath: "));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_categoryThemeAbPath));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_0(l_categoryThemeAbPath));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jr_str(" & CategoryPath: "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" & CategoryPath: "));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_0(ThemeValidation__uget_categoryAbPath(this)));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_0(ThemeValidation__uget_categoryAbPath(this)));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jr_str(" & ThemeName: "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" & ThemeName: "));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, ThemeValidation__uget_themeName(this));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, ThemeValidation__uget_themeName(this));
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(ThemeValidation__uget_logUtil(this), jr_str("Http Request Constructor"), this, jm_toString_0(l_stringBuffer));
+            jown_stringBuffer = false; jm_putF_3__hSOS(ThemeValidation__uget_logUtil(this), jr_str("Http Request Constructor"), this, jm_toString_0(l_stringBuffer));
             if jexc != 0 { return 0; }
         }
         jm_init_0(this);
@@ -174,7 +175,7 @@ recursive fn ThemeValidation__m_init_0(this: i64) -> i64 {
 recursive fn ThemeValidation__m_init_1__pO(this: i64, p_storeThemeCategoryInterface: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_storeThemeCategoryInterface: i64 = p_storeThemeCategoryInterface;
-        ThemeValidation__uset_fileAbPath(this, AbPath__new_2(jr_concat(jm_toString_0(jm_getRootFilePath_0(l_storeThemeCategoryInterface)), jm_toString_0(ThemeValidation__uget_categoryAbPath(this))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+        ThemeValidation__uset_fileAbPath(this, AbPath__new_2(jr_cbE(jr_cbS(jr_cbS(jr_cb(), jm_toString_0(jm_getRootFilePath_0(l_storeThemeCategoryInterface))), jm_toString_0(ThemeValidation__uget_categoryAbPath(this)))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
         if jexc != 0 { return 0; }
         ThemeValidation__uset_webAppAbPath(this, jm_getWebAppPath_0(l_storeThemeCategoryInterface));
         if jexc != 0 { return 0; }
@@ -197,7 +198,7 @@ recursive fn ThemeValidation__m_getPreviewImageName_0(this: i64) -> i64 {
 }
 recursive fn ThemeValidation__m_getPreviewImagePath_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        return jr_concat(jm_toString_0(ThemeValidation__uget_webAppAbPath(this)), jm_toString_0(ThemeValidation__uget_categoryAbPath(this)));
+        return jr_cbE(jr_cbS(jr_cbS(jr_cb(), jm_toString_0(ThemeValidation__uget_webAppAbPath(this))), jm_toString_0(ThemeValidation__uget_categoryAbPath(this))));
     return 0;
 }
 recursive fn ThemeValidation__m_getPath_0(this: i64) -> i64 {
@@ -208,11 +209,11 @@ recursive fn ThemeValidation__m_getPath_0(this: i64) -> i64 {
 recursive fn ThemeValidation__m_getCssStyleValidation_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         if jt(jb(ThemeValidation__uget_styleValidationInterface(this) == 0)) {
-            var l_cssStyleFileAbPath: i64 = AbPath__new_2(jm_toString_0(ThemeValidation__uget_fileAbPath(this)), jr_concat(jr_concat(ThemeValidation__uget_themeName(this), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0())));
+            var l_cssStyleFileAbPath: i64 = AbPath__new_2(jm_toString_0(ThemeValidation__uget_fileAbPath(this)), jr_cbE(jr_cbS(jr_cbS(jr_cbS(jr_cb(), ThemeValidation__uget_themeName(this)), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0()))));
             if jexc != 0 { return 0; }
-            var l_cryptFileReader: i64 = CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(CategoryData__s_getInstance_0()));
+            var l_cryptFileReader: i64 = CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(CategoryData__s_getInstance_0())); var jown_cryptFileReader: bool = true; defer jr_freeIf(l_cryptFileReader, jown_cryptFileReader);
             if jexc != 0 { return 0; }
-            var l_document: i64 = DomDocumentHelper__s_create_1__hS__xString(jm_get_1__hO(l_cryptFileReader, l_cssStyleFileAbPath));
+            jown_cryptFileReader = false; var l_document: i64 = DomDocumentHelper__s_create_1__hS__xString(jm_get_1__hO(l_cryptFileReader, l_cssStyleFileAbPath));
             if jexc != 0 { return 0; }
             ThemeValidation__uset_styleValidationInterface(this, CssStyleValidation__new_1(l_document));
             if jexc != 0 { return 0; }
@@ -224,31 +225,31 @@ recursive fn ThemeValidation__m_isValid_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
             var l_isValid: i64 = Boolean__s_valueOf_1(1);
-            let jcond_N78218: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78230: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N78218) {
+            if jt(jcond_N78230) {
                 jm_putF_3__hSOS(ThemeValidation__uget_logUtil(this), jgetf_START(ThemeValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(ThemeValidation__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
-            let jcond_N78370: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), jm_toString_0(ThemeValidation__uget_categoryAbPath(this)), AbSqlData__sget_MINSTRING(), AbSqlData__sget_MAXSTRING()));
+            let jcond_N78382: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), jm_toString_0(ThemeValidation__uget_categoryAbPath(this)), AbSqlData__sget_MINSTRING(), AbSqlData__sget_MAXSTRING()));
             if jexc != 0 { break; }
-            if jt(jcond_N78370) {
+            if jt(jcond_N78382) {
                 l_isValid = Boolean__s_valueOf_1(0);
             }
-            let jcond_N78515: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), ThemeValidation__uget_themeName(this), AbSqlData__sget_MINSTRING(), AbSqlData__sget_MAXSTRING()));
+            let jcond_N78527: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), ThemeValidation__uget_themeName(this), AbSqlData__sget_MINSTRING(), AbSqlData__sget_MAXSTRING()));
             if jexc != 0 { break; }
-            if jt(jcond_N78515) {
+            if jt(jcond_N78527) {
                 l_isValid = Boolean__s_valueOf_1(0);
             }
-            let jcond_N78649: i64 = jnot(jm_booleanValue_0(jm_isValid_0(jm_getCssStyleValidation_0(this))));
+            let jcond_N78661: i64 = jnot(jm_booleanValue_0(jm_isValid_0(jm_getCssStyleValidation_0(this))));
             if jexc != 0 { break; }
-            if jt(jcond_N78649) {
+            if jt(jcond_N78661) {
                 l_isValid = Boolean__s_valueOf_1(0);
             }
-            let jcond_N78739: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78751: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N78739) {
-                jm_putF_3__hSOS(ThemeValidation__uget_logUtil(this), jr_concat(jr_str("End: "), jr_strOf(l_isValid)), this, jgetf_IS_VALID(ThemeValidation__uget_commonStrings(this)));
+            if jt(jcond_N78751) {
+                jm_putF_3__hSOS(ThemeValidation__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "End: "), l_isValid))), this, jgetf_IS_VALID(ThemeValidation__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
             return l_isValid;
@@ -257,9 +258,9 @@ recursive fn ThemeValidation__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N78915: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78928: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N78915) {
+            if jt(jcond_N78928) {
                 jm_put_4__hSOSO(ThemeValidation__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(ThemeValidation__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -281,9 +282,9 @@ recursive fn ThemeValidation__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N79252: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N79265: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N79252) {
+            if jt(jcond_N79265) {
                 jm_put_4__hSOSO(ThemeValidation__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }

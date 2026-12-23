@@ -17,6 +17,7 @@
 
 // jclass ProgressRunnable extends ARunnable
 // jfield ProgressRunnable midletActivity progressCanvas
+// jrefs ProgressRunnable midletActivity progressCanvas
 var ProgressRunnable__sinit: i64 = 0;
 recursive fn ProgressRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }

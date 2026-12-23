@@ -17,6 +17,7 @@
 
 // jclass InsertThemeValidationView extends ThemeCustomizerView implements ValidationComponentInterface
 // jfield InsertThemeValidationView logUtil requestHashMap
+// jrefs InsertThemeValidationView logUtil requestHashMap
 var InsertThemeValidationView__sinit: i64 = 0;
 recursive fn InsertThemeValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

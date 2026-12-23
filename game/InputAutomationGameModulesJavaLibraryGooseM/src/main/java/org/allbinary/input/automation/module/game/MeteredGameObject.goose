@@ -17,6 +17,7 @@
 
 // jclass MeteredGameObject extends Object implements MeteredGameObjectInterface
 // jfield MeteredGameObject ratios good dropping minX maxX y size RATIOS_LABEL IS_GOOD_LABEL IS_DROPPPING_LABEL
+// jrefs MeteredGameObject ratios minX maxX y size RATIOS_LABEL IS_GOOD_LABEL IS_DROPPPING_LABEL
 var MeteredGameObject__sinit: i64 = 0;
 recursive fn MeteredGameObject__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -50,7 +51,7 @@ recursive fn MeteredGameObject__init_4(this: i64, p_bufferedImage: i64, p_minX: 
     if jexc != 0 { return 0; }
     MeteredGameObject__initFields(this);
     if jexc != 0 { return 0; }
-        jm_setRatios_1__hA(this, jr_newArray(jr_alen(l_bufferedImage)));
+        jm_setRatios_1__hA(this, jr_newArrayR(jr_alen(l_bufferedImage)));
         if jexc != 0 { return 0; }
         jm_setMinX_1__hO(this, l_minX);
         if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass UnitGameInputProcessor extends GameInputProcessor
 // jfield UnitGameInputProcessor unitLayer
+// jrefs UnitGameInputProcessor unitLayer
 var UnitGameInputProcessor__sinit: i64 = 0;
 recursive fn UnitGameInputProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

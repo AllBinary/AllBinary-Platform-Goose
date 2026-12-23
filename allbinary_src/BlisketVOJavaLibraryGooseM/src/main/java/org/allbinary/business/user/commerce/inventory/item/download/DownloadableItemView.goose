@@ -17,6 +17,7 @@
 
 // jclass DownloadableItemView extends Object implements DomNodeInterface
 // jfield DownloadableItemView logUtil commonStrings downloadableItem
+// jrefs DownloadableItemView logUtil commonStrings downloadableItem
 var DownloadableItemView__sinit: i64 = 0;
 recursive fn DownloadableItemView__clinit() -> i64 {
     if jexc != 0 { return 0; }

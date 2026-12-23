@@ -20,7 +20,7 @@
 var BasicDecimal__sinit: i64 = 0;
 var BasicDecimal__sv_ZERO_BIGDECIMAL: i64 = 0;
 recursive fn BasicDecimal__sget_ZERO_BIGDECIMAL() -> i64 { BasicDecimal__clinit(); return BasicDecimal__sv_ZERO_BIGDECIMAL; }
-recursive fn BasicDecimal__sset_ZERO_BIGDECIMAL(v: i64) -> i64 { BasicDecimal__clinit(); if jexc != 0 { return 0; } BasicDecimal__sv_ZERO_BIGDECIMAL = v; return v; }
+recursive fn BasicDecimal__sset_ZERO_BIGDECIMAL(v: i64) -> i64 { BasicDecimal__clinit(); if jexc != 0 { return 0; } BasicDecimal__sv_ZERO_BIGDECIMAL = jr_rcSwap(BasicDecimal__sv_ZERO_BIGDECIMAL, v); return v; }
 recursive fn BasicDecimal__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicDecimal__sinit == 2 { return jr_noClassDef("BasicDecimal"); }
@@ -33,7 +33,7 @@ recursive fn BasicDecimal__clinit() -> i64 {
 recursive fn BasicDecimal__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicDecimal__new_1(0); if jexc != 0 { return 0; } BasicDecimal__sv_ZERO_BIGDECIMAL = jv; }
+    if true { let jv: i64 = BasicDecimal__new_1(0); if jexc != 0 { return 0; } BasicDecimal__sv_ZERO_BIGDECIMAL = jr_rcSwap(BasicDecimal__sv_ZERO_BIGDECIMAL, jv); }
     return 0;
 }
 recursive fn BasicDecimal__initFields(this: i64) -> i64 {
@@ -213,6 +213,7 @@ recursive fn BasicDecimal__m_getScaled_0(this: i64) -> i64 {
         return BasicDecimal__uget_scaled(this);
     return 0;
 }
+// jnothis BasicDecimal__m_toString_0
 recursive fn BasicDecimal__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return jr_strOfLong(BasicDecimal__uget_units(this));

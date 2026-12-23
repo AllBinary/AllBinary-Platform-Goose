@@ -17,6 +17,7 @@
 
 // jclass PositionWidget extends BasicHud
 // jfield PositionWidget position positionString
+// jrefs PositionWidget positionString
 var PositionWidget__sinit: i64 = 0;
 recursive fn PositionWidget__clinit() -> i64 {
     if jexc != 0 { return 0; }

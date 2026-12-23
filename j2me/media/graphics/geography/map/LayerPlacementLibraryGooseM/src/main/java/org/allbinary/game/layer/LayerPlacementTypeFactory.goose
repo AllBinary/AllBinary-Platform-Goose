@@ -17,10 +17,11 @@
 
 // jclass LayerPlacementTypeFactory extends Object
 // jfield LayerPlacementTypeFactory MAP LEFT DOWN UP RIGHT
+// jrefs LayerPlacementTypeFactory MAP LEFT DOWN UP RIGHT
 var LayerPlacementTypeFactory__sinit: i64 = 0;
 var LayerPlacementTypeFactory__sv_instance: i64 = 0;
 recursive fn LayerPlacementTypeFactory__sget_instance() -> i64 { LayerPlacementTypeFactory__clinit(); return LayerPlacementTypeFactory__sv_instance; }
-recursive fn LayerPlacementTypeFactory__sset_instance(v: i64) -> i64 { LayerPlacementTypeFactory__clinit(); if jexc != 0 { return 0; } LayerPlacementTypeFactory__sv_instance = v; return v; }
+recursive fn LayerPlacementTypeFactory__sset_instance(v: i64) -> i64 { LayerPlacementTypeFactory__clinit(); if jexc != 0 { return 0; } LayerPlacementTypeFactory__sv_instance = jr_rcSwap(LayerPlacementTypeFactory__sv_instance, v); return v; }
 recursive fn LayerPlacementTypeFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LayerPlacementTypeFactory__sinit == 2 { return jr_noClassDef("LayerPlacementTypeFactory"); }
@@ -33,7 +34,7 @@ recursive fn LayerPlacementTypeFactory__clinit() -> i64 {
 recursive fn LayerPlacementTypeFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = LayerPlacementTypeFactory__new_0(); if jexc != 0 { return 0; } LayerPlacementTypeFactory__sv_instance = jv; }
+    if true { let jv: i64 = LayerPlacementTypeFactory__new_0(); if jexc != 0 { return 0; } LayerPlacementTypeFactory__sv_instance = jr_rcSwap(LayerPlacementTypeFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn LayerPlacementTypeFactory__initFields(this: i64) -> i64 {

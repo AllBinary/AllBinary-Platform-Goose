@@ -17,6 +17,7 @@
 
 // jclass Tokenizer extends Object
 // jfield Tokenizer sep endSep
+// jrefs Tokenizer sep endSep
 var Tokenizer__sinit: i64 = 0;
 recursive fn Tokenizer__clinit() -> i64 {
     if jexc != 0 { return 0; }

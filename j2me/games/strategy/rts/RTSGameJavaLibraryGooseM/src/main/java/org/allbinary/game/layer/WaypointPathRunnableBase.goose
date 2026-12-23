@@ -17,6 +17,7 @@
 
 // jclass WaypointPathRunnableBase extends Object implements RunnableInterface PriorityRunnable
 // jfield WaypointPathRunnableBase layerDistanceUtil pathFindingLayer targetPathFindingLayer priorityP runningP
+// jrefs WaypointPathRunnableBase layerDistanceUtil pathFindingLayer targetPathFindingLayer
 var WaypointPathRunnableBase__sinit: i64 = 0;
 recursive fn WaypointPathRunnableBase__clinit() -> i64 {
     if jexc != 0 { return 0; }

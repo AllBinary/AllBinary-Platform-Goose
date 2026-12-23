@@ -17,6 +17,7 @@
 
 // jclass OrderItemsRequestHelper extends TagHelper
 // jfield OrderItemsRequestHelper logUtil request id groupId status
+// jrefs OrderItemsRequestHelper logUtil request id groupId status
 var OrderItemsRequestHelper__sinit: i64 = 0;
 recursive fn OrderItemsRequestHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -76,7 +77,7 @@ recursive fn OrderItemsRequestHelper__m_setOrderStatus_1__pS(this: i64, p_newSta
             if jt(jb(l_newStatus == 0)) {
                 l_newStatus = OrderItemsRequestHelper__uget_status(this);
             }
-            var l_success: i64 = jr_concat(jr_str("Status successfully set to: "), l_newStatus);
+            var l_success: i64 = jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Status successfully set to: "), l_newStatus));
             jm_setStatus_3__hSSS(OrderItemsEntityFactory__s_getInstance_0(), OrderItemsRequestHelper__uget_id(this), OrderItemsRequestHelper__uget_groupId(this), l_newStatus);
             if jexc != 0 { break; }
             let jcond_N70052: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
@@ -106,7 +107,7 @@ recursive fn OrderItemsRequestHelper__m_setOrderStatus_1__pS(this: i64, p_newSta
 recursive fn OrderItemsRequestHelper__m_setOrderStatus_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            var l_success: i64 = jr_concat(jr_str("Status successfully set to: "), OrderItemsRequestHelper__uget_status(this));
+            var l_success: i64 = jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Status successfully set to: "), OrderItemsRequestHelper__uget_status(this)));
             jm_setStatus_3__hSSS(OrderItemsEntityFactory__s_getInstance_0(), OrderItemsRequestHelper__uget_id(this), OrderItemsRequestHelper__uget_groupId(this), OrderItemsRequestHelper__uget_status(this));
             if jexc != 0 { break; }
             let jcond_N70591: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));

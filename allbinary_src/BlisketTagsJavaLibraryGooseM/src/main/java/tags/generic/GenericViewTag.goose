@@ -17,6 +17,7 @@
 
 // jclass GenericViewTag extends TransformTag
 // jfield GenericViewTag logUtil output file
+// jrefs GenericViewTag logUtil output file
 var GenericViewTag__sinit: i64 = 0;
 recursive fn GenericViewTag__clinit() -> i64 {
     if jexc != 0 { return 0; }

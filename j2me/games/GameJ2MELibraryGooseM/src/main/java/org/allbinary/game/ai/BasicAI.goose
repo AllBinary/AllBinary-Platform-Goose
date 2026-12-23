@@ -17,13 +17,14 @@
 
 // jclass BasicAI extends ArtificialIntelligence implements GameKeyEventSourceInterface
 // jfield BasicAI logUtil commonStrings gameKeyEventFactory ownerLayerInterface gameInput lastKey
+// jrefs BasicAI logUtil commonStrings gameKeyEventFactory ownerLayerInterface gameInput
 var BasicAI__sinit: i64 = 0;
 var BasicAI__sv_AI_VISITOR: i64 = 0;
 recursive fn BasicAI__sget_AI_VISITOR() -> i64 { BasicAI__clinit(); return BasicAI__sv_AI_VISITOR; }
-recursive fn BasicAI__sset_AI_VISITOR(v: i64) -> i64 { BasicAI__clinit(); if jexc != 0 { return 0; } BasicAI__sv_AI_VISITOR = v; return v; }
+recursive fn BasicAI__sset_AI_VISITOR(v: i64) -> i64 { BasicAI__clinit(); if jexc != 0 { return 0; } BasicAI__sv_AI_VISITOR = jr_rcSwap(BasicAI__sv_AI_VISITOR, v); return v; }
 var BasicAI__sv_ID: i64 = 0;
 recursive fn BasicAI__sget_ID() -> i64 { BasicAI__clinit(); return BasicAI__sv_ID; }
-recursive fn BasicAI__sset_ID(v: i64) -> i64 { BasicAI__clinit(); if jexc != 0 { return 0; } BasicAI__sv_ID = v; return v; }
+recursive fn BasicAI__sset_ID(v: i64) -> i64 { BasicAI__clinit(); if jexc != 0 { return 0; } BasicAI__sv_ID = jr_rcSwap(BasicAI__sv_ID, v); return v; }
 recursive fn BasicAI__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicAI__sinit == 2 { return jr_noClassDef("BasicAI"); }
@@ -36,8 +37,8 @@ recursive fn BasicAI__clinit() -> i64 {
 recursive fn BasicAI__clinitBody() -> i64 {
     ArtificialIntelligence__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 2); if jexc != 0 { return 0; } BasicAI__sv_AI_VISITOR = jv; }
-    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 1); if jexc != 0 { return 0; } BasicAI__sv_ID = jv; }
+    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 2); if jexc != 0 { return 0; } BasicAI__sv_AI_VISITOR = jr_rcSwap(BasicAI__sv_AI_VISITOR, jv); }
+    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 1); if jexc != 0 { return 0; } BasicAI__sv_ID = jr_rcSwap(BasicAI__sv_ID, jv); }
     return 0;
 }
 recursive fn BasicAI__initFields(this: i64) -> i64 {

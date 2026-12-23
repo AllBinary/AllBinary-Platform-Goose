@@ -17,6 +17,7 @@
 
 // jclass HackRotationSpriteIndexedAnimation extends RotationAnimation
 // jfield HackRotationSpriteIndexedAnimation sprite image
+// jrefs HackRotationSpriteIndexedAnimation sprite image
 var HackRotationSpriteIndexedAnimation__sinit: i64 = 0;
 recursive fn HackRotationSpriteIndexedAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

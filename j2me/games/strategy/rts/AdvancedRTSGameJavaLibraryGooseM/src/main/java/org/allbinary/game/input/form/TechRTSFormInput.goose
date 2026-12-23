@@ -17,6 +17,7 @@
 
 // jclass TechRTSFormInput extends RTSFormInput
 // jfield TechRTSFormInput EVENT noMoneyGameNotificationEvent
+// jrefs TechRTSFormInput EVENT noMoneyGameNotificationEvent
 var TechRTSFormInput__sinit: i64 = 0;
 recursive fn TechRTSFormInput__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -81,27 +82,27 @@ recursive fn TechRTSFormInput__m_processGameSpecific_5__pOOOOI(this: i64, p_asso
         if jexc != 0 { return 0; }
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_stringMaker: i64 = StringMaker__new_0();
+        var l_stringMaker: i64 = StringMaker__new_0(); var jown_stringMaker: bool = true; defer jr_freeIf(l_stringMaker, jown_stringMaker);
         if jexc != 0 { return 0; }
         var l_technologyRTSInterfaceImageItem: i64 = l_item;
         var l_rtsInterface: i64 = jm_getRtsInterface_0(l_technologyRTSInterfaceImageItem);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(l_stringMaker, jr_str("isUpgradeable: ")), jm_isUpgradeable_0(l_rtsInterface))), this, jgetf_PROCESS(l_commonStrings));
+        jown_stringMaker = false; jm_putF_3__hSOS(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(l_stringMaker, jr_str("isUpgradeable: ")), jm_isUpgradeable_0(l_rtsInterface))), this, jgetf_PROCESS(l_commonStrings));
         if jexc != 0 { return 0; }
-        let jcond_N83334: i64 = jm_isUpgradeable_0(l_rtsInterface);
+        let jcond_N83337: i64 = jm_isUpgradeable_0(l_rtsInterface);
         if jexc != 0 { return 0; }
-        if jt(jcond_N83334) {
+        if jt(jcond_N83337) {
             var l_cost: i64 = jm_getUpgradeCost_0(l_rtsInterface);
             if jexc != 0 { return 0; }
             var l_capital: i64 = jm_getCapital_0(l_rtsPlayerLayerInterface);
             if jexc != 0 { return 0; }
-            jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
+            jown_stringMaker = false; jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_cost), jr_str("<=")), jm_getTotalMoney_0(l_capital))), this, jgetf_PROCESS(l_commonStrings));
+            jown_stringMaker = false; jm_putF_3__hSOS(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_cost), jr_str("<=")), jm_getTotalMoney_0(l_capital))), this, jgetf_PROCESS(l_commonStrings));
             if jexc != 0 { return 0; }
-            let jcond_N83668: i64 = jb(l_cost <= jm_getTotalMoney_0(l_capital));
+            let jcond_N83673: i64 = jb(l_cost <= jm_getTotalMoney_0(l_capital));
             if jexc != 0 { return 0; }
-            if jt(jcond_N83668) {
+            if jt(jcond_N83673) {
                 jm_add_1__hO(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0());
                 if jexc != 0 { return 0; }
                 jm_removeMoney_1__hI(l_capital, l_cost);
@@ -115,9 +116,9 @@ recursive fn TechRTSFormInput__m_processGameSpecific_5__pOOOOI(this: i64, p_asso
             } else {
                 jm_add_1__hO(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
                 if jexc != 0 { return 0; }
-                let jcond_N83756: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
+                let jcond_N83761: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N83756) {
+                if jt(jcond_N83761) {
                     jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), TechRTSFormInput__uget_noMoneyGameNotificationEvent(this));
                     if jexc != 0 { return 0; }
                 }

@@ -17,6 +17,7 @@
 
 // jclass EndGamePaintable extends Paintable
 // jfield EndGamePaintable gameCanvas
+// jrefs EndGamePaintable gameCanvas
 var EndGamePaintable__sinit: i64 = 0;
 recursive fn EndGamePaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

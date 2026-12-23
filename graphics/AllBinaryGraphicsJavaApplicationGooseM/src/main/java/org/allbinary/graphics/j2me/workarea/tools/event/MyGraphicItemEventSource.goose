@@ -17,6 +17,7 @@
 
 // jclass MyGraphicItemEventSource extends Object
 // jfield MyGraphicItemEventSource command treeNode angle
+// jrefs MyGraphicItemEventSource command treeNode
 var MyGraphicItemEventSource__sinit: i64 = 0;
 recursive fn MyGraphicItemEventSource__clinit() -> i64 {
     if jexc != 0 { return 0; }

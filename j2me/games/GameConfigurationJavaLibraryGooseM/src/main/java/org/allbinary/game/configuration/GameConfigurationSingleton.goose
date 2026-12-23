@@ -17,10 +17,11 @@
 
 // jclass GameConfigurationSingleton extends Object
 // jfield GameConfigurationSingleton list hashtable
+// jrefs GameConfigurationSingleton list hashtable
 var GameConfigurationSingleton__sinit: i64 = 0;
 var GameConfigurationSingleton__sv_SINGLETON: i64 = 0;
 recursive fn GameConfigurationSingleton__sget_SINGLETON() -> i64 { GameConfigurationSingleton__clinit(); return GameConfigurationSingleton__sv_SINGLETON; }
-recursive fn GameConfigurationSingleton__sset_SINGLETON(v: i64) -> i64 { GameConfigurationSingleton__clinit(); if jexc != 0 { return 0; } GameConfigurationSingleton__sv_SINGLETON = v; return v; }
+recursive fn GameConfigurationSingleton__sset_SINGLETON(v: i64) -> i64 { GameConfigurationSingleton__clinit(); if jexc != 0 { return 0; } GameConfigurationSingleton__sv_SINGLETON = jr_rcSwap(GameConfigurationSingleton__sv_SINGLETON, v); return v; }
 recursive fn GameConfigurationSingleton__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameConfigurationSingleton__sinit == 2 { return jr_noClassDef("GameConfigurationSingleton"); }
@@ -33,7 +34,7 @@ recursive fn GameConfigurationSingleton__clinit() -> i64 {
 recursive fn GameConfigurationSingleton__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GameConfigurationSingleton__new_0(); if jexc != 0 { return 0; } GameConfigurationSingleton__sv_SINGLETON = jv; }
+    if true { let jv: i64 = GameConfigurationSingleton__new_0(); if jexc != 0 { return 0; } GameConfigurationSingleton__sv_SINGLETON = jr_rcSwap(GameConfigurationSingleton__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn GameConfigurationSingleton__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass AndroidGameStatistics extends BaseGameStatistics
 // jfield AndroidGameStatistics view totalOnDraws ANDROID_STRING_ARRAY TOTAL_ONDRAWS ONDRAWS_RATE
+// jrefs AndroidGameStatistics view ANDROID_STRING_ARRAY TOTAL_ONDRAWS ONDRAWS_RATE
 var AndroidGameStatistics__sinit: i64 = 0;
 recursive fn AndroidGameStatistics__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -35,7 +36,7 @@ recursive fn AndroidGameStatistics__clinitBody() -> i64 {
 recursive fn AndroidGameStatistics__initFields(this: i64) -> i64 {
     AndroidGameStatistics__uset_view(this, BaseViewWrapper__sget_NULL_VIEW_WRAPPER());
     if jexc != 0 { return 0; }
-    AndroidGameStatistics__uset_ANDROID_STRING_ARRAY(this, jr_newArray(14));
+    AndroidGameStatistics__uset_ANDROID_STRING_ARRAY(this, jr_newArrayR(14));
     if jexc != 0 { return 0; }
     AndroidGameStatistics__uset_TOTAL_ONDRAWS(this, jr_str(" Total onDraws: "));
     AndroidGameStatistics__uset_ONDRAWS_RATE(this, jr_str(" onDraws(/10) Sec: "));

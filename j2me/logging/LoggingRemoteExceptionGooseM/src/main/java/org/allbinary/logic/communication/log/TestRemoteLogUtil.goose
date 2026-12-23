@@ -19,7 +19,7 @@
 var TestRemoteLogUtil__sinit: i64 = 0;
 var TestRemoteLogUtil__sv_PATH: i64 = 0;
 recursive fn TestRemoteLogUtil__sget_PATH() -> i64 { TestRemoteLogUtil__clinit(); return TestRemoteLogUtil__sv_PATH; }
-recursive fn TestRemoteLogUtil__sset_PATH(v: i64) -> i64 { TestRemoteLogUtil__clinit(); if jexc != 0 { return 0; } TestRemoteLogUtil__sv_PATH = v; return v; }
+recursive fn TestRemoteLogUtil__sset_PATH(v: i64) -> i64 { TestRemoteLogUtil__clinit(); if jexc != 0 { return 0; } TestRemoteLogUtil__sv_PATH = jr_rcSwap(TestRemoteLogUtil__sv_PATH, v); return v; }
 recursive fn TestRemoteLogUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TestRemoteLogUtil__sinit == 2 { return jr_noClassDef("TestRemoteLogUtil"); }
@@ -32,7 +32,7 @@ recursive fn TestRemoteLogUtil__clinit() -> i64 {
 recursive fn TestRemoteLogUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    TestRemoteLogUtil__sv_PATH = jr_str("G:\\mnt\\bc\\mydev\\work\\allbinary_src\\licensing\\data\\");
+    TestRemoteLogUtil__sv_PATH = jr_rcSwap(TestRemoteLogUtil__sv_PATH, jr_str("G:\\mnt\\bc\\mydev\\work\\allbinary_src\\licensing\\data\\"));
     return 0;
 }
 recursive fn TestRemoteLogUtil__initFields(this: i64) -> i64 {

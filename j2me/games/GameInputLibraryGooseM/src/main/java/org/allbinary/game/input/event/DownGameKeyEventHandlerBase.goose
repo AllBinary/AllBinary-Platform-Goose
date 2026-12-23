@@ -17,13 +17,14 @@
 
 // jclass DownGameKeyEventHandlerBase extends BasicEventHandler
 // jfield DownGameKeyEventHandlerBase list
+// jrefs DownGameKeyEventHandlerBase list
 var DownGameKeyEventHandlerBase__sinit: i64 = 0;
 var DownGameKeyEventHandlerBase__sv_TOTAL_LISTENERS: i64 = 0;
 recursive fn DownGameKeyEventHandlerBase__sget_TOTAL_LISTENERS() -> i64 { DownGameKeyEventHandlerBase__clinit(); return DownGameKeyEventHandlerBase__sv_TOTAL_LISTENERS; }
-recursive fn DownGameKeyEventHandlerBase__sset_TOTAL_LISTENERS(v: i64) -> i64 { DownGameKeyEventHandlerBase__clinit(); if jexc != 0 { return 0; } DownGameKeyEventHandlerBase__sv_TOTAL_LISTENERS = v; return v; }
+recursive fn DownGameKeyEventHandlerBase__sset_TOTAL_LISTENERS(v: i64) -> i64 { DownGameKeyEventHandlerBase__clinit(); if jexc != 0 { return 0; } DownGameKeyEventHandlerBase__sv_TOTAL_LISTENERS = jr_rcSwap(DownGameKeyEventHandlerBase__sv_TOTAL_LISTENERS, v); return v; }
 var DownGameKeyEventHandlerBase__sv_LISTENER_LABEL: i64 = 0;
 recursive fn DownGameKeyEventHandlerBase__sget_LISTENER_LABEL() -> i64 { DownGameKeyEventHandlerBase__clinit(); return DownGameKeyEventHandlerBase__sv_LISTENER_LABEL; }
-recursive fn DownGameKeyEventHandlerBase__sset_LISTENER_LABEL(v: i64) -> i64 { DownGameKeyEventHandlerBase__clinit(); if jexc != 0 { return 0; } DownGameKeyEventHandlerBase__sv_LISTENER_LABEL = v; return v; }
+recursive fn DownGameKeyEventHandlerBase__sset_LISTENER_LABEL(v: i64) -> i64 { DownGameKeyEventHandlerBase__clinit(); if jexc != 0 { return 0; } DownGameKeyEventHandlerBase__sv_LISTENER_LABEL = jr_rcSwap(DownGameKeyEventHandlerBase__sv_LISTENER_LABEL, v); return v; }
 recursive fn DownGameKeyEventHandlerBase__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if DownGameKeyEventHandlerBase__sinit == 2 { return jr_noClassDef("DownGameKeyEventHandlerBase"); }
@@ -36,8 +37,8 @@ recursive fn DownGameKeyEventHandlerBase__clinit() -> i64 {
 recursive fn DownGameKeyEventHandlerBase__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
-    DownGameKeyEventHandlerBase__sv_TOTAL_LISTENERS = jr_str(" Total PlayerGameInput Listeners: ");
-    DownGameKeyEventHandlerBase__sv_LISTENER_LABEL = jr_str(" PlayerGameInput Listener: ");
+    DownGameKeyEventHandlerBase__sv_TOTAL_LISTENERS = jr_rcSwap(DownGameKeyEventHandlerBase__sv_TOTAL_LISTENERS, jr_str(" Total PlayerGameInput Listeners: "));
+    DownGameKeyEventHandlerBase__sv_LISTENER_LABEL = jr_rcSwap(DownGameKeyEventHandlerBase__sv_LISTENER_LABEL, jr_str(" PlayerGameInput Listener: "));
     return 0;
 }
 recursive fn DownGameKeyEventHandlerBase__initFields(this: i64) -> i64 {

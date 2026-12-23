@@ -17,10 +17,11 @@
 
 // jclass OperatingSystemFactory extends Object
 // jfield OperatingSystemFactory logUtil genericOperatingSystem hasDetected
+// jrefs OperatingSystemFactory logUtil genericOperatingSystem
 var OperatingSystemFactory__sinit: i64 = 0;
 var OperatingSystemFactory__sv_instance: i64 = 0;
 recursive fn OperatingSystemFactory__sget_instance() -> i64 { OperatingSystemFactory__clinit(); return OperatingSystemFactory__sv_instance; }
-recursive fn OperatingSystemFactory__sset_instance(v: i64) -> i64 { OperatingSystemFactory__clinit(); if jexc != 0 { return 0; } OperatingSystemFactory__sv_instance = v; return v; }
+recursive fn OperatingSystemFactory__sset_instance(v: i64) -> i64 { OperatingSystemFactory__clinit(); if jexc != 0 { return 0; } OperatingSystemFactory__sv_instance = jr_rcSwap(OperatingSystemFactory__sv_instance, v); return v; }
 recursive fn OperatingSystemFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if OperatingSystemFactory__sinit == 2 { return jr_noClassDef("OperatingSystemFactory"); }
@@ -33,7 +34,7 @@ recursive fn OperatingSystemFactory__clinit() -> i64 {
 recursive fn OperatingSystemFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = OperatingSystemFactory__new_0(); if jexc != 0 { return 0; } OperatingSystemFactory__sv_instance = jv; }
+    if true { let jv: i64 = OperatingSystemFactory__new_0(); if jexc != 0 { return 0; } OperatingSystemFactory__sv_instance = jr_rcSwap(OperatingSystemFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn OperatingSystemFactory__initFields(this: i64) -> i64 {
@@ -84,7 +85,7 @@ recursive fn OperatingSystemFactory__m_getOperatingSystemInstance_0(this: i64) -
                     if jexc != 0 { break; }
                     OperatingSystemFactory__uset_genericOperatingSystem(this, jm_getOperatingSystemInstance_0(AndroidOperatingSystemFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Operating System Info: ")), jm_toString_0(OperatingSystemFactory__uget_genericOperatingSystem(this)))), this, jgetf_GET_INSTANCE(l_commonStrings));
+                    jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Operating System Info: ")), jm_toString_0(OperatingSystemFactory__uget_genericOperatingSystem(this)))), this, jgetf_GET_INSTANCE(l_commonStrings));
                     if jexc != 0 { break; }
                 } else {
                 let jcond_N68708: i64 = jb(jm_indexOf_1__hS__xString(l_osName, jgetf_HARMONY(OperatingSystems__s_getInstance_0())) >= 0);
@@ -94,10 +95,10 @@ recursive fn OperatingSystemFactory__m_getOperatingSystemInstance_0(this: i64) -
                     if jexc != 0 { break; }
                     OperatingSystemFactory__uset_genericOperatingSystem(this, jm_getOperatingSystemInstance_0(AndroidOperatingSystemFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Operating System Info: ")), jm_toString_0(OperatingSystemFactory__uget_genericOperatingSystem(this)))), this, jgetf_GET_INSTANCE(l_commonStrings));
+                    jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Operating System Info: ")), jm_toString_0(OperatingSystemFactory__uget_genericOperatingSystem(this)))), this, jgetf_GET_INSTANCE(l_commonStrings));
                     if jexc != 0 { break; }
                 } else {
-                    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("OS Not Supported: ")), l_osName))));
+                    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("OS Not Supported: ")), l_osName))));
                     if jexc != 0 { break; }
                 }
                 }

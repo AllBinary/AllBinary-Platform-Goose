@@ -17,6 +17,7 @@
 
 // jclass MotionGestureRecognizer extends Object
 // jfield MotionGestureRecognizer logUtil j2seMath origin previous intermediate line motionGesturesHandler movedMotionGesturesHandler scrolledMotionGesturesHandler motionEventCircularPool
+// jrefs MotionGestureRecognizer logUtil j2seMath origin previous intermediate line motionGesturesHandler movedMotionGesturesHandler scrolledMotionGesturesHandler motionEventCircularPool
 var MotionGestureRecognizer__sinit: i64 = 0;
 recursive fn MotionGestureRecognizer__clinit() -> i64 {
     if jexc != 0 { return 0; }

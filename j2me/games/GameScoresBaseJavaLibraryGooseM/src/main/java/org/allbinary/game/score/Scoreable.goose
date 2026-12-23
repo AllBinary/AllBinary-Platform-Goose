@@ -20,7 +20,7 @@
 var Scoreable__sinit: i64 = 0;
 var Scoreable__sv_ID: i64 = 0;
 recursive fn Scoreable__sget_ID() -> i64 { Scoreable__clinit(); return Scoreable__sv_ID; }
-recursive fn Scoreable__sset_ID(v: i64) -> i64 { Scoreable__clinit(); if jexc != 0 { return 0; } Scoreable__sv_ID = v; return v; }
+recursive fn Scoreable__sset_ID(v: i64) -> i64 { Scoreable__clinit(); if jexc != 0 { return 0; } Scoreable__sv_ID = jr_rcSwap(Scoreable__sv_ID, v); return v; }
 recursive fn Scoreable__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if Scoreable__sinit == 2 { return jr_noClassDef("Scoreable"); }
@@ -33,7 +33,7 @@ recursive fn Scoreable__clinit() -> i64 {
 recursive fn Scoreable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 3); if jexc != 0 { return 0; } Scoreable__sv_ID = jv; }
+    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 3); if jexc != 0 { return 0; } Scoreable__sv_ID = jr_rcSwap(Scoreable__sv_ID, jv); }
     return 0;
 }
 recursive fn Scoreable__initFields(this: i64) -> i64 {

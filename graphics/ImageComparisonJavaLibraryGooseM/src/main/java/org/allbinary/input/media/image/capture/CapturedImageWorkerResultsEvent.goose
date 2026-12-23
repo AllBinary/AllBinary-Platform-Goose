@@ -17,6 +17,7 @@
 
 // jclass CapturedImageWorkerResultsEvent extends AllBinaryEventObject
 // jfield CapturedImageWorkerResultsEvent frame bufferedImage
+// jrefs CapturedImageWorkerResultsEvent frame bufferedImage
 var CapturedImageWorkerResultsEvent__sinit: i64 = 0;
 recursive fn CapturedImageWorkerResultsEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -42,9 +42,10 @@ recursive fn AndroidGameKey__new_2(p_keyCode: i64, p_name: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
+// jfreshret AndroidGameKey__m_toString_0
 recursive fn AndroidGameKey__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        return jr_concat(jr_str("AndroidGameKey: "), Input__m_toString_0(this));
+        return jr_cbE(jr_cbS(jr_cbA(jr_cb(), "AndroidGameKey: "), Input__m_toString_0(this)));
     return 0;
 }
 recursive fn AndroidGameKey__s_getString_1__pI(p_keyCode: i64) -> i64 {

@@ -17,10 +17,11 @@
 
 // jclass RegistrationConfiguration extends Object
 // jfield RegistrationConfiguration logUtil registrationCode NAME FILE
+// jrefs RegistrationConfiguration logUtil registrationCode NAME FILE
 var RegistrationConfiguration__sinit: i64 = 0;
 var RegistrationConfiguration__sv_SINGLETON: i64 = 0;
 recursive fn RegistrationConfiguration__sget_SINGLETON() -> i64 { RegistrationConfiguration__clinit(); return RegistrationConfiguration__sv_SINGLETON; }
-recursive fn RegistrationConfiguration__sset_SINGLETON(v: i64) -> i64 { RegistrationConfiguration__clinit(); if jexc != 0 { return 0; } RegistrationConfiguration__sv_SINGLETON = v; return v; }
+recursive fn RegistrationConfiguration__sset_SINGLETON(v: i64) -> i64 { RegistrationConfiguration__clinit(); if jexc != 0 { return 0; } RegistrationConfiguration__sv_SINGLETON = jr_rcSwap(RegistrationConfiguration__sv_SINGLETON, v); return v; }
 recursive fn RegistrationConfiguration__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if RegistrationConfiguration__sinit == 2 { return jr_noClassDef("RegistrationConfiguration"); }
@@ -33,7 +34,7 @@ recursive fn RegistrationConfiguration__clinit() -> i64 {
 recursive fn RegistrationConfiguration__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = RegistrationConfiguration__new_0(); if jexc != 0 { return 0; } RegistrationConfiguration__sv_SINGLETON = jv; }
+    if true { let jv: i64 = RegistrationConfiguration__new_0(); if jexc != 0 { return 0; } RegistrationConfiguration__sv_SINGLETON = jr_rcSwap(RegistrationConfiguration__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn RegistrationConfiguration__initFields(this: i64) -> i64 {
@@ -97,7 +98,7 @@ recursive fn RegistrationConfiguration__m_read_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setRegistrationCode_1__hS(this, jm_readUTF_0(l_dataInputStream));
         if jexc != 0 { return 0; }
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Read Configuration: ")), jm_toString_0(this))), this, jr_str("read"));
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Read Configuration: ")), jm_toString_0(this))), this, jr_str("read"));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -105,7 +106,7 @@ recursive fn RegistrationConfiguration__m_write_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_dataOutputStream: i64 = 0;
         loop {
-            jm_putF_3__hSOS(RegistrationConfiguration__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Write Configuration: ")), jm_toString_0(this))), this, jr_str("write"));
+            jm_putF_3__hSOS(RegistrationConfiguration__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Write Configuration: ")), jm_toString_0(this))), this, jr_str("write"));
             if jexc != 0 { break; }
             var l_fileInputStreamFactory: i64 = FileStreamFactory__s_getInstance_0();
             if jexc != 0 { break; }
@@ -120,11 +121,11 @@ recursive fn RegistrationConfiguration__m_write_0(this: i64) -> i64 {
             break;
         }
         if true {
-            let jsave_N71693 = jexc;
+            let jsave_N71694 = jexc;
             jexc = 0;
             jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream);
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N71693; }
+            if jexc == 0 { jexc = jsave_N71694; }
         }
         if jexc != 0 { return 0; }
     return 0;

@@ -17,10 +17,11 @@
 
 // jclass ImageUtil extends Object
 // jfield ImageUtil commonStrings commonSeps IIOIMAGE_POOL_NAME CREATE_BUFFERED_IMAGE
+// jrefs ImageUtil commonStrings commonSeps IIOIMAGE_POOL_NAME CREATE_BUFFERED_IMAGE
 var ImageUtil__sinit: i64 = 0;
 var ImageUtil__sv_instance: i64 = 0;
 recursive fn ImageUtil__sget_instance() -> i64 { ImageUtil__clinit(); return ImageUtil__sv_instance; }
-recursive fn ImageUtil__sset_instance(v: i64) -> i64 { ImageUtil__clinit(); if jexc != 0 { return 0; } ImageUtil__sv_instance = v; return v; }
+recursive fn ImageUtil__sset_instance(v: i64) -> i64 { ImageUtil__clinit(); if jexc != 0 { return 0; } ImageUtil__sv_instance = jr_rcSwap(ImageUtil__sv_instance, v); return v; }
 recursive fn ImageUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImageUtil__sinit == 2 { return jr_noClassDef("ImageUtil"); }
@@ -33,7 +34,7 @@ recursive fn ImageUtil__clinit() -> i64 {
 recursive fn ImageUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ImageUtil__new_0(); if jexc != 0 { return 0; } ImageUtil__sv_instance = jv; }
+    if true { let jv: i64 = ImageUtil__new_0(); if jexc != 0 { return 0; } ImageUtil__sv_instance = jr_rcSwap(ImageUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn ImageUtil__initFields(this: i64) -> i64 {
@@ -92,7 +93,7 @@ recursive fn ImageUtil__m_createBufferedImageForResize_3__pAIZ(this: i64, p_buff
     var l_scale: i64 = p_scale;
         var l_size: i64 = jr_alen(l_bufferedImageArray);
         if jexc != 0 { return 0; }
-        var l_scaledBufferedImageArray: i64 = jr_newArray(l_size);
+        var l_scaledBufferedImageArray: i64 = jr_newArrayR(l_size);
         if jexc != 0 { return 0; }
         var l_bufferedImage: i64 = 0;
         if true {
@@ -125,7 +126,7 @@ recursive fn ImageUtil__m_createBufferedImage2_3__pADZ(this: i64, p_bufferedImag
     var l_scale: i64 = p_scale;
         var l_size: i64 = jr_alen(l_bufferedImageArray);
         if jexc != 0 { return 0; }
-        var l_scaledBufferedImageArray: i64 = jr_newArray(l_size);
+        var l_scaledBufferedImageArray: i64 = jr_newArrayR(l_size);
         if jexc != 0 { return 0; }
         var l_bufferedImage: i64 = 0;
         if true {
@@ -159,7 +160,7 @@ recursive fn ImageUtil__m_createBufferedImage3_4__pAIIZ(this: i64, p_bufferedIma
     var l_scale: i64 = p_scale;
         var l_size: i64 = jr_alen(l_bufferedImageArray);
         if jexc != 0 { return 0; }
-        var l_scaledBufferedImageArray: i64 = jr_newArray(l_size);
+        var l_scaledBufferedImageArray: i64 = jr_newArrayR(l_size);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;

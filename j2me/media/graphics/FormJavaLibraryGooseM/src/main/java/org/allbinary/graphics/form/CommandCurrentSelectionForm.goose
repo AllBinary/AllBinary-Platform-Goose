@@ -17,6 +17,7 @@
 
 // jclass CommandCurrentSelectionForm extends ScrollCurrentSelectionForm implements UpdateMyFontInterface
 // jfield CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
+// jrefs CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
 var CommandCurrentSelectionForm__sinit: i64 = 0;
 var CommandCurrentSelectionForm__sv_BUTTON_GAP: i64 = 0;
 recursive fn CommandCurrentSelectionForm__sget_BUTTON_GAP() -> i64 { CommandCurrentSelectionForm__clinit(); return CommandCurrentSelectionForm__sv_BUTTON_GAP; }
@@ -37,9 +38,9 @@ recursive fn CommandCurrentSelectionForm__clinitBody() -> i64 {
     return 0;
 }
 recursive fn CommandCurrentSelectionForm__initFields(this: i64) -> i64 {
-    CommandCurrentSelectionForm__uset_selectedAnimationArray(this, jr_newArray(16));
+    CommandCurrentSelectionForm__uset_selectedAnimationArray(this, jr_newArrayR(16));
     if jexc != 0 { return 0; }
-    CommandCurrentSelectionForm__uset_unSelectedAnimationArray(this, jr_newArray(16));
+    CommandCurrentSelectionForm__uset_unSelectedAnimationArray(this, jr_newArrayR(16));
     if jexc != 0 { return 0; }
     return 0;
 }

@@ -58,7 +58,7 @@ recursive fn LicenseRegistrationUtil__s_process_2__pOS(p_abeClientInformation: i
         loop {
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { break; }
-            PreLogUtil__s_put_3__hSSS(jr_concat(jgetf_START_LABEL(CommonLabels__s_getInstance_0()), jr_str("License Registration")), jr_str("LicenseRegistrationUtil"), jgetf_PROCESS(l_commonStrings));
+            PreLogUtil__s_put_3__hSSS(jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), "License Registration"))), jr_str("LicenseRegistrationUtil"), jgetf_PROCESS(l_commonStrings));
             if jexc != 0 { break; }
             var l_registrationConfiguration: i64 = RegistrationConfiguration__s_getInstance_0();
             if jexc != 0 { break; }

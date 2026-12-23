@@ -17,6 +17,7 @@
 
 // jclass CanvasImageJPanel extends JPanel implements ImageProcessedVisitor
 // jfield CanvasImageJPanel logUtil commonStrings commonSeps imageStrings imageProcessorInput result generateJButton heightReductionTextField heightReductionTextField1 jLabel4 jLabel5 jLabel6 jLabel7 jLabel8 jPanel1 jPanel2 widthReductionTextField widthReductionTextField1 writeOverOriginalJCheckBox
+// jrefs CanvasImageJPanel logUtil commonStrings commonSeps imageStrings imageProcessorInput result generateJButton heightReductionTextField heightReductionTextField1 jLabel4 jLabel5 jLabel6 jLabel7 jLabel8 jPanel1 jPanel2 widthReductionTextField widthReductionTextField1 writeOverOriginalJCheckBox
 var CanvasImageJPanel__sinit: i64 = 0;
 recursive fn CanvasImageJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -214,13 +215,14 @@ recursive fn CanvasImageJPanel__m_visit_3__pOSI(this: i64, p_generatedBufferedIm
         }
         var l_isWritten: i64 = ImageIO__s_write_3__hOSO__xRenderedImage_String_File(jgetf_result(this), jgetf_PNG(CanvasImageJPanel__uget_imageStrings(this)), l_file);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(CanvasImageJPanel__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("File: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_file)), jr_str(" Wrote: ")), l_isWritten)), this, jgetf_RUN(CanvasImageJPanel__uget_commonStrings(this)));
+        jm_putF_3__hSOS(CanvasImageJPanel__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("File: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_file)), jr_str(" Wrote: ")), l_isWritten)), this, jgetf_RUN(CanvasImageJPanel__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
 
 // jclass CanvasImageJPanel_1 extends Thread
 // jfield CanvasImageJPanel_1 jouter
+// jrefs CanvasImageJPanel_1 jouter
 // jouter CanvasImageJPanel_1 CanvasImageJPanel
 fn CanvasImageJPanel_1__clinit() -> i64 { return 0; }
 recursive fn CanvasImageJPanel_1__initFields(this: i64) -> i64 {
@@ -274,6 +276,7 @@ recursive fn CanvasImageJPanel_1__m_run_0(this: i64) -> i64 {
 
 // jclass CanvasImageJPanel_2 extends JPanel
 // jfield CanvasImageJPanel_2 jouter
+// jrefs CanvasImageJPanel_2 jouter
 // jouter CanvasImageJPanel_2 CanvasImageJPanel
 fn CanvasImageJPanel_2__clinit() -> i64 { return 0; }
 recursive fn CanvasImageJPanel_2__initFields(this: i64) -> i64 {
@@ -301,6 +304,7 @@ recursive fn CanvasImageJPanel_2__m_paint_1__pO(this: i64, p_graphics: i64) -> i
 
 // jclass CanvasImageJPanel_3 extends ActionListener
 // jfield CanvasImageJPanel_3 jouter
+// jrefs CanvasImageJPanel_3 jouter
 // jouter CanvasImageJPanel_3 CanvasImageJPanel
 fn CanvasImageJPanel_3__clinit() -> i64 { return 0; }
 recursive fn CanvasImageJPanel_3__initFields(this: i64) -> i64 {
@@ -326,6 +330,7 @@ recursive fn CanvasImageJPanel_3__m_actionPerformed_1__pO(this: i64, p_evt: i64)
 
 // jclass CanvasImageJPanel_4 extends ActionListener
 // jfield CanvasImageJPanel_4 jouter
+// jrefs CanvasImageJPanel_4 jouter
 // jouter CanvasImageJPanel_4 CanvasImageJPanel
 fn CanvasImageJPanel_4__clinit() -> i64 { return 0; }
 recursive fn CanvasImageJPanel_4__initFields(this: i64) -> i64 {
@@ -351,6 +356,7 @@ recursive fn CanvasImageJPanel_4__m_actionPerformed_1__pO(this: i64, p_evt: i64)
 
 // jclass CanvasImageJPanel_5 extends ActionListener
 // jfield CanvasImageJPanel_5 jouter
+// jrefs CanvasImageJPanel_5 jouter
 // jouter CanvasImageJPanel_5 CanvasImageJPanel
 fn CanvasImageJPanel_5__clinit() -> i64 { return 0; }
 recursive fn CanvasImageJPanel_5__initFields(this: i64) -> i64 {
@@ -376,6 +382,7 @@ recursive fn CanvasImageJPanel_5__m_actionPerformed_1__pO(this: i64, p_evt: i64)
 
 // jclass CanvasImageJPanel_6 extends ActionListener
 // jfield CanvasImageJPanel_6 jouter
+// jrefs CanvasImageJPanel_6 jouter
 // jouter CanvasImageJPanel_6 CanvasImageJPanel
 fn CanvasImageJPanel_6__clinit() -> i64 { return 0; }
 recursive fn CanvasImageJPanel_6__initFields(this: i64) -> i64 {

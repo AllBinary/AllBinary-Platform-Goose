@@ -17,6 +17,7 @@
 
 // jclass BasicTextEmailHelperFactory extends TagHelperFactory
 // jfield BasicTextEmailHelperFactory logUtil
+// jrefs BasicTextEmailHelperFactory logUtil
 var BasicTextEmailHelperFactory__sinit: i64 = 0;
 recursive fn BasicTextEmailHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

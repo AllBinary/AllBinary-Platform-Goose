@@ -17,6 +17,7 @@
 
 // jclass AdminConfiguration extends Object implements AdminConfigurationInterface
 // jfield AdminConfiguration logUtil commonStrings contextConfigurationInterface
+// jrefs AdminConfiguration logUtil commonStrings contextConfigurationInterface
 var AdminConfiguration__sinit: i64 = 0;
 recursive fn AdminConfiguration__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -114,9 +115,9 @@ recursive fn AdminConfiguration__m_write_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_contextConfigurationDomDocumentMapping: i64 = ContextConfigurationDomDocumentMapping__new_1(jm_getContextConfigurationInterface_0(this));
         if jexc != 0 { return 0; }
-        var l_cryptFileWriter: i64 = CryptFileWriter__new_2(jgetf_UNCRYPTED_EXTENSION(ContextConfigurationData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(ContextConfigurationData__s_getInstance_0()));
+        var l_cryptFileWriter: i64 = CryptFileWriter__new_2(jgetf_UNCRYPTED_EXTENSION(ContextConfigurationData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(ContextConfigurationData__s_getInstance_0())); var jown_cryptFileWriter: bool = true; defer jr_freeIf(l_cryptFileWriter, jown_cryptFileWriter);
         if jexc != 0 { return 0; }
-        jm_write_2__hOO(l_cryptFileWriter, ContextConfigurationPathUtil__s_getAbPath_1__hS(AdminConfigurationData__sget_CONTEXTNAME()), jm_toXmlDoc_0(l_contextConfigurationDomDocumentMapping));
+        jown_cryptFileWriter = false; jm_write_2__hOO(l_cryptFileWriter, ContextConfigurationPathUtil__s_getAbPath_1__hS(AdminConfigurationData__sget_CONTEXTNAME()), jm_toXmlDoc_0(l_contextConfigurationDomDocumentMapping));
         if jexc != 0 { return 0; }
     return 0;
 }

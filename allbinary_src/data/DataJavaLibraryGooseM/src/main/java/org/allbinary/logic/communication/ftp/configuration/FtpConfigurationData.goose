@@ -19,19 +19,19 @@
 var FtpConfigurationData__sinit: i64 = 0;
 var FtpConfigurationData__sv_NAME: i64 = 0;
 recursive fn FtpConfigurationData__sget_NAME() -> i64 { FtpConfigurationData__clinit(); return FtpConfigurationData__sv_NAME; }
-recursive fn FtpConfigurationData__sset_NAME(v: i64) -> i64 { FtpConfigurationData__clinit(); if jexc != 0 { return 0; } FtpConfigurationData__sv_NAME = v; return v; }
+recursive fn FtpConfigurationData__sset_NAME(v: i64) -> i64 { FtpConfigurationData__clinit(); if jexc != 0 { return 0; } FtpConfigurationData__sv_NAME = jr_rcSwap(FtpConfigurationData__sv_NAME, v); return v; }
 var FtpConfigurationData__sv_SERVER: i64 = 0;
 recursive fn FtpConfigurationData__sget_SERVER() -> i64 { FtpConfigurationData__clinit(); return FtpConfigurationData__sv_SERVER; }
-recursive fn FtpConfigurationData__sset_SERVER(v: i64) -> i64 { FtpConfigurationData__clinit(); if jexc != 0 { return 0; } FtpConfigurationData__sv_SERVER = v; return v; }
+recursive fn FtpConfigurationData__sset_SERVER(v: i64) -> i64 { FtpConfigurationData__clinit(); if jexc != 0 { return 0; } FtpConfigurationData__sv_SERVER = jr_rcSwap(FtpConfigurationData__sv_SERVER, v); return v; }
 var FtpConfigurationData__sv_PATH: i64 = 0;
 recursive fn FtpConfigurationData__sget_PATH() -> i64 { FtpConfigurationData__clinit(); return FtpConfigurationData__sv_PATH; }
-recursive fn FtpConfigurationData__sset_PATH(v: i64) -> i64 { FtpConfigurationData__clinit(); if jexc != 0 { return 0; } FtpConfigurationData__sv_PATH = v; return v; }
+recursive fn FtpConfigurationData__sset_PATH(v: i64) -> i64 { FtpConfigurationData__clinit(); if jexc != 0 { return 0; } FtpConfigurationData__sv_PATH = jr_rcSwap(FtpConfigurationData__sv_PATH, v); return v; }
 var FtpConfigurationData__sv_USERNAME: i64 = 0;
 recursive fn FtpConfigurationData__sget_USERNAME() -> i64 { FtpConfigurationData__clinit(); return FtpConfigurationData__sv_USERNAME; }
-recursive fn FtpConfigurationData__sset_USERNAME(v: i64) -> i64 { FtpConfigurationData__clinit(); if jexc != 0 { return 0; } FtpConfigurationData__sv_USERNAME = v; return v; }
+recursive fn FtpConfigurationData__sset_USERNAME(v: i64) -> i64 { FtpConfigurationData__clinit(); if jexc != 0 { return 0; } FtpConfigurationData__sv_USERNAME = jr_rcSwap(FtpConfigurationData__sv_USERNAME, v); return v; }
 var FtpConfigurationData__sv_PASSWORD: i64 = 0;
 recursive fn FtpConfigurationData__sget_PASSWORD() -> i64 { FtpConfigurationData__clinit(); return FtpConfigurationData__sv_PASSWORD; }
-recursive fn FtpConfigurationData__sset_PASSWORD(v: i64) -> i64 { FtpConfigurationData__clinit(); if jexc != 0 { return 0; } FtpConfigurationData__sv_PASSWORD = v; return v; }
+recursive fn FtpConfigurationData__sset_PASSWORD(v: i64) -> i64 { FtpConfigurationData__clinit(); if jexc != 0 { return 0; } FtpConfigurationData__sv_PASSWORD = jr_rcSwap(FtpConfigurationData__sv_PASSWORD, v); return v; }
 recursive fn FtpConfigurationData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if FtpConfigurationData__sinit == 2 { return jr_noClassDef("FtpConfigurationData"); }
@@ -44,11 +44,11 @@ recursive fn FtpConfigurationData__clinit() -> i64 {
 recursive fn FtpConfigurationData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    FtpConfigurationData__sv_NAME = jr_str("FTP_NAME");
-    FtpConfigurationData__sv_SERVER = jr_str("FTP_SERVER");
-    FtpConfigurationData__sv_PATH = jr_str("FTP_PATH");
-    FtpConfigurationData__sv_USERNAME = jr_str("FTP_USERNAME");
-    FtpConfigurationData__sv_PASSWORD = jr_str("FTP_PASSWORD");
+    FtpConfigurationData__sv_NAME = jr_rcSwap(FtpConfigurationData__sv_NAME, jr_str("FTP_NAME"));
+    FtpConfigurationData__sv_SERVER = jr_rcSwap(FtpConfigurationData__sv_SERVER, jr_str("FTP_SERVER"));
+    FtpConfigurationData__sv_PATH = jr_rcSwap(FtpConfigurationData__sv_PATH, jr_str("FTP_PATH"));
+    FtpConfigurationData__sv_USERNAME = jr_rcSwap(FtpConfigurationData__sv_USERNAME, jr_str("FTP_USERNAME"));
+    FtpConfigurationData__sv_PASSWORD = jr_rcSwap(FtpConfigurationData__sv_PASSWORD, jr_str("FTP_PASSWORD"));
     return 0;
 }
 recursive fn FtpConfigurationData__initFields(this: i64) -> i64 {

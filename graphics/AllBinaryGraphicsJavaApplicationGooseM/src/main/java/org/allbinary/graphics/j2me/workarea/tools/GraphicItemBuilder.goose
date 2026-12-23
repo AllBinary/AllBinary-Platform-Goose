@@ -61,7 +61,7 @@ recursive fn GraphicItemBuilder__s_getInstance_1__pO(p_node: i64) -> i64 {
         if jt(jcond_N69423) {
             return LinesGraphicItem__new_1(l_node);
         } else {
-            jthrow(Exception__new_1(jr_concat(jr_str("Graphic Item Does Not Exist: "), l_graphicItemName)));
+            jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Graphic Item Does Not Exist: "), l_graphicItemName))));
             if jexc != 0 { return 0; }
         }
     return 0;

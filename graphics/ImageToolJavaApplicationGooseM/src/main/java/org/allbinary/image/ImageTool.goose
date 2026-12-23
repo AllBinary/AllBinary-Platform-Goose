@@ -17,6 +17,7 @@
 
 // jclass ImageTool extends Object
 // jfield ImageTool logUtil
+// jrefs ImageTool logUtil
 var ImageTool__sinit: i64 = 0;
 recursive fn ImageTool__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -64,6 +65,7 @@ recursive fn ImageTool__s_main_1__pA(p_args: i64) -> i64 {
 
 // jclass ImageTool_1 extends ARunnable
 // jfield ImageTool_1 jouter
+// jrefs ImageTool_1 jouter
 // jouter ImageTool_1 ImageTool
 fn ImageTool_1__clinit() -> i64 { return 0; }
 recursive fn ImageTool_1__initFields(this: i64) -> i64 {

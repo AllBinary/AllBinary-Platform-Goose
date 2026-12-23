@@ -19,7 +19,7 @@
 var RaceTrackRoadsGeographicMapCellHistoryFactory__sinit: i64 = 0;
 var RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory: i64 = 0;
 recursive fn RaceTrackRoadsGeographicMapCellHistoryFactory__sget_geographicMapCellHistory() -> i64 { RaceTrackRoadsGeographicMapCellHistoryFactory__clinit(); return RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory; }
-recursive fn RaceTrackRoadsGeographicMapCellHistoryFactory__sset_geographicMapCellHistory(v: i64) -> i64 { RaceTrackRoadsGeographicMapCellHistoryFactory__clinit(); if jexc != 0 { return 0; } RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory = v; return v; }
+recursive fn RaceTrackRoadsGeographicMapCellHistoryFactory__sset_geographicMapCellHistory(v: i64) -> i64 { RaceTrackRoadsGeographicMapCellHistoryFactory__clinit(); if jexc != 0 { return 0; } RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory = jr_rcSwap(RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory, v); return v; }
 recursive fn RaceTrackRoadsGeographicMapCellHistoryFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if RaceTrackRoadsGeographicMapCellHistoryFactory__sinit == 2 { return jr_noClassDef("RaceTrackRoadsGeographicMapCellHistoryFactory"); }
@@ -32,7 +32,7 @@ recursive fn RaceTrackRoadsGeographicMapCellHistoryFactory__clinit() -> i64 {
 recursive fn RaceTrackRoadsGeographicMapCellHistoryFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GeographicMapCellHistory__new_0(); if jexc != 0 { return 0; } RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory = jv; }
+    if true { let jv: i64 = GeographicMapCellHistory__new_0(); if jexc != 0 { return 0; } RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory = jr_rcSwap(RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory, jv); }
     return 0;
 }
 recursive fn RaceTrackRoadsGeographicMapCellHistoryFactory__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass ImageComparisonResultsEvent extends AllBinaryEventObject
 // jfield ImageComparisonResultsEvent imageComparisonResult
+// jrefs ImageComparisonResultsEvent imageComparisonResult
 var ImageComparisonResultsEvent__sinit: i64 = 0;
 recursive fn ImageComparisonResultsEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -19,10 +19,10 @@
 var SpecialItemsHelperFactory__sinit: i64 = 0;
 var SpecialItemsHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn SpecialItemsHelperFactory__sget_CLASSNAME() -> i64 { SpecialItemsHelperFactory__clinit(); return SpecialItemsHelperFactory__sv_CLASSNAME; }
-recursive fn SpecialItemsHelperFactory__sset_CLASSNAME(v: i64) -> i64 { SpecialItemsHelperFactory__clinit(); if jexc != 0 { return 0; } SpecialItemsHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn SpecialItemsHelperFactory__sset_CLASSNAME(v: i64) -> i64 { SpecialItemsHelperFactory__clinit(); if jexc != 0 { return 0; } SpecialItemsHelperFactory__sv_CLASSNAME = jr_rcSwap(SpecialItemsHelperFactory__sv_CLASSNAME, v); return v; }
 var SpecialItemsHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn SpecialItemsHelperFactory__sget_FACTORYNAME() -> i64 { SpecialItemsHelperFactory__clinit(); return SpecialItemsHelperFactory__sv_FACTORYNAME; }
-recursive fn SpecialItemsHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { SpecialItemsHelperFactory__clinit(); if jexc != 0 { return 0; } SpecialItemsHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn SpecialItemsHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { SpecialItemsHelperFactory__clinit(); if jexc != 0 { return 0; } SpecialItemsHelperFactory__sv_FACTORYNAME = jr_rcSwap(SpecialItemsHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn SpecialItemsHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if SpecialItemsHelperFactory__sinit == 2 { return jr_noClassDef("SpecialItemsHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn SpecialItemsHelperFactory__clinit() -> i64 {
 recursive fn SpecialItemsHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    SpecialItemsHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.SpecialItemsHelper");
-    SpecialItemsHelperFactory__sv_FACTORYNAME = jr_str("SpecialItemsHelperFactory");
+    SpecialItemsHelperFactory__sv_CLASSNAME = jr_rcSwap(SpecialItemsHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.SpecialItemsHelper"));
+    SpecialItemsHelperFactory__sv_FACTORYNAME = jr_rcSwap(SpecialItemsHelperFactory__sv_FACTORYNAME, jr_str("SpecialItemsHelperFactory"));
     return 0;
 }
 recursive fn SpecialItemsHelperFactory__initFields(this: i64) -> i64 {

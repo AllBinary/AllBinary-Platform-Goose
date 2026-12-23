@@ -17,6 +17,7 @@
 
 // jclass QuoteHelper extends BasicTable
 // jfield QuoteHelper logUtil abeClientInformation weblisketSession storeFrontInterface portion
+// jrefs QuoteHelper logUtil abeClientInformation weblisketSession storeFrontInterface portion
 var QuoteHelper__sinit: i64 = 0;
 recursive fn QuoteHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -76,15 +77,15 @@ recursive fn QuoteHelper__m_emailUser_1__pO(this: i64, p_quoteRequest: i64) -> i
         var l_user: i64 = jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(l_quoteRequest));
         if jexc != 0 { return 0; }
         var l_userEmailSubject: i64 = jr_str("Quote Request Receipt");
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("This is just a verification email. "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("This is just a verification email. "));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("We usually respond to quote request within 24 hours."));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("We usually respond to quote request within 24 hours."));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("\n\nThank You For Your Business."));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("\n\nThank You For Your Business."));
         if jexc != 0 { return 0; }
-        var l_userEmailTextBody: i64 = jm_toString_0(l_stringBuffer);
+        jown_stringBuffer = false; var l_userEmailTextBody: i64 = jm_toString_0(l_stringBuffer);
         if jexc != 0 { return 0; }
         var l_basicEmailInfo: i64 = StoreEmailInfo__new_3(QuoteHelper__uget_storeFrontInterface(this), l_userEmailSubject, l_userEmailTextBody);
         if jexc != 0 { return 0; }
@@ -100,33 +101,33 @@ recursive fn QuoteHelper__m_emailAdmins_1__pO(this: i64, p_quoteRequest: i64) ->
     if jexc != 0 { return 0; }
     var l_quoteRequest: i64 = p_quoteRequest;
         var l_adminEmailSubject: i64 = jr_str("Quote Request");
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("\nUserName: "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("\nUserName: "));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getUserName_0(l_quoteRequest));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getUserName_0(l_quoteRequest));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("\nProject Info: \n"));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("\nProject Info: \n"));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getProjectInfo_0(l_quoteRequest));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getProjectInfo_0(l_quoteRequest));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("\nUser Comments: \n"));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("\nUser Comments: \n"));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getUserComments_0(l_quoteRequest));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getUserComments_0(l_quoteRequest));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("\nBudget: \n"));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("\nBudget: \n"));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getBudget_0(l_quoteRequest));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getBudget_0(l_quoteRequest));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("\nTime Frame: \n"));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("\nTime Frame: \n"));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getTimeFrame_0(l_quoteRequest));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getTimeFrame_0(l_quoteRequest));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("\nComments: \n"));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("\nComments: \n"));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getComments_0(l_quoteRequest));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getComments_0(l_quoteRequest));
         if jexc != 0 { return 0; }
-        var l_adminEmailTextBody: i64 = jm_toString_0(l_stringBuffer);
+        jown_stringBuffer = false; var l_adminEmailTextBody: i64 = jm_toString_0(l_stringBuffer);
         if jexc != 0 { return 0; }
         var l_basicEmailInfo: i64 = StoreEmailInfo__new_3(QuoteHelper__uget_storeFrontInterface(this), l_adminEmailSubject, l_adminEmailTextBody);
         if jexc != 0 { return 0; }
@@ -156,12 +157,12 @@ recursive fn QuoteHelper__m_email_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N79906 = true;
+                var jfirst_N79927 = true;
                 loop {
-                    if !jfirst_N79906 {
+                    if !jfirst_N79927 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N79906 = false;
+                    jfirst_N79927 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_nextId: i64 = jm_intValue_0((jm_get_1__hI(l_vector, l_index)));
                 if jexc != 0 { break; }
@@ -188,9 +189,9 @@ recursive fn QuoteHelper__m_email_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N80353: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N80374: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N80353) {
+            if jt(jcond_N80374) {
                 jm_put_4__hSOSO(QuoteHelper__uget_logUtil(this), jgetf_FAILURE(QuoteHelper__uget_commonStrings(this)), this, jr_str("email"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -204,9 +205,9 @@ recursive fn QuoteHelper__m_drop_0(this: i64) -> i64 {
         loop {
             var l_success: i64 = jm_dropTable_0(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            let jcond_N80645: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N80666: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N80645) {
+            if jt(jcond_N80666) {
                 jm_putF_3__hSOS(QuoteHelper__uget_logUtil(this), l_success, this, jgetf_DROP(QuoteHelper__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
@@ -217,9 +218,9 @@ recursive fn QuoteHelper__m_drop_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to drop QuoteRequest table");
-            let jcond_N80841: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N80862: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N80841) {
+            if jt(jcond_N80862) {
                 jm_put_4__hSOSO(QuoteHelper__uget_logUtil(this), jgetf_EXCEPTION(QuoteHelper__uget_commonStrings(this)), this, jgetf_DROP(QuoteHelper__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -233,9 +234,9 @@ recursive fn QuoteHelper__m_create_0(this: i64) -> i64 {
         loop {
             var l_success: i64 = jm_createTable_0(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            let jcond_N81144: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N81165: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N81144) {
+            if jt(jcond_N81165) {
                 jm_putF_3__hSOS(QuoteHelper__uget_logUtil(this), l_success, this, jr_str("create()"));
                 if jexc != 0 { break; }
             }
@@ -246,9 +247,9 @@ recursive fn QuoteHelper__m_create_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to create new QuoteRequest table");
-            let jcond_N81321: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N81342: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N81321) {
+            if jt(jcond_N81342) {
                 jm_put_4__hSOSO(QuoteHelper__uget_logUtil(this), jgetf_EXCEPTION(QuoteHelper__uget_commonStrings(this)), this, jr_str("create()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -263,9 +264,9 @@ recursive fn QuoteHelper__m_restore_0(this: i64) -> i64 {
             var l_success: i64 = jr_str("Restore Successful");
             var l_result: i64 = jm_restoreTable_2__hOO(AbSqlTableUtil__s_getInstance_0(), jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), QuoteHelper__uget_portion(this));
             if jexc != 0 { break; }
-            let jcond_N81684: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N81705: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N81684) {
+            if jt(jcond_N81705) {
                 jm_putF_3__hSOS(QuoteHelper__uget_logUtil(this), l_success, this, jr_str("restore()"));
                 if jexc != 0 { break; }
             }
@@ -276,9 +277,9 @@ recursive fn QuoteHelper__m_restore_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to restore backup");
-            let jcond_N81861: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N81882: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N81861) {
+            if jt(jcond_N81882) {
                 jm_put_4__hSOSO(QuoteHelper__uget_logUtil(this), jgetf_EXCEPTION(QuoteHelper__uget_commonStrings(this)), this, jr_str("restore()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -293,9 +294,9 @@ recursive fn QuoteHelper__m_backup_0(this: i64) -> i64 {
             var l_success: i64 = jr_str("Restore Successful");
             var l_result: i64 = jm_backupTable_1__hO(AbSqlTableUtil__s_getInstance_0(), jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            let jcond_N82215: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N82236: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N82215) {
+            if jt(jcond_N82236) {
                 jm_putF_3__hSOS(QuoteHelper__uget_logUtil(this), l_success, this, jr_str("backup()"));
                 if jexc != 0 { break; }
             }
@@ -306,9 +307,9 @@ recursive fn QuoteHelper__m_backup_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to make backup");
-            let jcond_N82392: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N82413: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N82392) {
+            if jt(jcond_N82413) {
                 jm_put_4__hSOSO(QuoteHelper__uget_logUtil(this), jgetf_EXCEPTION(QuoteHelper__uget_commonStrings(this)), this, jr_str("backup()"), l_e);
                 if jexc != 0 { return 0; }
             }

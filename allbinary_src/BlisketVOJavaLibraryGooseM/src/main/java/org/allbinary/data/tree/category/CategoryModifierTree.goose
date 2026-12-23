@@ -17,6 +17,7 @@
 
 // jclass CategoryModifierTree extends CategoryPrivateTree implements CategoryModifierTreeInterface
 // jfield CategoryModifierTree logUtil commonStrings directory
+// jrefs CategoryModifierTree logUtil commonStrings directory
 var CategoryModifierTree__sinit: i64 = 0;
 recursive fn CategoryModifierTree__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -80,7 +81,7 @@ recursive fn CategoryModifierTree__m_insert_2__pOO(this: i64, p_parentCategoryIn
             if jt(jcond_N70005) {
                 jm_addChild_1__hO(l_parentCategoryInterface, l_newChildCategoryInterface);
                 if jexc != 0 { break; }
-                var l_directoryToBeCreatedAbPath: i64 = AbPath__new_2(jr_concat(jm_toString_0(jm_getRootFilePath_0(l_newChildCategoryInterface)), jm_toString_0(jm_getPath_0(l_newChildCategoryInterface))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+                var l_directoryToBeCreatedAbPath: i64 = AbPath__new_2(jr_cbE(jr_cbS(jr_cbS(jr_cb(), jm_toString_0(jm_getRootFilePath_0(l_newChildCategoryInterface))), jm_toString_0(jm_getPath_0(l_newChildCategoryInterface)))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
                 if jexc != 0 { break; }
                 jm_create_1__hO__xAbPath(CategoryModifierTree__uget_directory(this), l_directoryToBeCreatedAbPath);
                 if jexc != 0 { break; }
@@ -123,7 +124,7 @@ recursive fn CategoryModifierTree__m_delete_2__pOO(this: i64, p_parentCategoryIn
             if jt(jcond_N70722) {
                 jm_addChild_1__hO(l_parentCategoryInterface, l_existingChildCategoryInterface);
                 if jexc != 0 { break; }
-                var l_directoryToBeDeletedAbPath: i64 = AbPath__new_2(jr_concat(jm_toString_0(jm_getRootFilePath_0(l_existingChildCategoryInterface)), jm_toString_0(jm_getPath_0(l_existingChildCategoryInterface))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+                var l_directoryToBeDeletedAbPath: i64 = AbPath__new_2(jr_cbE(jr_cbS(jr_cbS(jr_cb(), jm_toString_0(jm_getRootFilePath_0(l_existingChildCategoryInterface))), jm_toString_0(jm_getPath_0(l_existingChildCategoryInterface)))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
                 if jexc != 0 { break; }
                 jm_delete_1__hO(this, l_existingChildCategoryInterface);
                 if jexc != 0 { break; }

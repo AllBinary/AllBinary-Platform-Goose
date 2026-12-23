@@ -17,6 +17,7 @@
 
 // jclass InitHelper extends BasicTable
 // jfield InitHelper logUtil
+// jrefs InitHelper logUtil
 var InitHelper__sinit: i64 = 0;
 recursive fn InitHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

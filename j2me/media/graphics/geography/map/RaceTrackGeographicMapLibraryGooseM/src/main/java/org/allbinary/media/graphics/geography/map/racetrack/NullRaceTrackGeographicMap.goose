@@ -19,7 +19,7 @@
 var NullRaceTrackGeographicMap__sinit: i64 = 0;
 var NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP: i64 = 0;
 recursive fn NullRaceTrackGeographicMap__sget_NULL_RACE_TRACK_GEOGRAPHIC_MAP() -> i64 { NullRaceTrackGeographicMap__clinit(); return NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP; }
-recursive fn NullRaceTrackGeographicMap__sset_NULL_RACE_TRACK_GEOGRAPHIC_MAP(v: i64) -> i64 { NullRaceTrackGeographicMap__clinit(); if jexc != 0 { return 0; } NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = v; return v; }
+recursive fn NullRaceTrackGeographicMap__sset_NULL_RACE_TRACK_GEOGRAPHIC_MAP(v: i64) -> i64 { NullRaceTrackGeographicMap__clinit(); if jexc != 0 { return 0; } NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = jr_rcSwap(NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP, v); return v; }
 recursive fn NullRaceTrackGeographicMap__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NullRaceTrackGeographicMap__sinit == 2 { return jr_noClassDef("NullRaceTrackGeographicMap"); }
@@ -32,7 +32,7 @@ recursive fn NullRaceTrackGeographicMap__clinit() -> i64 {
 recursive fn NullRaceTrackGeographicMap__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = NullRaceTrackGeographicMap__new_0(); if jexc != 0 { return 0; } NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = jv; }
+    if true { let jv: i64 = NullRaceTrackGeographicMap__new_0(); if jexc != 0 { return 0; } NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = jr_rcSwap(NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP, jv); }
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass CompositeRTSFormInput extends RTSFormInput
 // jfield CompositeRTSFormInput rtsFormInputArray itemIndex isPrimaryWaypointCreator
+// jrefs CompositeRTSFormInput rtsFormInputArray itemIndex
 var CompositeRTSFormInput__sinit: i64 = 0;
 recursive fn CompositeRTSFormInput__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -46,7 +47,7 @@ recursive fn CompositeRTSFormInput__init_3(this: i64, p_groupInterface: i64, p_i
         if jexc != 0 { return 0; }
         CompositeRTSFormInput__uset_itemIndex(this, l_itemIndex);
         CompositeRTSFormInput__uset_isPrimaryWaypointCreator(this, l_isPrimaryWaypointCreator);
-        CompositeRTSFormInput__uset_rtsFormInputArray(this, jr_newArray(2));
+        CompositeRTSFormInput__uset_rtsFormInputArray(this, jr_newArrayR(2));
         if jexc != 0 { return 0; }
         jr_aset(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0, WaypointRTSFormInput__new_2(CompositeRTSFormInput__uget_groupInterfaceArray(this), l_isPrimaryWaypointCreator));
         if jexc != 0 { return 0; }
@@ -126,21 +127,21 @@ recursive fn CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI(this: i64, p
     var l_index: i64 = p_index;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(CompositeRTSFormInput__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0()), jr_strOfLong(l_index)), jr_str(" > ")), jr_strOfLong(jr_aget(CompositeRTSFormInput__uget_itemIndex(this), 0))), this, jgetf_PROCESS(l_commonStrings));
+        jm_putF_3__hSOS(CompositeRTSFormInput__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cbL(jr_cbS(jr_cb(), jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0())), l_index), " > "), jr_aget(CompositeRTSFormInput__uget_itemIndex(this), 0)))), this, jgetf_PROCESS(l_commonStrings));
         if jexc != 0 { return 0; }
-        let jcond_N82739: i64 = jb(jt(jm_isStickyItemSelected_0(this)) && jt(jb(l_associatedRtsLayer == CollidableDestroyableDamageableLayer__s_getNullInstance_0())));
+        let jcond_N82740: i64 = jb(jt(jm_isStickyItemSelected_0(this)) && jt(jb(l_associatedRtsLayer == CollidableDestroyableDamageableLayer__s_getNullInstance_0())));
         if jexc != 0 { return 0; }
-        if jt(jcond_N82739) {
-            let jcond_N82941: i64 = jb(jm_getSelectedStickyItemIndex_0(this) <= jr_aget(CompositeRTSFormInput__uget_itemIndex(this), 0));
+        if jt(jcond_N82740) {
+            let jcond_N82942: i64 = jb(jm_getSelectedStickyItemIndex_0(this) <= jr_aget(CompositeRTSFormInput__uget_itemIndex(this), 0));
             if jexc != 0 { return 0; }
-            if jt(jcond_N82941) {
+            if jt(jcond_N82942) {
                 jm_processGameSpecific_5__hOOOOI(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
                 if jexc != 0 { return 0; }
             }
         } else {
-        let jcond_N82797: i64 = jb(l_index > jr_aget(CompositeRTSFormInput__uget_itemIndex(this), 0));
+        let jcond_N82798: i64 = jb(l_index > jr_aget(CompositeRTSFormInput__uget_itemIndex(this), 0));
         if jexc != 0 { return 0; }
-        if jt(jcond_N82797) {
+        if jt(jcond_N82798) {
             jm_processGameSpecific_5__hOOOOI(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 1), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
             if jexc != 0 { return 0; }
         }

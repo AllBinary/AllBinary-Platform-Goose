@@ -17,6 +17,7 @@
 
 // jclass StoreFrontsEntity extends AbSqlBean implements StoreFrontsEntityInterface
 // jfield StoreFrontsEntity logUtil tableName
+// jrefs StoreFrontsEntity logUtil tableName
 var StoreFrontsEntity__sinit: i64 = 0;
 recursive fn StoreFrontsEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }

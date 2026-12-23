@@ -17,6 +17,7 @@
 
 // jclass UpdateMyFontProperties extends Object
 // jfield UpdateMyFontProperties actionStringArray keymappingBeginWidthArray actionStringDeltaXArray inputDeltaXArray sepArray sepWidthArray charHeight
+// jrefs UpdateMyFontProperties actionStringArray keymappingBeginWidthArray actionStringDeltaXArray inputDeltaXArray sepArray sepWidthArray
 var UpdateMyFontProperties__sinit: i64 = 0;
 recursive fn UpdateMyFontProperties__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass XmlValidationTransformTag extends TransformTag
 // jfield XmlValidationTransformTag logUtil
+// jrefs XmlValidationTransformTag logUtil
 var XmlValidationTransformTag__sinit: i64 = 0;
 recursive fn XmlValidationTransformTag__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass CustomLoaderTag extends CustomTagSupport
 // jfield CustomLoaderTag logUtil command webappPath propertiesHashMap
+// jrefs CustomLoaderTag logUtil command webappPath propertiesHashMap
 var CustomLoaderTag__sinit: i64 = 0;
 recursive fn CustomLoaderTag__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -72,12 +73,12 @@ recursive fn CustomLoaderTag__m_setCustomLoaderWebappPath_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_helperClass: i64 = jr_classNameOf(l_anyType);
             if jexc != 0 { break; }
-            var l_methodParams: i64 = jr_arrayOf([jr_classNameOf(CustomLoaderTag__uget_webappPath(this))]);
+            var l_methodParams: i64 = jr_arrayOfR([jr_classNameOf(CustomLoaderTag__uget_webappPath(this))]); var jown_methodParams: bool = true; defer jr_freeIf(l_methodParams, jown_methodParams);
             if jexc != 0 { break; }
-            var l_methodArgs: i64 = jr_arrayOf([CustomLoaderTag__uget_webappPath(this)]);
-            var l_setMethod: i64 = jm_getMethod_2__hSA(l_helperClass, jr_str("setWebappPath"), l_methodParams);
+            var l_methodArgs: i64 = jr_arrayOfR([CustomLoaderTag__uget_webappPath(this)]); var jown_methodArgs: bool = true; defer jr_freeIf(l_methodArgs, jown_methodArgs);
+            jown_methodParams = false; var l_setMethod: i64 = jm_getMethod_2__hSA(l_helperClass, jr_str("setWebappPath"), l_methodParams);
             if jexc != 0 { break; }
-            jm_invoke_2__hOA(l_setMethod, l_anyType, l_methodArgs);
+            jown_methodArgs = false; jm_invoke_2__hOA(l_setMethod, l_anyType, l_methodArgs);
             if jexc != 0 { break; }
             break;
         }
@@ -90,9 +91,9 @@ recursive fn CustomLoaderTag__m_setCustomLoaderWebappPath_0(this: i64) -> i64 {
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71438: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71446: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71438) {
+            if jt(jcond_N71446) {
                 jm_put_4__hSOSO(CustomLoaderTag__uget_logUtil(this), jgetf_EXCEPTION(CustomLoaderTag__uget_commonStrings(this)), this, jr_str("setCustomLoaderWebappPath()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -103,18 +104,18 @@ recursive fn CustomLoaderTag__m_setCustomLoaderWebappPath_0(this: i64) -> i64 {
 recursive fn CustomLoaderTag__m_doStartTag_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N71647: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71655: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N71647) {
+            if jt(jcond_N71655) {
                 jm_putF_3__hSOS(CustomLoaderTag__uget_logUtil(this), jgetf_START(CustomLoaderTag__uget_commonStrings(this)), this, jgetf_DO_START_TAG(CustomLoaderTag__uget_tagStrings(this)));
                 if jexc != 0 { break; }
             }
             if jt(jb(CustomLoaderTag__uget_command(this) != 0)) {
                 CustomLoaderTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
                 if jexc != 0 { break; }
-                let jcond_N71878: i64 = jb(jm_compareTo_1__hS__xString(CustomLoaderTag__uget_command(this), GLOBALS2__sget_SET()) == 0);
+                let jcond_N71886: i64 = jb(jm_compareTo_1__hS__xString(CustomLoaderTag__uget_command(this), GLOBALS2__sget_SET()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N71878) {
+                if jt(jcond_N71886) {
                     jm_setCustomLoaderWebappPath_0(this);
                     if jexc != 0 { break; }
                 }

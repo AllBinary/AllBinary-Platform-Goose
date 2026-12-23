@@ -17,6 +17,7 @@
 
 // jclass BasicWorkFlow extends Object
 // jfield BasicWorkFlow logUtil commonStrings workFlowDoc workFlowName storeName
+// jrefs BasicWorkFlow logUtil commonStrings workFlowDoc workFlowName storeName
 var BasicWorkFlow__sinit: i64 = 0;
 recursive fn BasicWorkFlow__clinit() -> i64 {
     if jexc != 0 { return 0; }

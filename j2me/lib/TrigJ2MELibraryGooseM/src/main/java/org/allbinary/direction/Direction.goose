@@ -17,10 +17,11 @@
 
 // jclass Direction extends Object
 // jfield Direction name otherName value frameFactor
+// jrefs Direction name otherName
 var Direction__sinit: i64 = 0;
 var Direction__sv_directionArray: i64 = 0;
 recursive fn Direction__sget_directionArray() -> i64 { Direction__clinit(); return Direction__sv_directionArray; }
-recursive fn Direction__sset_directionArray(v: i64) -> i64 { Direction__clinit(); if jexc != 0 { return 0; } Direction__sv_directionArray = v; return v; }
+recursive fn Direction__sset_directionArray(v: i64) -> i64 { Direction__clinit(); if jexc != 0 { return 0; } Direction__sv_directionArray = jr_rcSwap(Direction__sv_directionArray, v); return v; }
 recursive fn Direction__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if Direction__sinit == 2 { return jr_noClassDef("Direction"); }
@@ -33,7 +34,7 @@ recursive fn Direction__clinit() -> i64 {
 recursive fn Direction__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jr_newArray(13); if jexc != 0 { return 0; } Direction__sv_directionArray = jv; }
+    if true { let jv: i64 = jr_newArrayR(13); if jexc != 0 { return 0; } Direction__sv_directionArray = jr_rcSwap(Direction__sv_directionArray, jv); }
     return 0;
 }
 recursive fn Direction__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass NewHeaderValidationView extends TopBarView implements ValidationComponentInterface
 // jfield NewHeaderValidationView logUtil
+// jrefs NewHeaderValidationView logUtil
 var NewHeaderValidationView__sinit: i64 = 0;
 recursive fn NewHeaderValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

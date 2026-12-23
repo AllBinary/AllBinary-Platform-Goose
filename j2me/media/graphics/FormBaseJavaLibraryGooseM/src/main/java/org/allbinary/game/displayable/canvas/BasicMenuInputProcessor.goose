@@ -17,6 +17,7 @@
 
 // jclass BasicMenuInputProcessor extends PlayerGameInput implements BaseMotionGestureEventListener
 // jfield BasicMenuInputProcessor motionGestureEventList canvas
+// jrefs BasicMenuInputProcessor motionGestureEventList canvas
 var BasicMenuInputProcessor__sinit: i64 = 0;
 recursive fn BasicMenuInputProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -44,7 +45,7 @@ recursive fn BasicMenuInputProcessor__init_3(this: i64, p_gameKeyEventList: i64,
     var l_gameKeyEventList: i64 = p_gameKeyEventList;
     var l_playerInputId: i64 = p_playerInputId;
     var l_gameCanvas: i64 = p_gameCanvas;
-        PlayerGameInput__init_3(this, l_gameKeyEventList, BasicArrayListD__new_0(), l_playerInputId);
+        PlayerGameInput__init_3(this, l_gameKeyEventList, jr_dropArg(BasicArrayListD__new_0()), l_playerInputId);
         if jexc != 0 { return 0; }
         BasicMenuInputProcessor__initFields(this);
         if jexc != 0 { return 0; }

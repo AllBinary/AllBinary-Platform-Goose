@@ -17,6 +17,7 @@
 
 // jclass DownloadItemsHelperFactory extends TagHelperFactory
 // jfield DownloadItemsHelperFactory logUtil
+// jrefs DownloadItemsHelperFactory logUtil
 var DownloadItemsHelperFactory__sinit: i64 = 0;
 recursive fn DownloadItemsHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

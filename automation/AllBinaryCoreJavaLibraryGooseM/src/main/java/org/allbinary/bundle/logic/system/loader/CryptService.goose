@@ -17,6 +17,7 @@
 
 // jclass CryptService extends Object
 // jfield CryptService logUtil commonStrings abCryptUtil
+// jrefs CryptService logUtil commonStrings abCryptUtil
 var CryptService__sinit: i64 = 0;
 recursive fn CryptService__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -49,7 +50,7 @@ recursive fn CryptService__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         jm_init_2__hOS(Globals__s_getInstance_0(), jm_getClassLoader_0(jr_classNameOf(this)), jr_str("./"));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(CryptService__uget_logUtil(this), jr_concat(jr_str("Set Globals: "), URLGLOBALS__s_getWebappPath_0()), this, jgetf_CONSTRUCTOR(CryptService__uget_commonStrings(this)));
+        jm_putF_3__hSOS(CryptService__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Set Globals: "), URLGLOBALS__s_getWebappPath_0()))), this, jgetf_CONSTRUCTOR(CryptService__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -102,12 +103,12 @@ recursive fn CryptService__m_showLicenseDialog_2__pOO(this: i64, p_abeClientInfo
             loop {
                 var l_abeLicenseInterface: i64 = jm_getLicenseInstance_1__hO(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation);
                 if jexc != 0 { break; }
-                let jcond_N71259: i64 = jb(l_abeLicenseInterface != AbeNoLicense__s_getInstance_0());
+                let jcond_N71260: i64 = jb(l_abeLicenseInterface != AbeNoLicense__s_getInstance_0());
                 if jexc != 0 { break; }
-                if jt(jcond_N71259) {
-                    let jcond_N71301: i64 = jm_isValid_0(l_abeLicenseInterface);
+                if jt(jcond_N71260) {
+                    let jcond_N71302: i64 = jm_isValid_0(l_abeLicenseInterface);
                     if jexc != 0 { break; }
-                    if jt(jcond_N71301) {
+                    if jt(jcond_N71302) {
                         jm_setText_1__hS(l_basicTextJDialog, jr_str("Subscription Invalid"));
                         if jexc != 0 { break; }
                     }
@@ -121,7 +122,7 @@ recursive fn CryptService__m_showLicenseDialog_2__pOO(this: i64, p_abeClientInfo
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
-            jm_addCloseListener_1__hO(l_basicTextJDialog, ExitCloseListener__new_0());
+            jm_addCloseListener_1__hO(l_basicTextJDialog, jr_dropArg(ExitCloseListener__new_0()));
             if jexc != 0 { break; }
             jm_setVisible_1__hZ(l_basicTextJDialog, 1);
             if jexc != 0 { break; }

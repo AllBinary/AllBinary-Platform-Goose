@@ -17,10 +17,11 @@
 
 // jclass HorizontalScreenPatrolAI extends BasicAI
 // jfield HorizontalScreenPatrolAI keyDirection displayInfoSingleton firingX firedIndex MAX_FIRE timeDelayHelper secondaryPlayerQueue sound
+// jrefs HorizontalScreenPatrolAI displayInfoSingleton timeDelayHelper secondaryPlayerQueue sound
 var HorizontalScreenPatrolAI__sinit: i64 = 0;
 var HorizontalScreenPatrolAI__sv_SOUND: i64 = 0;
 recursive fn HorizontalScreenPatrolAI__sget_SOUND() -> i64 { HorizontalScreenPatrolAI__clinit(); return HorizontalScreenPatrolAI__sv_SOUND; }
-recursive fn HorizontalScreenPatrolAI__sset_SOUND(v: i64) -> i64 { HorizontalScreenPatrolAI__clinit(); if jexc != 0 { return 0; } HorizontalScreenPatrolAI__sv_SOUND = v; return v; }
+recursive fn HorizontalScreenPatrolAI__sset_SOUND(v: i64) -> i64 { HorizontalScreenPatrolAI__clinit(); if jexc != 0 { return 0; } HorizontalScreenPatrolAI__sv_SOUND = jr_rcSwap(HorizontalScreenPatrolAI__sv_SOUND, v); return v; }
 recursive fn HorizontalScreenPatrolAI__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if HorizontalScreenPatrolAI__sinit == 2 { return jr_noClassDef("HorizontalScreenPatrolAI"); }
@@ -33,7 +34,7 @@ recursive fn HorizontalScreenPatrolAI__clinit() -> i64 {
 recursive fn HorizontalScreenPatrolAI__clinitBody() -> i64 {
     BasicAI__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 433); if jexc != 0 { return 0; } HorizontalScreenPatrolAI__sv_SOUND = jv; }
+    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 433); if jexc != 0 { return 0; } HorizontalScreenPatrolAI__sv_SOUND = jr_rcSwap(HorizontalScreenPatrolAI__sv_SOUND, jv); }
     return 0;
 }
 recursive fn HorizontalScreenPatrolAI__initFields(this: i64) -> i64 {

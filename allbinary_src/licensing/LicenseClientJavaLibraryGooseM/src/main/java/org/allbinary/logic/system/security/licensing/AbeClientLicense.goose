@@ -17,6 +17,7 @@
 
 // jclass AbeClientLicense extends Object implements AbeLicenseInterface
 // jfield AbeClientLicense hashtable id servers special licenseType
+// jrefs AbeClientLicense hashtable id servers special licenseType
 var AbeClientLicense__sinit: i64 = 0;
 recursive fn AbeClientLicense__clinit() -> i64 {
     if jexc != 0 { return 0; }

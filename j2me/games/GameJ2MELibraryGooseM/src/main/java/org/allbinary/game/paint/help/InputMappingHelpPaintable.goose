@@ -17,16 +17,17 @@
 
 // jclass InputMappingHelpPaintable extends HelpPaintable
 // jfield InputMappingHelpPaintable logUtil commonStrings commonSeps stringUtil basicColorFactory NONE EMPTY_STRING gameInputMappingArray keyMappingArray actionBasicColor inputBasicColorArray selectedBasicColor updateMyFontProperties
+// jrefs InputMappingHelpPaintable logUtil commonStrings commonSeps stringUtil basicColorFactory NONE EMPTY_STRING gameInputMappingArray keyMappingArray actionBasicColor inputBasicColorArray selectedBasicColor updateMyFontProperties
 var InputMappingHelpPaintable__sinit: i64 = 0;
 var InputMappingHelpPaintable__sv_AND: i64 = 0;
 recursive fn InputMappingHelpPaintable__sget_AND() -> i64 { InputMappingHelpPaintable__clinit(); return InputMappingHelpPaintable__sv_AND; }
-recursive fn InputMappingHelpPaintable__sset_AND(v: i64) -> i64 { InputMappingHelpPaintable__clinit(); if jexc != 0 { return 0; } InputMappingHelpPaintable__sv_AND = v; return v; }
+recursive fn InputMappingHelpPaintable__sset_AND(v: i64) -> i64 { InputMappingHelpPaintable__clinit(); if jexc != 0 { return 0; } InputMappingHelpPaintable__sv_AND = jr_rcSwap(InputMappingHelpPaintable__sv_AND, v); return v; }
 var InputMappingHelpPaintable__sv_SEP: i64 = 0;
 recursive fn InputMappingHelpPaintable__sget_SEP() -> i64 { InputMappingHelpPaintable__clinit(); return InputMappingHelpPaintable__sv_SEP; }
-recursive fn InputMappingHelpPaintable__sset_SEP(v: i64) -> i64 { InputMappingHelpPaintable__clinit(); if jexc != 0 { return 0; } InputMappingHelpPaintable__sv_SEP = v; return v; }
+recursive fn InputMappingHelpPaintable__sset_SEP(v: i64) -> i64 { InputMappingHelpPaintable__clinit(); if jexc != 0 { return 0; } InputMappingHelpPaintable__sv_SEP = jr_rcSwap(InputMappingHelpPaintable__sv_SEP, v); return v; }
 var InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND: i64 = 0;
 recursive fn InputMappingHelpPaintable__sget_MORE_THAN_TWO_IN_LIST_AND() -> i64 { InputMappingHelpPaintable__clinit(); return InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND; }
-recursive fn InputMappingHelpPaintable__sset_MORE_THAN_TWO_IN_LIST_AND(v: i64) -> i64 { InputMappingHelpPaintable__clinit(); if jexc != 0 { return 0; } InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND = v; return v; }
+recursive fn InputMappingHelpPaintable__sset_MORE_THAN_TWO_IN_LIST_AND(v: i64) -> i64 { InputMappingHelpPaintable__clinit(); if jexc != 0 { return 0; } InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND = jr_rcSwap(InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND, v); return v; }
 recursive fn InputMappingHelpPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InputMappingHelpPaintable__sinit == 2 { return jr_noClassDef("InputMappingHelpPaintable"); }
@@ -39,9 +40,9 @@ recursive fn InputMappingHelpPaintable__clinit() -> i64 {
 recursive fn InputMappingHelpPaintable__clinitBody() -> i64 {
     HelpPaintable__clinit();
     if jexc != 0 { return 0; }
-    InputMappingHelpPaintable__sv_AND = jr_str(" and ");
-    InputMappingHelpPaintable__sv_SEP = jr_str(", ");
-    InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND = jr_str(", and ");
+    InputMappingHelpPaintable__sv_AND = jr_rcSwap(InputMappingHelpPaintable__sv_AND, jr_str(" and "));
+    InputMappingHelpPaintable__sv_SEP = jr_rcSwap(InputMappingHelpPaintable__sv_SEP, jr_str(", "));
+    InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND = jr_rcSwap(InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND, jr_str(", and "));
     return 0;
 }
 recursive fn InputMappingHelpPaintable__initFields(this: i64) -> i64 {
@@ -59,11 +60,11 @@ recursive fn InputMappingHelpPaintable__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     InputMappingHelpPaintable__uset_EMPTY_STRING(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
     if jexc != 0 { return 0; }
-    InputMappingHelpPaintable__uset_keyMappingArray(this, jr_newArray(0));
+    InputMappingHelpPaintable__uset_keyMappingArray(this, jr_newArrayR(0));
     if jexc != 0 { return 0; }
     InputMappingHelpPaintable__uset_actionBasicColor(this, jgetf_ZERO_ARRAY(BasicColorUtil__s_getInstance_0()));
     if jexc != 0 { return 0; }
-    InputMappingHelpPaintable__uset_inputBasicColorArray(this, jr_newArray2(0, 0));
+    InputMappingHelpPaintable__uset_inputBasicColorArray(this, jr_newArray2R(0, 0));
     if jexc != 0 { return 0; }
     InputMappingHelpPaintable__uset_updateMyFontProperties(this, UpdateMyFontProperties__new_0());
     if jexc != 0 { return 0; }
@@ -105,16 +106,16 @@ recursive fn InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: i64, p_g
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
-        var l_updateMyFontProperties: i64 = UpdateMyFontProperties__new_0();
+        var l_updateMyFontProperties: i64 = UpdateMyFontProperties__new_0(); var jown_updateMyFontProperties: bool = true; defer jr_freeIf(l_updateMyFontProperties, jown_updateMyFontProperties);
         if jexc != 0 { return 0; }
         jsetf_charHeight(l_updateMyFontProperties, jm_getHeight_0(l_font));
         if jexc != 0 { return 0; }
-        var l_stringMaker: i64 = StringMaker__new_0();
+        var l_stringMaker: i64 = StringMaker__new_0(); var jown_stringMaker: bool = true; defer jr_freeIf(l_stringMaker, jown_stringMaker);
         if jexc != 0 { return 0; }
         var l_inputInfo: i64 = InputMappingHelpPaintable__uget_inputInfo(this);
         var l_size: i64 = jr_alen(l_inputInfo);
         if jexc != 0 { return 0; }
-        jsetf_actionStringArray(l_updateMyFontProperties, jr_newArray(l_size));
+        jsetf_actionStringArray(l_updateMyFontProperties, jr_newArrayR(l_size));
         if jexc != 0 { return 0; }
         jsetf_keymappingBeginWidthArray(l_updateMyFontProperties, jr_newArray(l_size));
         if jexc != 0 { return 0; }
@@ -122,7 +123,7 @@ recursive fn InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: i64, p_g
         if jexc != 0 { return 0; }
         jsetf_inputDeltaXArray(l_updateMyFontProperties, jr_newArray2(l_size, 0));
         if jexc != 0 { return 0; }
-        jsetf_sepArray(l_updateMyFontProperties, jr_newArray2(l_size, 0));
+        jsetf_sepArray(l_updateMyFontProperties, jr_newArray2R(l_size, 0));
         if jexc != 0 { return 0; }
         jsetf_sepWidthArray(l_updateMyFontProperties, jr_newArray2(l_size, 0));
         if jexc != 0 { return 0; }
@@ -133,26 +134,26 @@ recursive fn InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: i64, p_g
         var l_size2: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74035 = true;
+            var jfirst_N74039 = true;
             loop {
-                if !jfirst_N74035 {
+                if !jfirst_N74039 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74035 = false;
+                jfirst_N74039 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_list, jr_aget(InputMappingHelpPaintable__uget_keyMappingArray(this), l_index));
             if jexc != 0 { break; }
             jasg(l_keyMappings, jm_get_1__hO(this, l_list));
             if jexc != 0 { break; }
-            jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
+            jown_stringMaker = false; jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
             if jexc != 0 { break; }
-            jasg(l_actionString, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_aget(l_inputInfo, l_index)), jgetf_COLON(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this)))));
+            jown_stringMaker = false; jasg(l_actionString, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_aget(l_inputInfo, l_index)), jgetf_COLON(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this)))));
             if jexc != 0 { break; }
             jr_aset(jgetf_actionStringArray(l_updateMyFontProperties), l_index, l_actionString);
             if jexc != 0 { break; }
-            jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
+            jown_stringMaker = false; jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
             if jexc != 0 { break; }
-            jr_aset(jgetf_keymappingBeginWidthArray(l_updateMyFontProperties), l_index, (jishr(jm_stringWidth_1__hS(l_font, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_aget(jgetf_actionStringArray(l_updateMyFontProperties), l_index)), l_keyMappings))), 1)));
+            jown_stringMaker = false; jr_aset(jgetf_keymappingBeginWidthArray(l_updateMyFontProperties), l_index, (jishr(jm_stringWidth_1__hS(l_font, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_aget(jgetf_actionStringArray(l_updateMyFontProperties), l_index)), l_keyMappings))), 1)));
             if jexc != 0 { break; }
             jr_aset(jgetf_actionStringDeltaXArray(l_updateMyFontProperties), l_index, jm_stringWidth_1__hS(l_font, l_actionString));
             if jexc != 0 { break; }
@@ -160,18 +161,18 @@ recursive fn InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: i64, p_g
             if jexc != 0 { break; }
             jr_aset(jgetf_inputDeltaXArray(l_updateMyFontProperties), l_index, jr_newArray(l_size2));
             if jexc != 0 { break; }
-            jr_aset(jgetf_sepArray(l_updateMyFontProperties), l_index, jr_newArray(l_size2));
+            jr_aset(jgetf_sepArray(l_updateMyFontProperties), l_index, jr_newArrayR(l_size2));
             if jexc != 0 { break; }
             jr_aset(jgetf_sepWidthArray(l_updateMyFontProperties), l_index, jr_newArray(l_size2));
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N75002 = true;
+                var jfirst_N75010 = true;
                 loop {
-                    if !jfirst_N75002 {
+                    if !jfirst_N75010 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N75002 = false;
+                    jfirst_N75010 = false;
                     if !jt(jb(l_index2 < l_size2)) { break; }
                 jasg(l_input, jr_aget(jgetf_objectArray(l_list), l_index2));
                 if jexc != 0 { break; }
@@ -179,18 +180,18 @@ recursive fn InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: i64, p_g
                 if jexc != 0 { break; }
                 jr_aset(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2, InputMappingHelpPaintable__uget_EMPTY_STRING(this));
                 if jexc != 0 { break; }
-                let jcond_N75254: i64 = jb(ji(l_index2 + 1) < jm_size_0(l_list));
+                let jcond_N75262: i64 = jb(ji(l_index2 + 1) < jm_size_0(l_list));
                 if jexc != 0 { break; }
-                if jt(jcond_N75254) {
-                    let jcond_N75308: i64 = jb(jm_size_0(l_list) == 2);
+                if jt(jcond_N75262) {
+                    let jcond_N75316: i64 = jb(jm_size_0(l_list) == 2);
                     if jexc != 0 { break; }
-                    if jt(jcond_N75308) {
+                    if jt(jcond_N75316) {
                         jr_aset(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2, InputMappingHelpPaintable__sget_AND());
                         if jexc != 0 { break; }
                     } else {
-                        let jcond_N75347: i64 = jb(ji(l_index2 + 2) == jm_size_0(l_list));
+                        let jcond_N75355: i64 = jb(ji(l_index2 + 2) == jm_size_0(l_list));
                         if jexc != 0 { break; }
-                        if jt(jcond_N75347) {
+                        if jt(jcond_N75355) {
                             jr_aset(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2, InputMappingHelpPaintable__sget_MORE_THAN_TWO_IN_LIST_AND());
                             if jexc != 0 { break; }
                         } else {
@@ -199,9 +200,9 @@ recursive fn InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: i64, p_g
                         }
                     }
                 }
-                let jcond_N75661: i64 = jb(jr_aget(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2) != InputMappingHelpPaintable__uget_EMPTY_STRING(this));
+                let jcond_N75669: i64 = jb(jr_aget(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2) != InputMappingHelpPaintable__uget_EMPTY_STRING(this));
                 if jexc != 0 { break; }
-                if jt(jcond_N75661) {
+                if jt(jcond_N75669) {
                     jr_aset(jr_aget(jgetf_sepWidthArray(l_updateMyFontProperties), l_index), l_index2, jm_stringWidth_1__hS(l_font, jr_aget(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2)));
                     if jexc != 0 { break; }
                 }
@@ -211,7 +212,7 @@ recursive fn InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: i64, p_g
             }
         }
         if jexc != 0 { return 0; }
-        InputMappingHelpPaintable__uset_updateMyFontProperties(this, l_updateMyFontProperties);
+        jown_updateMyFontProperties = false; InputMappingHelpPaintable__uset_updateMyFontProperties(this, l_updateMyFontProperties);
         HelpPaintable__m_updateMeasurement_1__hO(this, l_graphics);
         if jexc != 0 { return 0; }
     return 0;
@@ -220,33 +221,33 @@ recursive fn InputMappingHelpPaintable__m_update_2__pOO(this: i64, p_selectedGam
     if jexc != 0 { return 0; }
     var l_selectedGameKey: i64 = p_selectedGameKey;
     var l_selectedInput: i64 = p_selectedInput;
-        var l_stringMaker: i64 = StringMaker__new_0();
+        var l_stringMaker: i64 = StringMaker__new_0(); var jown_stringMaker: bool = true; defer jr_freeIf(l_stringMaker, jown_stringMaker);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str("selected GameKey: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey)), jr_str(" Input: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)));
+        jown_stringMaker = false; jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str("selected GameKey: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey)), jr_str(" Input: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         var l_gameKeyMapping: i64 = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(InputMappingHelpPaintable__uget_gameInputMappingArray(this));
         if jexc != 0 { return 0; }
-        var l_keyInfo: i64 = jr_newArray(l_size);
+        var l_keyInfo: i64 = jr_newArrayR(l_size); var jown_keyInfo: bool = true; defer jr_freeIf(l_keyInfo, jown_keyInfo);
         if jexc != 0 { return 0; }
-        var l_keyMappingArray: i64 = jr_newArray(l_size);
+        var l_keyMappingArray: i64 = jr_newArrayR(l_size); var jown_keyMappingArray: bool = true; defer jr_freeIf(l_keyMappingArray, jown_keyMappingArray);
         if jexc != 0 { return 0; }
-        var l_actionBasicColor: i64 = jr_newArray(l_size);
+        var l_actionBasicColor: i64 = jr_newArrayR(l_size); var jown_actionBasicColor: bool = true; defer jr_freeIf(l_actionBasicColor, jown_actionBasicColor);
         if jexc != 0 { return 0; }
-        var l_inputBasicColorArray: i64 = jr_newArray(l_size);
+        var l_inputBasicColorArray: i64 = jr_newArrayR(l_size); var jown_inputBasicColorArray: bool = true; defer jr_freeIf(l_inputBasicColorArray, jown_inputBasicColorArray);
         if jexc != 0 { return 0; }
         var l_gameInputMapping: i64 = 0;
         var l_gameKey: i64 = 0;
         var l_list: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N76963 = true;
+            var jfirst_N76987 = true;
             loop {
-                if !jfirst_N76963 {
+                if !jfirst_N76987 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N76963 = false;
+                jfirst_N76987 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_gameInputMapping, jr_aget(InputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index));
             if jexc != 0 { break; }
@@ -256,16 +257,16 @@ recursive fn InputMappingHelpPaintable__m_update_2__pOO(this: i64, p_selectedGam
             if jexc != 0 { break; }
             var l_size2: i64 = jm_size_0(l_list);
             if jexc != 0 { break; }
-            jr_aset(l_inputBasicColorArray, l_index, jr_newArray(l_size2));
+            jr_aset(l_inputBasicColorArray, l_index, jr_newArrayR(l_size2));
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N77235 = true;
+                var jfirst_N77259 = true;
                 loop {
-                    if !jfirst_N77235 {
+                    if !jfirst_N77259 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N77235 = false;
+                    jfirst_N77259 = false;
                     if !jt(jb(l_index2 < l_size2)) { break; }
                 jr_aset(jr_aget(l_inputBasicColorArray, l_index), l_index2, InputMappingHelpPaintable__uget_basicColor(this));
                 if jexc != 0 { break; }
@@ -273,18 +274,18 @@ recursive fn InputMappingHelpPaintable__m_update_2__pOO(this: i64, p_selectedGam
             }
             if jexc != 0 { break; }
             if jt(jb(l_gameKey == l_selectedGameKey)) {
-                jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
+                jown_stringMaker = false; jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
                 if jexc != 0 { break; }
-                jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("Found: selected GameKey: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)));
+                jown_stringMaker = false; jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("Found: selected GameKey: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)));
                 if jexc != 0 { break; }
                 jr_aset(l_actionBasicColor, l_index, InputMappingHelpPaintable__uget_selectedBasicColor(this));
                 if jexc != 0 { break; }
                 var l_indexOfSelectedInput: i64 = jm_indexOf_1__hO(l_list, l_selectedInput);
                 if jexc != 0 { break; }
                 if jt(jb(l_indexOfSelectedInput >= 0)) {
-                    jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
+                    jown_stringMaker = false; jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
                     if jexc != 0 { break; }
-                    jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("Found: selected Input: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)));
+                    jown_stringMaker = false; jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("Found: selected Input: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                     jr_aset(jr_aget(l_inputBasicColorArray, l_index), l_indexOfSelectedInput, InputMappingHelpPaintable__uget_selectedBasicColor(this));
                     if jexc != 0 { break; }
@@ -300,10 +301,10 @@ recursive fn InputMappingHelpPaintable__m_update_2__pOO(this: i64, p_selectedGam
             }
         }
         if jexc != 0 { return 0; }
-        InputMappingHelpPaintable__uset_keyMappingArray(this, l_keyMappingArray);
-        InputMappingHelpPaintable__uset_actionBasicColor(this, l_actionBasicColor);
-        InputMappingHelpPaintable__uset_inputBasicColorArray(this, l_inputBasicColorArray);
-        HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo);
+        jown_keyMappingArray = false; InputMappingHelpPaintable__uset_keyMappingArray(this, l_keyMappingArray);
+        jown_actionBasicColor = false; InputMappingHelpPaintable__uset_actionBasicColor(this, l_actionBasicColor);
+        jown_inputBasicColorArray = false; InputMappingHelpPaintable__uset_inputBasicColorArray(this, l_inputBasicColorArray);
+        jown_keyInfo = false; HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo);
         if jexc != 0 { return 0; }
         InputMappingHelpPaintable__uset_myFontProcessor(this, InputMappingHelpPaintable__uget_updateMyFontProcessor(this));
     return 0;
@@ -318,29 +319,29 @@ recursive fn InputMappingHelpPaintable__m_get_1__pO(this: i64, p_keyList: i64) -
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N78623 = true;
+            var jfirst_N78655 = true;
             loop {
-                if !jfirst_N78623 {
+                if !jfirst_N78655 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78623 = false;
+                jfirst_N78655 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_key, jr_aget(jgetf_objectArray(l_keyList), l_index));
             if jexc != 0 { break; }
             jm_append_1__hS(l_stringBuffer, jm_getName_0(l_key));
             if jexc != 0 { break; }
-            let jcond_N78750: i64 = jb(ji(l_index + 1) < jm_size_0(l_keyList));
+            let jcond_N78782: i64 = jb(ji(l_index + 1) < jm_size_0(l_keyList));
             if jexc != 0 { break; }
-            if jt(jcond_N78750) {
-                let jcond_N78804: i64 = jb(jm_size_0(l_keyList) == 2);
+            if jt(jcond_N78782) {
+                let jcond_N78836: i64 = jb(jm_size_0(l_keyList) == 2);
                 if jexc != 0 { break; }
-                if jt(jcond_N78804) {
+                if jt(jcond_N78836) {
                     jm_append_1__hS(l_stringBuffer, InputMappingHelpPaintable__sget_AND());
                     if jexc != 0 { break; }
                 } else {
-                    let jcond_N78843: i64 = jb(ji(l_index + 2) == jm_size_0(l_keyList));
+                    let jcond_N78875: i64 = jb(ji(l_index + 2) == jm_size_0(l_keyList));
                     if jexc != 0 { break; }
-                    if jt(jcond_N78843) {
+                    if jt(jcond_N78875) {
                         jm_append_1__hS(l_stringBuffer, InputMappingHelpPaintable__sget_MORE_THAN_TWO_IN_LIST_AND());
                         if jexc != 0 { break; }
                     } else {
@@ -379,12 +380,12 @@ recursive fn InputMappingHelpPaintable__m_paint_1__pO(this: i64, p_graphics: i64
         var l_beginWidth: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N79780 = true;
+            var jfirst_N79812 = true;
             loop {
-                if !jfirst_N79780 {
+                if !jfirst_N79812 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N79780 = false;
+                jfirst_N79812 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_y, ji((ji(l_index + 3)) * jgetf_charHeight(InputMappingHelpPaintable__uget_updateMyFontProperties(this))));
             if jexc != 0 { break; }
@@ -405,12 +406,12 @@ recursive fn InputMappingHelpPaintable__m_paint_1__pO(this: i64, p_graphics: i64
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N80330 = true;
+                var jfirst_N80362 = true;
                 loop {
-                    if !jfirst_N80330 {
+                    if !jfirst_N80362 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N80330 = false;
+                    jfirst_N80362 = false;
                     if !jt(jb(l_index2 < l_size2)) { break; }
                 jasg(l_input, jr_aget(jgetf_objectArray(l_list), l_index2));
                 if jexc != 0 { break; }

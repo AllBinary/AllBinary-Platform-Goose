@@ -17,6 +17,7 @@
 
 // jclass UploadFileServlet extends HttpServlet
 // jfield UploadFileServlet logUtil commonStrings requestHashMap fileName
+// jrefs UploadFileServlet logUtil commonStrings requestHashMap fileName
 var UploadFileServlet__sinit: i64 = 0;
 recursive fn UploadFileServlet__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -149,33 +150,33 @@ recursive fn UploadFileServlet__m_saveFile_1__pS(this: i64, p_filePath: i64) -> 
                 let jcond_N75185: i64 = jb(jt(jm_endsWith_1__hS(l_filePath, jr_str("/"))) || jt(jm_endsWith_1__hS(l_filePath, jr_str("\\"))));
                 if jexc != 0 { break; }
                 if jt(jcond_N75185) {
-                    l_filePath = jr_concat(l_filePath, UploadFileServlet__uget_fileName(this));
+                    l_filePath = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_filePath), UploadFileServlet__uget_fileName(this)));
                 }
-                var l_file: i64 = AbFile__s_createAbFile_1__hS(jr_concat(URLGLOBALS__s_getWebappPath_0(), l_filePath));
+                var l_file: i64 = AbFile__s_createAbFile_1__hS(jr_cbE(jr_cbS(jr_cbS(jr_cb(), URLGLOBALS__s_getWebappPath_0()), l_filePath)));
                 if jexc != 0 { break; }
                 let jcond_N75398: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
                 if jt(jcond_N75398) {
-                    var l_stringBuffer: i64 = StringMaker__new_0();
+                    var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
                     if jexc != 0 { break; }
-                    jm_append_1__hS(l_stringBuffer, jr_str("Uploaded File: "));
+                    jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Uploaded File: "));
                     if jexc != 0 { break; }
-                    jm_append_1__hS(l_stringBuffer, UploadFileServlet__uget_fileName(this));
+                    jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, UploadFileServlet__uget_fileName(this));
                     if jexc != 0 { break; }
-                    jm_append_1__hS(l_stringBuffer, jr_str(" New File: "));
+                    jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" New File: "));
                     if jexc != 0 { break; }
-                    jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file));
+                    jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file));
                     if jexc != 0 { break; }
-                    jm_putF_3__hSOS(UploadFileServlet__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("saveFile()"));
+                    jown_stringBuffer = false; jm_putF_3__hSOS(UploadFileServlet__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("saveFile()"));
                     if jexc != 0 { break; }
                 }
                 HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem);
                 if jexc != 0 { break; }
                 var l_byteArray: i64 = jm_get_0(l_fileItem);
                 if jexc != 0 { break; }
-                let jcond_N75824: i64 = jm_isFile_0(l_file);
+                let jcond_N75831: i64 = jm_isFile_0(l_file);
                 if jexc != 0 { break; }
-                if jt(jcond_N75824) {
+                if jt(jcond_N75831) {
                     jm_delete_0(l_file);
                     if jexc != 0 { break; }
                     jm_createNewFile_0(l_file);

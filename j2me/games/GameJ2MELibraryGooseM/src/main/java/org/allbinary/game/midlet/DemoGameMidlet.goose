@@ -104,7 +104,7 @@ recursive fn DemoGameMidlet__m_setDemo_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_start_0(l_progressCanvas);
         if jexc != 0 { return 0; }
-        jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this));
+        jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), jr_dropArg(DemoRunnable__new_1(this)));
         if jexc != 0 { return 0; }
     return 0;
 }

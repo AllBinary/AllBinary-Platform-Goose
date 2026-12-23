@@ -17,6 +17,7 @@
 
 // jclass AdminConfigurationRequestHelperFactory extends TagHelperFactory
 // jfield AdminConfigurationRequestHelperFactory logUtil
+// jrefs AdminConfigurationRequestHelperFactory logUtil
 var AdminConfigurationRequestHelperFactory__sinit: i64 = 0;
 recursive fn AdminConfigurationRequestHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass HighScoresHelperBase extends Object implements HighScoresHelperBaseInterface
 // jfield HighScoresHelperBase logUtil highScoresArrayP
+// jrefs HighScoresHelperBase logUtil highScoresArrayP
 var HighScoresHelperBase__sinit: i64 = 0;
 recursive fn HighScoresHelperBase__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -59,7 +60,7 @@ recursive fn HighScoresHelperBase__m_setHighScoresArray_1__pA(this: i64, p_highS
         if jt(jb(l_highScoresArrayP != 0)) {
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(HighScoresHelperBase__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_highScoresArrayP))), this, jr_str("setHighScoresArray"));
+            jm_putF_3__hSOS(HighScoresHelperBase__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_START(l_commonStrings)), jr_alen(l_highScoresArrayP))), this, jr_str("setHighScoresArray"));
             if jexc != 0 { return 0; }
         } else {
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();

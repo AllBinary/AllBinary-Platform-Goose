@@ -17,6 +17,7 @@
 
 // jclass VelocityWidget extends BasicHud
 // jfield VelocityWidget KILOMETERS_PER_HOUR_STR totalChars velocity maxVelocity string totalDigits powerOfTenVelocity primitiveLongUtil offset offset2
+// jrefs VelocityWidget KILOMETERS_PER_HOUR_STR string primitiveLongUtil
 var VelocityWidget__sinit: i64 = 0;
 recursive fn VelocityWidget__clinit() -> i64 {
     if jexc != 0 { return 0; }

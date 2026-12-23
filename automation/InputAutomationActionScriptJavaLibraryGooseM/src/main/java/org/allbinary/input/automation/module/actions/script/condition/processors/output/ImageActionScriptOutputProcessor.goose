@@ -17,6 +17,7 @@
 
 // jclass ImageActionScriptOutputProcessor extends Object
 // jfield ImageActionScriptOutputProcessor logUtil
+// jrefs ImageActionScriptOutputProcessor logUtil
 var ImageActionScriptOutputProcessor__sinit: i64 = 0;
 recursive fn ImageActionScriptOutputProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -62,7 +63,7 @@ recursive fn ImageActionScriptOutputProcessor__s_process_2__pOO(p_imageActionScr
         if jexc != 0 { return 0; }
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3__hSSS(l_logUtil, jr_concat(jr_str("Start - Processing at: "), jm_toString_0(l_imageActionScriptOutputInterface)), jr_str("ImageActionScriptOutputProcessor"), jgetf_PROCESS(l_commonStrings));
+        jm_putF_3__hSSS(l_logUtil, jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Start - Processing at: "), jm_toString_0(l_imageActionScriptOutputInterface)))), jr_str("ImageActionScriptOutputProcessor"), jgetf_PROCESS(l_commonStrings));
         if jexc != 0 { return 0; }
         var l_imageTypes: i64 = jm_getImageTypes_0(l_imageActionScriptOutputInterface);
         if jexc != 0 { return 0; }
@@ -72,18 +73,18 @@ recursive fn ImageActionScriptOutputProcessor__s_process_2__pOO(p_imageActionScr
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68811 = true;
+            var jfirst_N68812 = true;
             loop {
-                if !jfirst_N68811 {
+                if !jfirst_N68812 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68811 = false;
+                jfirst_N68812 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_imageType: i64 = jm_get_1__hI(l_vector, l_index);
             if jexc != 0 { break; }
-            var l_imageIOInterface: i64 = InputImageIOInterfaceFactory__s_getInstance_1__hO(l_imageType);
+            var l_imageIOInterface: i64 = InputImageIOInterfaceFactory__s_getInstance_1__hO(l_imageType); var jown_imageIOInterface: bool = true; defer jr_freeIf(l_imageIOInterface, jown_imageIOInterface);
             if jexc != 0 { break; }
-            jm_save_1__hO(l_imageIOInterface, l_frame);
+            jown_imageIOInterface = false; jm_save_1__hO(l_imageIOInterface, l_frame);
             if jexc != 0 { break; }
             }
         }

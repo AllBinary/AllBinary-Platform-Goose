@@ -17,10 +17,11 @@
 
 // jclass GuiLog extends Object
 // jfield GuiLog logFormatUtil commonStrings
+// jrefs GuiLog logFormatUtil commonStrings
 var GuiLog__sinit: i64 = 0;
 var GuiLog__sv_instance: i64 = 0;
 recursive fn GuiLog__sget_instance() -> i64 { GuiLog__clinit(); return GuiLog__sv_instance; }
-recursive fn GuiLog__sset_instance(v: i64) -> i64 { GuiLog__clinit(); if jexc != 0 { return 0; } GuiLog__sv_instance = v; return v; }
+recursive fn GuiLog__sset_instance(v: i64) -> i64 { GuiLog__clinit(); if jexc != 0 { return 0; } GuiLog__sv_instance = jr_rcSwap(GuiLog__sv_instance, v); return v; }
 recursive fn GuiLog__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GuiLog__sinit == 2 { return jr_noClassDef("GuiLog"); }
@@ -33,7 +34,7 @@ recursive fn GuiLog__clinit() -> i64 {
 recursive fn GuiLog__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GuiLog__new_0(); if jexc != 0 { return 0; } GuiLog__sv_instance = jv; }
+    if true { let jv: i64 = GuiLog__new_0(); if jexc != 0 { return 0; } GuiLog__sv_instance = jr_rcSwap(GuiLog__sv_instance, jv); }
     return 0;
 }
 recursive fn GuiLog__initFields(this: i64) -> i64 {
@@ -76,7 +77,7 @@ recursive fn GuiLog__m_showDialog_1__pS(this: i64, p_msg: i64) -> i64 {
         if jt(jb(l_x > 550)) {
             l_x = 550;
         }
-        jm_setLayout_1__hO(jm_getContentPane_0(l_error), GridLayout__new_2(1, 1));
+        jm_setLayout_1__hO(jm_getContentPane_0(l_error), jr_dropArg(GridLayout__new_2(1, 1)));
         if jexc != 0 { return 0; }
         if jt(jb(l_size > 255)) {
             var l_y: i64 = 550;

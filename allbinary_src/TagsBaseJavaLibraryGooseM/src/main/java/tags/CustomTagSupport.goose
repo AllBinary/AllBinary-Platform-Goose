@@ -17,6 +17,7 @@
 
 // jclass CustomTagSupport extends TagSupport
 // jfield CustomTagSupport commonStrings tagStrings
+// jrefs CustomTagSupport commonStrings tagStrings
 var CustomTagSupport__sinit: i64 = 0;
 recursive fn CustomTagSupport__clinit() -> i64 {
     if jexc != 0 { return 0; }

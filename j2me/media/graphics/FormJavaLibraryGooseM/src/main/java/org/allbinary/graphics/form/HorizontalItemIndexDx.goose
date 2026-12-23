@@ -17,6 +17,7 @@
 
 // jclass HorizontalItemIndexDx extends ItemIndexDx
 // jfield HorizontalItemIndexDx scrollCurrentSelectionForm
+// jrefs HorizontalItemIndexDx scrollCurrentSelectionForm
 var HorizontalItemIndexDx__sinit: i64 = 0;
 recursive fn HorizontalItemIndexDx__clinit() -> i64 {
     if jexc != 0 { return 0; }

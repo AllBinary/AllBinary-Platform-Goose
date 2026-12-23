@@ -17,6 +17,7 @@
 
 // jclass NameSpaceRequestParams extends RequestParams
 // jfield NameSpaceRequestParams logUtil
+// jrefs NameSpaceRequestParams logUtil
 var NameSpaceRequestParams__sinit: i64 = 0;
 recursive fn NameSpaceRequestParams__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -165,7 +166,7 @@ recursive fn NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO(this: i64
         let jcond_N73998: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N73998) {
-            jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str("\nAppending Multinode Element: "), l_multiElementPackage), jr_str("[")), l_indexValue), jr_str("] ")), l_selectedValue), this, jr_str("createPackageMultiNode"));
+            jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "\nAppending Multinode Element: "), l_multiElementPackage), "["), l_indexValue), "] "), l_selectedValue))), this, jr_str("createPackageMultiNode"));
             if jexc != 0 { return 0; }
         }
         var l_nextNode: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_multiElementPackage, l_selectedValue);
@@ -185,27 +186,27 @@ recursive fn NameSpaceRequestParams__m_getRootNode_3__pSOO(this: i64, p_rootElem
         var l_rootNode: i64 = DomSearchHelper__s_getNodeNoThrow_2__hSO(l_rootElementPackage, jm_getChildNodes_0(l_document));
         if jexc != 0 { return 0; }
         if jt(jb(l_rootNode == 0)) {
-            let jcond_N74754: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74755: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74754) {
-                jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_str("\nAppending Document Root: "), jr_str("\nElementName: ")), l_rootElementPackage), jr_str("\nProperties: ")), jm_toString_0(l_packagePropertiesHashMap)), this, jr_str("getRootNode"));
+            if jt(jcond_N74755) {
+                jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cbA(jr_cb(), "\nAppending Document Root: "), "\nElementName: "), l_rootElementPackage), "\nProperties: "), jm_toString_0(l_packagePropertiesHashMap)))), this, jr_str("getRootNode"));
                 if jexc != 0 { return 0; }
             }
             var l_node: i64 = jm_createPackageNode_3__hOSO(this, l_document, l_rootElementPackage, l_packagePropertiesHashMap);
             if jexc != 0 { return 0; }
             jm_appendChild_1__hO(l_document, l_node);
             if jexc != 0 { return 0; }
-            let jcond_N75051: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75053: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75051) {
-                jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_str("\nAppended Document Created: "), XmlDocumentHelper__s_toString_1__hO(l_document)), this, jr_str("getRootNode"));
+            if jt(jcond_N75053) {
+                jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "\nAppended Document Created: "), XmlDocumentHelper__s_toString_1__hO(l_document)))), this, jr_str("getRootNode"));
                 if jexc != 0 { return 0; }
             }
             return l_node;
         } else {
-            let jcond_N74619: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74620: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74619) {
+            if jt(jcond_N74620) {
                 jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_str("\nUsing Existing Root Node"), this, jr_str("getRootNode"));
                 if jexc != 0 { return 0; }
             }
@@ -218,10 +219,10 @@ recursive fn NameSpaceRequestParams__m_addNewProperties_3__pOOO(this: i64, p_doc
     var l_document: i64 = p_document;
     var l_node: i64 = p_node;
     var l_nextPackagePropertiesHashMap: i64 = p_nextPackagePropertiesHashMap;
-        let jcond_N75315: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N75318: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75315) {
-            jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("\nAdding Any New Properties: ")), jm_toString_0(l_nextPackagePropertiesHashMap)), jr_str("\nto node: ")), jm_getNodeName_0(l_node))), this, jr_str("addNewProperties"));
+        if jt(jcond_N75318) {
+            jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("\nAdding Any New Properties: ")), jm_toString_0(l_nextPackagePropertiesHashMap)), jr_str("\nto node: ")), jm_getNodeName_0(l_node))), this, jr_str("addNewProperties"));
             if jexc != 0 { return 0; }
         }
         var l_propertyNameSet: i64 = jm_keySet_0(l_nextPackagePropertiesHashMap);
@@ -232,12 +233,12 @@ recursive fn NameSpaceRequestParams__m_addNewProperties_3__pOOO(this: i64, p_doc
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N75726 = true;
+            var jfirst_N75730 = true;
             loop {
-                if !jfirst_N75726 {
+                if !jfirst_N75730 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N75726 = false;
+                jfirst_N75730 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_nextPropertyName: i64 = jr_aget(l_propertyNameSetArray, l_index);
             if jexc != 0 { break; }
@@ -248,18 +249,18 @@ recursive fn NameSpaceRequestParams__m_addNewProperties_3__pOOO(this: i64, p_doc
             if jt(jb(l_valueNode != 0)) {
                 var l_existingElementNodeTextNodeValue: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode);
                 if jexc != 0 { break; }
-                let jcond_N76366: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N76371: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N76366) {
-                    jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str("\nIf property: \""), l_nextPropertyName), jr_str(" is the same as:\n")), jr_str("Node: ")), jm_getNodeName_0(l_node)), jr_str(" then: ")), l_propertyValue), jr_str("==")), l_existingElementNodeTextNodeValue), this, jr_str("addNewProperties"));
+                if jt(jcond_N76371) {
+                    jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "\nIf property: \""), l_nextPropertyName), " is the same as:\n"), "Node: "), jm_getNodeName_0(l_node)), " then: "), l_propertyValue), "=="), l_existingElementNodeTextNodeValue))), this, jr_str("addNewProperties"));
                     if jexc != 0 { break; }
                 }
-                let jcond_N76601: i64 = jb(jm_compareTo_1__hS__xString(l_propertyValue, l_existingElementNodeTextNodeValue) != 0);
+                let jcond_N76607: i64 = jb(jm_compareTo_1__hS__xString(l_propertyValue, l_existingElementNodeTextNodeValue) != 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N76601) {
-                    let jcond_N76653: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+                if jt(jcond_N76607) {
+                    let jcond_N76659: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N76653) {
+                    if jt(jcond_N76659) {
                         jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_str("At least one Property from NameSpaceRequest Package was different from Node"), this, jr_str("addNewProperties"));
                         if jexc != 0 { break; }
                     }
@@ -267,10 +268,10 @@ recursive fn NameSpaceRequestParams__m_addNewProperties_3__pOOO(this: i64, p_doc
                     if jexc != 0 { break; }
                 }
             } else {
-                let jcond_N76024: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N76028: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N76024) {
-                    jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str("Adding a new Property: "), l_nextPropertyName), jr_str("=")), l_propertyValue), this, jr_str("addNewProperties"));
+                if jt(jcond_N76028) {
+                    jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Adding a new Property: "), l_nextPropertyName), "="), l_propertyValue))), this, jr_str("addNewProperties"));
                     if jexc != 0 { break; }
                 }
                 var l_newPropertyNode: i64 = ModDomHelper__s_createTextNode_3__hOSS(l_document, l_nextPropertyName, l_propertyValue);
@@ -288,10 +289,10 @@ recursive fn NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO(this: 
     if jexc != 0 { return 0; }
     var l_nextPackagePropertiesHashMap: i64 = p_nextPackagePropertiesHashMap;
     var l_node: i64 = p_node;
-        let jcond_N76989: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N76995: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76989) {
-            jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str("\nComparing the value property in: "), jm_toString_0(l_nextPackagePropertiesHashMap)), jr_str("\nto node child leaves of node: ")), jm_getNodeName_0(l_node)), this, jr_str("isElementValueTextNodeEqual"));
+        if jt(jcond_N76995) {
+            jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "\nComparing the value property in: "), jm_toString_0(l_nextPackagePropertiesHashMap)), "\nto node child leaves of node: "), jm_getNodeName_0(l_node)))), this, jr_str("isElementValueTextNodeEqual"));
             if jexc != 0 { return 0; }
         }
         var l_propertyValue: i64 = jm_get_1__hS(l_nextPackagePropertiesHashMap, DomData__sget_VALUE());
@@ -301,12 +302,12 @@ recursive fn NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO(this: 
         if jt(jb(l_valueNode != 0)) {
             var l_existingElementNodeTextNodeValue: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode);
             if jexc != 0 { return 0; }
-            let jcond_N77450: i64 = jb(jm_compareTo_1__hS__xString(l_propertyValue, l_existingElementNodeTextNodeValue) == 0);
+            let jcond_N77457: i64 = jb(jm_compareTo_1__hS__xString(l_propertyValue, l_existingElementNodeTextNodeValue) == 0);
             if jexc != 0 { return 0; }
-            if jt(jcond_N77450) {
-                let jcond_N77502: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N77457) {
+                let jcond_N77509: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N77502) {
+                if jt(jcond_N77509) {
                     jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_str("Value Node is the same"), this, jr_str("isElementValueTextNodeEqual"));
                     if jexc != 0 { return 0; }
                 }
@@ -322,28 +323,28 @@ recursive fn NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO(this:
     if jexc != 0 { return 0; }
     var l_nextPackagePropertiesHashMap: i64 = p_nextPackagePropertiesHashMap;
     var l_elementNodeVector: i64 = p_elementNodeVector;
-        let jcond_N77719: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N77726: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N77719) {
-            jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_concat(jr_str("\nComparing Properties of: "), jr_strOfLong(jm_size_0(l_elementNodeVector))), jr_str(" Nodes")), this, jr_str("isElementValueTextNodeUnique"));
+        if jt(jcond_N77726) {
+            jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbA(jr_cbL(jr_cbA(jr_cb(), "\nComparing Properties of: "), jm_size_0(l_elementNodeVector)), " Nodes"))), this, jr_str("isElementValueTextNodeUnique"));
             if jexc != 0 { return 0; }
         }
         var l_size: i64 = jm_size_0(l_elementNodeVector);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N77930 = true;
+            var jfirst_N77938 = true;
             loop {
-                if !jfirst_N77930 {
+                if !jfirst_N77938 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N77930 = false;
+                jfirst_N77938 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_existingElementNode: i64 = jm_get_1__hI(l_elementNodeVector, l_index);
             if jexc != 0 { break; }
-            let jcond_N78014: i64 = jm_isElementValueTextNodeEqual_2__hOO(this, l_nextPackagePropertiesHashMap, l_existingElementNode);
+            let jcond_N78022: i64 = jm_isElementValueTextNodeEqual_2__hOO(this, l_nextPackagePropertiesHashMap, l_existingElementNode);
             if jexc != 0 { break; }
-            if jt(jcond_N78014) {
+            if jt(jcond_N78022) {
                 return l_index;
             }
             }
@@ -364,56 +365,56 @@ recursive fn NameSpaceRequestParams__m_addChildren_3__pOOO(this: i64, p_document
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 1;
-            var jfirst_N78390 = true;
+            var jfirst_N78398 = true;
             loop {
-                if !jfirst_N78390 {
+                if !jfirst_N78398 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78390 = false;
+                jfirst_N78398 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_nextPackageName: i64 = jm_get_1__hI(l_packageVector, l_index);
             if jexc != 0 { break; }
-            let jcond_N78474: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78482: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N78474) {
-                jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("\nTrying to Add Child to Node: ")), jm_getNodeName_0(l_node)), jr_str("\nwith new PackageName: ")), l_nextPackageName)), this, jr_str("addChildren"));
+            if jt(jcond_N78482) {
+                jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("\nTrying to Add Child to Node: ")), jm_getNodeName_0(l_node)), jr_str("\nwith new PackageName: ")), l_nextPackageName)), this, jr_str("addChildren"));
                 if jexc != 0 { break; }
             }
             var l_nextPackagePropertiesHashMap: i64 = jm_getPackageProperties_1__hI(l_nameSpaceRequestParam, l_index);
             if jexc != 0 { break; }
             var l_elementNodeVector: i64 = DomSearchHelper__s_getAllNodesNoThrow_2__hSO(l_nextPackageName, jm_getChildNodes_0(l_node));
             if jexc != 0 { break; }
-            let jcond_N78843: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78852: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N78843) {
-                jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_concat(jr_str("\nDocument Contains "), jr_strOfLong(jm_size_0(l_elementNodeVector))), jr_str(" Node(s) With Same Name")), this, jr_str("addChildren"));
+            if jt(jcond_N78852) {
+                jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbA(jr_cbL(jr_cbA(jr_cb(), "\nDocument Contains "), jm_size_0(l_elementNodeVector)), " Node(s) With Same Name"))), this, jr_str("addChildren"));
                 if jexc != 0 { break; }
             }
             var l_isElementValueTextNodeUniqueIndex: i64 = jm_isElementValueTextNodeUnique_2__hOO(this, l_nextPackagePropertiesHashMap, l_elementNodeVector);
             if jexc != 0 { break; }
-            let jcond_N79067: i64 = jb((jt(jb(jm_size_0(l_elementNodeVector) == 0)) || jt(jb(l_isElementValueTextNodeUniqueIndex == (-1)))) && jt(jnot(jm_endsWith_1__hS(l_nextPackageName, jgetf_BRACKET_CLOSE(CommonSeps__s_getInstance_0())))));
+            let jcond_N79077: i64 = jb((jt(jb(jm_size_0(l_elementNodeVector) == 0)) || jt(jb(l_isElementValueTextNodeUniqueIndex == (-1)))) && jt(jnot(jm_endsWith_1__hS(l_nextPackageName, jgetf_BRACKET_CLOSE(CommonSeps__s_getInstance_0())))));
             if jexc != 0 { break; }
-            if jt(jcond_N79067) {
+            if jt(jcond_N79077) {
                 var l_nextNode: i64 = jm_createPackageNode_3__hOSO(this, l_document, l_nextPackageName, l_nextPackagePropertiesHashMap);
                 if jexc != 0 { break; }
                 jm_appendChild_1__hO(l_node, l_nextNode);
                 if jexc != 0 { break; }
                 l_node = l_nextNode;
-                let jcond_N80210: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N80221: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N80210) {
-                    jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_str("\nAppended Package: "), jm_getNodeName_0(l_node)), this, jr_str("addChildren"));
+                if jt(jcond_N80221) {
+                    jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "\nAppended Package: "), jm_getNodeName_0(l_node)))), this, jr_str("addChildren"));
                     if jexc != 0 { break; }
-                    jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_str("\nAppended Document Created: "), XmlDocumentHelper__s_toString_1__hO(l_document)), this, jr_str("addChildren"));
+                    jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "\nAppended Document Created: "), XmlDocumentHelper__s_toString_1__hO(l_document)))), this, jr_str("addChildren"));
                     if jexc != 0 { break; }
                 }
             } else {
-            let jcond_N79205: i64 = jm_endsWith_1__hS(l_nextPackageName, jgetf_BRACKET_CLOSE(CommonSeps__s_getInstance_0()));
+            let jcond_N79215: i64 = jm_endsWith_1__hS(l_nextPackageName, jgetf_BRACKET_CLOSE(CommonSeps__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N79205) {
-                let jcond_N79645: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N79215) {
+                let jcond_N79655: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N79645) {
+                if jt(jcond_N79655) {
                     jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_str("Package is MultiNode: just append"), this, jr_str("addChildren"));
                     if jexc != 0 { break; }
                 }
@@ -422,16 +423,16 @@ recursive fn NameSpaceRequestParams__m_addChildren_3__pOOO(this: i64, p_document
                 jm_appendChild_1__hO(l_node, l_nextNode);
                 if jexc != 0 { break; }
                 l_node = l_nextNode;
-                let jcond_N79907: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N79917: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N79907) {
-                    jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_str("\nAppended Multinode Element: "), XmlDocumentHelper__s_toString_1__hO(l_document)), this, jr_str("addChildren"));
+                if jt(jcond_N79917) {
+                    jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "\nAppended Multinode Element: "), XmlDocumentHelper__s_toString_1__hO(l_document)))), this, jr_str("addChildren"));
                     if jexc != 0 { break; }
                 }
             } else {
-                let jcond_N79264: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N79274: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N79264) {
+                if jt(jcond_N79274) {
                     jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_str("Value Node already exists: Now compare (properties to leaf nodes)"), this, jr_str("addChildren"));
                     if jexc != 0 { break; }
                 }
@@ -439,9 +440,9 @@ recursive fn NameSpaceRequestParams__m_addChildren_3__pOOO(this: i64, p_document
                 if jexc != 0 { break; }
                 jasg(l_node, jm_addNewProperties_3__hOOO(this, l_document, l_nodeNameDuplicateNode, l_nextPackagePropertiesHashMap));
                 if jexc != 0 { break; }
-                let jcond_N79519: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N79529: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N79519) {
+                if jt(jcond_N79529) {
                     jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_str("\nDuplicate Node Found: Moving to next child ^"), this, jr_str("addChildre"));
                     if jexc != 0 { break; }
                 }
@@ -458,10 +459,10 @@ recursive fn NameSpaceRequestParams__m_addNameSpace_3__pSSO(this: i64, p_key: i6
     var l_key: i64 = p_key;
     var l_value: i64 = p_value;
     var l_document: i64 = p_document;
-        let jcond_N80622: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N80635: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N80622) {
-            jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("NameSpace key: ")), l_key), jr_str(" Value: ")), l_value)), this, jr_str("addNameSpace"));
+        if jt(jcond_N80635) {
+            jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("NameSpace key: ")), l_key), jr_str(" Value: ")), l_value)), this, jr_str("addNameSpace"));
             if jexc != 0 { return 0; }
         }
         var l_nameSpaceRequestParam: i64 = NameSpaceRequestParam__new_2(l_key, l_value);
@@ -472,12 +473,12 @@ recursive fn NameSpaceRequestParams__m_addNameSpace_3__pSSO(this: i64, p_key: i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N81024 = true;
+            var jfirst_N81038 = true;
             loop {
-                if !jfirst_N81024 {
+                if !jfirst_N81038 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N81024 = false;
+                jfirst_N81038 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_packageName: i64 = jm_get_1__hI(l_packageVector, l_index);
             if jexc != 0 { break; }
@@ -506,20 +507,20 @@ recursive fn NameSpaceRequestParams__m_toHashMap_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_keySize: i64 = jr_alen(l_keyArray);
         if jexc != 0 { return 0; }
-        let jcond_N81854: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N81868: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N81854) {
-            jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_str("NameSpace Request Size: "), jr_strOfLong(jm_size_0(l_keys))), this, jr_str("toHashMap"));
+        if jt(jcond_N81868) {
+            jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "NameSpace Request Size: "), jm_size_0(l_keys)))), this, jr_str("toHashMap"));
             if jexc != 0 { return 0; }
         }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N81996 = true;
+            var jfirst_N82011 = true;
             loop {
-                if !jfirst_N81996 {
+                if !jfirst_N82011 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N81996 = false;
+                jfirst_N82011 = false;
                 if !jt(jb(l_i < l_keySize)) { break; }
             var l_key: i64 = jr_aget(l_keyArray, l_i);
             if jexc != 0 { break; }
@@ -527,24 +528,24 @@ recursive fn NameSpaceRequestParams__m_toHashMap_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_className: i64 = jr_classNameOf(l_anyType);
             if jexc != 0 { break; }
-            let jcond_N82215: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N82230: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N82215) {
-                jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_str("Request Param Class: "), l_className), this, jr_str("toHashMap"));
+            if jt(jcond_N82230) {
+                jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Request Param Class: "), l_className))), this, jr_str("toHashMap"));
                 if jexc != 0 { break; }
             }
-            let jcond_N82345: i64 = jb(jisa(jclass(jm_get_1__hS(jm_getMap_0(this), l_key)), jcid_String));
+            let jcond_N82361: i64 = jb(jisa(jclass(jm_get_1__hS(jm_getMap_0(this), l_key)), jcid_String));
             if jexc != 0 { break; }
-            if jt(jcond_N82345) {
+            if jt(jcond_N82361) {
                 var l_value: i64 = jm_get_1__hS(jm_getMap_0(this), l_key);
                 if jexc != 0 { break; }
-                let jcond_N83086: i64 = jb(jm_indexOf_1__hS__xString(l_key, NameSpaceRequestParamData__sget_NAME()) < 0);
+                let jcond_N83103: i64 = jb(jm_indexOf_1__hS__xString(l_key, NameSpaceRequestParamData__sget_NAME()) < 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N83086) {
-                    let jcond_N83252: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+                if jt(jcond_N83103) {
+                    let jcond_N83269: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N83252) {
-                        jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str("Not NameSpace key: "), l_key), jr_str(" Value: ")), l_value), this, jr_str("toHashMap()"));
+                    if jt(jcond_N83269) {
+                        jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Not NameSpace key: "), l_key), " Value: "), l_value))), this, jr_str("toHashMap()"));
                         if jexc != 0 { break; }
                     }
                     jm_put_2__hSS(l_hashMap, jr_newString1(l_key), jr_newString1(l_value));
@@ -554,18 +555,18 @@ recursive fn NameSpaceRequestParams__m_toHashMap_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                 }
             } else {
-            let jcond_N82398: i64 = jb(jisa(jclass(jm_get_1__hS(jm_getMap_0(this), l_key)), jcid_JArray));
+            let jcond_N82414: i64 = jb(jisa(jclass(jm_get_1__hS(jm_getMap_0(this), l_key)), jcid_JArray));
             if jexc != 0 { break; }
-            if jt(jcond_N82398) {
+            if jt(jcond_N82414) {
                 var l_values: i64 = jm_get_1__hS(jm_getMap_0(this), l_key);
                 if jexc != 0 { break; }
-                let jcond_N82553: i64 = jb(jm_indexOf_1__hS__xString(l_key, NameSpaceRequestParamData__sget_NAME()) < 0);
+                let jcond_N82569: i64 = jb(jm_indexOf_1__hS__xString(l_key, NameSpaceRequestParamData__sget_NAME()) < 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N82553) {
-                    let jcond_N82732: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+                if jt(jcond_N82569) {
+                    let jcond_N82748: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N82732) {
-                        jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str("Not NameSpace key: "), l_key), jr_str(" Value: ")), jr_aget(l_values, 0)), this, jr_str("toHashMap()"));
+                    if jt(jcond_N82748) {
+                        jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Not NameSpace key: "), l_key), " Value: "), jr_aget(l_values, 0)))), this, jr_str("toHashMap()"));
                         if jexc != 0 { break; }
                     }
                     jm_put_2__hSS(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
@@ -579,10 +580,10 @@ recursive fn NameSpaceRequestParams__m_toHashMap_0(this: i64) -> i64 {
             }
         }
         if jexc != 0 { return 0; }
-        let jcond_N83566: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N83584: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N83566) {
-            jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str("NameSpaceRequestParams: "), jm_toString_0(jm_getMap_0(this))), jr_str("\ntoHashMap(): ")), jm_toString_0(l_hashMap)), jr_str("\nDocument Created: ")), XmlDocumentHelper__s_toString_1__hO(l_document)), this, jr_str("toHashMap()"));
+        if jt(jcond_N83584) {
+            jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "NameSpaceRequestParams: "), jm_toString_0(jm_getMap_0(this))), "\ntoHashMap(): "), jm_toString_0(l_hashMap)), "\nDocument Created: "), XmlDocumentHelper__s_toString_1__hO(l_document)))), this, jr_str("toHashMap()"));
             if jexc != 0 { return 0; }
         }
         jm_put_2__hSO(l_hashMap, NameSpaceRequestParamData__sget_DOCUMENT(), l_document);

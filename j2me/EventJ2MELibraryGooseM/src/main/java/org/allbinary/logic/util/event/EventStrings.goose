@@ -17,10 +17,11 @@
 
 // jclass EventStrings extends Object
 // jfield EventStrings PERFORMANCE_MESSAGE TOTAL_LISTENERS LISTENER_LABEL FIRE_EVENT
+// jrefs EventStrings PERFORMANCE_MESSAGE TOTAL_LISTENERS LISTENER_LABEL FIRE_EVENT
 var EventStrings__sinit: i64 = 0;
 var EventStrings__sv_instance: i64 = 0;
 recursive fn EventStrings__sget_instance() -> i64 { EventStrings__clinit(); return EventStrings__sv_instance; }
-recursive fn EventStrings__sset_instance(v: i64) -> i64 { EventStrings__clinit(); if jexc != 0 { return 0; } EventStrings__sv_instance = v; return v; }
+recursive fn EventStrings__sset_instance(v: i64) -> i64 { EventStrings__clinit(); if jexc != 0 { return 0; } EventStrings__sv_instance = jr_rcSwap(EventStrings__sv_instance, v); return v; }
 recursive fn EventStrings__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if EventStrings__sinit == 2 { return jr_noClassDef("EventStrings"); }
@@ -33,7 +34,7 @@ recursive fn EventStrings__clinit() -> i64 {
 recursive fn EventStrings__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = EventStrings__new_0(); if jexc != 0 { return 0; } EventStrings__sv_instance = jv; }
+    if true { let jv: i64 = EventStrings__new_0(); if jexc != 0 { return 0; } EventStrings__sv_instance = jr_rcSwap(EventStrings__sv_instance, jv); }
     return 0;
 }
 recursive fn EventStrings__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass UserTag extends TableTag
 // jfield UserTag role enable
+// jrefs UserTag role enable
 var UserTag__sinit: i64 = 0;
 recursive fn UserTag__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -41,9 +42,9 @@ recursive fn UserTag__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     UserTag__initFields(this);
     if jexc != 0 { return 0; }
-        jm_setTagHelperFactory_1__hO(this, UserHelperFactory__new_0());
+        jm_setTagHelperFactory_1__hO(this, jr_dropArg(UserHelperFactory__new_0()));
         if jexc != 0 { return 0; }
-        jm_setTagRequestHelperFactory_1__hO(this, UserHelperFactory__new_0());
+        jm_setTagRequestHelperFactory_1__hO(this, jr_dropArg(UserHelperFactory__new_0()));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -74,9 +75,9 @@ recursive fn UserTag__m_setEnable_1__pS(this: i64, p_value: i64) -> i64 {
 recursive fn UserTag__m_doStartTag_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N67587: i64 = jm_isEnabled_0(this);
+            let jcond_N67589: i64 = jm_isEnabled_0(this);
             if jexc != 0 { break; }
-            if jt(jcond_N67587) {
+            if jt(jcond_N67589) {
                 if true { let jrv: i64 = TableTag__m_doStartTag_0(this); if jexc != 0 { break; } return jrv; }
             }
             return /* junknown CONVERT */ UserTag__uget_SKIP_BODY(this);

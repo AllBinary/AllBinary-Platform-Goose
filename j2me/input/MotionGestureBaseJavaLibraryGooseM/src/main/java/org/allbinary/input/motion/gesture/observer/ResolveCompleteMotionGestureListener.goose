@@ -17,6 +17,7 @@
 
 // jclass ResolveCompleteMotionGestureListener extends Object implements CompleteMotionGestureListenerInterface
 // jfield ResolveCompleteMotionGestureListener logUtil
+// jrefs ResolveCompleteMotionGestureListener logUtil
 var ResolveCompleteMotionGestureListener__sinit: i64 = 0;
 recursive fn ResolveCompleteMotionGestureListener__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -47,7 +48,7 @@ recursive fn ResolveCompleteMotionGestureListener__init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_putF_3__hSOS(ResolveCompleteMotionGestureListener__uget_logUtil(this), jr_str("MotionGesture to CompleteMotionGesture Reciever"), this, jgetf_CONSTRUCTOR(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0());
+        jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), jr_dropArg(GameKeyFromMotionGestureEventListener__new_0()));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -70,18 +71,18 @@ recursive fn ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1_
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N69569 = true;
+            var jfirst_N69570 = true;
             loop {
-                if !jfirst_N69569 {
+                if !jfirst_N69570 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N69569 = false;
+                jfirst_N69570 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_association: i64 = jr_aget(jgetf_objectArray(l_commandActionsList), l_index);
             if jexc != 0 { break; }
-            let jcond_N69657: i64 = jb(jm_isMotionGestureArrayEquals_1__hO(l_association, l_list) == 1);
+            let jcond_N69658: i64 = jb(jm_isMotionGestureArrayEquals_1__hO(l_association, l_list) == 1);
             if jexc != 0 { break; }
-            if jt(jcond_N69657) {
+            if jt(jcond_N69658) {
                 var l_completeMotionGestureInputEvent: i64 = jm_getCommandAction_0(l_association);
                 if jexc != 0 { break; }
                 jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent);

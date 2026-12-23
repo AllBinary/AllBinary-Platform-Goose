@@ -17,6 +17,7 @@
 
 // jclass OrderView extends HttpStoreComponentView implements DomNodeInterface
 // jfield OrderView logUtil request order orderHistory basketReview
+// jrefs OrderView logUtil request order orderHistory basketReview
 var OrderView__sinit: i64 = 0;
 recursive fn OrderView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -66,7 +67,7 @@ recursive fn OrderView__m_getFormData_0(this: i64) -> i64 {
             jasg(l_id, jm_getId_0(jm_getOrder_0(jm_getWeblisketSession_0(this))));
             if jexc != 0 { return 0; }
         }
-        OrderView__uset_order(this, Order__new_1(Basket__new_0()));
+        OrderView__uset_order(this, Order__new_1(jr_dropArg(Basket__new_0())));
         if jexc != 0 { return 0; }
         jm_setId_1__hS(OrderView__uget_order(this), l_id);
         if jexc != 0 { return 0; }
@@ -90,9 +91,9 @@ recursive fn OrderView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74124: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74125: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74124) {
+            if jt(jcond_N74125) {
                 jm_put_4__hSOSO(OrderView__uget_logUtil(this), jgetf_FAILURE(OrderView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -118,9 +119,9 @@ recursive fn OrderView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74466: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74467: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74466) {
+            if jt(jcond_N74467) {
                 jm_put_4__hSOSO(OrderView__uget_logUtil(this), jgetf_EXCEPTION(OrderView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

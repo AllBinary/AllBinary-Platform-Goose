@@ -17,6 +17,7 @@
 
 // jclass GraphicsException extends Exception
 // jfield GraphicsException logUtil guiLog
+// jrefs GraphicsException logUtil guiLog
 var GraphicsException__sinit: i64 = 0;
 recursive fn GraphicsException__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -57,7 +58,7 @@ recursive fn GraphicsException__init_3(this: i64, p_msg: i64, p_obj: i64, p_meth
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
         }
         if jexc != 0 { return 0; }
     return 0;
@@ -88,7 +89,7 @@ recursive fn GraphicsException__init_b_3(this: i64, p_msg: i64, p_className: i64
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
         }
         if jexc != 0 { return 0; }
     return 0;

@@ -17,6 +17,7 @@
 
 // jclass VectorCenterGenerator extends Object
 // jfield VectorCenterGenerator logUtil commonStrings minX minY maxX maxY dx dy width height
+// jrefs VectorCenterGenerator logUtil commonStrings
 var VectorCenterGenerator__sinit: i64 = 0;
 recursive fn VectorCenterGenerator__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -88,7 +89,7 @@ recursive fn VectorCenterGenerator__m_calculate_1__pO(this: i64, p_hashMap: i64)
             }
         }
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(VectorCenterGenerator__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str("minX: "), jr_strOfLong(VectorCenterGenerator__uget_minX(this))), jr_str(" minY: ")), jr_strOfLong(VectorCenterGenerator__uget_minY(this))), jr_str(" maxX: ")), jr_strOfLong(VectorCenterGenerator__uget_maxX(this))), jr_str(" maxY: ")), jr_strOfLong(VectorCenterGenerator__uget_maxY(this))), this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this)));
+        jm_putF_3__hSOS(VectorCenterGenerator__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cbL(jr_cbA(jr_cbL(jr_cbA(jr_cbL(jr_cbA(jr_cb(), "minX: "), VectorCenterGenerator__uget_minX(this)), " minY: "), VectorCenterGenerator__uget_minY(this)), " maxX: "), VectorCenterGenerator__uget_maxX(this)), " maxY: "), VectorCenterGenerator__uget_maxY(this)))), this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         jm_setWidth_1__hI(this, ji(VectorCenterGenerator__uget_maxX(this) - VectorCenterGenerator__uget_minX(this)));
         if jexc != 0 { return 0; }
@@ -96,9 +97,9 @@ recursive fn VectorCenterGenerator__m_calculate_1__pO(this: i64, p_hashMap: i64)
         if jexc != 0 { return 0; }
         var l_max: i64 = jm_getWidth_0(this);
         if jexc != 0 { return 0; }
-        let jcond_N70679: i64 = jb(VectorCenterGenerator__u_getHeight_0(this) > l_max);
+        let jcond_N70680: i64 = jb(VectorCenterGenerator__u_getHeight_0(this) > l_max);
         if jexc != 0 { return 0; }
-        if jt(jcond_N70679) {
+        if jt(jcond_N70680) {
             jasg(l_max, jm_getHeight_0(this));
             if jexc != 0 { return 0; }
         }
@@ -123,7 +124,7 @@ recursive fn VectorCenterGenerator__m_transform_1__pO(this: i64, p_hashMap: i64)
     var l_hashMap: i64 = p_hashMap;
         jm_calculate_1__hO(this, l_hashMap);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(VectorCenterGenerator__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(" dx: ")), VectorCenterGenerator__uget_dx(this)), jr_str(" dy: ")), VectorCenterGenerator__uget_dy(this))), this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this)));
+        jm_putF_3__hSOS(VectorCenterGenerator__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str(" dx: ")), VectorCenterGenerator__uget_dx(this)), jr_str(" dy: ")), VectorCenterGenerator__uget_dy(this))), this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         var l_graphicItemArray: i64 = jm_toArray_0(jm_keySet_0(l_hashMap));
         if jexc != 0 { return 0; }
@@ -131,22 +132,22 @@ recursive fn VectorCenterGenerator__m_transform_1__pO(this: i64, p_hashMap: i64)
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71804 = true;
+            var jfirst_N71806 = true;
             loop {
-                if !jfirst_N71804 {
+                if !jfirst_N71806 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71804 = false;
+                jfirst_N71806 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_item: i64 = jm_get_1__hO(l_hashMap, jr_aget(l_graphicItemArray, l_index));
             if jexc != 0 { break; }
             var l_list: i64 = VectorCenterGenerator__s_translate_3__hOII(jm_getPoints_0(jm_getPointsInterface_0(l_item)), VectorCenterGenerator__uget_dx(this), VectorCenterGenerator__uget_dy(this));
             if jexc != 0 { break; }
-            var l_newPoints: i64 = Points__new_0();
+            var l_newPoints: i64 = Points__new_0(); var jown_newPoints: bool = true; defer jr_freeIf(l_newPoints, jown_newPoints);
             if jexc != 0 { break; }
-            jm_addPoints_1__hO(l_newPoints, l_list);
+            jown_newPoints = false; jm_addPoints_1__hO(l_newPoints, l_list);
             if jexc != 0 { break; }
-            jm_setPointsInterface_1__hO(l_item, l_newPoints);
+            jown_newPoints = false; jm_setPointsInterface_1__hO(l_item, l_newPoints);
             if jexc != 0 { break; }
             }
         }
@@ -161,36 +162,36 @@ recursive fn VectorCenterGenerator__m_getInstance_1__pO(this: i64, p_pointVector
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N72310 = true;
+                var jfirst_N72316 = true;
                 loop {
-                    if !jfirst_N72310 {
+                    if !jfirst_N72316 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N72310 = false;
+                    jfirst_N72316 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_point: i64 = jm_get_1__hI(l_pointVector, l_index);
                 if jexc != 0 { break; }
-                let jcond_N72394: i64 = jb(jm_getX_0(l_point) < VectorCenterGenerator__uget_minX(this));
+                let jcond_N72400: i64 = jb(jm_getX_0(l_point) < VectorCenterGenerator__uget_minX(this));
                 if jexc != 0 { break; }
-                if jt(jcond_N72394) {
+                if jt(jcond_N72400) {
                     VectorCenterGenerator__uset_minX(this, jm_getX_0(l_point));
                     if jexc != 0 { break; }
                 }
-                let jcond_N72487: i64 = jb(jm_getX_0(l_point) > VectorCenterGenerator__uget_maxX(this));
+                let jcond_N72493: i64 = jb(jm_getX_0(l_point) > VectorCenterGenerator__uget_maxX(this));
                 if jexc != 0 { break; }
-                if jt(jcond_N72487) {
+                if jt(jcond_N72493) {
                     VectorCenterGenerator__uset_maxX(this, jm_getX_0(l_point));
                     if jexc != 0 { break; }
                 }
-                let jcond_N72580: i64 = jb(jm_getY_0(l_point) < VectorCenterGenerator__uget_minY(this));
+                let jcond_N72586: i64 = jb(jm_getY_0(l_point) < VectorCenterGenerator__uget_minY(this));
                 if jexc != 0 { break; }
-                if jt(jcond_N72580) {
+                if jt(jcond_N72586) {
                     VectorCenterGenerator__uset_minY(this, jm_getY_0(l_point));
                     if jexc != 0 { break; }
                 }
-                let jcond_N72673: i64 = jb(jm_getY_0(l_point) > VectorCenterGenerator__uget_maxY(this));
+                let jcond_N72679: i64 = jb(jm_getY_0(l_point) > VectorCenterGenerator__uget_maxY(this));
                 if jexc != 0 { break; }
-                if jt(jcond_N72673) {
+                if jt(jcond_N72679) {
                     VectorCenterGenerator__uset_maxY(this, jm_getY_0(l_point));
                     if jexc != 0 { break; }
                 }

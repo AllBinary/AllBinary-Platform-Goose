@@ -17,6 +17,7 @@
 
 // jclass BasicGroupItemsRequestHelperFactory extends TagHelperFactory
 // jfield BasicGroupItemsRequestHelperFactory logUtil
+// jrefs BasicGroupItemsRequestHelperFactory logUtil
 var BasicGroupItemsRequestHelperFactory__sinit: i64 = 0;
 recursive fn BasicGroupItemsRequestHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

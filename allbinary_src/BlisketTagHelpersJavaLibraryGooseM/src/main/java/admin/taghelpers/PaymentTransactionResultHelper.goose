@@ -17,6 +17,7 @@
 
 // jclass PaymentTransactionResultHelper extends BasicTable
 // jfield PaymentTransactionResultHelper logUtil portion
+// jrefs PaymentTransactionResultHelper logUtil portion
 var PaymentTransactionResultHelper__sinit: i64 = 0;
 recursive fn PaymentTransactionResultHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

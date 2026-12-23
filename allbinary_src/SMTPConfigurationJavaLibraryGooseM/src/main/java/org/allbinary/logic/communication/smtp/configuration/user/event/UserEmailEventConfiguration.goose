@@ -17,6 +17,7 @@
 
 // jclass UserEmailEventConfiguration extends Object implements UserEmailEventConfigurationInterface
 // jfield UserEmailEventConfiguration logUtil name eventListenerClassPath
+// jrefs UserEmailEventConfiguration logUtil name eventListenerClassPath
 var UserEmailEventConfiguration__sinit: i64 = 0;
 recursive fn UserEmailEventConfiguration__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -77,7 +78,7 @@ recursive fn UserEmailEventConfiguration__init_1(this: i64, p_hashMap: i64) -> i
         let jcond_N68496: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N68496) {
-            jm_putF_3__hSOS(UserEmailEventConfiguration__uget_logUtil(this), jr_concat(jr_str("Log: "), jm_log_0(this)), this, jr_str(" Constructor"));
+            jm_putF_3__hSOS(UserEmailEventConfiguration__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Log: "), jm_log_0(this)))), this, jr_str(" Constructor"));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -114,7 +115,7 @@ recursive fn UserEmailEventConfiguration__m_setEventListenerClassPath_1__pS(this
 }
 recursive fn UserEmailEventConfiguration__m_log_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        return jr_concat(jr_concat(jr_concat(jr_concat(jr_str("\nUser Email Event Log Info:"), jr_str("\nName: ")), jm_getName_0(this)), jr_str("\nEventListenerClassPath: ")), jm_getEventListenerClassPath_0(this));
+        return jr_cbE(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cbA(jr_cb(), "\nUser Email Event Log Info:"), "\nName: "), jm_getName_0(this)), "\nEventListenerClassPath: "), jm_getEventListenerClassPath_0(this)));
     return 0;
 }
 

@@ -17,6 +17,7 @@
 
 // jclass AllBinaryJ2SEImageRotationAnimation extends ImageBaseRotationAnimation
 // jfield AllBinaryJ2SEImageRotationAnimation imageRotationUtil imageModifierUtil realOriginalImage originalImageArray twoImages imageToShow bufferedImageIndex lastScaleX lastScaleY scaleX scaleY maxScaleX maxScaleY alphaProcessor setColorProcessor changeColorProcessor scaleProcessor
+// jrefs AllBinaryJ2SEImageRotationAnimation imageRotationUtil imageModifierUtil realOriginalImage originalImageArray twoImages imageToShow alphaProcessor setColorProcessor changeColorProcessor scaleProcessor
 var AllBinaryJ2SEImageRotationAnimation__sinit: i64 = 0;
 recursive fn AllBinaryJ2SEImageRotationAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -37,9 +38,9 @@ recursive fn AllBinaryJ2SEImageRotationAnimation__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     AllBinaryJ2SEImageRotationAnimation__uset_imageModifierUtil(this, ImageModifierUtil__s_getInstanceOrCreate_0());
     if jexc != 0 { return 0; }
-    AllBinaryJ2SEImageRotationAnimation__uset_originalImageArray(this, jr_newArray(1));
+    AllBinaryJ2SEImageRotationAnimation__uset_originalImageArray(this, jr_newArrayR(1));
     if jexc != 0 { return 0; }
-    AllBinaryJ2SEImageRotationAnimation__uset_twoImages(this, jr_newArray(2));
+    AllBinaryJ2SEImageRotationAnimation__uset_twoImages(this, jr_newArrayR(2));
     if jexc != 0 { return 0; }
     AllBinaryJ2SEImageRotationAnimation__uset_lastScaleX(this, jd(1.0));
     AllBinaryJ2SEImageRotationAnimation__uset_lastScaleY(this, jd(1.0));

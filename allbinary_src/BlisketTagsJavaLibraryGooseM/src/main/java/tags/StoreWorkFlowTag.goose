@@ -17,6 +17,7 @@
 
 // jclass StoreWorkFlowTag extends HelperTag
 // jfield StoreWorkFlowTag logUtil viewName viewFile
+// jrefs StoreWorkFlowTag logUtil viewName viewFile
 var StoreWorkFlowTag__sinit: i64 = 0;
 recursive fn StoreWorkFlowTag__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -39,13 +40,13 @@ recursive fn StoreWorkFlowTag__initFields(this: i64) -> i64 {
 }
 recursive fn StoreWorkFlowTag__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        HelperTag__init_1(this, StoreTagWorkFlowHelperFactory__new_0());
+        HelperTag__init_1(this, jr_dropArg(StoreTagWorkFlowHelperFactory__new_0()));
         if jexc != 0 { return 0; }
         StoreWorkFlowTag__initFields(this);
         if jexc != 0 { return 0; }
-        let jcond_N69843: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N69844: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N69843) {
+        if jt(jcond_N69844) {
             jm_putF_3__hSOS(StoreWorkFlowTag__uget_logUtil(this), jgetf_START(StoreWorkFlowTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(StoreWorkFlowTag__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
@@ -70,9 +71,9 @@ recursive fn StoreWorkFlowTag__m_setName_1__pS(this: i64, p_value: i64) -> i64 {
 recursive fn StoreWorkFlowTag__m_process_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N70175: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70176: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N70175) {
+            if jt(jcond_N70176) {
                 jm_putF_3__hSOS(StoreWorkFlowTag__uget_logUtil(this), jgetf_START(StoreWorkFlowTag__uget_commonStrings(this)), this, jgetf_PROCESS(StoreWorkFlowTag__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
@@ -88,9 +89,9 @@ recursive fn StoreWorkFlowTag__m_process_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N70580: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70581: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70580) {
+            if jt(jcond_N70581) {
                 jm_put_4__hSOSO(StoreWorkFlowTag__uget_logUtil(this), jgetf_EXCEPTION(StoreWorkFlowTag__uget_commonStrings(this)), this, jgetf_PROCESS(StoreWorkFlowTag__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -103,9 +104,9 @@ recursive fn StoreWorkFlowTag__m_process_0(this: i64) -> i64 {
 recursive fn StoreWorkFlowTag__m_doStartTag_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N70825: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70826: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N70825) {
+            if jt(jcond_N70826) {
                 jm_putF_3__hSOS(StoreWorkFlowTag__uget_logUtil(this), jgetf_START(StoreWorkFlowTag__uget_commonStrings(this)), this, jgetf_DO_START_TAG(StoreWorkFlowTag__uget_tagStrings(this)));
                 if jexc != 0 { break; }
             }

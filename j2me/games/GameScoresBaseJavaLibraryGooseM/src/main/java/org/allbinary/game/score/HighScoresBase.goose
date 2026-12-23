@@ -17,6 +17,7 @@
 
 // jclass HighScoresBase extends Object implements HighScoresFactoryInterface
 // jfield HighScoresBase commonStrings
+// jrefs HighScoresBase commonStrings
 var HighScoresBase__sinit: i64 = 0;
 recursive fn HighScoresBase__clinit() -> i64 {
     if jexc != 0 { return 0; }

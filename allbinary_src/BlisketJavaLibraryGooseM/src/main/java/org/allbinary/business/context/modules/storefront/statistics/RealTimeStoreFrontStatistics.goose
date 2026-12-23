@@ -17,6 +17,7 @@
 
 // jclass RealTimeStoreFrontStatistics extends Object implements StoreFrontStatisticsInterface
 // jfield RealTimeStoreFrontStatistics storeFrontAdvertisementsStatisticsInterface storeFrontUsersStatisticsInterface storeFrontInventoryStatisticsInterface storeFrontOrderHistoryStatisticsInterface
+// jrefs RealTimeStoreFrontStatistics storeFrontAdvertisementsStatisticsInterface storeFrontUsersStatisticsInterface storeFrontInventoryStatisticsInterface storeFrontOrderHistoryStatisticsInterface
 var RealTimeStoreFrontStatistics__sinit: i64 = 0;
 recursive fn RealTimeStoreFrontStatistics__clinit() -> i64 {
     if jexc != 0 { return 0; }

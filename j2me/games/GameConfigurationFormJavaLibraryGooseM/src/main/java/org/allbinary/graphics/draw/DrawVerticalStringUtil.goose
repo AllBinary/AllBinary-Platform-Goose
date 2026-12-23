@@ -17,10 +17,11 @@
 
 // jclass DrawVerticalStringUtil extends Object
 // jfield DrawVerticalStringUtil EMPTY_STRING anchor charHeight offsetY offsetXArray
+// jrefs DrawVerticalStringUtil EMPTY_STRING offsetXArray
 var DrawVerticalStringUtil__sinit: i64 = 0;
 var DrawVerticalStringUtil__sv_instance: i64 = 0;
 recursive fn DrawVerticalStringUtil__sget_instance() -> i64 { DrawVerticalStringUtil__clinit(); return DrawVerticalStringUtil__sv_instance; }
-recursive fn DrawVerticalStringUtil__sset_instance(v: i64) -> i64 { DrawVerticalStringUtil__clinit(); if jexc != 0 { return 0; } DrawVerticalStringUtil__sv_instance = v; return v; }
+recursive fn DrawVerticalStringUtil__sset_instance(v: i64) -> i64 { DrawVerticalStringUtil__clinit(); if jexc != 0 { return 0; } DrawVerticalStringUtil__sv_instance = jr_rcSwap(DrawVerticalStringUtil__sv_instance, v); return v; }
 recursive fn DrawVerticalStringUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if DrawVerticalStringUtil__sinit == 2 { return jr_noClassDef("DrawVerticalStringUtil"); }
@@ -33,7 +34,7 @@ recursive fn DrawVerticalStringUtil__clinit() -> i64 {
 recursive fn DrawVerticalStringUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = DrawVerticalStringUtil__new_0(); if jexc != 0 { return 0; } DrawVerticalStringUtil__sv_instance = jv; }
+    if true { let jv: i64 = DrawVerticalStringUtil__new_0(); if jexc != 0 { return 0; } DrawVerticalStringUtil__sv_instance = jr_rcSwap(DrawVerticalStringUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn DrawVerticalStringUtil__initFields(this: i64) -> i64 {
@@ -97,29 +98,29 @@ recursive fn DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this: i64, p_gra
         var l_size: i64 = jm_length_0(l_string);
         if jexc != 0 { return 0; }
         var l_aChar: i64 = 0;
-        var l_offsetXArray: i64 = jr_newArray(l_size);
+        var l_offsetXArray: i64 = jr_newArray(l_size); var jown_offsetXArray: bool = true; defer jr_freeIf(l_offsetXArray, jown_offsetXArray);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N69275 = true;
+            var jfirst_N69278 = true;
             loop {
-                if !jfirst_N69275 {
+                if !jfirst_N69278 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N69275 = false;
+                jfirst_N69278 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jasg(l_aChar, jm_charAt_1__hI(l_string, l_index));
             if jexc != 0 { break; }
-            let jcond_N69334: i64 = jm_isAnyThreed_0(l_openGLFeatureUtil);
+            let jcond_N69337: i64 = jm_isAnyThreed_0(l_openGLFeatureUtil);
             if jexc != 0 { break; }
-            if jt(jcond_N69334) {
+            if jt(jcond_N69337) {
                 jr_aset(l_offsetXArray, l_index, jidiv(jm_charWidth_1__hC(l_font, l_aChar), 2));
                 if jexc != 0 { break; }
             }
             }
         }
         if jexc != 0 { return 0; }
-        DrawVerticalStringUtil__uset_offsetXArray(this, l_offsetXArray);
+        jown_offsetXArray = false; DrawVerticalStringUtil__uset_offsetXArray(this, l_offsetXArray);
     return 0;
 }
 recursive fn DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this: i64, p_graphics: i64, p_string: i64, p_x: i64, p_y: i64, p_anchor: i64) -> i64 {
@@ -134,12 +135,12 @@ recursive fn DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this: i64, p_grap
         var l_aChar: i64 = 0;
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N69715 = true;
+            var jfirst_N69719 = true;
             loop {
-                if !jfirst_N69715 {
+                if !jfirst_N69719 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N69715 = false;
+                jfirst_N69719 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jasg(l_aChar, jm_charAt_1__hI(l_string, l_index));
             if jexc != 0 { break; }
@@ -167,8 +168,8 @@ recursive fn DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(this: i64, p_
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Exception: stringLength: ")), jm_length_0(l_string)), jr_str(" offset: ")), l_offset), jr_str(" currentLength: ")), l_length)), this, jr_str("drawCenterString"));
+            jexc = 0; defer jr_freeCaught(l_e, true);
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Exception: stringLength: ")), jm_length_0(l_string)), jr_str(" offset: ")), l_offset), jr_str(" currentLength: ")), l_length)), this, jr_str("drawCenterString"));
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -184,13 +185,13 @@ recursive fn DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this: i64, p_
         var l_extraLines: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70761 = true;
+            var jfirst_N70767 = true;
             loop {
-                if !jfirst_N70761 {
+                if !jfirst_N70767 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70761 = false;
-                let jcond_N71845: i64 = jb(l_index < jr_alen(l_stringArray)); if jexc != 0 || !jt(jcond_N71845) { break; }
+                jfirst_N70767 = false;
+                let jcond_N71851: i64 = jb(l_index < jr_alen(l_stringArray)); if jexc != 0 || !jt(jcond_N71851) { break; }
             var l_string: i64 = jr_aget(l_stringArray, l_index);
             if jexc != 0 { break; }
             if jt(jb(l_string != DrawVerticalStringUtil__uget_EMPTY_STRING(this))) {
@@ -213,7 +214,7 @@ recursive fn DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this: i64, p_
                     }
                     if jt(jb(ji(l_offset + l_currentLength) != l_size)) {
                         loop {
-                            let jcond_N71411: i64 = jb(jt(jb(l_currentLength > 0)) && jt(jb(jm_charAt_1__hI(jr_aget(l_stringArray, l_index), ji(l_offset + l_currentLength)) != 32))); if jexc != 0 || !jt(jcond_N71411) { break; }
+                            let jcond_N71417: i64 = jb(jt(jb(l_currentLength > 0)) && jt(jb(jm_charAt_1__hI(jr_aget(l_stringArray, l_index), ji(l_offset + l_currentLength)) != 32))); if jexc != 0 || !jt(jcond_N71417) { break; }
                             l_currentLength = ji(l_currentLength - 1);
                         }
                         if jexc != 0 { break; }

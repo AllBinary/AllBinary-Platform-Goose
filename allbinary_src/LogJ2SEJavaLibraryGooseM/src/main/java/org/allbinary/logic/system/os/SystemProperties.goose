@@ -17,10 +17,11 @@
 
 // jclass SystemProperties extends Object
 // jfield SystemProperties commonStrings OS_NAME OS_ARCH OS_VERSION USER_HOME
+// jrefs SystemProperties commonStrings OS_NAME OS_ARCH OS_VERSION USER_HOME
 var SystemProperties__sinit: i64 = 0;
 var SystemProperties__sv_instance: i64 = 0;
 recursive fn SystemProperties__sget_instance() -> i64 { SystemProperties__clinit(); return SystemProperties__sv_instance; }
-recursive fn SystemProperties__sset_instance(v: i64) -> i64 { SystemProperties__clinit(); if jexc != 0 { return 0; } SystemProperties__sv_instance = v; return v; }
+recursive fn SystemProperties__sset_instance(v: i64) -> i64 { SystemProperties__clinit(); if jexc != 0 { return 0; } SystemProperties__sv_instance = jr_rcSwap(SystemProperties__sv_instance, v); return v; }
 recursive fn SystemProperties__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if SystemProperties__sinit == 2 { return jr_noClassDef("SystemProperties"); }
@@ -33,7 +34,7 @@ recursive fn SystemProperties__clinit() -> i64 {
 recursive fn SystemProperties__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = SystemProperties__new_0(); if jexc != 0 { return 0; } SystemProperties__sv_instance = jv; }
+    if true { let jv: i64 = SystemProperties__new_0(); if jexc != 0 { return 0; } SystemProperties__sv_instance = jr_rcSwap(SystemProperties__sv_instance, jv); }
     return 0;
 }
 recursive fn SystemProperties__initFields(this: i64) -> i64 {
@@ -186,7 +187,7 @@ recursive fn SystemProperties__m_getUserDir_0(this: i64) -> i64 {
 recursive fn SystemProperties__m_printUsage_1__pO(this: i64, p_anyType: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
-        jr_println(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Usage: java -cp ")), jm_getClassPath_0(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jr_classNameOf(l_anyType))));
+        jr_println(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Usage: java -cp ")), jm_getClassPath_0(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jr_classNameOf(l_anyType))));
         if jexc != 0 { return 0; }
     return 0;
 }

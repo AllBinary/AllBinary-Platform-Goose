@@ -17,6 +17,7 @@
 
 // jclass OneRowSpriteIndexedAnimationFactory extends BaseImageAnimationFactory
 // jfield OneRowSpriteIndexedAnimationFactory animationFactorySpriteScaleUtil
+// jrefs OneRowSpriteIndexedAnimationFactory animationFactorySpriteScaleUtil
 var OneRowSpriteIndexedAnimationFactory__sinit: i64 = 0;
 recursive fn OneRowSpriteIndexedAnimationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

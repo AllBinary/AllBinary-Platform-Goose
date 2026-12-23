@@ -17,6 +17,7 @@
 
 // jclass VectorAnimation extends IndexedAnimation implements VectorAnimationInterface
 // jfield VectorAnimation currentPoints circularIndexUtil
+// jrefs VectorAnimation currentPoints circularIndexUtil
 var VectorAnimation__sinit: i64 = 0;
 recursive fn VectorAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -45,18 +46,18 @@ recursive fn VectorAnimation__s_createVectorAnimation_3__pAOO(p_currentPoints2: 
     var l_currentPoints2: i64 = p_currentPoints2;
     var l_basicColor: i64 = p_basicColor;
     var l_animationBehavior: i64 = p_animationBehavior;
-        var l_currentPoints: i64 = jr_newArray3(1, jr_alen(l_currentPoints2), 2);
+        var l_currentPoints: i64 = jr_newArray3(1, jr_alen(l_currentPoints2), 2); defer jr_drop(l_currentPoints);
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_currentPoints2);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69174 = true;
+            var jfirst_N69175 = true;
             loop {
-                if !jfirst_N69174 {
+                if !jfirst_N69175 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69174 = false;
+                jfirst_N69175 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(jr_aget(jr_aget(l_currentPoints, 0), l_index), 0, jr_aget(jr_aget(l_currentPoints2, l_index), 0));
             if jexc != 0 { break; }
@@ -95,9 +96,9 @@ recursive fn VectorAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i6
     if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
         var l_changed: i64 = 0;
-        let jcond_N69958: i64 = jb(jt(jb(jm_getBasicColorP_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))));
+        let jcond_N69959: i64 = jb(jt(jb(jm_getBasicColorP_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N69958) {
+        if jt(jcond_N69959) {
             l_changed = 1;
         }
         IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
@@ -112,9 +113,9 @@ recursive fn VectorAnimation__m_changeBasicColor_1__pO(this: i64, p_basicColor: 
     if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
         var l_changed: i64 = 0;
-        let jcond_N70239: i64 = jb(jt(jb(jm_getChangeBasicColor_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor))));
+        let jcond_N70240: i64 = jb(jt(jb(jm_getChangeBasicColor_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N70239) {
+        if jt(jcond_N70240) {
             l_changed = 1;
         }
         IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor);

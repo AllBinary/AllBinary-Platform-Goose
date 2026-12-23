@@ -17,6 +17,7 @@
 
 // jclass ContextConfigurationView extends Object implements DomNodeInterface
 // jfield ContextConfigurationView contextConfigurationInterface
+// jrefs ContextConfigurationView contextConfigurationInterface
 var ContextConfigurationView__sinit: i64 = 0;
 recursive fn ContextConfigurationView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -48,9 +49,9 @@ recursive fn ContextConfigurationView__init_1(this: i64, p_node: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_emailConfigurationNode: i64 = DomSearchHelper__s_getNode_2__hSO(EmailServerConfigurationData__sget_NAME(), l_childNodeList);
         if jexc != 0 { return 0; }
-        var l_emailServerConfigurationView: i64 = EmailServerConfigurationView__new_1(l_emailConfigurationNode);
+        var l_emailServerConfigurationView: i64 = EmailServerConfigurationView__new_1(l_emailConfigurationNode); var jown_emailServerConfigurationView: bool = true; defer jr_freeIf(l_emailServerConfigurationView, jown_emailServerConfigurationView);
         if jexc != 0 { return 0; }
-        jm_setEmailServerConfigurationInterface_1__hO(ContextConfigurationView__uget_contextConfigurationInterface(this), jm_getEmailConfigurationInterface_0(l_emailServerConfigurationView));
+        jown_emailServerConfigurationView = false; jm_setEmailServerConfigurationInterface_1__hO(ContextConfigurationView__uget_contextConfigurationInterface(this), jm_getEmailConfigurationInterface_0(l_emailServerConfigurationView));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -90,9 +91,9 @@ recursive fn ContextConfigurationView__m_toXmlNode_1__pO(this: i64, p_document: 
     var l_document: i64 = p_document;
         var l_node: i64 = jm_createElement_1__hS(l_document, jgetf_NAME(ContextConfigurationData__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        var l_emailServerConfigurationView: i64 = EmailServerConfigurationView__new_b_1(jm_getEmailServerConfigurationInterface_0(jm_getContextConfigurationInterface_0(this)));
+        var l_emailServerConfigurationView: i64 = EmailServerConfigurationView__new_b_1(jm_getEmailServerConfigurationInterface_0(jm_getContextConfigurationInterface_0(this))); var jown_emailServerConfigurationView: bool = true; defer jr_freeIf(l_emailServerConfigurationView, jown_emailServerConfigurationView);
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(l_emailServerConfigurationView, l_document));
+        jown_emailServerConfigurationView = false; jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(l_emailServerConfigurationView, l_document));
         if jexc != 0 { return 0; }
         return l_node;
     return 0;

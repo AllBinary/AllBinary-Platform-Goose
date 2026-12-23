@@ -3,10 +3,11 @@
 
 // jclass ApplicationConfiguration extends Object
 // jfield ApplicationConfiguration logUtil fullscreen showTitleBar progressBarView
+// jrefs ApplicationConfiguration logUtil
 var ApplicationConfiguration__sinit: i64 = 0;
 var ApplicationConfiguration__sv_instance: i64 = 0;
 recursive fn ApplicationConfiguration__sget_instance() -> i64 { ApplicationConfiguration__clinit(); return ApplicationConfiguration__sv_instance; }
-recursive fn ApplicationConfiguration__sset_instance(v: i64) -> i64 { ApplicationConfiguration__clinit(); if jexc != 0 { return 0; } ApplicationConfiguration__sv_instance = v; return v; }
+recursive fn ApplicationConfiguration__sset_instance(v: i64) -> i64 { ApplicationConfiguration__clinit(); if jexc != 0 { return 0; } ApplicationConfiguration__sv_instance = jr_rcSwap(ApplicationConfiguration__sv_instance, v); return v; }
 recursive fn ApplicationConfiguration__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ApplicationConfiguration__sinit == 2 { return jr_noClassDef("ApplicationConfiguration"); }
@@ -19,7 +20,7 @@ recursive fn ApplicationConfiguration__clinit() -> i64 {
 recursive fn ApplicationConfiguration__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } ApplicationConfiguration__sv_instance = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } ApplicationConfiguration__sv_instance = jr_rcSwap(ApplicationConfiguration__sv_instance, jv); }
     return 0;
 }
 recursive fn ApplicationConfiguration__initFields(this: i64) -> i64 {
@@ -80,7 +81,7 @@ recursive fn ApplicationConfiguration__m_read_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setShowTitleBar_1__hZ(this, 0);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str("Read Configuration: "), jm_toString_0(this)), this, jr_str("read"));
+        jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Read Configuration: "), jm_toString_0(this)))), this, jr_str("read"));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -91,26 +92,26 @@ recursive fn ApplicationConfiguration__m_write_0(this: i64) -> i64 {
 recursive fn ApplicationConfiguration__m_update_1__pO(this: i64, p_gameFeature: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_gameFeature: i64 = p_gameFeature;
-        let jcond_N69209: i64 = jb(l_gameFeature == jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()));
+        let jcond_N69210: i64 = jb(l_gameFeature == jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N69209) {
+        if jt(jcond_N69210) {
             var l_features: i64 = Features__s_getInstance_0();
             if jexc != 0 { return 0; }
-            let jcond_N69317: i64 = jm_isFeature_1__hO(l_features, l_gameFeature);
+            let jcond_N69318: i64 = jm_isFeature_1__hO(l_features, l_gameFeature);
             if jexc != 0 { return 0; }
-            if jt(jcond_N69317) {
-                let jcond_N69432: i64 = jnot(jm_isFullscreen_0(this));
+            if jt(jcond_N69318) {
+                let jcond_N69433: i64 = jnot(jm_isFullscreen_0(this));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N69432) {
+                if jt(jcond_N69433) {
                     jm_setFullscreen_1__hZ(this, 1);
                     if jexc != 0 { return 0; }
                     jm_write_0(this);
                     if jexc != 0 { return 0; }
                 }
             } else {
-                let jcond_N69356: i64 = jm_isFullscreen_0(this);
+                let jcond_N69357: i64 = jm_isFullscreen_0(this);
                 if jexc != 0 { return 0; }
-                if jt(jcond_N69356) {
+                if jt(jcond_N69357) {
                     jm_setFullscreen_1__hZ(this, 0);
                     if jexc != 0 { return 0; }
                     jm_write_0(this);

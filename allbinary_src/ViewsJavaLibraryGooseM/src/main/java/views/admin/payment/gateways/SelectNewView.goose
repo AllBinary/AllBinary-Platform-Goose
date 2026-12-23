@@ -17,6 +17,7 @@
 
 // jclass SelectNewView extends PaymentGatewayViewAbstract
 // jfield SelectNewView logUtil
+// jrefs SelectNewView logUtil
 var SelectNewView__sinit: i64 = 0;
 recursive fn SelectNewView__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -19,7 +19,7 @@
 var AffiliateSalesEntityFactory__sinit: i64 = 0;
 var AffiliateSalesEntityFactory__sv_CLASSNAME: i64 = 0;
 recursive fn AffiliateSalesEntityFactory__sget_CLASSNAME() -> i64 { AffiliateSalesEntityFactory__clinit(); return AffiliateSalesEntityFactory__sv_CLASSNAME; }
-recursive fn AffiliateSalesEntityFactory__sset_CLASSNAME(v: i64) -> i64 { AffiliateSalesEntityFactory__clinit(); if jexc != 0 { return 0; } AffiliateSalesEntityFactory__sv_CLASSNAME = v; return v; }
+recursive fn AffiliateSalesEntityFactory__sset_CLASSNAME(v: i64) -> i64 { AffiliateSalesEntityFactory__clinit(); if jexc != 0 { return 0; } AffiliateSalesEntityFactory__sv_CLASSNAME = jr_rcSwap(AffiliateSalesEntityFactory__sv_CLASSNAME, v); return v; }
 recursive fn AffiliateSalesEntityFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AffiliateSalesEntityFactory__sinit == 2 { return jr_noClassDef("AffiliateSalesEntityFactory"); }
@@ -32,7 +32,7 @@ recursive fn AffiliateSalesEntityFactory__clinit() -> i64 {
 recursive fn AffiliateSalesEntityFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    AffiliateSalesEntityFactory__sv_CLASSNAME = jr_str("org.allbinary.data.tables.AffiliatesSalesEntity");
+    AffiliateSalesEntityFactory__sv_CLASSNAME = jr_rcSwap(AffiliateSalesEntityFactory__sv_CLASSNAME, jr_str("org.allbinary.data.tables.AffiliatesSalesEntity"));
     return 0;
 }
 recursive fn AffiliateSalesEntityFactory__initFields(this: i64) -> i64 {

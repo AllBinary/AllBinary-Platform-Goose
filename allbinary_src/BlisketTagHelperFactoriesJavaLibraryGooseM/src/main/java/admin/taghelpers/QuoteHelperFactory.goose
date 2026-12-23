@@ -17,6 +17,7 @@
 
 // jclass QuoteHelperFactory extends TagHelperFactory
 // jfield QuoteHelperFactory logUtil
+// jrefs QuoteHelperFactory logUtil
 var QuoteHelperFactory__sinit: i64 = 0;
 recursive fn QuoteHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass UserConfigurationView extends Object implements DomNodeInterface
 // jfield UserConfigurationView userConfigurationInterface
+// jrefs UserConfigurationView userConfigurationInterface
 var UserConfigurationView__sinit: i64 = 0;
 recursive fn UserConfigurationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

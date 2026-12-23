@@ -17,6 +17,7 @@
 
 // jclass PermissionItemsHelper extends BasicTable
 // jfield PermissionItemsHelper logUtil portion
+// jrefs PermissionItemsHelper logUtil portion
 var PermissionItemsHelper__sinit: i64 = 0;
 recursive fn PermissionItemsHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

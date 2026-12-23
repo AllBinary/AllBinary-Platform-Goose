@@ -17,6 +17,7 @@
 
 // jclass SensorGameUpdateProcessor extends Object
 // jfield SensorGameUpdateProcessor inputSensor
+// jrefs SensorGameUpdateProcessor inputSensor
 var SensorGameUpdateProcessor__sinit: i64 = 0;
 recursive fn SensorGameUpdateProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

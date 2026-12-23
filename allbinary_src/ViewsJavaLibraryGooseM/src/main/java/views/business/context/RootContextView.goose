@@ -17,6 +17,7 @@
 
 // jclass RootContextView extends HttpStoreComponentView implements TransformTemplateInterface
 // jfield RootContextView logUtil
+// jrefs RootContextView logUtil
 var RootContextView__sinit: i64 = 0;
 recursive fn RootContextView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -47,7 +48,7 @@ recursive fn RootContextView__init_1(this: i64, p_transformInfoInterface: i64) -
         let jcond_N70818: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N70818) {
-            jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(l_transformInfoInterface)), this, jr_str("RootContextView()"));
+            jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "View Name: "), jm_getName_0(l_transformInfoInterface)))), this, jr_str("RootContextView()"));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -63,10 +64,10 @@ recursive fn RootContextView__new_1(p_transformInfoInterface: i64) -> i64 {
 recursive fn RootContextView__m_view_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N71021: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71022: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N71021) {
-                jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(jm_getTransformInfoInterface_0(this))), this, jr_str("view()"));
+            if jt(jcond_N71022) {
+                jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "View Name: "), jm_getName_0(jm_getTransformInfoInterface_0(this))))), this, jr_str("view()"));
                 if jexc != 0 { break; }
             }
             var l_viewName: i64 = jm_getName_0(this);
@@ -79,9 +80,9 @@ recursive fn RootContextView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71348: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71350: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71348) {
+            if jt(jcond_N71350) {
                 jm_put_4__hSOSO(RootContextView__uget_logUtil(this), jgetf_EXCEPTION(RootContextView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -98,31 +99,31 @@ recursive fn RootContextView__m_getName_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_componentsVector: i64 = jm_getTransforms_0(l_objectConfig);
             if jexc != 0 { break; }
-            let jcond_N71726: i64 = jb(jm_size_0(l_componentsVector) == 0);
+            let jcond_N71728: i64 = jb(jm_size_0(l_componentsVector) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N71726) {
+            if jt(jcond_N71728) {
                 jthrow(Exception__new_1(jr_str("Template View Not Set - No Components")));
                 if jexc != 0 { break; }
             }
-            let jcond_N71794: i64 = jb(jm_size_0(l_componentsVector) > 1);
+            let jcond_N71796: i64 = jb(jm_size_0(l_componentsVector) > 1);
             if jexc != 0 { break; }
-            if jt(jcond_N71794) {
-                jthrow(Exception__new_1(jr_concat(jr_str("To Many Root Template Views: "), jr_strOfLong(jm_size_0(l_componentsVector)))));
+            if jt(jcond_N71796) {
+                jthrow(Exception__new_1(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "To Many Root Template Views: "), jm_size_0(l_componentsVector)))));
                 if jexc != 0 { break; }
             }
             var l_transformInfoInterface: i64 = jm_get_1__hI(l_componentsVector, 0);
             if jexc != 0 { break; }
             var l_viewName: i64 = jm_getName_0(l_transformInfoInterface);
             if jexc != 0 { break; }
-            let jcond_N72011: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72013: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N72011) {
-                jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_concat(jr_str("Root Template With View Name: "), l_viewName), this, jr_str("getName()"));
+            if jt(jcond_N72013) {
+                jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Root Template With View Name: "), l_viewName))), this, jr_str("getName()"));
                 if jexc != 0 { break; }
             }
-            let jcond_N72141: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_viewName);
+            let jcond_N72144: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_viewName);
             if jexc != 0 { break; }
-            if jt(jcond_N72141) {
+            if jt(jcond_N72144) {
                 jthrow(Exception__new_1(jr_str("Template View Not Set - No View Name")));
                 if jexc != 0 { break; }
             }
@@ -132,9 +133,9 @@ recursive fn RootContextView__m_getName_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N72243: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72246: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72243) {
+            if jt(jcond_N72246) {
                 jm_put_4__hSOSO(RootContextView__uget_logUtil(this), jgetf_EXCEPTION(RootContextView__uget_commonStrings(this)), this, jr_str("getName()"), l_e);
                 if jexc != 0 { return 0; }
             }

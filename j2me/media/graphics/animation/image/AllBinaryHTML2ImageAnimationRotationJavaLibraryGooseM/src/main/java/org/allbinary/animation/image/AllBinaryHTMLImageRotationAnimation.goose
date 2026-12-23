@@ -17,6 +17,7 @@
 
 // jclass AllBinaryHTMLImageRotationAnimation extends ImageBaseRotationAnimation
 // jfield AllBinaryHTMLImageRotationAnimation imageRotationUtil imageModifierUtil originalImage twoImages canvasSurfaceArray imageToShow bufferedImageIndex alphaProcessor
+// jrefs AllBinaryHTMLImageRotationAnimation imageRotationUtil imageModifierUtil originalImage twoImages canvasSurfaceArray imageToShow alphaProcessor
 var AllBinaryHTMLImageRotationAnimation__sinit: i64 = 0;
 recursive fn AllBinaryHTMLImageRotationAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -37,9 +38,9 @@ recursive fn AllBinaryHTMLImageRotationAnimation__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     AllBinaryHTMLImageRotationAnimation__uset_imageModifierUtil(this, ImageModifierUtil__s_getInstanceOrCreate_0());
     if jexc != 0 { return 0; }
-    AllBinaryHTMLImageRotationAnimation__uset_twoImages(this, jr_newArray(2));
+    AllBinaryHTMLImageRotationAnimation__uset_twoImages(this, jr_newArrayR(2));
     if jexc != 0 { return 0; }
-    AllBinaryHTMLImageRotationAnimation__uset_canvasSurfaceArray(this, jr_newArray(2));
+    AllBinaryHTMLImageRotationAnimation__uset_canvasSurfaceArray(this, jr_newArrayR(2));
     if jexc != 0 { return 0; }
     AllBinaryHTMLImageRotationAnimation__uset_alphaProcessor(this, AlphaBaseProcessor__s_getInstance_0());
     if jexc != 0 { return 0; }

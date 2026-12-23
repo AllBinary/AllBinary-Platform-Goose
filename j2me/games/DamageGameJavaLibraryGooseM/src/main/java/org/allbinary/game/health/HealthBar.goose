@@ -17,6 +17,7 @@
 
 // jclass HealthBar extends Paintable implements HealthListenerInterface
 // jfield HealthBar animationInterface healthInterface allbinaryLayer
+// jrefs HealthBar animationInterface healthInterface allbinaryLayer
 var HealthBar__sinit: i64 = 0;
 recursive fn HealthBar__clinit() -> i64 {
     if jexc != 0 { return 0; }

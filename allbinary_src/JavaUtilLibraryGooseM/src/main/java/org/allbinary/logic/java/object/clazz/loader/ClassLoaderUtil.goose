@@ -57,7 +57,7 @@ recursive fn ClassLoaderUtil__s_getName_1__pO(p_anyType: i64) -> i64 {
         var l_classLoader: i64 = jm_getClassLoader_0(jr_classNameOf(l_anyType));
         if jexc != 0 { return 0; }
         if jt(jb(l_classLoader != 0)) {
-            return jr_concat(jr_str("ClassLoader: "), jr_classNameOf(l_classLoader));
+            return jr_cbE(jr_cbS(jr_cbA(jr_cb(), "ClassLoader: "), jr_classNameOf(l_classLoader)));
         }
         jthrow(Exception__new_1(jr_str("Unable to get ClassLoader")));
         if jexc != 0 { return 0; }

@@ -19,7 +19,7 @@
 var StaticPagesDbInitInfo__sinit: i64 = 0;
 var StaticPagesDbInitInfo__sv_INITFILE: i64 = 0;
 recursive fn StaticPagesDbInitInfo__sget_INITFILE() -> i64 { StaticPagesDbInitInfo__clinit(); return StaticPagesDbInitInfo__sv_INITFILE; }
-recursive fn StaticPagesDbInitInfo__sset_INITFILE(v: i64) -> i64 { StaticPagesDbInitInfo__clinit(); if jexc != 0 { return 0; } StaticPagesDbInitInfo__sv_INITFILE = v; return v; }
+recursive fn StaticPagesDbInitInfo__sset_INITFILE(v: i64) -> i64 { StaticPagesDbInitInfo__clinit(); if jexc != 0 { return 0; } StaticPagesDbInitInfo__sv_INITFILE = jr_rcSwap(StaticPagesDbInitInfo__sv_INITFILE, v); return v; }
 recursive fn StaticPagesDbInitInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if StaticPagesDbInitInfo__sinit == 2 { return jr_noClassDef("StaticPagesDbInitInfo"); }
@@ -32,7 +32,7 @@ recursive fn StaticPagesDbInitInfo__clinit() -> i64 {
 recursive fn StaticPagesDbInitInfo__clinitBody() -> i64 {
     DbInitInfo__clinit();
     if jexc != 0 { return 0; }
-    StaticPagesDbInitInfo__sv_INITFILE = jr_str("staticpagesbinitdata.dat");
+    StaticPagesDbInitInfo__sv_INITFILE = jr_rcSwap(StaticPagesDbInitInfo__sv_INITFILE, jr_str("staticpagesbinitdata.dat"));
     return 0;
 }
 recursive fn StaticPagesDbInitInfo__initFields(this: i64) -> i64 {

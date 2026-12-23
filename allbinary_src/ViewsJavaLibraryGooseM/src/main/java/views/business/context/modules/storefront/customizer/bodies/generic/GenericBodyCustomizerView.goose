@@ -17,10 +17,11 @@
 
 // jclass GenericBodyCustomizerView extends HttpStoreComponentView implements DomNodeInterface
 // jfield GenericBodyCustomizerView logUtil body
+// jrefs GenericBodyCustomizerView logUtil body
 var GenericBodyCustomizerView__sinit: i64 = 0;
 var GenericBodyCustomizerView__sv_NAME: i64 = 0;
 recursive fn GenericBodyCustomizerView__sget_NAME() -> i64 { GenericBodyCustomizerView__clinit(); return GenericBodyCustomizerView__sv_NAME; }
-recursive fn GenericBodyCustomizerView__sset_NAME(v: i64) -> i64 { GenericBodyCustomizerView__clinit(); if jexc != 0 { return 0; } GenericBodyCustomizerView__sv_NAME = v; return v; }
+recursive fn GenericBodyCustomizerView__sset_NAME(v: i64) -> i64 { GenericBodyCustomizerView__clinit(); if jexc != 0 { return 0; } GenericBodyCustomizerView__sv_NAME = jr_rcSwap(GenericBodyCustomizerView__sv_NAME, v); return v; }
 recursive fn GenericBodyCustomizerView__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GenericBodyCustomizerView__sinit == 2 { return jr_noClassDef("GenericBodyCustomizerView"); }
@@ -33,7 +34,7 @@ recursive fn GenericBodyCustomizerView__clinit() -> i64 {
 recursive fn GenericBodyCustomizerView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
-    GenericBodyCustomizerView__sv_NAME = jr_str("None");
+    GenericBodyCustomizerView__sv_NAME = jr_rcSwap(GenericBodyCustomizerView__sv_NAME, jr_str("None"));
     return 0;
 }
 recursive fn GenericBodyCustomizerView__initFields(this: i64) -> i64 {

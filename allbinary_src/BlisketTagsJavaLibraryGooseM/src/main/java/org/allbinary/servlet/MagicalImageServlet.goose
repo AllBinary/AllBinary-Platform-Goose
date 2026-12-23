@@ -17,6 +17,7 @@
 
 // jclass MagicalImageServlet extends HttpServlet
 // jfield MagicalImageServlet logUtil commonStrings
+// jrefs MagicalImageServlet logUtil commonStrings
 var MagicalImageServlet__sinit: i64 = 0;
 recursive fn MagicalImageServlet__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -63,7 +64,7 @@ recursive fn MagicalImageServlet__m_processRequest_2__pOO(this: i64, p_request: 
             if jexc != 0 { break; }
             var l_requestURI: i64 = jm_getRequestURI_0(l_request);
             if jexc != 0 { break; }
-            var l_file: i64 = AbFile__s_createAbFile_1__hS(jr_concat(URLGLOBALS__s_getWebappPath_0(), l_requestURI));
+            var l_file: i64 = AbFile__s_createAbFile_1__hS(jr_cbE(jr_cbS(jr_cbS(jr_cb(), URLGLOBALS__s_getWebappPath_0()), l_requestURI)));
             if jexc != 0 { break; }
             jasg(l_inputStream, jm_getFileAnyWhere_1__hO(CloudStreamUtil__s_getInstance_0(), l_file));
             if jexc != 0 { break; }

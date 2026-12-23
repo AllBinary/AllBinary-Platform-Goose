@@ -17,6 +17,7 @@
 
 // jclass InventorySearchLoopInfo extends Object
 // jfield InventorySearchLoopInfo lastPage currentPage numberOfResultsOnCurrentPage numberOfResults CURRENT NUM LAST
+// jrefs InventorySearchLoopInfo CURRENT NUM LAST
 var InventorySearchLoopInfo__sinit: i64 = 0;
 recursive fn InventorySearchLoopInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -56,6 +57,7 @@ recursive fn InventorySearchLoopInfo__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
+// jnothis InventorySearchLoopInfo__m_toString_0
 recursive fn InventorySearchLoopInfo__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();

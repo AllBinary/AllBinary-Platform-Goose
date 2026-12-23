@@ -17,6 +17,7 @@
 
 // jclass AbstractInputAutomationWorker extends Object implements RunnableInterface
 // jfield AbstractInputAutomationWorker logUtil commonStrings index running inputAutomationActionInterface captureWorkerInterface imageComparisonWorker motionRectanglesWorker captureThread
+// jrefs AbstractInputAutomationWorker logUtil commonStrings inputAutomationActionInterface captureWorkerInterface imageComparisonWorker motionRectanglesWorker captureThread
 var AbstractInputAutomationWorker__sinit: i64 = 0;
 recursive fn AbstractInputAutomationWorker__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -89,7 +90,7 @@ recursive fn AbstractInputAutomationWorker__m_startDataWorkers_0(this: i64) -> i
         if jt(jcond_N70799) {
             AbstractInputAutomationWorker__uset_captureThread(this, Thread__new_1(jm_getCaptureWorker_0(this)));
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(AbstractInputAutomationWorker__uget_logUtil(this), jr_concat(jr_str("Starting CaptureWorkers - Need more images - Thread State: "), jm_toString_0(jm_getState_0(AbstractInputAutomationWorker__uget_captureThread(this)))), this, jr_str("startCaptureWorkers"));
+            jm_putF_3__hSOS(AbstractInputAutomationWorker__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Starting CaptureWorkers - Need more images - Thread State: "), jm_toString_0(jm_getState_0(AbstractInputAutomationWorker__uget_captureThread(this)))))), this, jr_str("startCaptureWorkers"));
             if jexc != 0 { return 0; }
             jm_start_0(AbstractInputAutomationWorker__uget_captureThread(this));
             if jexc != 0 { return 0; }
@@ -99,7 +100,7 @@ recursive fn AbstractInputAutomationWorker__m_startDataWorkers_0(this: i64) -> i
 recursive fn AbstractInputAutomationWorker__m_waitForDataWorkers_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N71139: i64 = AbstractInputAutomationWorker__u_isAnyDataWorkerRunning_0(this); if jexc != 0 || !jt(jcond_N71139) { break; }
+            let jcond_N71140: i64 = AbstractInputAutomationWorker__u_isAnyDataWorkerRunning_0(this); if jexc != 0 || !jt(jcond_N71140) { break; }
             jm_putF_3__hSOS(AbstractInputAutomationWorker__uget_logUtil(this), jr_str("Waiting"), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this)));
             if jexc != 0 { break; }
             Thread__s_sleep_1__hI__xlong(250);
@@ -130,13 +131,13 @@ recursive fn AbstractInputAutomationWorker__m_run_0(this: i64) -> i64 {
             var l_timeHelper: i64 = TimeDelayHelper__new_1(1000);
             if jexc != 0 { break; }
             loop {
-                let jcond_N71702: i64 = jm_isRunning_0(this); if jexc != 0 || !jt(jcond_N71702) { break; }
+                let jcond_N71704: i64 = jm_isRunning_0(this); if jexc != 0 || !jt(jcond_N71704) { break; }
                 jm_setStartTimeTNT_0(l_timeHelper);
                 if jexc != 0 { break; }
                 jm_process_0(this);
                 if jexc != 0 { break; }
                 AbstractInputAutomationWorker__uset_index(this, jladd(AbstractInputAutomationWorker__uget_index(this), 1));
-                jm_putF_3__hSOS(AbstractInputAutomationWorker__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), jr_str(" Index: ")), jr_strOfLong(AbstractInputAutomationWorker__uget_index(this))), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this)));
+                jm_putF_3__hSOS(AbstractInputAutomationWorker__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cbL(jr_cbS(jr_cb(), jgetf_ELAPSED(CommonLabels__s_getInstance_0())), jm_getElapsedTNT_0(l_timeHelper)), " Index: "), AbstractInputAutomationWorker__uget_index(this)))), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }

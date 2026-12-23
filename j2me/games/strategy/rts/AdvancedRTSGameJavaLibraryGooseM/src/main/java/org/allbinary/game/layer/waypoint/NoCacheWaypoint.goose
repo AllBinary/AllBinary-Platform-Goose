@@ -17,6 +17,7 @@
 
 // jclass NoCacheWaypoint extends WaypointBase implements BuildingEventListenerInterface
 // jfield NoCacheWaypoint ownerLayer
+// jrefs NoCacheWaypoint ownerLayer
 var NoCacheWaypoint__sinit: i64 = 0;
 recursive fn NoCacheWaypoint__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -121,7 +122,7 @@ recursive fn NoCacheWaypoint__m_createPaths_1__pO(this: i64, p_startGeographicMa
             if jt(jcond_N80238) {
                 return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
             } else {
-                jthrow(Exception__new_1(jr_concat(jr_str("Start should not be End: "), jr_strOf(l_endGeographicMapCellPosition))));
+                jthrow(Exception__new_1(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Start should not be End: "), l_endGeographicMapCellPosition))));
                 if jexc != 0 { return 0; }
             }
         }

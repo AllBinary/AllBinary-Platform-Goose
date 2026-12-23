@@ -17,6 +17,7 @@
 
 // jclass LogConfigType extends Object
 // jfield LogConfigType name description
+// jrefs LogConfigType name description
 var LogConfigType__sinit: i64 = 0;
 recursive fn LogConfigType__clinit() -> i64 {
     if jexc != 0 { return 0; }

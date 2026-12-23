@@ -17,10 +17,11 @@
 
 // jclass BooleanUtil extends Object
 // jfield BooleanUtil tsUtil
+// jrefs BooleanUtil tsUtil
 var BooleanUtil__sinit: i64 = 0;
 var BooleanUtil__sv_instance: i64 = 0;
 recursive fn BooleanUtil__sget_instance() -> i64 { BooleanUtil__clinit(); return BooleanUtil__sv_instance; }
-recursive fn BooleanUtil__sset_instance(v: i64) -> i64 { BooleanUtil__clinit(); if jexc != 0 { return 0; } BooleanUtil__sv_instance = v; return v; }
+recursive fn BooleanUtil__sset_instance(v: i64) -> i64 { BooleanUtil__clinit(); if jexc != 0 { return 0; } BooleanUtil__sv_instance = jr_rcSwap(BooleanUtil__sv_instance, v); return v; }
 recursive fn BooleanUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BooleanUtil__sinit == 2 { return jr_noClassDef("BooleanUtil"); }
@@ -33,7 +34,7 @@ recursive fn BooleanUtil__clinit() -> i64 {
 recursive fn BooleanUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BooleanUtil__new_0(); if jexc != 0 { return 0; } BooleanUtil__sv_instance = jv; }
+    if true { let jv: i64 = BooleanUtil__new_0(); if jexc != 0 { return 0; } BooleanUtil__sv_instance = jr_rcSwap(BooleanUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn BooleanUtil__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass SpecialItemsEntity extends AbSqlBean implements SpecialItemsEntityInterface
 // jfield SpecialItemsEntity logUtil basicItemData tableName
+// jrefs SpecialItemsEntity logUtil basicItemData tableName
 var SpecialItemsEntity__sinit: i64 = 0;
 recursive fn SpecialItemsEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass InputAutomationModuleOSGIServiceVisitor extends Object implements OSGIServiceVisitorInterface
 // jfield InputAutomationModuleOSGIServiceVisitor logUtil commonStrings
+// jrefs InputAutomationModuleOSGIServiceVisitor logUtil commonStrings
 var InputAutomationModuleOSGIServiceVisitor__sinit: i64 = 0;
 recursive fn InputAutomationModuleOSGIServiceVisitor__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -76,8 +77,8 @@ recursive fn InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xOSGIServic
                         l_index = ji(l_index + 1);
                     }
                     jfirst_N68853 = false;
-                    let jcond_N68947: i64 = jb(l_index < jr_alen(l_inputAutomationModuleInterfaceArray)); if jexc != 0 || !jt(jcond_N68947) { break; }
-                jm_onAdd_1__hO__xInputAutomationConfigurationModuleChangeEvent(InputAutomationJFrame__s_getInstance_0(), InputAutomationConfigurationUtil__s_getChangeEvent_1__hO(jr_aget(l_inputAutomationModuleInterfaceArray, l_index)));
+                    let jcond_N68948: i64 = jb(l_index < jr_alen(l_inputAutomationModuleInterfaceArray)); if jexc != 0 || !jt(jcond_N68948) { break; }
+                jm_onAdd_1__hO__xInputAutomationConfigurationModuleChangeEvent(InputAutomationJFrame__s_getInstance_0(), jr_dropArg(InputAutomationConfigurationUtil__s_getChangeEvent_1__hO(jr_aget(l_inputAutomationModuleInterfaceArray, l_index))));
                 if jexc != 0 { break; }
                 }
             }

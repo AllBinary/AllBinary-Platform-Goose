@@ -17,6 +17,7 @@
 
 // jclass UserEmailEventConfigurationView extends Object implements DomNodeInterface
 // jfield UserEmailEventConfigurationView userEmailEventConfigurationInterface
+// jrefs UserEmailEventConfigurationView userEmailEventConfigurationInterface
 var UserEmailEventConfigurationView__sinit: i64 = 0;
 recursive fn UserEmailEventConfigurationView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -88,9 +89,9 @@ recursive fn UserEmailEventConfigurationView__new_b_1(p_userEmailEventConfigurat
 recursive fn UserEmailEventConfigurationView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
-        var l_userEmailEventConfigurationMapping: i64 = UserEmailEventConfigurationMapping__new_1(jm_getUserEmailEventConfigurationInterface_0(this));
+        var l_userEmailEventConfigurationMapping: i64 = UserEmailEventConfigurationMapping__new_1(jm_getUserEmailEventConfigurationInterface_0(this)); var jown_userEmailEventConfigurationMapping: bool = true; defer jr_freeIf(l_userEmailEventConfigurationMapping, jown_userEmailEventConfigurationMapping);
         if jexc != 0 { return 0; }
-        var l_hashMap: i64 = jm_toHashMap_0(l_userEmailEventConfigurationMapping);
+        jown_userEmailEventConfigurationMapping = false; var l_hashMap: i64 = jm_toHashMap_0(l_userEmailEventConfigurationMapping);
         if jexc != 0 { return 0; }
         var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, UserEmailEventConfigurationData__sget_NAME(), l_hashMap);
         if jexc != 0 { return 0; }

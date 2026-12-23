@@ -17,6 +17,7 @@
 
 // jclass EmailEvent extends EventObject
 // jfield EmailEvent emailInfo userEmailEventNameData attempts
+// jrefs EmailEvent emailInfo userEmailEventNameData
 var EmailEvent__sinit: i64 = 0;
 recursive fn EmailEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

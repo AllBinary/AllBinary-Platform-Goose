@@ -17,10 +17,11 @@
 
 // jclass ConsolidatedMotionRectanglesResultsCacheSingleton extends Object
 // jfield ConsolidatedMotionRectanglesResultsCacheSingleton logUtil
+// jrefs ConsolidatedMotionRectanglesResultsCacheSingleton logUtil
 var ConsolidatedMotionRectanglesResultsCacheSingleton__sinit: i64 = 0;
 var ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface: i64 = 0;
 recursive fn ConsolidatedMotionRectanglesResultsCacheSingleton__sget_cacheInterface() -> i64 { ConsolidatedMotionRectanglesResultsCacheSingleton__clinit(); return ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface; }
-recursive fn ConsolidatedMotionRectanglesResultsCacheSingleton__sset_cacheInterface(v: i64) -> i64 { ConsolidatedMotionRectanglesResultsCacheSingleton__clinit(); if jexc != 0 { return 0; } ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface = v; return v; }
+recursive fn ConsolidatedMotionRectanglesResultsCacheSingleton__sset_cacheInterface(v: i64) -> i64 { ConsolidatedMotionRectanglesResultsCacheSingleton__clinit(); if jexc != 0 { return 0; } ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface = jr_rcSwap(ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface, v); return v; }
 recursive fn ConsolidatedMotionRectanglesResultsCacheSingleton__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ConsolidatedMotionRectanglesResultsCacheSingleton__sinit == 2 { return jr_noClassDef("ConsolidatedMotionRectanglesResultsCacheSingleton"); }
@@ -33,7 +34,7 @@ recursive fn ConsolidatedMotionRectanglesResultsCacheSingleton__clinit() -> i64 
 recursive fn ConsolidatedMotionRectanglesResultsCacheSingleton__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface = 0;
+    ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface = jr_rcSwap(ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface, 0);
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();

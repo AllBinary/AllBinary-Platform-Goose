@@ -3,6 +3,7 @@
 
 // jclass CustomCustomItem extends ABCustomItem implements UpdateMyFontInterface
 // jfield CustomCustomItem updateMyFontProcessor myFontProcessor
+// jrefs CustomCustomItem updateMyFontProcessor myFontProcessor
 var CustomCustomItem__sinit: i64 = 0;
 recursive fn CustomCustomItem__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -57,6 +57,7 @@ recursive fn ImageArrayRotationAnimationCacheable__m_getKey_0(this: i64) -> i64 
         return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
     return 0;
 }
+// jnothis ImageArrayRotationAnimationCacheable__m_toString_0
 recursive fn ImageArrayRotationAnimationCacheable__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());

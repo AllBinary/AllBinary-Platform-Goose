@@ -17,6 +17,7 @@
 
 // jclass UserEmailEventsConfigurationMapping extends Object implements TableMappingInterface
 // jfield UserEmailEventsConfigurationMapping userEmailEventsConfigurationInterface
+// jrefs UserEmailEventsConfigurationMapping userEmailEventsConfigurationInterface
 var UserEmailEventsConfigurationMapping__sinit: i64 = 0;
 recursive fn UserEmailEventsConfigurationMapping__clinit() -> i64 {
     if jexc != 0 { return 0; }

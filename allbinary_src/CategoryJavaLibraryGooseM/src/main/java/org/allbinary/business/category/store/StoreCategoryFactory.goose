@@ -17,6 +17,7 @@
 
 // jclass StoreCategoryFactory extends CategoryAbstractFactory implements CategoryFactoryInterface
 // jfield StoreCategoryFactory logUtil transformInfoInterface
+// jrefs StoreCategoryFactory logUtil transformInfoInterface
 var StoreCategoryFactory__sinit: i64 = 0;
 recursive fn StoreCategoryFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

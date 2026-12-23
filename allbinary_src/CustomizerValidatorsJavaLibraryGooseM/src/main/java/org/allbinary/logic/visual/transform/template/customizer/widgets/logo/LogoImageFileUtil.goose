@@ -17,6 +17,7 @@
 
 // jclass LogoImageFileUtil extends Object
 // jfield LogoImageFileUtil directory fileName imageFileAbPath
+// jrefs LogoImageFileUtil directory fileName imageFileAbPath
 var LogoImageFileUtil__sinit: i64 = 0;
 recursive fn LogoImageFileUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -70,7 +71,7 @@ recursive fn LogoImageFileUtil__m_saveFiles_1__pO(this: i64, p_fileItem: i64) ->
             jthrow(Exception__new_1(jr_str("Unable to save file to non creatable directory")));
             if jexc != 0 { return 0; }
         }
-        var l_originalImageFile: i64 = AbFile__s_createAbFile_1__hS(jr_concat(jm_toString_0(LogoImageFileUtil__uget_imageFileAbPath(this)), LogoImageFileUtil__uget_fileName(this)));
+        var l_originalImageFile: i64 = AbFile__s_createAbFile_1__hS(jr_cbE(jr_cbS(jr_cbS(jr_cb(), jm_toString_0(LogoImageFileUtil__uget_imageFileAbPath(this))), LogoImageFileUtil__uget_fileName(this))));
         if jexc != 0 { return 0; }
         jm_createNewFile_0(l_originalImageFile);
         if jexc != 0 { return 0; }

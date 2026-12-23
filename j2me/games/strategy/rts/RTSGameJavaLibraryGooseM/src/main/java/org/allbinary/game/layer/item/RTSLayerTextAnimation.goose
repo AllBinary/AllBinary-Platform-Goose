@@ -17,6 +17,7 @@
 
 // jclass RTSLayerTextAnimation extends Animation implements UpdateMyFontInterface
 // jfield RTSLayerTextAnimation image text myFontProcessor fontHeight
+// jrefs RTSLayerTextAnimation image text myFontProcessor
 var RTSLayerTextAnimation__sinit: i64 = 0;
 recursive fn RTSLayerTextAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

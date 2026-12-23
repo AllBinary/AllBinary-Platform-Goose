@@ -17,6 +17,7 @@
 
 // jclass BasicConstantVelocityMovement extends Movement implements VelocityInterfaceCompositeInterface
 // jfield BasicConstantVelocityMovement velocityProperties speedBasicDecimal axisMathVectorUtil
+// jrefs BasicConstantVelocityMovement velocityProperties speedBasicDecimal axisMathVectorUtil
 var BasicConstantVelocityMovement__sinit: i64 = 0;
 recursive fn BasicConstantVelocityMovement__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -97,6 +98,7 @@ recursive fn BasicConstantVelocityMovement__m_process_1__pO(this: i64, p_layer: 
         if jexc != 0 { return 0; }
     return 0;
 }
+// jnothis BasicConstantVelocityMovement__m_toString_0
 recursive fn BasicConstantVelocityMovement__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return jm_toString_0(BasicConstantVelocityMovement__uget_velocityProperties(this));

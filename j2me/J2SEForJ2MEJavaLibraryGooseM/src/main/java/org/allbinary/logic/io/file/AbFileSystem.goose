@@ -17,10 +17,11 @@
 
 // jclass AbFileSystem extends Object
 // jfield AbFileSystem logUtil commonStrings
+// jrefs AbFileSystem logUtil commonStrings
 var AbFileSystem__sinit: i64 = 0;
 var AbFileSystem__sv_instance: i64 = 0;
 recursive fn AbFileSystem__sget_instance() -> i64 { AbFileSystem__clinit(); return AbFileSystem__sv_instance; }
-recursive fn AbFileSystem__sset_instance(v: i64) -> i64 { AbFileSystem__clinit(); if jexc != 0 { return 0; } AbFileSystem__sv_instance = v; return v; }
+recursive fn AbFileSystem__sset_instance(v: i64) -> i64 { AbFileSystem__clinit(); if jexc != 0 { return 0; } AbFileSystem__sv_instance = jr_rcSwap(AbFileSystem__sv_instance, v); return v; }
 recursive fn AbFileSystem__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AbFileSystem__sinit == 2 { return jr_noClassDef("AbFileSystem"); }
@@ -33,7 +34,7 @@ recursive fn AbFileSystem__clinit() -> i64 {
 recursive fn AbFileSystem__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AbFileSystem__new_0(); if jexc != 0 { return 0; } AbFileSystem__sv_instance = jv; }
+    if true { let jv: i64 = AbFileSystem__new_0(); if jexc != 0 { return 0; } AbFileSystem__sv_instance = jr_rcSwap(AbFileSystem__sv_instance, jv); }
     return 0;
 }
 recursive fn AbFileSystem__initFields(this: i64) -> i64 {
@@ -166,7 +167,7 @@ recursive fn AbFileSystem__s_main_1__pA(p_args: i64) -> i64 {
     var l_args: i64 = p_args;
         var l_isDirectory: i64 = jm_isDirectory_1__hS(AbFileSystem__s_getInstance_0(), jr_str("c:"));
         if jexc != 0 { return 0; }
-        jr_println(jr_concat(jr_str("isDirectory: "), jr_strOfBool(l_isDirectory)));
+        jr_printlnF(jr_cbE(jr_cbZ(jr_cbA(jr_cb(), "isDirectory: "), l_isDirectory)));
         if jexc != 0 { return 0; }
     return 0;
 }

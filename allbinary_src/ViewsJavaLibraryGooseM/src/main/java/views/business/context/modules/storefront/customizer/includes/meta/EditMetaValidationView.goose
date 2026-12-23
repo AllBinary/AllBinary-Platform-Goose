@@ -17,6 +17,7 @@
 
 // jclass EditMetaValidationView extends MetaView implements ValidationComponentInterface
 // jfield EditMetaValidationView logUtil
+// jrefs EditMetaValidationView logUtil
 var EditMetaValidationView__sinit: i64 = 0;
 recursive fn EditMetaValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

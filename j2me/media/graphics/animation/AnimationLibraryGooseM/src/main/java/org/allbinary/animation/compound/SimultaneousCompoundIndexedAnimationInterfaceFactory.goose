@@ -55,7 +55,7 @@ recursive fn SimultaneousCompoundIndexedAnimationInterfaceFactory__new_2(p_basic
 recursive fn SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI(this: i64, p_size: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_size: i64 = p_size;
-        return jr_newArray(l_size);
+        return jr_newArrayR(l_size);
     return 0;
 }
 recursive fn SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA(this: i64, p_animationArray: i64) -> i64 {

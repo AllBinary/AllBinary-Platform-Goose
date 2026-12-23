@@ -17,6 +17,7 @@
 
 // jclass TransformInfoInterfaceView extends Object implements DomNodeInterface
 // jfield TransformInfoInterfaceView transformInfoInterface
+// jrefs TransformInfoInterfaceView transformInfoInterface
 var TransformInfoInterfaceView__sinit: i64 = 0;
 recursive fn TransformInfoInterfaceView__clinit() -> i64 {
     if jexc != 0 { return 0; }

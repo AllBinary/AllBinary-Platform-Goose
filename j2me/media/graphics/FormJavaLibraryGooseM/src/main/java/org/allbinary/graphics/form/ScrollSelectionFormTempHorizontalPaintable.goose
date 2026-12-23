@@ -17,6 +17,7 @@
 
 // jclass ScrollSelectionFormTempHorizontalPaintable extends ItemIndexPaintable
 // jfield ScrollSelectionFormTempHorizontalPaintable scrollSelectionForm
+// jrefs ScrollSelectionFormTempHorizontalPaintable scrollSelectionForm
 var ScrollSelectionFormTempHorizontalPaintable__sinit: i64 = 0;
 recursive fn ScrollSelectionFormTempHorizontalPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,10 +17,11 @@
 
 // jclass CombatBaseBehavior extends Object
 // jfield CombatBaseBehavior damageableBaseBehavior destroyableBaseBehavior readyForExplosion
+// jrefs CombatBaseBehavior damageableBaseBehavior destroyableBaseBehavior
 var CombatBaseBehavior__sinit: i64 = 0;
 var CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR: i64 = 0;
 recursive fn CombatBaseBehavior__sget_NULL_COMBAT_BEHAVIOR() -> i64 { CombatBaseBehavior__clinit(); return CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR; }
-recursive fn CombatBaseBehavior__sset_NULL_COMBAT_BEHAVIOR(v: i64) -> i64 { CombatBaseBehavior__clinit(); if jexc != 0 { return 0; } CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR = v; return v; }
+recursive fn CombatBaseBehavior__sset_NULL_COMBAT_BEHAVIOR(v: i64) -> i64 { CombatBaseBehavior__clinit(); if jexc != 0 { return 0; } CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR = jr_rcSwap(CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR, v); return v; }
 recursive fn CombatBaseBehavior__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CombatBaseBehavior__sinit == 2 { return jr_noClassDef("CombatBaseBehavior"); }
@@ -33,7 +34,7 @@ recursive fn CombatBaseBehavior__clinit() -> i64 {
 recursive fn CombatBaseBehavior__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CombatBaseBehavior__new_2(DamageableBaseBehavior__s_getInstance_0(), DestroyableBaseBehavior__s_getInstance_0()); if jexc != 0 { return 0; } CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR = jv; }
+    if true { let jv: i64 = CombatBaseBehavior__new_2(DamageableBaseBehavior__s_getInstance_0(), DestroyableBaseBehavior__s_getInstance_0()); if jexc != 0 { return 0; } CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR = jr_rcSwap(CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR, jv); }
     return 0;
 }
 recursive fn CombatBaseBehavior__initFields(this: i64) -> i64 {

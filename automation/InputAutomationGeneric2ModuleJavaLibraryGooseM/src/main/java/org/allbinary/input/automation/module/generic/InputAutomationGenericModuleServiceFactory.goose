@@ -17,10 +17,11 @@
 
 // jclass InputAutomationGenericModuleServiceFactory extends InputAutomationModuleServiceFactory
 // jfield InputAutomationGenericModuleServiceFactory logUtil
+// jrefs InputAutomationGenericModuleServiceFactory logUtil
 var InputAutomationGenericModuleServiceFactory__sinit: i64 = 0;
 var InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory: i64 = 0;
 recursive fn InputAutomationGenericModuleServiceFactory__sget_inputAutomationGenericModuleServiceFactory() -> i64 { InputAutomationGenericModuleServiceFactory__clinit(); return InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory; }
-recursive fn InputAutomationGenericModuleServiceFactory__sset_inputAutomationGenericModuleServiceFactory(v: i64) -> i64 { InputAutomationGenericModuleServiceFactory__clinit(); if jexc != 0 { return 0; } InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory = v; return v; }
+recursive fn InputAutomationGenericModuleServiceFactory__sset_inputAutomationGenericModuleServiceFactory(v: i64) -> i64 { InputAutomationGenericModuleServiceFactory__clinit(); if jexc != 0 { return 0; } InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory = jr_rcSwap(InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory, v); return v; }
 recursive fn InputAutomationGenericModuleServiceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InputAutomationGenericModuleServiceFactory__sinit == 2 { return jr_noClassDef("InputAutomationGenericModuleServiceFactory"); }
@@ -33,7 +34,7 @@ recursive fn InputAutomationGenericModuleServiceFactory__clinit() -> i64 {
 recursive fn InputAutomationGenericModuleServiceFactory__clinitBody() -> i64 {
     InputAutomationModuleServiceFactory__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = InputAutomationGenericModuleServiceFactory__new_0(); if jexc != 0 { return 0; } InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory = jv; }
+    if true { let jv: i64 = InputAutomationGenericModuleServiceFactory__new_0(); if jexc != 0 { return 0; } InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory = jr_rcSwap(InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory, jv); }
     return 0;
 }
 recursive fn InputAutomationGenericModuleServiceFactory__initFields(this: i64) -> i64 {
@@ -48,11 +49,11 @@ recursive fn InputAutomationGenericModuleServiceFactory__init_0(this: i64) -> i6
     InputAutomationGenericModuleServiceFactory__initFields(this);
     if jexc != 0 { return 0; }
         loop {
-            var l_inputAutomationModuleInterfaceArray: i64 = jr_newArray(1);
+            var l_inputAutomationModuleInterfaceArray: i64 = jr_newArrayR(1); var jown_inputAutomationModuleInterfaceArray: bool = true; defer jr_freeIf(l_inputAutomationModuleInterfaceArray, jown_inputAutomationModuleInterfaceArray);
             if jexc != 0 { break; }
             jr_aset(l_inputAutomationModuleInterfaceArray, 0, GenericModuleFactory__new_0());
             if jexc != 0 { break; }
-            jm_setInputAutomationModuleInterfaceArray_1__hA(this, l_inputAutomationModuleInterfaceArray);
+            jown_inputAutomationModuleInterfaceArray = false; jm_setInputAutomationModuleInterfaceArray_1__hA(this, l_inputAutomationModuleInterfaceArray);
             if jexc != 0 { break; }
             break;
         }

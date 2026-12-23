@@ -17,6 +17,7 @@
 
 // jclass CustomizersValidationView extends CustomizersView implements ValidationComponentInterface
 // jfield CustomizersValidationView logUtil
+// jrefs CustomizersValidationView logUtil
 var CustomizersValidationView__sinit: i64 = 0;
 recursive fn CustomizersValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

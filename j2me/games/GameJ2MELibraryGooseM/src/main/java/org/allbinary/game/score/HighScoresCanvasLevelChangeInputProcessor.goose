@@ -17,6 +17,7 @@
 
 // jclass HighScoresCanvasLevelChangeInputProcessor extends HighScoresCanvasInputProcessor implements UpdateMyFontInterface
 // jfield HighScoresCanvasLevelChangeInputProcessor displayInfoSingleton INSTRUCTIONS myFontProcessor anchor fontHeight
+// jrefs HighScoresCanvasLevelChangeInputProcessor displayInfoSingleton INSTRUCTIONS myFontProcessor
 var HighScoresCanvasLevelChangeInputProcessor__sinit: i64 = 0;
 recursive fn HighScoresCanvasLevelChangeInputProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

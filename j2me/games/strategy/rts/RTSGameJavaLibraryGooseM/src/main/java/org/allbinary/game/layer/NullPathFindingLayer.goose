@@ -19,7 +19,7 @@
 var NullPathFindingLayer__sinit: i64 = 0;
 var NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER: i64 = 0;
 recursive fn NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER() -> i64 { NullPathFindingLayer__clinit(); return NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER; }
-recursive fn NullPathFindingLayer__sset_NULL_PATH_FINDING_LAYER(v: i64) -> i64 { NullPathFindingLayer__clinit(); if jexc != 0 { return 0; } NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER = v; return v; }
+recursive fn NullPathFindingLayer__sset_NULL_PATH_FINDING_LAYER(v: i64) -> i64 { NullPathFindingLayer__clinit(); if jexc != 0 { return 0; } NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER = jr_rcSwap(NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER, v); return v; }
 recursive fn NullPathFindingLayer__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NullPathFindingLayer__sinit == 2 { return jr_noClassDef("NullPathFindingLayer"); }
@@ -32,7 +32,7 @@ recursive fn NullPathFindingLayer__clinit() -> i64 {
 recursive fn NullPathFindingLayer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = NullPathFindingLayer__new_0(); if jexc != 0 { return 0; } NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER = jv; }
+    if true { let jv: i64 = NullPathFindingLayer__new_0(); if jexc != 0 { return 0; } NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER = jr_rcSwap(NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER, jv); }
     return 0;
 }
 recursive fn NullPathFindingLayer__initFields(this: i64) -> i64 {

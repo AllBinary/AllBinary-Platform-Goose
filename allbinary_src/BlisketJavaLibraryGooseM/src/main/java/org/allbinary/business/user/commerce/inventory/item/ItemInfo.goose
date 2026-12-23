@@ -17,6 +17,7 @@
 
 // jclass ItemInfo extends Object
 // jfield ItemInfo type view data creationDate lastModified
+// jrefs ItemInfo type view data creationDate lastModified
 var ItemInfo__sinit: i64 = 0;
 recursive fn ItemInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass TimedVectorAnimation extends VectorAnimation
 // jfield TimedVectorAnimation timeElapsedHelper
+// jrefs TimedVectorAnimation timeElapsedHelper
 var TimedVectorAnimation__sinit: i64 = 0;
 recursive fn TimedVectorAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

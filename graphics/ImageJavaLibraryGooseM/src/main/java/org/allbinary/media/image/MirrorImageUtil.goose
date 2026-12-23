@@ -17,10 +17,11 @@
 
 // jclass MirrorImageUtil extends Object
 // jfield MirrorImageUtil logUtil imageUtil
+// jrefs MirrorImageUtil logUtil imageUtil
 var MirrorImageUtil__sinit: i64 = 0;
 var MirrorImageUtil__sv_instance: i64 = 0;
 recursive fn MirrorImageUtil__sget_instance() -> i64 { MirrorImageUtil__clinit(); return MirrorImageUtil__sv_instance; }
-recursive fn MirrorImageUtil__sset_instance(v: i64) -> i64 { MirrorImageUtil__clinit(); if jexc != 0 { return 0; } MirrorImageUtil__sv_instance = v; return v; }
+recursive fn MirrorImageUtil__sset_instance(v: i64) -> i64 { MirrorImageUtil__clinit(); if jexc != 0 { return 0; } MirrorImageUtil__sv_instance = jr_rcSwap(MirrorImageUtil__sv_instance, v); return v; }
 recursive fn MirrorImageUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if MirrorImageUtil__sinit == 2 { return jr_noClassDef("MirrorImageUtil"); }
@@ -33,7 +34,7 @@ recursive fn MirrorImageUtil__clinit() -> i64 {
 recursive fn MirrorImageUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = MirrorImageUtil__new_0(); if jexc != 0 { return 0; } MirrorImageUtil__sv_instance = jv; }
+    if true { let jv: i64 = MirrorImageUtil__new_0(); if jexc != 0 { return 0; } MirrorImageUtil__sv_instance = jr_rcSwap(MirrorImageUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn MirrorImageUtil__initFields(this: i64) -> i64 {
@@ -123,19 +124,19 @@ recursive fn MirrorImageUtil__m_getImages_3__pOZZ(this: i64, p_bufferedImage: i6
         if jt(l_horizontal) {
             l_numberOfFrames = ji(l_numberOfFrames * 2);
         }
-        jm_putF_3__hSOS(MirrorImageUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str("numberOfFramesPerOrientation: "), jr_strOfLong(l_numberOfFramesPerOrientation)), jr_str(" numberOfFrames: ")), jr_strOfLong(l_numberOfFrames)), this, jr_str("getImages"));
+        jm_putF_3__hSOS(MirrorImageUtil__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cbL(jr_cbA(jr_cb(), "numberOfFramesPerOrientation: "), l_numberOfFramesPerOrientation), " numberOfFrames: "), l_numberOfFrames))), this, jr_str("getImages"));
         if jexc != 0 { return 0; }
-        var l_bufferedImageArray: i64 = jr_newArray(l_numberOfFrames);
+        var l_bufferedImageArray: i64 = jr_newArrayR(l_numberOfFrames);
         if jexc != 0 { return 0; }
         var l_y: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70656 = true;
+            var jfirst_N70657 = true;
             loop {
-                if !jfirst_N70656 {
+                if !jfirst_N70657 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70656 = false;
+                jfirst_N70657 = false;
                 if !jt(jb(l_index < l_numberOfFramesPerOrientation)) { break; }
             var l_x: i64 = ji(l_index * l_cellWidth);
             jr_aset(l_bufferedImageArray, l_index, jm_getSubimage_4__hIIII(l_bufferedImage, l_x, l_y, l_cellWidth, l_cellHeight));
@@ -145,12 +146,12 @@ recursive fn MirrorImageUtil__m_getImages_3__pOZZ(this: i64, p_bufferedImage: i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70879 = true;
+            var jfirst_N70880 = true;
             loop {
-                if !jfirst_N70879 {
+                if !jfirst_N70880 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70879 = false;
+                jfirst_N70880 = false;
                 if !jt(jb(l_index < l_numberOfFramesPerOrientation)) { break; }
             jr_aset(l_bufferedImageArray, ji(l_index + l_numberOfFramesPerOrientation), jm_getImage_3__hOZZ(this, jr_aget(l_bufferedImageArray, l_index), l_verticle, l_horizontal));
             if jexc != 0 { break; }

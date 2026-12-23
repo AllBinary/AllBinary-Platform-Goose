@@ -3,6 +3,7 @@
 
 // jclass OpenGLObject3dProcessor extends Object
 // jfield OpenGLObject3dProcessor commonStrings
+// jrefs OpenGLObject3dProcessor commonStrings
 var OpenGLObject3dProcessor__sinit: i64 = 0;
 recursive fn OpenGLObject3dProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

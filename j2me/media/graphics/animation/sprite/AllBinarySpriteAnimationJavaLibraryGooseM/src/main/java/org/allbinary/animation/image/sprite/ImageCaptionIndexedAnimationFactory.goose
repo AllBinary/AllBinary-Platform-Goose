@@ -17,6 +17,7 @@
 
 // jclass ImageCaptionIndexedAnimationFactory extends Object implements AnimationInterfaceFactoryInterface
 // jfield ImageCaptionIndexedAnimationFactory animationFactoryImageScaleUtil animationFactorySpriteScaleUtil captionImage spriteMovieImage frameWidth frameHeight captionDx captionDy dx dy time soundInterface scaleProperties animationBehaviorFactory
+// jrefs ImageCaptionIndexedAnimationFactory animationFactoryImageScaleUtil animationFactorySpriteScaleUtil captionImage spriteMovieImage soundInterface scaleProperties animationBehaviorFactory
 var ImageCaptionIndexedAnimationFactory__sinit: i64 = 0;
 recursive fn ImageCaptionIndexedAnimationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -90,7 +91,7 @@ recursive fn ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI(this: i64,
     var l_instanceId: i64 = p_instanceId;
         var l_scaledImage: i64 = jm_createImage_5__hOIIII(ImageCaptionIndexedAnimationFactory__uget_animationFactoryImageScaleUtil(this), ImageCaptionIndexedAnimationFactory__uget_captionImage(this), jm_getWidth_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this)), jm_getHeight_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this)), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)));
         if jexc != 0 { return 0; }
-        var l_animationInterface: i64 = ImageAnimation__new_2(l_scaledImage, jm_getOrCreateInstance_0(ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory(this)));
+        var l_animationInterface: i64 = ImageAnimation__new_2(l_scaledImage, jm_getOrCreateInstance_0(ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory(this))); defer jr_drop(l_animationInterface);
         if jexc != 0 { return 0; }
         var l_sprite: i64 = jm_createImage_5__hOIIII(ImageCaptionIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), ImageCaptionIndexedAnimationFactory__uget_spriteMovieImage(this), ImageCaptionIndexedAnimationFactory__uget_frameWidth(this), ImageCaptionIndexedAnimationFactory__uget_frameHeight(this), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)));
         if jexc != 0 { return 0; }

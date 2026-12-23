@@ -17,6 +17,7 @@
 
 // jclass HtmlSelect extends HtmlTag
 // jfield HtmlSelect END STARTSELECT ENDSELECT SIZE NAME STARTOPTION SELETED ENDOPTION before name after size selected options multiple isMultipleSelect
+// jrefs HtmlSelect END STARTSELECT ENDSELECT SIZE NAME STARTOPTION SELETED ENDOPTION before name after size selected options multiple
 var HtmlSelect__sinit: i64 = 0;
 recursive fn HtmlSelect__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -96,7 +97,7 @@ recursive fn HtmlSelect__m_addOptions_1__pS(this: i64, p_fileName: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             jm_addOption_1__hS(this, jr_str("Error"));
             if jexc != 0 { return 0; }
         }
@@ -132,22 +133,22 @@ recursive fn HtmlSelect__m_getOptions_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N70474 = true;
+            var jfirst_N70475 = true;
             loop {
-                if !jfirst_N70474 {
+                if !jfirst_N70475 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N70474 = false;
+                jfirst_N70475 = false;
                 if !jt(jb(l_i < l_optionsSize)) { break; }
             var l_value: i64 = jr_aget(l_optionsArray, l_i);
             if jexc != 0 { break; }
-            let jcond_N70552: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
+            let jcond_N70553: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
             if jexc != 0 { break; }
-            if jt(jcond_N70552) {
-                l_result = jr_concat(l_result, HtmlSelect__uget_STARTOPTION(this));
-                l_result = jr_concat(l_result, HtmlSelect__uget_END(this));
-                l_result = jr_concat(l_result, l_value);
-                l_result = jr_concat(l_result, HtmlSelect__uget_ENDOPTION(this));
+            if jt(jcond_N70553) {
+                l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlSelect__uget_STARTOPTION(this)));
+                l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlSelect__uget_END(this)));
+                l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), l_value));
+                l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlSelect__uget_ENDOPTION(this)));
             }
             }
         }
@@ -166,47 +167,47 @@ recursive fn HtmlSelect__m_toString_0(this: i64) -> i64 {
         var l_attributeSize: i64 = jr_alen(l_attributeKeys);
         if jexc != 0 { return 0; }
         l_result = HtmlSelect__uget_before(this);
-        l_result = jr_concat(l_result, HtmlSelect__uget_STARTSELECT(this));
-        l_result = jr_concat(l_result, HtmlSelect__uget_NAME(this));
-        l_result = jr_concat(l_result, HtmlSelect__uget_name(this));
-        l_result = jr_concat(l_result, jr_str("\" "));
-        l_result = jr_concat(l_result, HtmlSelect__uget_SIZE(this));
-        l_result = jr_concat(l_result, HtmlSelect__uget_size(this));
-        l_result = jr_concat(l_result, jr_str("\" "));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlSelect__uget_STARTSELECT(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlSelect__uget_NAME(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlSelect__uget_name(this)));
+        l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), "\" "));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlSelect__uget_SIZE(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlSelect__uget_size(this)));
+        l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), "\" "));
         if true {
             var l_i: i64 = 0;
-            var jfirst_N71347 = true;
+            var jfirst_N71348 = true;
             loop {
-                if !jfirst_N71347 {
+                if !jfirst_N71348 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N71347 = false;
+                jfirst_N71348 = false;
                 if !jt(jb(l_i < l_attributeSize)) { break; }
             var l_key: i64 = jr_aget(l_attributeKeys, l_i);
             if jexc != 0 { break; }
             var l_value: i64 = jm_get_1__hS(HtmlSelect__uget_otherAttributes(this), l_key);
             if jexc != 0 { break; }
-            let jcond_N71501: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
+            let jcond_N71502: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
             if jexc != 0 { break; }
-            if jt(jcond_N71501) {
-                l_result = jr_concat(l_result, l_key);
-                l_result = jr_concat(l_result, jr_str("=\""));
-                l_result = jr_concat(l_result, l_value);
-                l_result = jr_concat(l_result, jr_str("\" "));
+            if jt(jcond_N71502) {
+                l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), l_key));
+                l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), "=\""));
+                l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), l_value));
+                l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), "\" "));
             }
             }
         }
         if jexc != 0 { return 0; }
-        let jcond_N71770: i64 = jm_isMultiple_0(this);
+        let jcond_N71771: i64 = jm_isMultiple_0(this);
         if jexc != 0 { return 0; }
-        if jt(jcond_N71770) {
-            l_result = jr_concat(l_result, jr_concat(jr_concat(jr_str(" "), HtmlSelect__uget_multiple(this)), jr_str(" ")));
+        if jt(jcond_N71771) {
+            l_result = jr_cbE(jr_cbSF(jr_cbS(jr_cb(), l_result), jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), " "), HtmlSelect__uget_multiple(this)), " "))));
         }
-        l_result = jr_concat(l_result, HtmlSelect__uget_END(this));
-        jasg(l_result, jr_concat(l_result, jm_getOptions_0(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlSelect__uget_END(this)));
+        jasg(l_result, jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), jm_getOptions_0(this))));
         if jexc != 0 { return 0; }
-        l_result = jr_concat(l_result, HtmlSelect__uget_ENDSELECT(this));
-        l_result = jr_concat(l_result, HtmlSelect__uget_after(this));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlSelect__uget_ENDSELECT(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlSelect__uget_after(this)));
         return l_result;
     return 0;
 }

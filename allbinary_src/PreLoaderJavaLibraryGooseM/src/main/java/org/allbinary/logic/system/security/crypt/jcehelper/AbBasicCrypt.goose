@@ -17,6 +17,7 @@
 
 // jclass AbBasicCrypt extends Object implements CryptInterface
 // jfield AbBasicCrypt cipher secretKey algorithm key
+// jrefs AbBasicCrypt cipher secretKey algorithm key
 var AbBasicCrypt__sinit: i64 = 0;
 recursive fn AbBasicCrypt__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -110,17 +111,17 @@ recursive fn AbBasicCrypt__m_encrypt_1__pA(this: i64, p_array: i64) -> i64 {
             if jexc != 0 { break; }
             var l_result: i64 = jr_newArray(ji(jr_alen(l_ivArray) + jr_alen(l_encrypted)));
             if jexc != 0 { break; }
-            PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("ivArray Length: "), jr_strOfLong(jr_alen(l_ivArray))), this, jr_str("encrypt"));
+            PreLogUtil__s_put_3__hSOS(jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "ivArray Length: "), jr_alen(l_ivArray)))), this, jr_str("encrypt"));
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N67984 = true;
+                var jfirst_N67985 = true;
                 loop {
-                    if !jfirst_N67984 {
+                    if !jfirst_N67985 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N67984 = false;
-                    let jcond_N68055: i64 = jb(l_index < jr_alen(l_ivArray)); if jexc != 0 || !jt(jcond_N68055) { break; }
+                    jfirst_N67985 = false;
+                    let jcond_N68056: i64 = jb(l_index < jr_alen(l_ivArray)); if jexc != 0 || !jt(jcond_N68056) { break; }
                 jr_aset(l_result, l_index, jr_aget(l_ivArray, l_index));
                 if jexc != 0 { break; }
                 }
@@ -128,13 +129,13 @@ recursive fn AbBasicCrypt__m_encrypt_1__pA(this: i64, p_array: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N68142 = true;
+                var jfirst_N68143 = true;
                 loop {
-                    if !jfirst_N68142 {
+                    if !jfirst_N68143 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68142 = false;
-                    let jcond_N68240: i64 = jb(l_index < jr_alen(l_encrypted)); if jexc != 0 || !jt(jcond_N68240) { break; }
+                    jfirst_N68143 = false;
+                    let jcond_N68241: i64 = jb(l_index < jr_alen(l_encrypted)); if jexc != 0 || !jt(jcond_N68241) { break; }
                 jr_aset(l_result, ji(l_index + jr_alen(l_ivArray)), jr_aget(l_encrypted, l_index));
                 if jexc != 0 { break; }
                 }
@@ -159,36 +160,36 @@ recursive fn AbBasicCrypt__m_decrypt_1__pA(this: i64, p_array: i64) -> i64 {
         loop {
             jm_init_2__hIO__xint_Key(AbBasicCrypt__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), AbBasicCrypt__uget_secretKey(this));
             if jexc != 0 { break; }
-            var l_ivArray: i64 = jr_newArray(8);
+            var l_ivArray: i64 = jr_newArray(8); defer jr_free(l_ivArray);
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N68607 = true;
+                var jfirst_N68610 = true;
                 loop {
-                    if !jfirst_N68607 {
+                    if !jfirst_N68610 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68607 = false;
+                    jfirst_N68610 = false;
                     if !jt(jb(l_index < 8)) { break; }
                 jr_aset(l_ivArray, l_index, jr_aget(l_array, l_index));
                 if jexc != 0 { break; }
                 }
             }
             if jexc != 0 { break; }
-            PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("ivArray Length: "), jr_strOfLong(jr_alen(l_ivArray))), this, jr_str("encrypt"));
+            PreLogUtil__s_put_3__hSOS(jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "ivArray Length: "), jr_alen(l_ivArray)))), this, jr_str("encrypt"));
             if jexc != 0 { break; }
             var l_result: i64 = jr_newArray(ji(jr_alen(l_array) - jr_alen(l_ivArray)));
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = jr_alen(l_ivArray);
                 if jexc != 0 { break; }
-                var jfirst_N68919 = true;
+                var jfirst_N68923 = true;
                 loop {
-                    if !jfirst_N68919 {
+                    if !jfirst_N68923 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68919 = false;
-                    let jcond_N69017: i64 = jb(l_index < jr_alen(l_array)); if jexc != 0 || !jt(jcond_N69017) { break; }
+                    jfirst_N68923 = false;
+                    let jcond_N69021: i64 = jb(l_index < jr_alen(l_array)); if jexc != 0 || !jt(jcond_N69021) { break; }
                 jr_aset(l_result, ji(l_index - jr_alen(l_ivArray)), jr_aget(l_array, l_index));
                 if jexc != 0 { break; }
                 }

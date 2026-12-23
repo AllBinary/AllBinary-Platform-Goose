@@ -17,6 +17,7 @@
 
 // jclass IndexedAnimation extends Animation implements IndexedAnimationInterface
 // jfield IndexedAnimation logUtil commonStrings animationBehaviorP
+// jrefs IndexedAnimation logUtil commonStrings animationBehaviorP
 var IndexedAnimation__sinit: i64 = 0;
 recursive fn IndexedAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

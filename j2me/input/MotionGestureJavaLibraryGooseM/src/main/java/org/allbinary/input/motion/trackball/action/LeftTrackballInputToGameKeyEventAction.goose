@@ -19,7 +19,7 @@
 var LeftTrackballInputToGameKeyEventAction__sinit: i64 = 0;
 var LeftTrackballInputToGameKeyEventAction__sv_instance: i64 = 0;
 recursive fn LeftTrackballInputToGameKeyEventAction__sget_instance() -> i64 { LeftTrackballInputToGameKeyEventAction__clinit(); return LeftTrackballInputToGameKeyEventAction__sv_instance; }
-recursive fn LeftTrackballInputToGameKeyEventAction__sset_instance(v: i64) -> i64 { LeftTrackballInputToGameKeyEventAction__clinit(); if jexc != 0 { return 0; } LeftTrackballInputToGameKeyEventAction__sv_instance = v; return v; }
+recursive fn LeftTrackballInputToGameKeyEventAction__sset_instance(v: i64) -> i64 { LeftTrackballInputToGameKeyEventAction__clinit(); if jexc != 0 { return 0; } LeftTrackballInputToGameKeyEventAction__sv_instance = jr_rcSwap(LeftTrackballInputToGameKeyEventAction__sv_instance, v); return v; }
 recursive fn LeftTrackballInputToGameKeyEventAction__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LeftTrackballInputToGameKeyEventAction__sinit == 2 { return jr_noClassDef("LeftTrackballInputToGameKeyEventAction"); }
@@ -32,7 +32,7 @@ recursive fn LeftTrackballInputToGameKeyEventAction__clinit() -> i64 {
 recursive fn LeftTrackballInputToGameKeyEventAction__clinitBody() -> i64 {
     GameKeyCompleteMotionGestureInputEvent__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } LeftTrackballInputToGameKeyEventAction__sv_instance = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } LeftTrackballInputToGameKeyEventAction__sv_instance = jr_rcSwap(LeftTrackballInputToGameKeyEventAction__sv_instance, jv); }
     return 0;
 }
 recursive fn LeftTrackballInputToGameKeyEventAction__initFields(this: i64) -> i64 {

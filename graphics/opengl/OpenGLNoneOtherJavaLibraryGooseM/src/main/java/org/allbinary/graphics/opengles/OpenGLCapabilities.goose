@@ -17,10 +17,11 @@
 
 // jclass OpenGLCapabilities extends Object
 // jfield OpenGLCapabilities CUSTOM_GL_SURFACE_VIEW VERSION_1_0 VERSION_1_1 VERSION_2_0 VERSION_3_0 VERSION_3_1 VERSION_3_2 VERSION_HIGHER_THAN_EXISTS glVersion shaderVersion glInstanceVersion maxTextureSize
+// jrefs OpenGLCapabilities VERSION_1_0 VERSION_1_1 VERSION_2_0 VERSION_3_0 VERSION_3_1 VERSION_3_2 VERSION_HIGHER_THAN_EXISTS glVersion glInstanceVersion
 var OpenGLCapabilities__sinit: i64 = 0;
 var OpenGLCapabilities__sv_instance: i64 = 0;
 recursive fn OpenGLCapabilities__sget_instance() -> i64 { OpenGLCapabilities__clinit(); return OpenGLCapabilities__sv_instance; }
-recursive fn OpenGLCapabilities__sset_instance(v: i64) -> i64 { OpenGLCapabilities__clinit(); if jexc != 0 { return 0; } OpenGLCapabilities__sv_instance = v; return v; }
+recursive fn OpenGLCapabilities__sset_instance(v: i64) -> i64 { OpenGLCapabilities__clinit(); if jexc != 0 { return 0; } OpenGLCapabilities__sv_instance = jr_rcSwap(OpenGLCapabilities__sv_instance, v); return v; }
 recursive fn OpenGLCapabilities__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if OpenGLCapabilities__sinit == 2 { return jr_noClassDef("OpenGLCapabilities"); }
@@ -33,7 +34,7 @@ recursive fn OpenGLCapabilities__clinit() -> i64 {
 recursive fn OpenGLCapabilities__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = OpenGLCapabilities__new_0(); if jexc != 0 { return 0; } OpenGLCapabilities__sv_instance = jv; }
+    if true { let jv: i64 = OpenGLCapabilities__new_0(); if jexc != 0 { return 0; } OpenGLCapabilities__sv_instance = jr_rcSwap(OpenGLCapabilities__sv_instance, jv); }
     return 0;
 }
 recursive fn OpenGLCapabilities__initFields(this: i64) -> i64 {

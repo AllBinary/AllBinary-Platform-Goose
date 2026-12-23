@@ -17,6 +17,7 @@
 
 // jclass OrderHistoryTag extends TableTag
 // jfield OrderHistoryTag logUtil status
+// jrefs OrderHistoryTag logUtil status
 var OrderHistoryTag__sinit: i64 = 0;
 recursive fn OrderHistoryTag__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -43,9 +44,9 @@ recursive fn OrderHistoryTag__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     OrderHistoryTag__initFields(this);
     if jexc != 0 { return 0; }
-        jm_setTagHelperFactory_1__hO(this, OrderHistoryHelperFactory__new_0());
+        jm_setTagHelperFactory_1__hO(this, jr_dropArg(OrderHistoryHelperFactory__new_0()));
         if jexc != 0 { return 0; }
-        jm_setTagRequestHelperFactory_1__hO(this, OrderHistoryRequestHelperFactory__new_0());
+        jm_setTagRequestHelperFactory_1__hO(this, jr_dropArg(OrderHistoryRequestHelperFactory__new_0()));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -81,12 +82,12 @@ recursive fn OrderHistoryTag__m_setOrderStatus_0(this: i64) -> i64 {
             } else {
                 var l_helperClass: i64 = jr_classNameOf(l_anyType);
                 if jexc != 0 { break; }
-                var l_methodParams: i64 = jr_arrayOf([jr_classNameOf(OrderHistoryTag__uget_status(this))]);
+                var l_methodParams: i64 = jr_arrayOfR([jr_classNameOf(OrderHistoryTag__uget_status(this))]); var jown_methodParams: bool = true; defer jr_freeIf(l_methodParams, jown_methodParams);
                 if jexc != 0 { break; }
-                var l_method: i64 = jm_getMethod_2__hSA(l_helperClass, jr_str("setOrderStatus"), l_methodParams);
+                jown_methodParams = false; var l_method: i64 = jm_getMethod_2__hSA(l_helperClass, jr_str("setOrderStatus"), l_methodParams);
                 if jexc != 0 { break; }
-                var l_methodArgs: i64 = jr_arrayOf([OrderHistoryTag__uget_status(this)]);
-                var l_result: i64 = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs);
+                var l_methodArgs: i64 = jr_arrayOfR([OrderHistoryTag__uget_status(this)]); var jown_methodArgs: bool = true; defer jr_freeIf(l_methodArgs, jown_methodArgs);
+                jown_methodArgs = false; var l_result: i64 = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs);
                 if jexc != 0 { break; }
                 return l_result;
             }
@@ -102,9 +103,9 @@ recursive fn OrderHistoryTag__m_setOrderStatus_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to set Order Status");
-            let jcond_N71097: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71107: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71097) {
+            if jt(jcond_N71107) {
                 jm_put_4__hSOSO(OrderHistoryTag__uget_logUtil(this), jgetf_EXCEPTION(OrderHistoryTag__uget_commonStrings(this)), this, jr_str("setOrderStatus()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -116,17 +117,17 @@ recursive fn OrderHistoryTag__m_setOrderStatus_0(this: i64) -> i64 {
 recursive fn OrderHistoryTag__m_doStartTag_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N71324: i64 = jm_isEnabled_0(this);
+            let jcond_N71334: i64 = jm_isEnabled_0(this);
             if jexc != 0 { break; }
-            if jt(jcond_N71324) {
-                let jcond_N71346: i64 = jb(jm_getCommand_0(this) != 0);
+            if jt(jcond_N71334) {
+                let jcond_N71356: i64 = jb(jm_getCommand_0(this) != 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N71346) {
+                if jt(jcond_N71356) {
                     jm_put_2__hSS(jm_getPropertiesHashMap_0(this), OrderHistoryData__sget_STATUS(), OrderHistoryTag__uget_status(this));
                     if jexc != 0 { break; }
-                    let jcond_N71440: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), OrderHistoryData__sget_SETSTATUS()) == 0);
+                    let jcond_N71450: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), OrderHistoryData__sget_SETSTATUS()) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N71440) {
+                    if jt(jcond_N71450) {
                         jm_setOrderStatus_0(this);
                         if jexc != 0 { break; }
                     } else {

@@ -17,10 +17,11 @@
 
 // jclass MediaData extends Object
 // jfield MediaData name type extension
+// jrefs MediaData name type extension
 var MediaData__sinit: i64 = 0;
 var MediaData__sv_hashMap: i64 = 0;
 recursive fn MediaData__sget_hashMap() -> i64 { MediaData__clinit(); return MediaData__sv_hashMap; }
-recursive fn MediaData__sset_hashMap(v: i64) -> i64 { MediaData__clinit(); if jexc != 0 { return 0; } MediaData__sv_hashMap = v; return v; }
+recursive fn MediaData__sset_hashMap(v: i64) -> i64 { MediaData__clinit(); if jexc != 0 { return 0; } MediaData__sv_hashMap = jr_rcSwap(MediaData__sv_hashMap, v); return v; }
 recursive fn MediaData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if MediaData__sinit == 2 { return jr_noClassDef("MediaData"); }
@@ -33,7 +34,7 @@ recursive fn MediaData__clinit() -> i64 {
 recursive fn MediaData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } MediaData__sv_hashMap = jv; }
+    if true { let jv: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } MediaData__sv_hashMap = jr_rcSwap(MediaData__sv_hashMap, jv); }
     return 0;
 }
 recursive fn MediaData__initFields(this: i64) -> i64 {
@@ -47,7 +48,7 @@ recursive fn MediaData__init_1(this: i64, p_a_Name: i64) -> i64 {
     MediaData__initFields(this);
     if jexc != 0 { return 0; }
         MediaData__uset_name(this, l_a_Name);
-        MediaData__uset_extension(this, jr_concat(jr_str("."), MediaData__uget_name(this)));
+        MediaData__uset_extension(this, jr_cbE(jr_cbS(jr_cbA(jr_cb(), "."), MediaData__uget_name(this))));
         MediaData__uset_type(this, jgetf_NOT_RESIZABLE_MEDIA(MediaTypeData__s_getInstance_0()));
         if jexc != 0 { return 0; }
         jm_put_2__hSO(MediaData__sget_hashMap(), l_a_Name, this);

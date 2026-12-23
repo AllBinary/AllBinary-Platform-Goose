@@ -17,6 +17,7 @@
 
 // jclass MapSelectionGameInputProcessor extends Processor implements GameInputProcessorInterface PlayerGameInputCompositeInterface
 // jfield MapSelectionGameInputProcessor logUtil gameCanvas raceTrackGeographicMapInterfaceFactoryInterface preGameSelectorPaintable inputTimeHelper playerGameInput lockedIndex abRunnable
+// jrefs MapSelectionGameInputProcessor logUtil gameCanvas raceTrackGeographicMapInterfaceFactoryInterface preGameSelectorPaintable inputTimeHelper playerGameInput abRunnable
 var MapSelectionGameInputProcessor__sinit: i64 = 0;
 recursive fn MapSelectionGameInputProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -150,6 +151,7 @@ recursive fn MapSelectionGameInputProcessor__m_getPlayerGameInput_0(this: i64) -
 
 // jclass MapSelectionRunnable extends ABRunnable
 // jfield MapSelectionRunnable jouter inputProcessor
+// jrefs MapSelectionRunnable jouter inputProcessor
 // jouter MapSelectionRunnable MapSelectionGameInputProcessor
 var MapSelectionRunnable__sinit: i64 = 0;
 recursive fn MapSelectionRunnable__clinit() -> i64 {

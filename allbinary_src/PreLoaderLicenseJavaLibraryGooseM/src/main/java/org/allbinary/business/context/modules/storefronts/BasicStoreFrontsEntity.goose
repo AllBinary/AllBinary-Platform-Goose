@@ -17,6 +17,7 @@
 
 // jclass BasicStoreFrontsEntity extends InitSql
 // jfield BasicStoreFrontsEntity logUtil tableName
+// jrefs BasicStoreFrontsEntity logUtil tableName
 var BasicStoreFrontsEntity__sinit: i64 = 0;
 recursive fn BasicStoreFrontsEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -66,13 +67,13 @@ recursive fn BasicStoreFrontsEntity__m_getStoreFrontInterface_1__pS(this: i64, p
         var l_storeHashMap: i64 = InitSql__m_getRow_1__hO(this, l_keysAndValues);
         if jexc != 0 { return 0; }
         if jt(jb(l_storeHashMap == 0)) {
-            jthrow(Exception__new_1(jr_concat(jr_str("No Such Store: "), l_name)));
+            jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "No Such Store: "), l_name))));
         if jexc != 0 { return 0; }
         }
         let jcond_N72859: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N72859) {
-            jm_putF_3__hSOS(BasicStoreFrontsEntity__uget_logUtil(this), jr_concat(jr_str("StoreFront: "), jm_toString_0(l_storeHashMap)), this, jr_str("getStore()"));
+            jm_putF_3__hSOS(BasicStoreFrontsEntity__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "StoreFront: "), jm_toString_0(l_storeHashMap)))), this, jr_str("getStore()"));
             if jexc != 0 { return 0; }
         }
         return BasicStoreFront__new_1(l_storeHashMap);

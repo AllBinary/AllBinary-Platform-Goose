@@ -17,6 +17,7 @@
 
 // jclass TransactionResult extends Object implements TransactionResultInterface
 // jfield TransactionResult logUtil commonStrings keyValuePairs result
+// jrefs TransactionResult logUtil commonStrings keyValuePairs result
 var TransactionResult__sinit: i64 = 0;
 recursive fn TransactionResult__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -48,13 +49,13 @@ recursive fn TransactionResult__init_1(this: i64, p_result: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
             TransactionResult__uset_result(this, l_result);
-            var l_tokenizer: i64 = Tokenizer__new_1(jgetf_AMPERSAND(CommonSeps__s_getInstance_0()));
+            var l_tokenizer: i64 = Tokenizer__new_1(jgetf_AMPERSAND(CommonSeps__s_getInstance_0())); var jown_tokenizer: bool = true; defer jr_freeIf(l_tokenizer, jown_tokenizer);
             if jexc != 0 { break; }
-            var l_tokens: i64 = jm_getTokensFromString_2__hSO(l_tokenizer, l_result, BasicArrayListD__new_0());
+            jown_tokenizer = false; var l_tokens: i64 = jm_getTokensFromString_2__hSO(l_tokenizer, l_result, BasicArrayListD__new_0());
             if jexc != 0 { break; }
-            var l_tokenizer2: i64 = Tokenizer__new_1(jgetf_EQUALS(CommonSeps__s_getInstance_0()));
+            var l_tokenizer2: i64 = Tokenizer__new_1(jgetf_EQUALS(CommonSeps__s_getInstance_0())); var jown_tokenizer2: bool = true; defer jr_freeIf(l_tokenizer2, jown_tokenizer2);
             if jexc != 0 { break; }
-            var l_hashtable: i64 = jm_getTokens_1__hO(l_tokenizer2, l_tokens);
+            jown_tokenizer2 = false; var l_hashtable: i64 = jm_getTokens_1__hO(l_tokenizer2, l_tokens);
             if jexc != 0 { break; }
             jm_putAll_1__hO(TransactionResult__uget_keyValuePairs(this), l_hashtable);
             if jexc != 0 { break; }
@@ -62,7 +63,7 @@ recursive fn TransactionResult__init_1(this: i64, p_result: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             var l_exceptionMessage: i64 = jr_str("TransactionResult Constructor Failed");
             jm_putF_3__hSOS(TransactionResult__uget_logUtil(this), l_exceptionMessage, this, jgetf_CONSTRUCTOR(TransactionResult__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
@@ -97,6 +98,7 @@ recursive fn TransactionResult__new_b_1(p_keyValuePairs: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
+// jnothis TransactionResult__m_toString_0
 recursive fn TransactionResult__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return TransactionResult__uget_result(this);
@@ -170,18 +172,18 @@ recursive fn TransactionResult__m_getValues_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N73090 = true;
+            var jfirst_N73098 = true;
             loop {
-                if !jfirst_N73090 {
+                if !jfirst_N73098 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N73090 = false;
+                jfirst_N73098 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_key: i64 = jm_get_1__hI(l_keyVector, l_i);
             if jexc != 0 { break; }
-            let jcond_N73174: i64 = jm_containsKey_1__hS(TransactionResult__uget_keyValuePairs(this), l_key);
+            let jcond_N73182: i64 = jm_containsKey_1__hS(TransactionResult__uget_keyValuePairs(this), l_key);
             if jexc != 0 { break; }
-            if jt(jcond_N73174) {
+            if jt(jcond_N73182) {
                 jm_add_1__hO(l_valueVector, jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), l_key));
                 if jexc != 0 { break; }
             } else {

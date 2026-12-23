@@ -17,6 +17,7 @@
 
 // jclass ScrollSelectionFormVericalDx extends ItemIndexDx
 // jfield ScrollSelectionFormVericalDx scrollSelectionForm
+// jrefs ScrollSelectionFormVericalDx scrollSelectionForm
 var ScrollSelectionFormVericalDx__sinit: i64 = 0;
 recursive fn ScrollSelectionFormVericalDx__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass SpecialGameInputProcessor extends GameInputProcessor
 // jfield SpecialGameInputProcessor collidableDestroyableDamageableLayer
+// jrefs SpecialGameInputProcessor collidableDestroyableDamageableLayer
 var SpecialGameInputProcessor__sinit: i64 = 0;
 recursive fn SpecialGameInputProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

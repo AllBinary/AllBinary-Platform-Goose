@@ -17,6 +17,7 @@
 
 // jclass IIOImageCacheable extends Object implements CacheableInterface
 // jfield IIOImageCacheable key iioImage
+// jrefs IIOImageCacheable key iioImage
 var IIOImageCacheable__sinit: i64 = 0;
 recursive fn IIOImageCacheable__clinit() -> i64 {
     if jexc != 0 { return 0; }

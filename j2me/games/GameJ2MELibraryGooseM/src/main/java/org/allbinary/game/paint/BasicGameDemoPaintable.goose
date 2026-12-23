@@ -17,6 +17,7 @@
 
 // jclass BasicGameDemoPaintable extends StatePaintable
 // jfield BasicGameDemoPaintable mainDemoStatePaintable ownershipPaintable helpPaintableInterface currentStatePaintable
+// jrefs BasicGameDemoPaintable mainDemoStatePaintable ownershipPaintable helpPaintableInterface currentStatePaintable
 var BasicGameDemoPaintable__sinit: i64 = 0;
 recursive fn BasicGameDemoPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

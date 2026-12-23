@@ -19,7 +19,7 @@
 var SimpleShaderInitializer__sinit: i64 = 0;
 var SimpleShaderInitializer__sv_instanceC: i64 = 0;
 recursive fn SimpleShaderInitializer__sget_instanceC() -> i64 { SimpleShaderInitializer__clinit(); return SimpleShaderInitializer__sv_instanceC; }
-recursive fn SimpleShaderInitializer__sset_instanceC(v: i64) -> i64 { SimpleShaderInitializer__clinit(); if jexc != 0 { return 0; } SimpleShaderInitializer__sv_instanceC = v; return v; }
+recursive fn SimpleShaderInitializer__sset_instanceC(v: i64) -> i64 { SimpleShaderInitializer__clinit(); if jexc != 0 { return 0; } SimpleShaderInitializer__sv_instanceC = jr_rcSwap(SimpleShaderInitializer__sv_instanceC, v); return v; }
 recursive fn SimpleShaderInitializer__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if SimpleShaderInitializer__sinit == 2 { return jr_noClassDef("SimpleShaderInitializer"); }
@@ -32,7 +32,7 @@ recursive fn SimpleShaderInitializer__clinit() -> i64 {
 recursive fn SimpleShaderInitializer__clinitBody() -> i64 {
     ShaderInitializer__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = SimpleShaderInitializer__new_0(); if jexc != 0 { return 0; } SimpleShaderInitializer__sv_instanceC = jv; }
+    if true { let jv: i64 = SimpleShaderInitializer__new_0(); if jexc != 0 { return 0; } SimpleShaderInitializer__sv_instanceC = jr_rcSwap(SimpleShaderInitializer__sv_instanceC, jv); }
     return 0;
 }
 recursive fn SimpleShaderInitializer__initFields(this: i64) -> i64 {

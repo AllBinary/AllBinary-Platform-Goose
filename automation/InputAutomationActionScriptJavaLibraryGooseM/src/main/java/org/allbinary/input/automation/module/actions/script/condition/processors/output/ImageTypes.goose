@@ -17,6 +17,7 @@
 
 // jclass ImageTypes extends Object
 // jfield ImageTypes vector
+// jrefs ImageTypes vector
 var ImageTypes__sinit: i64 = 0;
 recursive fn ImageTypes__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -153,6 +154,7 @@ recursive fn ImageTypes__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         return l_newNode;
     return 0;
 }
+// jnothis ImageTypes__m_toString_0
 recursive fn ImageTypes__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -163,12 +165,12 @@ recursive fn ImageTypes__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71277 = true;
+            var jfirst_N71278 = true;
             loop {
-                if !jfirst_N71277 {
+                if !jfirst_N71278 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71277 = false;
+                jfirst_N71278 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_imageType: i64 = jm_get_1__hI(ImageTypes__uget_vector(this), l_index);
             if jexc != 0 { break; }

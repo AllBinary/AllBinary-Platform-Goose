@@ -17,6 +17,7 @@
 
 // jclass EndLevelTouchButtonsBuilder extends TouchButtonsListBuilder
 // jfield EndLevelTouchButtonsBuilder logUtil
+// jrefs EndLevelTouchButtonsBuilder logUtil
 var EndLevelTouchButtonsBuilder__sinit: i64 = 0;
 recursive fn EndLevelTouchButtonsBuilder__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -58,11 +59,11 @@ recursive fn EndLevelTouchButtonsBuilder__m_getList_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_list: i64 = BasicArrayListD__new_0();
             if jexc != 0 { break; }
-            jm_addAllList_1__hO(l_list, jm_getList_0(BasicTouchButtonsBuilder__new_0()));
+            jm_addAllList_1__hO(l_list, jm_getList_0(jr_dropArg(BasicTouchButtonsBuilder__new_0())));
             if jexc != 0 { break; }
-            jm_addAllList_1__hO(l_list, jm_getList_0(BuildingScrollTouchButtonsBuilder__new_0()));
+            jm_addAllList_1__hO(l_list, jm_getList_0(jr_dropArg(BuildingScrollTouchButtonsBuilder__new_0())));
             if jexc != 0 { break; }
-            jm_addAllList_1__hO(l_list, jm_getList_0(UpgradeDowngradeTouchButtonsBuilder__new_0()));
+            jm_addAllList_1__hO(l_list, jm_getList_0(jr_dropArg(UpgradeDowngradeTouchButtonsBuilder__new_0())));
             if jexc != 0 { break; }
             jm_addList_1__hO(this, l_list);
             if jexc != 0 { break; }

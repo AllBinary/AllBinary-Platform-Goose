@@ -17,6 +17,7 @@
 
 // jclass BasicOptionItemsEntity extends AbSqlBean implements BasicOptionItemsEntityInterface
 // jfield BasicOptionItemsEntity logUtil basicItemData tableName
+// jrefs BasicOptionItemsEntity logUtil basicItemData tableName
 var BasicOptionItemsEntity__sinit: i64 = 0;
 recursive fn BasicOptionItemsEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }

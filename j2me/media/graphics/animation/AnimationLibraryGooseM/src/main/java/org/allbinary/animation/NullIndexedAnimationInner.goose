@@ -36,7 +36,7 @@ recursive fn NullIndexedAnimationInner__initFields(this: i64) -> i64 {
 }
 recursive fn NullIndexedAnimationInner__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        NullIndexedAnimation__init_1(this, IndexedAnimationBehavior__new_2(1, 250));
+        NullIndexedAnimation__init_1(this, jr_dropArg(IndexedAnimationBehavior__new_2(1, 250)));
         if jexc != 0 { return 0; }
         NullIndexedAnimationInner__initFields(this);
         if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass PreGameSelectionGameInputProcessor extends Processor implements GameInputProcessorInterface PlayerGameInputCompositeInterface
 // jfield PreGameSelectionGameInputProcessor logUtil gameCanvas preGameSelectorPaintable inputTimeHelper nextGameState playerGameInput lockedIndex abRunnable
+// jrefs PreGameSelectionGameInputProcessor logUtil gameCanvas preGameSelectorPaintable inputTimeHelper nextGameState playerGameInput abRunnable
 var PreGameSelectionGameInputProcessor__sinit: i64 = 0;
 recursive fn PreGameSelectionGameInputProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -155,6 +156,7 @@ recursive fn PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0(this: i6
 
 // jclass PreGameSelectionRunnable extends ABRunnable
 // jfield PreGameSelectionRunnable jouter inputProcessor
+// jrefs PreGameSelectionRunnable jouter inputProcessor
 // jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 var PreGameSelectionRunnable__sinit: i64 = 0;
 recursive fn PreGameSelectionRunnable__clinit() -> i64 {

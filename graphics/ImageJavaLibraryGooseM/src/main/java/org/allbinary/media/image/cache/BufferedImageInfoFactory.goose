@@ -19,7 +19,7 @@
 var BufferedImageInfoFactory__sinit: i64 = 0;
 var BufferedImageInfoFactory__sv_hashMap: i64 = 0;
 recursive fn BufferedImageInfoFactory__sget_hashMap() -> i64 { BufferedImageInfoFactory__clinit(); return BufferedImageInfoFactory__sv_hashMap; }
-recursive fn BufferedImageInfoFactory__sset_hashMap(v: i64) -> i64 { BufferedImageInfoFactory__clinit(); if jexc != 0 { return 0; } BufferedImageInfoFactory__sv_hashMap = v; return v; }
+recursive fn BufferedImageInfoFactory__sset_hashMap(v: i64) -> i64 { BufferedImageInfoFactory__clinit(); if jexc != 0 { return 0; } BufferedImageInfoFactory__sv_hashMap = jr_rcSwap(BufferedImageInfoFactory__sv_hashMap, v); return v; }
 recursive fn BufferedImageInfoFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BufferedImageInfoFactory__sinit == 2 { return jr_noClassDef("BufferedImageInfoFactory"); }
@@ -32,7 +32,7 @@ recursive fn BufferedImageInfoFactory__clinit() -> i64 {
 recursive fn BufferedImageInfoFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } BufferedImageInfoFactory__sv_hashMap = jv; }
+    if true { let jv: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } BufferedImageInfoFactory__sv_hashMap = jr_rcSwap(BufferedImageInfoFactory__sv_hashMap, jv); }
     return 0;
 }
 recursive fn BufferedImageInfoFactory__initFields(this: i64) -> i64 {
@@ -60,15 +60,15 @@ recursive fn BufferedImageInfoFactory__s_getInstance_3__pIII(p_width: i64, p_hei
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     var l_type: i64 = p_type;
-        var l_stringbuffer: i64 = StringMaker__new_0();
+        var l_stringbuffer: i64 = StringMaker__new_0(); var jown_stringbuffer: bool = true; defer jr_freeIf(l_stringbuffer, jown_stringbuffer);
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringbuffer, l_width);
+        jown_stringbuffer = false; jm_appendint_1__hI(l_stringbuffer, l_width);
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringbuffer, l_height);
+        jown_stringbuffer = false; jm_appendint_1__hI(l_stringbuffer, l_height);
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringbuffer, l_type);
+        jown_stringbuffer = false; jm_appendint_1__hI(l_stringbuffer, l_type);
         if jexc != 0 { return 0; }
-        var l_key: i64 = jm_toString_0(l_stringbuffer);
+        jown_stringbuffer = false; var l_key: i64 = jm_toString_0(l_stringbuffer);
         if jexc != 0 { return 0; }
         var l_bufferedImageInfo: i64 = jm_get_1__hS(BufferedImageInfoFactory__sget_hashMap(), l_key);
         if jexc != 0 { return 0; }

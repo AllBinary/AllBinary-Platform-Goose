@@ -17,6 +17,7 @@
 
 // jclass AndroidOS extends GenericOperatingSystem
 // jfield AndroidOS stringBuffer DEVICE_ID DEVICE_SOFTWARE_VERSION LINE_1_NUMBER OUYA
+// jrefs AndroidOS stringBuffer DEVICE_ID DEVICE_SOFTWARE_VERSION LINE_1_NUMBER OUYA
 var AndroidOS__sinit: i64 = 0;
 recursive fn AndroidOS__clinit() -> i64 {
     if jexc != 0 { return 0; }

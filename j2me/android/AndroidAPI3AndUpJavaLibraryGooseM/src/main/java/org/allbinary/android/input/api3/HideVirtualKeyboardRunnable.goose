@@ -17,6 +17,7 @@
 
 // jclass HideVirtualKeyboardRunnable extends Object implements Runnable
 // jfield HideVirtualKeyboardRunnable logUtil activity
+// jrefs HideVirtualKeyboardRunnable logUtil activity
 var HideVirtualKeyboardRunnable__sinit: i64 = 0;
 recursive fn HideVirtualKeyboardRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }

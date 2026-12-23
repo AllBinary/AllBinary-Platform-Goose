@@ -17,6 +17,7 @@
 
 // jclass InputMapping extends Object
 // jfield InputMapping logUtil commonStrings hashtable mappedList
+// jrefs InputMapping logUtil commonStrings hashtable mappedList
 var InputMapping__sinit: i64 = 0;
 recursive fn InputMapping__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -86,53 +87,53 @@ recursive fn InputMapping__m_remove_2__pOO(this: i64, p_input: i64, p_mappedToIn
     if jexc != 0 { return 0; }
     var l_input: i64 = p_input;
     var l_mappedToInput: i64 = p_mappedToInput;
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jgetf_START_LABEL(CommonLabels__s_getInstance_0()));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_START_LABEL(CommonLabels__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str(" == "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" == "));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("InputMapping::remove"));
+        jown_stringBuffer = false; jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("InputMapping::remove"));
         if jexc != 0 { return 0; }
         var l_list: i64 = jm_getMappedInput_1__hO(this, l_input);
         if jexc != 0 { return 0; }
-        let jcond_N70712: i64 = jm_contains_1__hO(l_list, l_mappedToInput);
+        let jcond_N70719: i64 = jm_contains_1__hO(l_list, l_mappedToInput);
         if jexc != 0 { return 0; }
-        if jt(jcond_N70712) {
+        if jt(jcond_N70719) {
             jm_remove_1__hO(l_list, l_mappedToInput);
             if jexc != 0 { return 0; }
             jm_remove_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput);
             if jexc != 0 { return 0; }
-            jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+            jown_stringBuffer = false; jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jr_str("Removed: "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Removed: "));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jr_str(" == "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" == "));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("InputMapping::remove"));
+            jown_stringBuffer = false; jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("InputMapping::remove"));
             if jexc != 0 { return 0; }
         } else {
-            jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+            jown_stringBuffer = false; jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jr_str("Not Deleted: "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Not Deleted: "));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jr_str(" == "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" == "));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("InputMapping::remove"));
+            jown_stringBuffer = false; jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("InputMapping::remove"));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -150,9 +151,9 @@ recursive fn InputMapping__m_add_2__pOO(this: i64, p_input: i64, p_mappedToInput
     var l_mappedToInput: i64 = p_mappedToInput;
         var l_list: i64 = jm_getMappedInput_1__hO(this, l_input);
         if jexc != 0 { return 0; }
-        let jcond_N71656: i64 = jnot(jm_contains_1__hO(l_list, l_mappedToInput));
+        let jcond_N71675: i64 = jnot(jm_contains_1__hO(l_list, l_mappedToInput));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71656) {
+        if jt(jcond_N71675) {
             jm_add_1__hO(l_list, l_mappedToInput);
             if jexc != 0 { return 0; }
             jm_add_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput);

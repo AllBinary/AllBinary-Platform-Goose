@@ -17,10 +17,11 @@
 
 // jclass PersistanceStrings extends Object
 // jfield PersistanceStrings SAVING NUMBER_OF_RECORDS LOADING_ID LOAD_ALL DELETING_WITH_ID CLOSING_RECORDSTORE NOT_SAVING ERROR_LOADING ERROR_LOADING_ID ID GAME_ACTION_INPUT
+// jrefs PersistanceStrings SAVING NUMBER_OF_RECORDS LOADING_ID LOAD_ALL DELETING_WITH_ID CLOSING_RECORDSTORE NOT_SAVING ERROR_LOADING ERROR_LOADING_ID ID GAME_ACTION_INPUT
 var PersistanceStrings__sinit: i64 = 0;
 var PersistanceStrings__sv_instance: i64 = 0;
 recursive fn PersistanceStrings__sget_instance() -> i64 { PersistanceStrings__clinit(); return PersistanceStrings__sv_instance; }
-recursive fn PersistanceStrings__sset_instance(v: i64) -> i64 { PersistanceStrings__clinit(); if jexc != 0 { return 0; } PersistanceStrings__sv_instance = v; return v; }
+recursive fn PersistanceStrings__sset_instance(v: i64) -> i64 { PersistanceStrings__clinit(); if jexc != 0 { return 0; } PersistanceStrings__sv_instance = jr_rcSwap(PersistanceStrings__sv_instance, v); return v; }
 recursive fn PersistanceStrings__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PersistanceStrings__sinit == 2 { return jr_noClassDef("PersistanceStrings"); }
@@ -33,7 +34,7 @@ recursive fn PersistanceStrings__clinit() -> i64 {
 recursive fn PersistanceStrings__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PersistanceStrings__new_0(); if jexc != 0 { return 0; } PersistanceStrings__sv_instance = jv; }
+    if true { let jv: i64 = PersistanceStrings__new_0(); if jexc != 0 { return 0; } PersistanceStrings__sv_instance = jr_rcSwap(PersistanceStrings__sv_instance, jv); }
     return 0;
 }
 recursive fn PersistanceStrings__initFields(this: i64) -> i64 {

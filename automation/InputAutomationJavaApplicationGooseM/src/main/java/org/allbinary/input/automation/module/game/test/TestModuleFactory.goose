@@ -17,10 +17,11 @@
 
 // jclass TestModuleFactory extends AbstractInputAutomationFactory
 // jfield TestModuleFactory blankModuleConfigurationJPanel
+// jrefs TestModuleFactory blankModuleConfigurationJPanel
 var TestModuleFactory__sinit: i64 = 0;
 var TestModuleFactory__sv_NAME: i64 = 0;
 recursive fn TestModuleFactory__sget_NAME() -> i64 { TestModuleFactory__clinit(); return TestModuleFactory__sv_NAME; }
-recursive fn TestModuleFactory__sset_NAME(v: i64) -> i64 { TestModuleFactory__clinit(); if jexc != 0 { return 0; } TestModuleFactory__sv_NAME = v; return v; }
+recursive fn TestModuleFactory__sset_NAME(v: i64) -> i64 { TestModuleFactory__clinit(); if jexc != 0 { return 0; } TestModuleFactory__sv_NAME = jr_rcSwap(TestModuleFactory__sv_NAME, v); return v; }
 recursive fn TestModuleFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TestModuleFactory__sinit == 2 { return jr_noClassDef("TestModuleFactory"); }
@@ -33,7 +34,7 @@ recursive fn TestModuleFactory__clinit() -> i64 {
 recursive fn TestModuleFactory__clinitBody() -> i64 {
     AbstractInputAutomationFactory__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jr_concat(jr_str("Test New Game"), InputAutomationModuleData__sget_MODULE_NAME_END()); if jexc != 0 { return 0; } TestModuleFactory__sv_NAME = jv; }
+    if true { let jv: i64 = jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Test New Game"), InputAutomationModuleData__sget_MODULE_NAME_END())); if jexc != 0 { return 0; } TestModuleFactory__sv_NAME = jr_rcSwap(TestModuleFactory__sv_NAME, jv); }
     return 0;
 }
 recursive fn TestModuleFactory__initFields(this: i64) -> i64 {

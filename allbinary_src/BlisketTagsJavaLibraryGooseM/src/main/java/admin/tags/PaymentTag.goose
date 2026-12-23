@@ -17,6 +17,7 @@
 
 // jclass PaymentTag extends TableTag
 // jfield PaymentTag logUtil storeName propertiesHashMap
+// jrefs PaymentTag logUtil storeName propertiesHashMap
 var PaymentTag__sinit: i64 = 0;
 recursive fn PaymentTag__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -43,9 +44,9 @@ recursive fn PaymentTag__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     PaymentTag__initFields(this);
     if jexc != 0 { return 0; }
-        jm_setTagHelperFactory_1__hO(this, PaymentHelperFactory__new_0());
+        jm_setTagHelperFactory_1__hO(this, jr_dropArg(PaymentHelperFactory__new_0()));
         if jexc != 0 { return 0; }
-        jm_setTagRequestHelperFactory_1__hO(this, PaymentHelperFactory__new_0());
+        jm_setTagRequestHelperFactory_1__hO(this, jr_dropArg(PaymentHelperFactory__new_0()));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -87,9 +88,9 @@ recursive fn PaymentTag__m_select_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to select Payment");
-            let jcond_N71739: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71741: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71739) {
+            if jt(jcond_N71741) {
                 jm_put_4__hSOSO(PaymentTag__uget_logUtil(this), jgetf_EXCEPTION(PaymentTag__uget_commonStrings(this)), this, jr_str("selectPayment()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -101,25 +102,25 @@ recursive fn PaymentTag__m_select_0(this: i64) -> i64 {
 recursive fn PaymentTag__m_doStartTag_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N71966: i64 = jm_isEnabled_0(this);
+            let jcond_N71968: i64 = jm_isEnabled_0(this);
             if jexc != 0 { break; }
-            if jt(jcond_N71966) {
+            if jt(jcond_N71968) {
                 PaymentTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
                 if jexc != 0 { break; }
                 jm_put_2__hSS(PaymentTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), PaymentTag__uget_storeName(this));
                 if jexc != 0 { break; }
-                let jcond_N72112: i64 = jb(jm_getCommand_0(this) != 0);
+                let jcond_N72114: i64 = jb(jm_getCommand_0(this) != 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N72112) {
-                    let jcond_N72145: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), PaymentData__sget_SELECT()) == 0);
+                if jt(jcond_N72114) {
+                    let jcond_N72147: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), PaymentData__sget_SELECT()) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N72145) {
+                    if jt(jcond_N72147) {
                         var l_output: i64 = jm_select_0(this);
                         if jexc != 0 { break; }
-                        let jcond_N72280: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
+                        let jcond_N72282: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jcond_N72280) {
-                            jm_print_1__hS(jm_getOut_0(PaymentTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")));
+                        if jt(jcond_N72282) {
+                            jm_print_1__hS(jm_getOut_0(PaymentTag__uget_pageContext(this)), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_output), "<br />"))));
                             if jexc != 0 { break; }
                         }
                         return /* junknown CONVERT */ PaymentTag__uget_EVAL_BODY_INCLUDE(this);

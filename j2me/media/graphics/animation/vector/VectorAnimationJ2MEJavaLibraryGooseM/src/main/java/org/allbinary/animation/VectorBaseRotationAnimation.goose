@@ -17,6 +17,7 @@
 
 // jclass VectorBaseRotationAnimation extends RotationAnimation implements VectorAnimationInterface
 // jfield VectorBaseRotationAnimation currentPoints
+// jrefs VectorBaseRotationAnimation currentPoints
 var VectorBaseRotationAnimation__sinit: i64 = 0;
 recursive fn VectorBaseRotationAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass BlankModuleConfigurationJPanel extends JPanel
 // jfield BlankModuleConfigurationJPanel jLabel1
+// jrefs BlankModuleConfigurationJPanel jLabel1
 var BlankModuleConfigurationJPanel__sinit: i64 = 0;
 recursive fn BlankModuleConfigurationJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }

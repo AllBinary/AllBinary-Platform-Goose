@@ -17,6 +17,7 @@
 
 // jclass SimpleTransform extends Object
 // jfield SimpleTransform xsltFilePath dataFilePath
+// jrefs SimpleTransform xsltFilePath dataFilePath
 var SimpleTransform__sinit: i64 = 0;
 recursive fn SimpleTransform__clinit() -> i64 {
     if jexc != 0 { return 0; }

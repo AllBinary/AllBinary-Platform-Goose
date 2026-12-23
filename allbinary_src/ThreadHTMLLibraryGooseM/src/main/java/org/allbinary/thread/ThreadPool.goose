@@ -17,6 +17,7 @@
 
 // jclass ThreadPool extends Object
 // jfield ThreadPool logUtil commonStrings NULL_RUNNABLE threadPoolStrings threadObjectUtil isAlive taskQueue numThreads runningTask currentPriorityRunnable
+// jrefs ThreadPool logUtil commonStrings NULL_RUNNABLE threadPoolStrings threadObjectUtil taskQueue currentPriorityRunnable
 var ThreadPool__sinit: i64 = 0;
 var ThreadPool__sv_NORMAL_PRIORITY: i64 = 0;
 recursive fn ThreadPool__sget_NORMAL_PRIORITY() -> i64 { ThreadPool__clinit(); return ThreadPool__sv_NORMAL_PRIORITY; }

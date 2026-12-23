@@ -3,10 +3,11 @@
 
 // jclass SqlTypeStrings extends Object
 // jfield SqlTypeStrings CHAR_COLUMN INT_COLUMN MAX_SIZE SIXTY_SIZE NOT_NULL ONE_SIZE TWO_SIZE THREE_SIZE SIX_SIZE ELEVEN_SIZE TWELVE_SIZE ONE_KB_CHAR_COLUMN MAX_CHAR_COLUMN MAX_CHAR_COLUMN_NOT_NULL SIXTY_CHAR_COLUMN_NOT_NULL ONE_CHAR_COLUMN_NOT_NULL SIX_CHAR_COLUMN_NOT_NULL TWELVE_CHAR_COLUMN_NOT_NULL TWO_INT_NOT_NULL THREE_INT_NOT_NULL FOUR_INT_NOT_NULL MAX_INT_NOT_NULL MAX_INT_UNSIGNED MAX_INT_UNSIGNED_NOT_NULL MAX_BIG_INT_NOT_NULL MAX_BIG_INT_UNSIGNED MAX_BIG_INT_UNSIGNED_NOT_NULL MAX_BIG_INT_UNSIGNED_AUTO_INCREMENT_NOT_NULL LONG_BLOB BLOB BLOB_NOT_NULL
+// jrefs SqlTypeStrings CHAR_COLUMN INT_COLUMN MAX_SIZE SIXTY_SIZE NOT_NULL ONE_SIZE TWO_SIZE THREE_SIZE SIX_SIZE ELEVEN_SIZE TWELVE_SIZE ONE_KB_CHAR_COLUMN MAX_CHAR_COLUMN MAX_CHAR_COLUMN_NOT_NULL SIXTY_CHAR_COLUMN_NOT_NULL ONE_CHAR_COLUMN_NOT_NULL SIX_CHAR_COLUMN_NOT_NULL TWELVE_CHAR_COLUMN_NOT_NULL TWO_INT_NOT_NULL THREE_INT_NOT_NULL FOUR_INT_NOT_NULL MAX_INT_NOT_NULL MAX_INT_UNSIGNED MAX_INT_UNSIGNED_NOT_NULL MAX_BIG_INT_NOT_NULL MAX_BIG_INT_UNSIGNED MAX_BIG_INT_UNSIGNED_NOT_NULL MAX_BIG_INT_UNSIGNED_AUTO_INCREMENT_NOT_NULL LONG_BLOB BLOB BLOB_NOT_NULL
 var SqlTypeStrings__sinit: i64 = 0;
 var SqlTypeStrings__sv_instance: i64 = 0;
 recursive fn SqlTypeStrings__sget_instance() -> i64 { SqlTypeStrings__clinit(); return SqlTypeStrings__sv_instance; }
-recursive fn SqlTypeStrings__sset_instance(v: i64) -> i64 { SqlTypeStrings__clinit(); if jexc != 0 { return 0; } SqlTypeStrings__sv_instance = v; return v; }
+recursive fn SqlTypeStrings__sset_instance(v: i64) -> i64 { SqlTypeStrings__clinit(); if jexc != 0 { return 0; } SqlTypeStrings__sv_instance = jr_rcSwap(SqlTypeStrings__sv_instance, v); return v; }
 recursive fn SqlTypeStrings__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if SqlTypeStrings__sinit == 2 { return jr_noClassDef("SqlTypeStrings"); }
@@ -19,7 +20,7 @@ recursive fn SqlTypeStrings__clinit() -> i64 {
 recursive fn SqlTypeStrings__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = SqlTypeStrings__new_0(); if jexc != 0 { return 0; } SqlTypeStrings__sv_instance = jv; }
+    if true { let jv: i64 = SqlTypeStrings__new_0(); if jexc != 0 { return 0; } SqlTypeStrings__sv_instance = jr_rcSwap(SqlTypeStrings__sv_instance, jv); }
     return 0;
 }
 recursive fn SqlTypeStrings__initFields(this: i64) -> i64 {

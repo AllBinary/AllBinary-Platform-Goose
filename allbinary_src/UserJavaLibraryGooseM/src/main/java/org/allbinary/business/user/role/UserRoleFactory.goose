@@ -17,10 +17,11 @@
 
 // jclass UserRoleFactory extends Object
 // jfield UserRoleFactory basicUserRoleFactory INSTALLER ADMINISTRATOR CUSTOMER SUBSCRIBERCUSTOMER WHOLESALECUSTOMER STOREMANAGER PRODUCTMANAGER CUSTOMERMANAGER PAYMENTMANAGER ORDERMANAGER WEBMANAGER REVIEWER SHIPPING ADJUSTER WORKFLOWEDITOR WIZARD VIEWEDITOR
+// jrefs UserRoleFactory basicUserRoleFactory INSTALLER ADMINISTRATOR CUSTOMER SUBSCRIBERCUSTOMER WHOLESALECUSTOMER STOREMANAGER PRODUCTMANAGER CUSTOMERMANAGER PAYMENTMANAGER ORDERMANAGER WEBMANAGER REVIEWER SHIPPING ADJUSTER WORKFLOWEDITOR WIZARD VIEWEDITOR
 var UserRoleFactory__sinit: i64 = 0;
 var UserRoleFactory__sv_instance: i64 = 0;
 recursive fn UserRoleFactory__sget_instance() -> i64 { UserRoleFactory__clinit(); return UserRoleFactory__sv_instance; }
-recursive fn UserRoleFactory__sset_instance(v: i64) -> i64 { UserRoleFactory__clinit(); if jexc != 0 { return 0; } UserRoleFactory__sv_instance = v; return v; }
+recursive fn UserRoleFactory__sset_instance(v: i64) -> i64 { UserRoleFactory__clinit(); if jexc != 0 { return 0; } UserRoleFactory__sv_instance = jr_rcSwap(UserRoleFactory__sv_instance, v); return v; }
 recursive fn UserRoleFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UserRoleFactory__sinit == 2 { return jr_noClassDef("UserRoleFactory"); }
@@ -33,7 +34,7 @@ recursive fn UserRoleFactory__clinit() -> i64 {
 recursive fn UserRoleFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = UserRoleFactory__new_0(); if jexc != 0 { return 0; } UserRoleFactory__sv_instance = jv; }
+    if true { let jv: i64 = UserRoleFactory__new_0(); if jexc != 0 { return 0; } UserRoleFactory__sv_instance = jr_rcSwap(UserRoleFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn UserRoleFactory__initFields(this: i64) -> i64 {

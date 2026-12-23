@@ -17,6 +17,7 @@
 
 // jclass LockablePaintable extends ItemPaintable
 // jfield LockablePaintable animation lockedIndex
+// jrefs LockablePaintable animation
 var LockablePaintable__sinit: i64 = 0;
 recursive fn LockablePaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

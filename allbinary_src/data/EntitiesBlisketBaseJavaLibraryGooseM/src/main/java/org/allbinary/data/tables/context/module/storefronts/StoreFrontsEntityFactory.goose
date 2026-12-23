@@ -17,10 +17,11 @@
 
 // jclass StoreFrontsEntityFactory extends Object
 // jfield StoreFrontsEntityFactory logUtil
+// jrefs StoreFrontsEntityFactory logUtil
 var StoreFrontsEntityFactory__sinit: i64 = 0;
 var StoreFrontsEntityFactory__sv_instance: i64 = 0;
 recursive fn StoreFrontsEntityFactory__sget_instance() -> i64 { StoreFrontsEntityFactory__clinit(); return StoreFrontsEntityFactory__sv_instance; }
-recursive fn StoreFrontsEntityFactory__sset_instance(v: i64) -> i64 { StoreFrontsEntityFactory__clinit(); if jexc != 0 { return 0; } StoreFrontsEntityFactory__sv_instance = v; return v; }
+recursive fn StoreFrontsEntityFactory__sset_instance(v: i64) -> i64 { StoreFrontsEntityFactory__clinit(); if jexc != 0 { return 0; } StoreFrontsEntityFactory__sv_instance = jr_rcSwap(StoreFrontsEntityFactory__sv_instance, v); return v; }
 recursive fn StoreFrontsEntityFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if StoreFrontsEntityFactory__sinit == 2 { return jr_noClassDef("StoreFrontsEntityFactory"); }
@@ -33,7 +34,7 @@ recursive fn StoreFrontsEntityFactory__clinit() -> i64 {
 recursive fn StoreFrontsEntityFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = StoreFrontsEntityFactory__new_0(); if jexc != 0 { return 0; } StoreFrontsEntityFactory__sv_instance = jv; }
+    if true { let jv: i64 = StoreFrontsEntityFactory__new_0(); if jexc != 0 { return 0; } StoreFrontsEntityFactory__sv_instance = jr_rcSwap(StoreFrontsEntityFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn StoreFrontsEntityFactory__initFields(this: i64) -> i64 {

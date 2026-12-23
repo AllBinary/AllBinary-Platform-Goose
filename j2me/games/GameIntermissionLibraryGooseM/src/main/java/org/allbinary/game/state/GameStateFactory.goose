@@ -17,10 +17,11 @@
 
 // jclass GameStateFactory extends Object
 // jfield GameStateFactory index NO_GAME_STATE PLAYING_GAME_STATE SHOW_END_RESULT_GAME_STATE SHOW_HIGH_SCORE_GAME_STATE
+// jrefs GameStateFactory NO_GAME_STATE PLAYING_GAME_STATE SHOW_END_RESULT_GAME_STATE SHOW_HIGH_SCORE_GAME_STATE
 var GameStateFactory__sinit: i64 = 0;
 var GameStateFactory__sv_instance: i64 = 0;
 recursive fn GameStateFactory__sget_instance() -> i64 { GameStateFactory__clinit(); return GameStateFactory__sv_instance; }
-recursive fn GameStateFactory__sset_instance(v: i64) -> i64 { GameStateFactory__clinit(); if jexc != 0 { return 0; } GameStateFactory__sv_instance = v; return v; }
+recursive fn GameStateFactory__sset_instance(v: i64) -> i64 { GameStateFactory__clinit(); if jexc != 0 { return 0; } GameStateFactory__sv_instance = jr_rcSwap(GameStateFactory__sv_instance, v); return v; }
 recursive fn GameStateFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameStateFactory__sinit == 2 { return jr_noClassDef("GameStateFactory"); }
@@ -33,7 +34,7 @@ recursive fn GameStateFactory__clinit() -> i64 {
 recursive fn GameStateFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameStateFactory__sv_instance = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameStateFactory__sv_instance = jr_rcSwap(GameStateFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn GameStateFactory__initFields(this: i64) -> i64 {

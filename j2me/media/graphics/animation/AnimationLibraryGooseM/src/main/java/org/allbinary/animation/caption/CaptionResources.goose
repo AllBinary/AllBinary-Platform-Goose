@@ -19,7 +19,7 @@
 var CaptionResources__sinit: i64 = 0;
 var CaptionResources__sv_RESOURCE: i64 = 0;
 recursive fn CaptionResources__sget_RESOURCE() -> i64 { CaptionResources__clinit(); return CaptionResources__sv_RESOURCE; }
-recursive fn CaptionResources__sset_RESOURCE(v: i64) -> i64 { CaptionResources__clinit(); if jexc != 0 { return 0; } CaptionResources__sv_RESOURCE = v; return v; }
+recursive fn CaptionResources__sset_RESOURCE(v: i64) -> i64 { CaptionResources__clinit(); if jexc != 0 { return 0; } CaptionResources__sv_RESOURCE = jr_rcSwap(CaptionResources__sv_RESOURCE, v); return v; }
 recursive fn CaptionResources__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CaptionResources__sinit == 2 { return jr_noClassDef("CaptionResources"); }
@@ -32,7 +32,7 @@ recursive fn CaptionResources__clinit() -> i64 {
 recursive fn CaptionResources__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    CaptionResources__sv_RESOURCE = jr_str("/character_message_bubbled_box.png");
+    CaptionResources__sv_RESOURCE = jr_rcSwap(CaptionResources__sv_RESOURCE, jr_str("/character_message_bubbled_box.png"));
     return 0;
 }
 recursive fn CaptionResources__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass FullScreenPaintable extends Paintable implements UpdateMyFontInterface
 // jfield FullScreenPaintable displayInfo myFontProcessor FULLSCREEN_TEXT anchor Y beginWidth
+// jrefs FullScreenPaintable displayInfo myFontProcessor FULLSCREEN_TEXT
 var FullScreenPaintable__sinit: i64 = 0;
 recursive fn FullScreenPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

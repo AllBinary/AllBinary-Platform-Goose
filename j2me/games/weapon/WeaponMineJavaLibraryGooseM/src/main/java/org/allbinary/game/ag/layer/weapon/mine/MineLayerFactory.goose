@@ -17,6 +17,7 @@
 
 // jclass MineLayerFactory extends Object implements AllBinaryLayerFactoryInterface
 // jfield MineLayerFactory viewPositionFactoryInterface
+// jrefs MineLayerFactory viewPositionFactoryInterface
 var MineLayerFactory__sinit: i64 = 0;
 recursive fn MineLayerFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -19,7 +19,7 @@
 var AllBinaryCollisionManager__sinit: i64 = 0;
 var AllBinaryCollisionManager__sv_allBinaryCollisionManager: i64 = 0;
 recursive fn AllBinaryCollisionManager__sget_allBinaryCollisionManager() -> i64 { AllBinaryCollisionManager__clinit(); return AllBinaryCollisionManager__sv_allBinaryCollisionManager; }
-recursive fn AllBinaryCollisionManager__sset_allBinaryCollisionManager(v: i64) -> i64 { AllBinaryCollisionManager__clinit(); if jexc != 0 { return 0; } AllBinaryCollisionManager__sv_allBinaryCollisionManager = v; return v; }
+recursive fn AllBinaryCollisionManager__sset_allBinaryCollisionManager(v: i64) -> i64 { AllBinaryCollisionManager__clinit(); if jexc != 0 { return 0; } AllBinaryCollisionManager__sv_allBinaryCollisionManager = jr_rcSwap(AllBinaryCollisionManager__sv_allBinaryCollisionManager, v); return v; }
 recursive fn AllBinaryCollisionManager__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AllBinaryCollisionManager__sinit == 2 { return jr_noClassDef("AllBinaryCollisionManager"); }
@@ -32,7 +32,7 @@ recursive fn AllBinaryCollisionManager__clinit() -> i64 {
 recursive fn AllBinaryCollisionManager__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AllBinaryCollisionManager__new_0(); if jexc != 0 { return 0; } AllBinaryCollisionManager__sv_allBinaryCollisionManager = jv; }
+    if true { let jv: i64 = AllBinaryCollisionManager__new_0(); if jexc != 0 { return 0; } AllBinaryCollisionManager__sv_allBinaryCollisionManager = jr_rcSwap(AllBinaryCollisionManager__sv_allBinaryCollisionManager, jv); }
     return 0;
 }
 recursive fn AllBinaryCollisionManager__initFields(this: i64) -> i64 {

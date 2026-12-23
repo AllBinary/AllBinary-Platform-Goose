@@ -17,10 +17,11 @@
 
 // jclass CachePolicyFactory extends Object
 // jfield CachePolicyFactory NAME MAX_TIME_THOUSAND_MAX THIRTY_MINUTES_TEN_THOUSAND_MAX THIRTY_MINUTES_FIFTY_THOUSAND_MAX ONE_MINUTE_FIVE_MAX ONE_MINUTE_TEN_MAX ONE_MINUTE_ONE_HUNDRED_MAX
+// jrefs CachePolicyFactory NAME MAX_TIME_THOUSAND_MAX THIRTY_MINUTES_TEN_THOUSAND_MAX THIRTY_MINUTES_FIFTY_THOUSAND_MAX ONE_MINUTE_FIVE_MAX ONE_MINUTE_TEN_MAX ONE_MINUTE_ONE_HUNDRED_MAX
 var CachePolicyFactory__sinit: i64 = 0;
 var CachePolicyFactory__sv_instance: i64 = 0;
 recursive fn CachePolicyFactory__sget_instance() -> i64 { CachePolicyFactory__clinit(); return CachePolicyFactory__sv_instance; }
-recursive fn CachePolicyFactory__sset_instance(v: i64) -> i64 { CachePolicyFactory__clinit(); if jexc != 0 { return 0; } CachePolicyFactory__sv_instance = v; return v; }
+recursive fn CachePolicyFactory__sset_instance(v: i64) -> i64 { CachePolicyFactory__clinit(); if jexc != 0 { return 0; } CachePolicyFactory__sv_instance = jr_rcSwap(CachePolicyFactory__sv_instance, v); return v; }
 recursive fn CachePolicyFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CachePolicyFactory__sinit == 2 { return jr_noClassDef("CachePolicyFactory"); }
@@ -33,7 +34,7 @@ recursive fn CachePolicyFactory__clinit() -> i64 {
 recursive fn CachePolicyFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CachePolicyFactory__new_0(); if jexc != 0 { return 0; } CachePolicyFactory__sv_instance = jv; }
+    if true { let jv: i64 = CachePolicyFactory__new_0(); if jexc != 0 { return 0; } CachePolicyFactory__sv_instance = jr_rcSwap(CachePolicyFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn CachePolicyFactory__initFields(this: i64) -> i64 {

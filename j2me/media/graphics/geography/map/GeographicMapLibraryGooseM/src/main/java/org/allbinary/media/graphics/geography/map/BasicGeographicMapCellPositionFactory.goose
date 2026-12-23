@@ -17,6 +17,7 @@
 
 // jclass BasicGeographicMapCellPositionFactory extends Object
 // jfield BasicGeographicMapCellPositionFactory logUtil geographicMapCellPositionArray geographicMapInterface geographicMapCellPositionFactoryInterface columns rows tiledLayer
+// jrefs BasicGeographicMapCellPositionFactory logUtil geographicMapCellPositionArray geographicMapInterface geographicMapCellPositionFactoryInterface tiledLayer
 var BasicGeographicMapCellPositionFactory__sinit: i64 = 0;
 recursive fn BasicGeographicMapCellPositionFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -53,7 +54,7 @@ recursive fn BasicGeographicMapCellPositionFactory__init_1(this: i64, p_geograph
         if jexc != 0 { return 0; }
         BasicGeographicMapCellPositionFactory__uset_rows(this, jm_getRows_0(BasicGeographicMapCellPositionFactory__uget_tiledLayer(this)));
         if jexc != 0 { return 0; }
-        BasicGeographicMapCellPositionFactory__uset_geographicMapCellPositionArray(this, jr_newArray2(BasicGeographicMapCellPositionFactory__uget_rows(this), BasicGeographicMapCellPositionFactory__uget_columns(this)));
+        BasicGeographicMapCellPositionFactory__uset_geographicMapCellPositionArray(this, jr_newArray2R(BasicGeographicMapCellPositionFactory__uget_rows(this), BasicGeographicMapCellPositionFactory__uget_columns(this)));
         if jexc != 0 { return 0; }
         jm_init_0(this);
         if jexc != 0 { return 0; }
@@ -151,7 +152,7 @@ recursive fn BasicGeographicMapCellPositionFactory__m_visit_1__pO(this: i64, p_g
             jexc = 0;
             var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSO(BasicGeographicMapCellPositionFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_BRACKET_OPEN(l_commonSeps)), l_rows), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), l_columns), jgetf_BRACKET_CLOSE(l_commonSeps))), this, jr_str("visit"), l_e);
+            jm_put_4__hSOSO(BasicGeographicMapCellPositionFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_BRACKET_OPEN(l_commonSeps)), l_rows), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), l_columns), jgetf_BRACKET_CLOSE(l_commonSeps))), this, jr_str("visit"), l_e);
             if jexc != 0 { return 0; }
             jthrow(l_e);
             if jexc != 0 { return 0; }

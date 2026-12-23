@@ -50,7 +50,7 @@ recursive fn BasicProbabilityAIDataFactory__new_0() -> i64 {
 }
 recursive fn BasicProbabilityAIDataFactory__m_getInstance_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        var l_likelyhoodIntegerArray: i64 = jr_newArray2(ji(Canvas__sget_KEY_NUM9() + 1), 2);
+        var l_likelyhoodIntegerArray: i64 = jr_newArray2R(ji(Canvas__sget_KEY_NUM9() + 1), 2); var jown_likelyhoodIntegerArray: bool = true; defer jr_freeIf(l_likelyhoodIntegerArray, jown_likelyhoodIntegerArray);
         if jexc != 0 { return 0; }
         var l_smallIntegerSingletonFactory: i64 = SmallIntegerSingletonFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -82,7 +82,7 @@ recursive fn BasicProbabilityAIDataFactory__m_getInstance_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM1()), 1, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 40));
         if jexc != 0 { return 0; }
-        var l_repeatLikelyhoodIntegerArray: i64 = jr_newArray(ji(Canvas__sget_KEY_NUM9() + 1));
+        var l_repeatLikelyhoodIntegerArray: i64 = jr_newArrayR(ji(Canvas__sget_KEY_NUM9() + 1));
         if jexc != 0 { return 0; }
         jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_UP(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0));
         if jexc != 0 { return 0; }
@@ -98,7 +98,7 @@ recursive fn BasicProbabilityAIDataFactory__m_getInstance_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_KEY_NUM1(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 10));
         if jexc != 0 { return 0; }
-        var l_inputProbability: i64 = InputProbability__new_4(l_likelyhoodIntegerArray, l_repeatLikelyhoodIntegerArray, 42, NoTimeDelayHelper__sget_SINGLETON());
+        jown_likelyhoodIntegerArray = false; var l_inputProbability: i64 = InputProbability__new_4(l_likelyhoodIntegerArray, l_repeatLikelyhoodIntegerArray, 42, NoTimeDelayHelper__sget_SINGLETON());
         if jexc != 0 { return 0; }
         return jm_toHashtable_0(l_inputProbability);
     return 0;

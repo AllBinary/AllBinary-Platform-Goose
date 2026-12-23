@@ -17,6 +17,7 @@
 
 // jclass RunnableCanvas extends MyCanvas implements RunnableInterface
 // jfield RunnableCanvas nullUtil stdUtil systemWrapper tsUtil thread currentThread running loopTimeHelper runnableCanvasRefreshHelper commonLabels threadObjectUtil SET_RUNNING IS_RUNNING THREAD NOT_EQUAL PAUSE_SLEEP START_PAUSE END_PAUSE PROCESS_LOOP_SLEEP pauseWait notified
+// jrefs RunnableCanvas nullUtil stdUtil systemWrapper tsUtil thread currentThread loopTimeHelper runnableCanvasRefreshHelper commonLabels threadObjectUtil SET_RUNNING IS_RUNNING THREAD NOT_EQUAL PAUSE_SLEEP START_PAUSE END_PAUSE PROCESS_LOOP_SLEEP
 var RunnableCanvas__sinit: i64 = 0;
 recursive fn RunnableCanvas__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -74,7 +75,7 @@ recursive fn RunnableCanvas__init_3(this: i64, p_commandListener: i64, p_childNa
         if jexc != 0 { return 0; }
         RunnableCanvas__initFields(this);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("RunnableCanvas delay: ")), jgetf_delay(RunnableCanvas__uget_loopTimeHelper(this)))), this, jgetf_CONSTRUCTOR(RunnableCanvas__uget_commonStrings(this)));
+        jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("RunnableCanvas delay: ")), jgetf_delay(RunnableCanvas__uget_loopTimeHelper(this)))), this, jgetf_CONSTRUCTOR(RunnableCanvas__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         RunnableCanvas__uset_runnableCanvasRefreshHelper(this, RunnableCanvasRefreshHelper__new_1(this));
         if jexc != 0 { return 0; }
@@ -104,9 +105,9 @@ recursive fn RunnableCanvas__m_initCommands_1__pO(this: i64, p_cmdListener: i64)
 }
 recursive fn RunnableCanvas__m_isMainCanvas_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N79056: i64 = jb(jm_getCustomCommandListener_0(this) != 0);
+        let jcond_N79057: i64 = jb(jm_getCustomCommandListener_0(this) != 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N79056) {
+        if jt(jcond_N79057) {
             return 1;
         } else {
             return 0;
@@ -131,7 +132,7 @@ recursive fn RunnableCanvas__m_setRunning_1__pZ(this: i64, p_running: i64) -> i6
                 if jexc != 0 { return 0; }
             }
         }
-        jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), RunnableCanvas__uget_IS_RUNNING(this)), RunnableCanvas__uget_running(this))), this, RunnableCanvas__uget_SET_RUNNING(this));
+        jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), RunnableCanvas__uget_IS_RUNNING(this)), RunnableCanvas__uget_running(this))), this, RunnableCanvas__uget_SET_RUNNING(this));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -140,21 +141,21 @@ recursive fn RunnableCanvas__m_isRunning_0(this: i64) -> i64 {
         if jt(jb(RunnableCanvas__uget_thread(this) == RunnableCanvas__uget_currentThread(this))) {
             return RunnableCanvas__uget_running(this);
         } else {
-            var l_stringBuffer: i64 = StringMaker__new_0();
+            var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, RunnableCanvas__uget_THREAD(this));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, RunnableCanvas__uget_THREAD(this));
             if jexc != 0 { return 0; }
             if jt(jb(RunnableCanvas__uget_thread(this) != 0)) {
-                jm_append_1__hS(l_stringBuffer, jm_toString_0(RunnableCanvas__uget_thread(this)));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_0(RunnableCanvas__uget_thread(this)));
                 if jexc != 0 { return 0; }
             }
-            jm_append_1__hS(l_stringBuffer, RunnableCanvas__uget_NOT_EQUAL(this));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, RunnableCanvas__uget_NOT_EQUAL(this));
             if jexc != 0 { return 0; }
             if jt(jb(RunnableCanvas__uget_currentThread(this) != 0)) {
-                jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), RunnableCanvas__uget_currentThread(this)));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), RunnableCanvas__uget_currentThread(this)));
                 if jexc != 0 { return 0; }
             }
-            jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, RunnableCanvas__uget_IS_RUNNING(this));
+            jown_stringBuffer = false; jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, RunnableCanvas__uget_IS_RUNNING(this));
             if jexc != 0 { return 0; }
             return 0;
         }
@@ -171,7 +172,7 @@ recursive fn RunnableCanvas__m_setWait_1__pI(this: i64, p_wait: i64) -> i64 {
         jsetf_delay(RunnableCanvas__uget_loopTimeHelper(this), l_wait);
         if jexc != 0 { return 0; }
         RunnableCanvas__uset_pauseWait(this, jlmul(l_wait, 3));
-        jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("setWait - delay: ")), jgetf_delay(RunnableCanvas__uget_loopTimeHelper(this)))), this, jgetf_CONSTRUCTOR(RunnableCanvas__uget_commonStrings(this)));
+        jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("setWait - delay: ")), jgetf_delay(RunnableCanvas__uget_loopTimeHelper(this)))), this, jgetf_CONSTRUCTOR(RunnableCanvas__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -254,30 +255,30 @@ recursive fn RunnableCanvas__m_processLoopSleep_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         jm_process_0(RunnableCanvas__uget_runnableCanvasRefreshHelper(this));
         if jexc != 0 { return 0; }
-        let jcond_N81391: i64 = jm_isPaused_0(this);
+        let jcond_N81401: i64 = jm_isPaused_0(this);
         if jexc != 0 { return 0; }
-        if jt(jcond_N81391) {
-            var l_stringMaker: i64 = StringMaker__new_0();
+        if jt(jcond_N81401) {
+            var l_stringMaker: i64 = StringMaker__new_0(); var jown_stringMaker: bool = true; defer jr_freeIf(l_stringMaker, jown_stringMaker);
             if jexc != 0 { return 0; }
-            let jcond_N81465: i64 = jb(jt(jm_isRunning_0(this)) && jt(jnot(jm_isSingleThread_0(this))));
+            let jcond_N81477: i64 = jb(jt(jm_isRunning_0(this)) && jt(jnot(jm_isSingleThread_0(this))));
             if jexc != 0 { return 0; }
-            if jt(jcond_N81465) {
-                jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
+            if jt(jcond_N81477) {
+                jown_stringMaker = false; jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
                 if jexc != 0 { return 0; }
                 var l_currentTimeMillis: i64 = jm_currentTimeMillis_0(RunnableCanvas__uget_systemWrapper(this));
                 if jexc != 0 { return 0; }
-                jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, RunnableCanvas__uget_START_PAUSE(this)), l_currentTimeMillis), RunnableCanvas__uget_PAUSE_SLEEP(this)), RunnableCanvas__uget_pauseWait(this))), this, RunnableCanvas__uget_PROCESS_LOOP_SLEEP(this));
+                jown_stringMaker = false; jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, RunnableCanvas__uget_START_PAUSE(this)), l_currentTimeMillis), RunnableCanvas__uget_PAUSE_SLEEP(this)), RunnableCanvas__uget_pauseWait(this))), this, RunnableCanvas__uget_PROCESS_LOOP_SLEEP(this));
                 if jexc != 0 { return 0; }
                 loop {
-                    let jcond_N82019: i64 = jb((jt(jm_isPaused_0(this)) && jt(jm_isRunning_0(this))) && jt(jnot(jm_isSingleThread_0(this)))); if jexc != 0 || !jt(jcond_N82019) { break; }
+                    let jcond_N82035: i64 = jb((jt(jm_isPaused_0(this)) && jt(jm_isRunning_0(this))) && jt(jnot(jm_isSingleThread_0(this)))); if jexc != 0 || !jt(jcond_N82035) { break; }
                     jm_processSleep_0(this);
                     if jexc != 0 { break; }
-                    let jcond_N81816: i64 = jnot(jm_isPausable_0(this));
+                    let jcond_N81830: i64 = jnot(jm_isPausable_0(this));
                     if jexc != 0 { break; }
-                    if jt(jcond_N81816) {
-                        jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
+                    if jt(jcond_N81830) {
+                        jown_stringMaker = false; jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
                         if jexc != 0 { break; }
-                        jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, RunnableCanvas__uget_END_PAUSE(this)), l_currentTimeMillis)), this, RunnableCanvas__uget_PROCESS_LOOP_SLEEP(this));
+                        jown_stringMaker = false; jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, RunnableCanvas__uget_END_PAUSE(this)), l_currentTimeMillis)), this, RunnableCanvas__uget_PROCESS_LOOP_SLEEP(this));
                         if jexc != 0 { break; }
                         return 0;
                     }

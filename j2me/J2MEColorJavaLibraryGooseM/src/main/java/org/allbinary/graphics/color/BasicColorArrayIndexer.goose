@@ -17,6 +17,7 @@
 
 // jclass BasicColorArrayIndexer extends Object
 // jfield BasicColorArrayIndexer basicColorArray circularIndexUtil
+// jrefs BasicColorArrayIndexer basicColorArray circularIndexUtil
 var BasicColorArrayIndexer__sinit: i64 = 0;
 recursive fn BasicColorArrayIndexer__clinit() -> i64 {
     if jexc != 0 { return 0; }

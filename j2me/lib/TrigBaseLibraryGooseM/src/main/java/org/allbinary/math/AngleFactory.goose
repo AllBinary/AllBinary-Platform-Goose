@@ -17,10 +17,11 @@
 
 // jclass AngleFactory extends Object
 // jfield AngleFactory logUtil TOTAL_ANGLE QUARTER_TOTAL_ANGLE angleArray NEGATIVE_ONE NOT_ANGLE DOWN UP LEFT RIGHT frameUtil
+// jrefs AngleFactory logUtil angleArray NOT_ANGLE DOWN UP LEFT RIGHT frameUtil
 var AngleFactory__sinit: i64 = 0;
 var AngleFactory__sv_instance: i64 = 0;
 recursive fn AngleFactory__sget_instance() -> i64 { AngleFactory__clinit(); return AngleFactory__sv_instance; }
-recursive fn AngleFactory__sset_instance(v: i64) -> i64 { AngleFactory__clinit(); if jexc != 0 { return 0; } AngleFactory__sv_instance = v; return v; }
+recursive fn AngleFactory__sset_instance(v: i64) -> i64 { AngleFactory__clinit(); if jexc != 0 { return 0; } AngleFactory__sv_instance = jr_rcSwap(AngleFactory__sv_instance, v); return v; }
 recursive fn AngleFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AngleFactory__sinit == 2 { return jr_noClassDef("AngleFactory"); }
@@ -33,7 +34,7 @@ recursive fn AngleFactory__clinit() -> i64 {
 recursive fn AngleFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AngleFactory__new_0(); if jexc != 0 { return 0; } AngleFactory__sv_instance = jv; }
+    if true { let jv: i64 = AngleFactory__new_0(); if jexc != 0 { return 0; } AngleFactory__sv_instance = jr_rcSwap(AngleFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn AngleFactory__initFields(this: i64) -> i64 {
@@ -41,7 +42,7 @@ recursive fn AngleFactory__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     AngleFactory__uset_TOTAL_ANGLE(this, 360);
     AngleFactory__uset_QUARTER_TOTAL_ANGLE(this, 90);
-    AngleFactory__uset_angleArray(this, jr_newArray(AngleFactory__uget_TOTAL_ANGLE(this)));
+    AngleFactory__uset_angleArray(this, jr_newArrayR(AngleFactory__uget_TOTAL_ANGLE(this)));
     if jexc != 0 { return 0; }
     AngleFactory__uset_NEGATIVE_ONE(this, jr_i16((-1)));
     AngleFactory__uset_NOT_ANGLE(this, NamedAngle__new_2(AngleFactory__uget_NEGATIVE_ONE(this), jgetf_EMPTY(CommonStrings__s_getInstance_0())));
@@ -181,25 +182,25 @@ recursive fn AngleFactory__s_main_1__pA(p_args: i64) -> i64 {
     AngleFactory__clinit();
     if jexc != 0 { return 0; }
     var l_args: i64 = p_args;
-        var l_stringMaker: i64 = StringMaker__new_0();
+        var l_stringMaker: i64 = StringMaker__new_0(); var jown_stringMaker: bool = true; defer jr_freeIf(l_stringMaker, jown_stringMaker);
         if jexc != 0 { return 0; }
         var l_angleFactory: i64 = AngleFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70447 = true;
+            var jfirst_N70449 = true;
             loop {
-                if !jfirst_N70447 {
+                if !jfirst_N70449 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70447 = false;
+                jfirst_N70449 = false;
                 if !jt(jb(l_index < 360)) { break; }
-            jm_append_1__hS(jm_appendshort_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_index), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_getValue_0(jm_getClosestDirection_1__hI(l_angleFactory, l_index))), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+            jown_stringMaker = false; jm_append_1__hS(jm_appendshort_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_index), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_getValue_0(jm_getClosestDirection_1__hI(l_angleFactory, l_index))), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        jm_putF_3__hSSS(LogUtil__s_getInstance_0(), jm_toString_0(l_stringMaker), jr_str("main"), jr_str("main"));
+        jown_stringMaker = false; jm_putF_3__hSSS(LogUtil__s_getInstance_0(), jm_toString_0(l_stringMaker), jr_str("main"), jr_str("main"));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -17,6 +17,7 @@
 
 // jclass BaseTouchInput extends Object
 // jfield BaseTouchInput commonStrings basicArrayListUtil
+// jrefs BaseTouchInput commonStrings basicArrayListUtil
 var BaseTouchInput__sinit: i64 = 0;
 recursive fn BaseTouchInput__clinit() -> i64 {
     if jexc != 0 { return 0; }

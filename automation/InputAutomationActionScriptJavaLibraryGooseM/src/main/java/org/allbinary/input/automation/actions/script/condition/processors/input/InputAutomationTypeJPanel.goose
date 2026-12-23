@@ -17,6 +17,7 @@
 
 // jclass InputAutomationTypeJPanel extends JPanel
 // jfield InputAutomationTypeJPanel inputAutomationTypeJComboBox jLabel1
+// jrefs InputAutomationTypeJPanel inputAutomationTypeJComboBox jLabel1
 var InputAutomationTypeJPanel__sinit: i64 = 0;
 recursive fn InputAutomationTypeJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -70,7 +71,7 @@ recursive fn InputAutomationTypeJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         InputAutomationTypeJPanel__uset_jLabel1(this, JLabel__new_0());
         if jexc != 0 { return 0; }
-        jm_setModel_1__hO(InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox(this), DefaultComboBoxModel__new_1(jr_arrayOf([jr_str("DirectX"), jr_str("DirectX 8"), jr_str("Low Level"), jr_str("Java Robot")])));
+        jm_setModel_1__hO(InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox(this), DefaultComboBoxModel__new_1(jr_arrayOfR([jr_str("DirectX"), jr_str("DirectX 8"), jr_str("Low Level"), jr_str("Java Robot")])));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(InputAutomationTypeJPanel__uget_jLabel1(this), jr_str("Input Type:"));
         if jexc != 0 { return 0; }

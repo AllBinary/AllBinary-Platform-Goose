@@ -17,6 +17,7 @@
 
 // jclass PrimitiveLongUtil extends Object
 // jfield PrimitiveLongUtil logUtil powerOfTen maxValue maxDigits charArray currentTotalDigits primitiveLongSingleton
+// jrefs PrimitiveLongUtil logUtil charArray primitiveLongSingleton
 var PrimitiveLongUtil__sinit: i64 = 0;
 recursive fn PrimitiveLongUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }

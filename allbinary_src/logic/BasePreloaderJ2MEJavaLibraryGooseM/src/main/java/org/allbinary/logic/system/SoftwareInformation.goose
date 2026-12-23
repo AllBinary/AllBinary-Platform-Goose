@@ -17,6 +17,7 @@
 
 // jclass SoftwareInformation extends Object
 // jfield SoftwareInformation name shortName version
+// jrefs SoftwareInformation name shortName version
 var SoftwareInformation__sinit: i64 = 0;
 recursive fn SoftwareInformation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -46,7 +47,7 @@ recursive fn SoftwareInformation__init_3(this: i64, p_name: i64, p_version: i64,
     if jexc != 0 { return 0; }
         SoftwareInformation__uset_name(this, l_name);
         SoftwareInformation__uset_version(this, l_version);
-        SoftwareInformation__uset_shortName(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_shortName), KotlinUtil__s_getShortName_0())));
+        SoftwareInformation__uset_shortName(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), l_shortName), KotlinUtil__s_getShortName_0())));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -17,6 +17,7 @@
 
 // jclass ShowVirtualKeyboardRunnable extends Object implements Runnable
 // jfield ShowVirtualKeyboardRunnable logUtil activity
+// jrefs ShowVirtualKeyboardRunnable logUtil activity
 var ShowVirtualKeyboardRunnable__sinit: i64 = 0;
 recursive fn ShowVirtualKeyboardRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }

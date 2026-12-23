@@ -17,6 +17,7 @@
 
 // jclass PaymentGatewayViewAbstract extends TransformInfoHttpComposite
 // jfield PaymentGatewayViewAbstract paymentGatewayPrimaryKey
+// jrefs PaymentGatewayViewAbstract paymentGatewayPrimaryKey
 var PaymentGatewayViewAbstract__sinit: i64 = 0;
 recursive fn PaymentGatewayViewAbstract__clinit() -> i64 {
     if jexc != 0 { return 0; }

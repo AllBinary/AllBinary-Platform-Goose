@@ -19,10 +19,10 @@
 var InventoryRequestHelperFactory__sinit: i64 = 0;
 var InventoryRequestHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn InventoryRequestHelperFactory__sget_CLASSNAME() -> i64 { InventoryRequestHelperFactory__clinit(); return InventoryRequestHelperFactory__sv_CLASSNAME; }
-recursive fn InventoryRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { InventoryRequestHelperFactory__clinit(); if jexc != 0 { return 0; } InventoryRequestHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn InventoryRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { InventoryRequestHelperFactory__clinit(); if jexc != 0 { return 0; } InventoryRequestHelperFactory__sv_CLASSNAME = jr_rcSwap(InventoryRequestHelperFactory__sv_CLASSNAME, v); return v; }
 var InventoryRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn InventoryRequestHelperFactory__sget_FACTORYNAME() -> i64 { InventoryRequestHelperFactory__clinit(); return InventoryRequestHelperFactory__sv_FACTORYNAME; }
-recursive fn InventoryRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { InventoryRequestHelperFactory__clinit(); if jexc != 0 { return 0; } InventoryRequestHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn InventoryRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { InventoryRequestHelperFactory__clinit(); if jexc != 0 { return 0; } InventoryRequestHelperFactory__sv_FACTORYNAME = jr_rcSwap(InventoryRequestHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn InventoryRequestHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InventoryRequestHelperFactory__sinit == 2 { return jr_noClassDef("InventoryRequestHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn InventoryRequestHelperFactory__clinit() -> i64 {
 recursive fn InventoryRequestHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    InventoryRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.InventoryRequestHelper");
-    InventoryRequestHelperFactory__sv_FACTORYNAME = jr_str("InventoryRequestHelperFactory");
+    InventoryRequestHelperFactory__sv_CLASSNAME = jr_rcSwap(InventoryRequestHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.InventoryRequestHelper"));
+    InventoryRequestHelperFactory__sv_FACTORYNAME = jr_rcSwap(InventoryRequestHelperFactory__sv_FACTORYNAME, jr_str("InventoryRequestHelperFactory"));
     return 0;
 }
 recursive fn InventoryRequestHelperFactory__initFields(this: i64) -> i64 {

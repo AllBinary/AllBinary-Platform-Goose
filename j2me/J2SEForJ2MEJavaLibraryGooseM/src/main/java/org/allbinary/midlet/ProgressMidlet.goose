@@ -17,6 +17,7 @@
 
 // jclass ProgressMidlet extends AllBinaryMidlet
 // jfield ProgressMidlet abeClientInformation
+// jrefs ProgressMidlet abeClientInformation
 var ProgressMidlet__sinit: i64 = 0;
 recursive fn ProgressMidlet__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -68,9 +69,9 @@ recursive fn ProgressMidlet__m_exitProgress_1__pZ(this: i64, p_isProgress: i64) 
         loop {
             var l_primaryThreadPool: i64 = PrimaryThreadPool__s_getInstance_0();
             if jexc != 0 { break; }
-            var l_runnable: i64 = ExitRunnable__new_3(this, l_processor, l_isProgress);
+            var l_runnable: i64 = ExitRunnable__new_3(this, l_processor, l_isProgress); var jown_runnable: bool = true; defer jr_freeIf(l_runnable, jown_runnable);
             if jexc != 0 { break; }
-            jm_runTask_1__hO(l_primaryThreadPool, l_runnable);
+            jown_runnable = false; jm_runTask_1__hO(l_primaryThreadPool, l_runnable);
             if jexc != 0 { break; }
             break;
         }
@@ -86,7 +87,7 @@ recursive fn ProgressMidlet__m_exitProgress_1__pZ(this: i64, p_isProgress: i64) 
             }
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e2: i64 = jexc;
-                jexc = 0;
+                jexc = 0; defer jr_freeCaught(l_e2, true);
                 jm_put_4__hSOSO(ProgressMidlet__uget_logUtil(this), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this)), this, jr_str("exit"), l_e);
                 if jexc != 0 { return 0; }
             }

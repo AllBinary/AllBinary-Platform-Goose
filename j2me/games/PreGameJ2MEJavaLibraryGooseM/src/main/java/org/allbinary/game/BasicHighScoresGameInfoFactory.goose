@@ -17,10 +17,11 @@
 
 // jclass BasicHighScoresGameInfoFactory extends Object
 // jfield BasicHighScoresGameInfoFactory MULTI_PLAYER_SERVER SINGLE_PLAYER_SERVER
+// jrefs BasicHighScoresGameInfoFactory MULTI_PLAYER_SERVER SINGLE_PLAYER_SERVER
 var BasicHighScoresGameInfoFactory__sinit: i64 = 0;
 var BasicHighScoresGameInfoFactory__sv_SINGLETON: i64 = 0;
 recursive fn BasicHighScoresGameInfoFactory__sget_SINGLETON() -> i64 { BasicHighScoresGameInfoFactory__clinit(); return BasicHighScoresGameInfoFactory__sv_SINGLETON; }
-recursive fn BasicHighScoresGameInfoFactory__sset_SINGLETON(v: i64) -> i64 { BasicHighScoresGameInfoFactory__clinit(); if jexc != 0 { return 0; } BasicHighScoresGameInfoFactory__sv_SINGLETON = v; return v; }
+recursive fn BasicHighScoresGameInfoFactory__sset_SINGLETON(v: i64) -> i64 { BasicHighScoresGameInfoFactory__clinit(); if jexc != 0 { return 0; } BasicHighScoresGameInfoFactory__sv_SINGLETON = jr_rcSwap(BasicHighScoresGameInfoFactory__sv_SINGLETON, v); return v; }
 recursive fn BasicHighScoresGameInfoFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicHighScoresGameInfoFactory__sinit == 2 { return jr_noClassDef("BasicHighScoresGameInfoFactory"); }
@@ -33,7 +34,7 @@ recursive fn BasicHighScoresGameInfoFactory__clinit() -> i64 {
 recursive fn BasicHighScoresGameInfoFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicHighScoresGameInfoFactory__new_0(); if jexc != 0 { return 0; } BasicHighScoresGameInfoFactory__sv_SINGLETON = jv; }
+    if true { let jv: i64 = BasicHighScoresGameInfoFactory__new_0(); if jexc != 0 { return 0; } BasicHighScoresGameInfoFactory__sv_SINGLETON = jr_rcSwap(BasicHighScoresGameInfoFactory__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn BasicHighScoresGameInfoFactory__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass CategoryPropertiesFactory extends Object implements CategoryPropertiesFactoryInterface
 // jfield CategoryPropertiesFactory logUtil categoryPropertiesInterface
+// jrefs CategoryPropertiesFactory logUtil categoryPropertiesInterface
 var CategoryPropertiesFactory__sinit: i64 = 0;
 recursive fn CategoryPropertiesFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass DbConnectionInfo extends Object implements DatabaseConnectionInfoInterface
 // jfield DbConnectionInfo jdbcDriver name userName password schema server port url host SCHEMA_SEP USER_NAME_KEY PASSWORD_KEY
+// jrefs DbConnectionInfo jdbcDriver name userName password schema server port url host SCHEMA_SEP USER_NAME_KEY PASSWORD_KEY
 var DbConnectionInfo__sinit: i64 = 0;
 recursive fn DbConnectionInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -58,21 +59,21 @@ recursive fn DbConnectionInfo__m_updateUrl_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         jm_updateHost_0(this);
         if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getHost_0(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getHost_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getName_0(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getName_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getUserNameKey_0(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getUserNameKey_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getUserName_0(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getUserName_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getPasswordKey_0(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getPasswordKey_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getPassword_0(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getPassword_0(this));
         if jexc != 0 { return 0; }
-        DbConnectionInfo__uset_url(this, jm_toString_0(l_stringBuffer));
+        jown_stringBuffer = false; DbConnectionInfo__uset_url(this, jm_toString_0(l_stringBuffer));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -103,25 +104,25 @@ recursive fn DbConnectionInfo__m_getPassword_0(this: i64) -> i64 {
 }
 recursive fn DbConnectionInfo__m_updateHost_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getSchema_0(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getSchema_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, DbConnectionInfo__uget_SCHEMA_SEP(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, DbConnectionInfo__uget_SCHEMA_SEP(this));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getServer_0(this));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getServer_0(this));
         if jexc != 0 { return 0; }
-        let jcond_N67794: i64 = jb(jt(jb(jm_getPort_0(this) != 0)) && jt(jb(jm_length_0(jm_getPort_0(this)) > 1)));
+        let jcond_N67808: i64 = jb(jt(jb(jm_getPort_0(this) != 0)) && jt(jb(jm_length_0(jm_getPort_0(this)) > 1)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N67794) {
-            jm_append_1__hS(l_stringBuffer, jgetf_COLON(CommonSeps__s_getInstance_0()));
+        if jt(jcond_N67808) {
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_COLON(CommonSeps__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_getPort_0(this));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getPort_0(this));
             if jexc != 0 { return 0; }
         }
-        jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        DbConnectionInfo__uset_host(this, jm_toString_0(l_stringBuffer));
+        jown_stringBuffer = false; DbConnectionInfo__uset_host(this, jm_toString_0(l_stringBuffer));
         if jexc != 0 { return 0; }
     return 0;
 }

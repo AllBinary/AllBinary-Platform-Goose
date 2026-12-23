@@ -17,10 +17,11 @@
 
 // jclass AllBinaryMidlet extends MIDlet implements CommandListener
 // jfield AllBinaryMidlet logUtil commonStrings SET_DISPLAY SETTING_ _DISPLAY_ SETTING_NO_TITLE hashtable midletDestroyed
+// jrefs AllBinaryMidlet logUtil commonStrings SET_DISPLAY SETTING_ _DISPLAY_ SETTING_NO_TITLE hashtable
 var AllBinaryMidlet__sinit: i64 = 0;
 var AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET: i64 = 0;
 recursive fn AllBinaryMidlet__sget_NULL_ALLBINARY_MIDLET() -> i64 { AllBinaryMidlet__clinit(); return AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET; }
-recursive fn AllBinaryMidlet__sset_NULL_ALLBINARY_MIDLET(v: i64) -> i64 { AllBinaryMidlet__clinit(); if jexc != 0 { return 0; } AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = v; return v; }
+recursive fn AllBinaryMidlet__sset_NULL_ALLBINARY_MIDLET(v: i64) -> i64 { AllBinaryMidlet__clinit(); if jexc != 0 { return 0; } AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = jr_rcSwap(AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET, v); return v; }
 recursive fn AllBinaryMidlet__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AllBinaryMidlet__sinit == 2 { return jr_noClassDef("AllBinaryMidlet"); }
@@ -33,7 +34,7 @@ recursive fn AllBinaryMidlet__clinit() -> i64 {
 recursive fn AllBinaryMidlet__clinitBody() -> i64 {
     MIDlet__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = jr_rcSwap(AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET, jv); }
     return 0;
 }
 recursive fn AllBinaryMidlet__initFields(this: i64) -> i64 {
@@ -93,7 +94,7 @@ recursive fn AllBinaryMidlet__m_setDisplay_1__pO(this: i64, p_newDisplay: i64) -
                 jasg(l_title, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
                 if jexc != 0 { return 0; }
             }
-            jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this));
+            jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this));
             if jexc != 0 { return 0; }
         }
         var l_display: i64 = jm_getDisplay_0(this);
@@ -166,14 +167,14 @@ recursive fn AllBinaryMidlet__m_destroyApp_1__pZ(this: i64, p_unconditional: i64
 recursive fn AllBinaryMidlet__m_setStartStateHashtable_1__pO(this: i64, p_hashtable: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_hashtable: i64 = p_hashtable;
-        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str("setStartStateHashtable"));
+        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str("setStartStateHashtable"));
         if jexc != 0 { return 0; }
         AllBinaryMidlet__uset_hashtable(this, l_hashtable);
     return 0;
 }
 recursive fn AllBinaryMidlet__m_getStartStateHashtable_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), AllBinaryMidlet__uget_hashtable(this)))), this, jr_str("getStartStateHashtable"));
+        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), AllBinaryMidlet__uget_hashtable(this)))), this, jr_str("getStartStateHashtable"));
         if jexc != 0 { return 0; }
         return AllBinaryMidlet__uget_hashtable(this);
     return 0;

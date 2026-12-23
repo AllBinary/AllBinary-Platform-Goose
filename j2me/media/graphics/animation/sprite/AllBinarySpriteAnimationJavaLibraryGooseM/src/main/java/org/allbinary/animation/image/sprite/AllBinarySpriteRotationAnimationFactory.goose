@@ -17,6 +17,7 @@
 
 // jclass AllBinarySpriteRotationAnimationFactory extends BaseImageAnimationFactory implements ProceduralAnimationInterfaceFactoryInterface
 // jfield AllBinarySpriteRotationAnimationFactory animationFactorySpriteScaleUtil
+// jrefs AllBinarySpriteRotationAnimationFactory animationFactorySpriteScaleUtil
 var AllBinarySpriteRotationAnimationFactory__sinit: i64 = 0;
 recursive fn AllBinarySpriteRotationAnimationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

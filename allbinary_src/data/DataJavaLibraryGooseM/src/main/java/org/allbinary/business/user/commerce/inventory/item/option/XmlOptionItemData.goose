@@ -19,10 +19,10 @@
 var XmlOptionItemData__sinit: i64 = 0;
 var XmlOptionItemData__sv_XML_FILE_STATUS: i64 = 0;
 recursive fn XmlOptionItemData__sget_XML_FILE_STATUS() -> i64 { XmlOptionItemData__clinit(); return XmlOptionItemData__sv_XML_FILE_STATUS; }
-recursive fn XmlOptionItemData__sset_XML_FILE_STATUS(v: i64) -> i64 { XmlOptionItemData__clinit(); if jexc != 0 { return 0; } XmlOptionItemData__sv_XML_FILE_STATUS = v; return v; }
+recursive fn XmlOptionItemData__sset_XML_FILE_STATUS(v: i64) -> i64 { XmlOptionItemData__clinit(); if jexc != 0 { return 0; } XmlOptionItemData__sv_XML_FILE_STATUS = jr_rcSwap(XmlOptionItemData__sv_XML_FILE_STATUS, v); return v; }
 var XmlOptionItemData__sv_OPTION_XML_FILE: i64 = 0;
 recursive fn XmlOptionItemData__sget_OPTION_XML_FILE() -> i64 { XmlOptionItemData__clinit(); return XmlOptionItemData__sv_OPTION_XML_FILE; }
-recursive fn XmlOptionItemData__sset_OPTION_XML_FILE(v: i64) -> i64 { XmlOptionItemData__clinit(); if jexc != 0 { return 0; } XmlOptionItemData__sv_OPTION_XML_FILE = v; return v; }
+recursive fn XmlOptionItemData__sset_OPTION_XML_FILE(v: i64) -> i64 { XmlOptionItemData__clinit(); if jexc != 0 { return 0; } XmlOptionItemData__sv_OPTION_XML_FILE = jr_rcSwap(XmlOptionItemData__sv_OPTION_XML_FILE, v); return v; }
 recursive fn XmlOptionItemData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if XmlOptionItemData__sinit == 2 { return jr_noClassDef("XmlOptionItemData"); }
@@ -35,8 +35,8 @@ recursive fn XmlOptionItemData__clinit() -> i64 {
 recursive fn XmlOptionItemData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    XmlOptionItemData__sv_XML_FILE_STATUS = jr_str("XMLOPTIONITEM_XML_FILE_STATUS");
-    XmlOptionItemData__sv_OPTION_XML_FILE = jr_str("XMLOPTIONITEM_OPTION_XML_FILE");
+    XmlOptionItemData__sv_XML_FILE_STATUS = jr_rcSwap(XmlOptionItemData__sv_XML_FILE_STATUS, jr_str("XMLOPTIONITEM_XML_FILE_STATUS"));
+    XmlOptionItemData__sv_OPTION_XML_FILE = jr_rcSwap(XmlOptionItemData__sv_OPTION_XML_FILE, jr_str("XMLOPTIONITEM_OPTION_XML_FILE"));
     return 0;
 }
 recursive fn XmlOptionItemData__initFields(this: i64) -> i64 {

@@ -17,10 +17,11 @@
 
 // jclass DropCellPositionHistory extends Object
 // jfield DropCellPositionHistory cellPositionFactory positionList layerList
+// jrefs DropCellPositionHistory cellPositionFactory positionList layerList
 var DropCellPositionHistory__sinit: i64 = 0;
 var DropCellPositionHistory__sv_SINGLETON: i64 = 0;
 recursive fn DropCellPositionHistory__sget_SINGLETON() -> i64 { DropCellPositionHistory__clinit(); return DropCellPositionHistory__sv_SINGLETON; }
-recursive fn DropCellPositionHistory__sset_SINGLETON(v: i64) -> i64 { DropCellPositionHistory__clinit(); if jexc != 0 { return 0; } DropCellPositionHistory__sv_SINGLETON = v; return v; }
+recursive fn DropCellPositionHistory__sset_SINGLETON(v: i64) -> i64 { DropCellPositionHistory__clinit(); if jexc != 0 { return 0; } DropCellPositionHistory__sv_SINGLETON = jr_rcSwap(DropCellPositionHistory__sv_SINGLETON, v); return v; }
 recursive fn DropCellPositionHistory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if DropCellPositionHistory__sinit == 2 { return jr_noClassDef("DropCellPositionHistory"); }
@@ -33,7 +34,7 @@ recursive fn DropCellPositionHistory__clinit() -> i64 {
 recursive fn DropCellPositionHistory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = DropCellPositionHistory__new_0(); if jexc != 0 { return 0; } DropCellPositionHistory__sv_SINGLETON = jv; }
+    if true { let jv: i64 = DropCellPositionHistory__new_0(); if jexc != 0 { return 0; } DropCellPositionHistory__sv_SINGLETON = jr_rcSwap(DropCellPositionHistory__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn DropCellPositionHistory__initFields(this: i64) -> i64 {

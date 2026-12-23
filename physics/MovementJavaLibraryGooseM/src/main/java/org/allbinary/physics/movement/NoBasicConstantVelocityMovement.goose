@@ -36,7 +36,7 @@ recursive fn NoBasicConstantVelocityMovement__initFields(this: i64) -> i64 {
 }
 recursive fn NoBasicConstantVelocityMovement__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        BasicConstantVelocityMovement__init_2(this, BasicDecimal__sget_ZERO_BIGDECIMAL(), BasicVelocityProperties__new_0());
+        BasicConstantVelocityMovement__init_2(this, BasicDecimal__sget_ZERO_BIGDECIMAL(), jr_dropArg(BasicVelocityProperties__new_0()));
         if jexc != 0 { return 0; }
         NoBasicConstantVelocityMovement__initFields(this);
         if jexc != 0 { return 0; }

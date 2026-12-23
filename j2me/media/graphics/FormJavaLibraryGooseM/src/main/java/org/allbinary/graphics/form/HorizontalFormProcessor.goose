@@ -17,6 +17,7 @@
 
 // jclass HorizontalFormProcessor extends Processor
 // jfield HorizontalFormProcessor scrollCurrentSelectionForm
+// jrefs HorizontalFormProcessor scrollCurrentSelectionForm
 var HorizontalFormProcessor__sinit: i64 = 0;
 recursive fn HorizontalFormProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

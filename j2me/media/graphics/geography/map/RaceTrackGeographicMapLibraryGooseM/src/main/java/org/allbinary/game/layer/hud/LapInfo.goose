@@ -20,7 +20,7 @@
 var LapInfo__sinit: i64 = 0;
 var LapInfo__sv_NULL_LAP_INFO: i64 = 0;
 recursive fn LapInfo__sget_NULL_LAP_INFO() -> i64 { LapInfo__clinit(); return LapInfo__sv_NULL_LAP_INFO; }
-recursive fn LapInfo__sset_NULL_LAP_INFO(v: i64) -> i64 { LapInfo__clinit(); if jexc != 0 { return 0; } LapInfo__sv_NULL_LAP_INFO = v; return v; }
+recursive fn LapInfo__sset_NULL_LAP_INFO(v: i64) -> i64 { LapInfo__clinit(); if jexc != 0 { return 0; } LapInfo__sv_NULL_LAP_INFO = jr_rcSwap(LapInfo__sv_NULL_LAP_INFO, v); return v; }
 recursive fn LapInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LapInfo__sinit == 2 { return jr_noClassDef("LapInfo"); }
@@ -33,7 +33,7 @@ recursive fn LapInfo__clinit() -> i64 {
 recursive fn LapInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = LapInfo__new_1((-1)); if jexc != 0 { return 0; } LapInfo__sv_NULL_LAP_INFO = jv; }
+    if true { let jv: i64 = LapInfo__new_1((-1)); if jexc != 0 { return 0; } LapInfo__sv_NULL_LAP_INFO = jr_rcSwap(LapInfo__sv_NULL_LAP_INFO, jv); }
     return 0;
 }
 recursive fn LapInfo__initFields(this: i64) -> i64 {

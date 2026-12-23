@@ -17,6 +17,7 @@
 
 // jclass UpdateView extends WorkFlowView implements ValidationComponentInterface
 // jfield UpdateView logUtil
+// jrefs UpdateView logUtil
 var UpdateView__sinit: i64 = 0;
 recursive fn UpdateView__clinit() -> i64 {
     if jexc != 0 { return 0; }

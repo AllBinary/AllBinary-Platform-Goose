@@ -17,6 +17,7 @@
 
 // jclass StoreFrontAdvertisementsStatisticsView extends Object implements DomNodeInterface
 // jfield StoreFrontAdvertisementsStatisticsView storeFrontAdvertisementsStatisticsInterface
+// jrefs StoreFrontAdvertisementsStatisticsView storeFrontAdvertisementsStatisticsInterface
 var StoreFrontAdvertisementsStatisticsView__sinit: i64 = 0;
 recursive fn StoreFrontAdvertisementsStatisticsView__clinit() -> i64 {
     if jexc != 0 { return 0; }

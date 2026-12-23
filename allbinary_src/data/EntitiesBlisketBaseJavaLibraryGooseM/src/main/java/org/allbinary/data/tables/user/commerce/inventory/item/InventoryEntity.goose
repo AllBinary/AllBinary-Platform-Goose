@@ -17,6 +17,7 @@
 
 // jclass InventoryEntity extends AbSqlBean implements InventoryEntityInterface
 // jfield InventoryEntity logUtil basicItemData tableName
+// jrefs InventoryEntity logUtil basicItemData tableName
 var InventoryEntity__sinit: i64 = 0;
 recursive fn InventoryEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -118,7 +119,7 @@ recursive fn InventoryEntity__m_getItems_1__pO(this: i64, p_storeFrontInterface:
         let jcond_N75843: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N75843) {
-            jm_putF_3__hSOS(InventoryEntity__uget_logUtil(this), jr_concat(jr_str("Getting Items For: "), jm_getName_0(l_storeFrontInterface)), this, jr_str("getItems"));
+            jm_putF_3__hSOS(InventoryEntity__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Getting Items For: "), jm_getName_0(l_storeFrontInterface)))), this, jr_str("getItems"));
             if jexc != 0 { return 0; }
         }
         var l_itemVector: i64 = BasicArrayListD__new_0();
@@ -131,21 +132,21 @@ recursive fn InventoryEntity__m_getItems_1__pO(this: i64, p_storeFrontInterface:
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N76196 = true;
+            var jfirst_N76197 = true;
             loop {
-                if !jfirst_N76196 {
+                if !jfirst_N76197 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N76196 = false;
+                jfirst_N76197 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_itemHashMap: i64 = jm_get_1__hI(l_itemHashMapVector, l_i);
             if jexc != 0 { break; }
             if jt(jb(l_itemHashMap != 0)) {
                 var l_category: i64 = jm_get_1__hS(l_itemHashMap, jgetf_CATEGORY(InventoryEntity__uget_basicItemData(this)));
                 if jexc != 0 { break; }
-                let jcond_N76398: i64 = jb(jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_category))) && jt(jm_startsWith_1__hS(l_category, jm_getCategoryPath_0(l_storeFrontInterface))));
+                let jcond_N76399: i64 = jb(jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_category))) && jt(jm_startsWith_1__hS(l_category, jm_getCategoryPath_0(l_storeFrontInterface))));
                 if jexc != 0 { break; }
-                if jt(jcond_N76398) {
+                if jt(jcond_N76399) {
                     jm_add_1__hO(l_itemVector, BasicItem__new_1(l_itemHashMap));
                     if jexc != 0 { break; }
                 }

@@ -17,6 +17,7 @@
 
 // jclass UsersValidationView extends UsersView implements ValidationComponentInterface
 // jfield UsersValidationView logUtil
+// jrefs UsersValidationView logUtil
 var UsersValidationView__sinit: i64 = 0;
 recursive fn UsersValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

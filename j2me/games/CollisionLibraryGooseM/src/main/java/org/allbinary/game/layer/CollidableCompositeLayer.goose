@@ -17,10 +17,11 @@
 
 // jclass CollidableCompositeLayer extends AllBinaryGameLayer implements CollidableInterfaceCompositeInterface
 // jfield CollidableCompositeLayer collidableInferface
+// jrefs CollidableCompositeLayer collidableInferface
 var CollidableCompositeLayer__sinit: i64 = 0;
 var CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER: i64 = 0;
 recursive fn CollidableCompositeLayer__sget_NULL_COLLIDABLE_COMPOSITE_LAYER() -> i64 { CollidableCompositeLayer__clinit(); return CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER; }
-recursive fn CollidableCompositeLayer__sset_NULL_COLLIDABLE_COMPOSITE_LAYER(v: i64) -> i64 { CollidableCompositeLayer__clinit(); if jexc != 0 { return 0; } CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER = v; return v; }
+recursive fn CollidableCompositeLayer__sset_NULL_COLLIDABLE_COMPOSITE_LAYER(v: i64) -> i64 { CollidableCompositeLayer__clinit(); if jexc != 0 { return 0; } CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER = jr_rcSwap(CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER, v); return v; }
 recursive fn CollidableCompositeLayer__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CollidableCompositeLayer__sinit == 2 { return jr_noClassDef("CollidableCompositeLayer"); }
@@ -33,7 +34,7 @@ recursive fn CollidableCompositeLayer__clinit() -> i64 {
 recursive fn CollidableCompositeLayer__clinitBody() -> i64 {
     AllBinaryGameLayer__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER = jr_rcSwap(CollidableCompositeLayer__sv_NULL_COLLIDABLE_COMPOSITE_LAYER, jv); }
     return 0;
 }
 recursive fn CollidableCompositeLayer__initFields(this: i64) -> i64 {

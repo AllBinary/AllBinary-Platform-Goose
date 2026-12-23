@@ -17,6 +17,7 @@
 
 // jclass GameInputMapping extends Object
 // jfield GameInputMapping name gameKey
+// jrefs GameInputMapping name gameKey
 var GameInputMapping__sinit: i64 = 0;
 recursive fn GameInputMapping__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass ImageComparisonWorker extends BasicEventHandler implements CapturedImageWorkerResultsListener
 // jfield ImageComparisonWorker logUtil commonStrings bufferedImageVector imageComparatorConstraintsInterface imageComparator running index2
+// jrefs ImageComparisonWorker logUtil commonStrings bufferedImageVector imageComparatorConstraintsInterface imageComparator
 var ImageComparisonWorker__sinit: i64 = 0;
 recursive fn ImageComparisonWorker__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -106,15 +107,15 @@ recursive fn ImageComparisonWorker__m_run_0(this: i64) -> i64 {
             let jcond_N70761: i64 = jm_isFrameAllowed_1__hI(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), ImageComparisonWorker__uget_index2(this));
             if jexc != 0 { break; }
             if jt(jcond_N70761) {
-                var l_capturedImageWorkerResultsEvent: i64 = jr_newArray(2);
+                var l_capturedImageWorkerResultsEvent: i64 = jr_newArrayR(2); defer jr_free(l_capturedImageWorkerResultsEvent);
                 if jexc != 0 { break; }
                 jr_aset(l_capturedImageWorkerResultsEvent, 0, jm_get_1__hI(ImageComparisonWorker__uget_bufferedImageVector(this), 0));
                 if jexc != 0 { break; }
                 jr_aset(l_capturedImageWorkerResultsEvent, 1, jm_get_1__hI(ImageComparisonWorker__uget_bufferedImageVector(this), 1));
                 if jexc != 0 { break; }
-                let jcond_N71032: i64 = jb(jt(jm_isImageValid_1__hO(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)))) && jt(jm_isImageValid_1__hO(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)))));
+                let jcond_N71034: i64 = jb(jt(jm_isImageValid_1__hO(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)))) && jt(jm_isImageValid_1__hO(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)))));
                 if jexc != 0 { break; }
-                if jt(jcond_N71032) {
+                if jt(jcond_N71034) {
                     var l_imageComparisonResult: i64 = jm_compare_5__hOOOOI(ImageComparisonWorker__uget_imageComparator(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), 0);
                     if jexc != 0 { break; }
                     var l_frame: i64 = jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1));
@@ -125,7 +126,7 @@ recursive fn ImageComparisonWorker__m_run_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     jm_fireEvent_1__hO(this, ImageComparisonResultsEvent__new_2(this, l_imageComparisonResult));
                     if jexc != 0 { break; }
-                    jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Image Comparison Result: ")), jm_toString_0(l_imageComparisonResult)), jr_str(" for frame: ")), jm_longValue_0(l_frame))), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)));
+                    jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Image Comparison Result: ")), jm_toString_0(l_imageComparisonResult)), jr_str(" for frame: ")), jm_longValue_0(l_frame))), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 } else {
                     jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this), jr_str("An Image Was Not Valid: Image Worker Event Processing terminated"), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)));

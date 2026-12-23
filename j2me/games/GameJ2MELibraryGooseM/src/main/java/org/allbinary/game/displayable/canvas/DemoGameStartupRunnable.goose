@@ -17,6 +17,7 @@
 
 // jclass DemoGameStartupRunnable extends ABRunnable
 // jfield DemoGameStartupRunnable logUtil demoCanvas
+// jrefs DemoGameStartupRunnable logUtil demoCanvas
 var DemoGameStartupRunnable__sinit: i64 = 0;
 var DemoGameStartupRunnable__sv_TYPE: i64 = 0;
 recursive fn DemoGameStartupRunnable__sget_TYPE() -> i64 { DemoGameStartupRunnable__clinit(); return DemoGameStartupRunnable__sv_TYPE; }

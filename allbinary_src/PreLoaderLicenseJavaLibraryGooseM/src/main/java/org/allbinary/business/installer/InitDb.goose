@@ -17,6 +17,7 @@
 
 // jclass InitDb extends Object
 // jfield InitDb anyType METHOD_CALL_GET_HOST_NAME METHOD_CALL_ADD_USERS METHOD_CALL_ADD_DATABASES METHOD_CALL_ADD_TABLES METHOD_CALL_TEMP_MAIN_PATH METHOD_CALL_MAIN_PATH
+// jrefs InitDb anyType METHOD_CALL_GET_HOST_NAME METHOD_CALL_ADD_USERS METHOD_CALL_ADD_DATABASES METHOD_CALL_ADD_TABLES METHOD_CALL_TEMP_MAIN_PATH METHOD_CALL_MAIN_PATH
 var InitDb__sinit: i64 = 0;
 recursive fn InitDb__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -99,7 +100,7 @@ recursive fn InitDb__m_getHostName_0(this: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             return 0;
         }
         if jexc != 0 { return 0; }
@@ -119,7 +120,7 @@ recursive fn InitDb__m_addUsers_0(this: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             return 0;
         }
         if jexc != 0 { return 0; }
@@ -139,7 +140,7 @@ recursive fn InitDb__m_addDatabases_0(this: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             return 0;
         }
         if jexc != 0 { return 0; }
@@ -159,7 +160,7 @@ recursive fn InitDb__m_addTables_0(this: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             return 0;
         }
         if jexc != 0 { return 0; }
@@ -179,7 +180,7 @@ recursive fn InitDb__m_useTemporaryMainPath_0(this: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             return 0;
         }
         if jexc != 0 { return 0; }
@@ -199,7 +200,7 @@ recursive fn InitDb__m_useNormalMainPath_0(this: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             return 0;
         }
         if jexc != 0 { return 0; }

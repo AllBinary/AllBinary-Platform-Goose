@@ -19,7 +19,7 @@
 var ImageArrayRotationAnimationPool__sinit: i64 = 0;
 var ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL: i64 = 0;
 recursive fn ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL() -> i64 { ImageArrayRotationAnimationPool__clinit(); return ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL; }
-recursive fn ImageArrayRotationAnimationPool__sset_IMAGE_ROTATION_ANIMATION_POOL(v: i64) -> i64 { ImageArrayRotationAnimationPool__clinit(); if jexc != 0 { return 0; } ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL = v; return v; }
+recursive fn ImageArrayRotationAnimationPool__sset_IMAGE_ROTATION_ANIMATION_POOL(v: i64) -> i64 { ImageArrayRotationAnimationPool__clinit(); if jexc != 0 { return 0; } ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL = jr_rcSwap(ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL, v); return v; }
 recursive fn ImageArrayRotationAnimationPool__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImageArrayRotationAnimationPool__sinit == 2 { return jr_noClassDef("ImageArrayRotationAnimationPool"); }
@@ -32,7 +32,7 @@ recursive fn ImageArrayRotationAnimationPool__clinit() -> i64 {
 recursive fn ImageArrayRotationAnimationPool__clinitBody() -> i64 {
     BasicArrayListResetablePool__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ImageArrayRotationAnimationPool__new_1(ImageArrayRotationAnimationCacheableInterfaceFactory__new_0()); if jexc != 0 { return 0; } ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL = jv; }
+    if true { let jv: i64 = ImageArrayRotationAnimationPool__new_1(ImageArrayRotationAnimationCacheableInterfaceFactory__new_0()); if jexc != 0 { return 0; } ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL = jr_rcSwap(ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL, jv); }
     return 0;
 }
 recursive fn ImageArrayRotationAnimationPool__initFields(this: i64) -> i64 {

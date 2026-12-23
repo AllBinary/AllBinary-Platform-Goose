@@ -17,6 +17,7 @@
 
 // jclass CategoryLoader extends CategoryModifierTree implements CategoryLoaderInterface
 // jfield CategoryLoader logUtil
+// jrefs CategoryLoader logUtil
 var CategoryLoader__sinit: i64 = 0;
 recursive fn CategoryLoader__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -89,9 +90,9 @@ recursive fn CategoryLoader__m_getDoc_1__pO(this: i64, p_categoryInterface: i64)
                 }
                 var l_fileAbPath: i64 = jm_getFilePath_0(l_categoryInterface);
                 if jexc != 0 { break; }
-                var l_cryptFileReader: i64 = CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(CategoryData__s_getInstance_0()));
+                var l_cryptFileReader: i64 = CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(CategoryData__s_getInstance_0())); var jown_cryptFileReader: bool = true; defer jr_freeIf(l_cryptFileReader, jown_cryptFileReader);
                 if jexc != 0 { break; }
-                var l_document: i64 = DomDocumentHelper__s_create_1__hS__xString(jm_get_1__hO(l_cryptFileReader, l_fileAbPath));
+                jown_cryptFileReader = false; var l_document: i64 = DomDocumentHelper__s_create_1__hS__xString(jm_get_1__hO(l_cryptFileReader, l_fileAbPath));
                 if jexc != 0 { break; }
                 return l_document;
             } else {
@@ -103,9 +104,9 @@ recursive fn CategoryLoader__m_getDoc_1__pO(this: i64, p_categoryInterface: i64)
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73802: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73805: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73802) {
+            if jt(jcond_N73805) {
                 loop {
                     jm_log_0(l_categoryInterface);
                     if jexc != 0 { break; }
@@ -113,7 +114,7 @@ recursive fn CategoryLoader__m_getDoc_1__pO(this: i64, p_categoryInterface: i64)
                 }
                 if jexc != 0 && (jr_catch(jcid_Exception)) {
                     var l_e2: i64 = jexc;
-                    jexc = 0;
+                    jexc = 0; defer jr_freeCaught(l_e2, true);
                     jm_put_4__hSOSO(CategoryLoader__uget_logUtil(this), jr_str("Could Not Log Category"), this, jr_str("getDoc"), l_e);
                     if jexc != 0 { return 0; }
                 }
@@ -140,9 +141,9 @@ recursive fn CategoryLoader__m_get_1__pO__xCategoryInterface(this: i64, p_catego
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74378: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74382: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74378) {
+            if jt(jcond_N74382) {
                 jm_put_4__hSOSO(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -165,9 +166,9 @@ recursive fn CategoryLoader__m_get_1__pO__xDocument(this: i64, p_document: i64) 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74863: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74867: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74863) {
+            if jt(jcond_N74867) {
                 jm_put_4__hSOSO(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -188,9 +189,9 @@ recursive fn CategoryLoader__m_getAll_1__pO__xCategoryInterface(this: i64, p_cat
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N75220: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75224: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75220) {
+            if jt(jcond_N75224) {
                 jm_put_4__hSOSO(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -213,9 +214,9 @@ recursive fn CategoryLoader__m_getAll_1__pO__xDocument(this: i64, p_document: i6
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N75709: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75713: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75709) {
+            if jt(jcond_N75713) {
                 jm_put_4__hSOSO(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -232,18 +233,18 @@ recursive fn CategoryLoader__m_getAll_2__pOO(this: i64, p_parentCategoryInterfac
             if jt(jb(l_categoryNodeList != 0)) {
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N75989 = true;
+                    var jfirst_N75993 = true;
                     loop {
-                        if !jfirst_N75989 {
+                        if !jfirst_N75993 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N75989 = false;
-                        let jcond_N76327: i64 = jb(l_index < jm_getLength_0(l_categoryNodeList)); if jexc != 0 || !jt(jcond_N76327) { break; }
+                        jfirst_N75993 = false;
+                        let jcond_N76331: i64 = jb(l_index < jm_getLength_0(l_categoryNodeList)); if jexc != 0 || !jt(jcond_N76331) { break; }
                     var l_categoryNode: i64 = jm_item_1__hI(l_categoryNodeList, l_index);
                     if jexc != 0 { break; }
-                    let jcond_N76059: i64 = jb(jt(jb(l_categoryNode != 0)) && jt(jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_categoryNode), jgetf_NAME(CategoryData__s_getInstance_0())) == 0)));
+                    let jcond_N76063: i64 = jb(jt(jb(l_categoryNode != 0)) && jt(jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_categoryNode), jgetf_NAME(CategoryData__s_getInstance_0())) == 0)));
                     if jexc != 0 { break; }
-                    if jt(jcond_N76059) {
+                    if jt(jcond_N76063) {
                         var l_categoryInterface: i64 = jm_getInstance_3__hOOO__xCategoryInterface_CategoryInterface_Node(CategoryLoader__uget_categoryFactoryInterface(this), jm_getRoot_0(jm_getHierarchy_0(l_parentCategoryInterface)), l_parentCategoryInterface, l_categoryNode);
                         if jexc != 0 { break; }
                         jm_addChild_1__hO(l_parentCategoryInterface, l_categoryInterface);
@@ -259,9 +260,9 @@ recursive fn CategoryLoader__m_getAll_2__pOO(this: i64, p_parentCategoryInterfac
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N76437: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76441: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76437) {
+            if jt(jcond_N76441) {
                 jm_put_4__hSOSO(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -278,18 +279,18 @@ recursive fn CategoryLoader__m_addProperties_2__pOO(this: i64, p_loadedCategoryI
             if jt(jb(l_categoryNodeList != 0)) {
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N76734 = true;
+                    var jfirst_N76738 = true;
                     loop {
-                        if !jfirst_N76734 {
+                        if !jfirst_N76738 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N76734 = false;
-                        let jcond_N77023: i64 = jb(l_index < jm_getLength_0(l_categoryNodeList)); if jexc != 0 || !jt(jcond_N77023) { break; }
+                        jfirst_N76738 = false;
+                        let jcond_N77027: i64 = jb(l_index < jm_getLength_0(l_categoryNodeList)); if jexc != 0 || !jt(jcond_N77027) { break; }
                     var l_categoryNode: i64 = jm_item_1__hI(l_categoryNodeList, l_index);
                     if jexc != 0 { break; }
-                    let jcond_N76804: i64 = jb(jt(jb(l_categoryNode != 0)) && jt(jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_categoryNode), jgetf_NAME(CategoryData__s_getInstance_0())) == 0)));
+                    let jcond_N76808: i64 = jb(jt(jb(l_categoryNode != 0)) && jt(jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_categoryNode), jgetf_NAME(CategoryData__s_getInstance_0())) == 0)));
                     if jexc != 0 { break; }
-                    if jt(jcond_N76804) {
+                    if jt(jcond_N76808) {
                         var l_categoryPropertiesInterface: i64 = CategoryProperties__new_b_1(l_categoryNode);
                         if jexc != 0 { break; }
                         jm_addChildProperty_1__hO(l_loadedCategoryInterface, l_categoryPropertiesInterface);
@@ -305,9 +306,9 @@ recursive fn CategoryLoader__m_addProperties_2__pOO(this: i64, p_loadedCategoryI
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77133: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77137: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77133) {
+            if jt(jcond_N77137) {
                 jm_put_4__hSOSO(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }

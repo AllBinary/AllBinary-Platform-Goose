@@ -19,28 +19,28 @@
 var MyCanvasEventService__sinit: i64 = 0;
 var MyCanvasEventService__sv_listenerList: i64 = 0;
 recursive fn MyCanvasEventService__sget_listenerList() -> i64 { MyCanvasEventService__clinit(); return MyCanvasEventService__sv_listenerList; }
-recursive fn MyCanvasEventService__sset_listenerList(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_listenerList = v; return v; }
+recursive fn MyCanvasEventService__sset_listenerList(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_listenerList = jr_rcSwap(MyCanvasEventService__sv_listenerList, v); return v; }
 var MyCanvasEventService__sv_DELETE: i64 = 0;
 recursive fn MyCanvasEventService__sget_DELETE() -> i64 { MyCanvasEventService__clinit(); return MyCanvasEventService__sv_DELETE; }
-recursive fn MyCanvasEventService__sset_DELETE(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_DELETE = v; return v; }
+recursive fn MyCanvasEventService__sset_DELETE(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_DELETE = jr_rcSwap(MyCanvasEventService__sv_DELETE, v); return v; }
 var MyCanvasEventService__sv_DUPLICATE: i64 = 0;
 recursive fn MyCanvasEventService__sget_DUPLICATE() -> i64 { MyCanvasEventService__clinit(); return MyCanvasEventService__sv_DUPLICATE; }
-recursive fn MyCanvasEventService__sset_DUPLICATE(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_DUPLICATE = v; return v; }
+recursive fn MyCanvasEventService__sset_DUPLICATE(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_DUPLICATE = jr_rcSwap(MyCanvasEventService__sv_DUPLICATE, v); return v; }
 var MyCanvasEventService__sv_SELECT: i64 = 0;
 recursive fn MyCanvasEventService__sget_SELECT() -> i64 { MyCanvasEventService__clinit(); return MyCanvasEventService__sv_SELECT; }
-recursive fn MyCanvasEventService__sset_SELECT(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_SELECT = v; return v; }
+recursive fn MyCanvasEventService__sset_SELECT(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_SELECT = jr_rcSwap(MyCanvasEventService__sv_SELECT, v); return v; }
 var MyCanvasEventService__sv_ROTATE: i64 = 0;
 recursive fn MyCanvasEventService__sget_ROTATE() -> i64 { MyCanvasEventService__clinit(); return MyCanvasEventService__sv_ROTATE; }
-recursive fn MyCanvasEventService__sset_ROTATE(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_ROTATE = v; return v; }
+recursive fn MyCanvasEventService__sset_ROTATE(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_ROTATE = jr_rcSwap(MyCanvasEventService__sv_ROTATE, v); return v; }
 var MyCanvasEventService__sv_EXPLODE: i64 = 0;
 recursive fn MyCanvasEventService__sget_EXPLODE() -> i64 { MyCanvasEventService__clinit(); return MyCanvasEventService__sv_EXPLODE; }
-recursive fn MyCanvasEventService__sset_EXPLODE(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_EXPLODE = v; return v; }
+recursive fn MyCanvasEventService__sset_EXPLODE(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_EXPLODE = jr_rcSwap(MyCanvasEventService__sv_EXPLODE, v); return v; }
 var MyCanvasEventService__sv_AUTOEXPLODE: i64 = 0;
 recursive fn MyCanvasEventService__sget_AUTOEXPLODE() -> i64 { MyCanvasEventService__clinit(); return MyCanvasEventService__sv_AUTOEXPLODE; }
-recursive fn MyCanvasEventService__sset_AUTOEXPLODE(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_AUTOEXPLODE = v; return v; }
+recursive fn MyCanvasEventService__sset_AUTOEXPLODE(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_AUTOEXPLODE = jr_rcSwap(MyCanvasEventService__sv_AUTOEXPLODE, v); return v; }
 var MyCanvasEventService__sv_CENTER: i64 = 0;
 recursive fn MyCanvasEventService__sget_CENTER() -> i64 { MyCanvasEventService__clinit(); return MyCanvasEventService__sv_CENTER; }
-recursive fn MyCanvasEventService__sset_CENTER(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_CENTER = v; return v; }
+recursive fn MyCanvasEventService__sset_CENTER(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_CENTER = jr_rcSwap(MyCanvasEventService__sv_CENTER, v); return v; }
 recursive fn MyCanvasEventService__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if MyCanvasEventService__sinit == 2 { return jr_noClassDef("MyCanvasEventService"); }
@@ -53,14 +53,14 @@ recursive fn MyCanvasEventService__clinit() -> i64 {
 recursive fn MyCanvasEventService__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = EventListenerList__new_0(); if jexc != 0 { return 0; } MyCanvasEventService__sv_listenerList = jv; }
-    MyCanvasEventService__sv_DELETE = jr_str("delete");
-    MyCanvasEventService__sv_DUPLICATE = jr_str("duplicate");
-    MyCanvasEventService__sv_SELECT = jr_str("select");
-    MyCanvasEventService__sv_ROTATE = jr_str("rotate");
-    MyCanvasEventService__sv_EXPLODE = jr_str("explode");
-    MyCanvasEventService__sv_AUTOEXPLODE = jr_str("autoExplode");
-    MyCanvasEventService__sv_CENTER = jr_str("center");
+    if true { let jv: i64 = EventListenerList__new_0(); if jexc != 0 { return 0; } MyCanvasEventService__sv_listenerList = jr_rcSwap(MyCanvasEventService__sv_listenerList, jv); }
+    MyCanvasEventService__sv_DELETE = jr_rcSwap(MyCanvasEventService__sv_DELETE, jr_str("delete"));
+    MyCanvasEventService__sv_DUPLICATE = jr_rcSwap(MyCanvasEventService__sv_DUPLICATE, jr_str("duplicate"));
+    MyCanvasEventService__sv_SELECT = jr_rcSwap(MyCanvasEventService__sv_SELECT, jr_str("select"));
+    MyCanvasEventService__sv_ROTATE = jr_rcSwap(MyCanvasEventService__sv_ROTATE, jr_str("rotate"));
+    MyCanvasEventService__sv_EXPLODE = jr_rcSwap(MyCanvasEventService__sv_EXPLODE, jr_str("explode"));
+    MyCanvasEventService__sv_AUTOEXPLODE = jr_rcSwap(MyCanvasEventService__sv_AUTOEXPLODE, jr_str("autoExplode"));
+    MyCanvasEventService__sv_CENTER = jr_rcSwap(MyCanvasEventService__sv_CENTER, jr_str("center"));
     return 0;
 }
 recursive fn MyCanvasEventService__initFields(this: i64) -> i64 {

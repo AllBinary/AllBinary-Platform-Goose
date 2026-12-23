@@ -17,10 +17,11 @@
 
 // jclass CommonButtons extends Object
 // jfield CommonButtons STANDARD_BUTTON_SIZE NORMAL_BUTTON LARGE_BUTTON
+// jrefs CommonButtons NORMAL_BUTTON LARGE_BUTTON
 var CommonButtons__sinit: i64 = 0;
 var CommonButtons__sv_instance: i64 = 0;
 recursive fn CommonButtons__sget_instance() -> i64 { CommonButtons__clinit(); return CommonButtons__sv_instance; }
-recursive fn CommonButtons__sset_instance(v: i64) -> i64 { CommonButtons__clinit(); if jexc != 0 { return 0; } CommonButtons__sv_instance = v; return v; }
+recursive fn CommonButtons__sset_instance(v: i64) -> i64 { CommonButtons__clinit(); if jexc != 0 { return 0; } CommonButtons__sv_instance = jr_rcSwap(CommonButtons__sv_instance, v); return v; }
 recursive fn CommonButtons__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CommonButtons__sinit == 2 { return jr_noClassDef("CommonButtons"); }
@@ -33,7 +34,7 @@ recursive fn CommonButtons__clinit() -> i64 {
 recursive fn CommonButtons__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CommonButtons__new_0(); if jexc != 0 { return 0; } CommonButtons__sv_instance = jv; }
+    if true { let jv: i64 = CommonButtons__new_0(); if jexc != 0 { return 0; } CommonButtons__sv_instance = jr_rcSwap(CommonButtons__sv_instance, jv); }
     return 0;
 }
 recursive fn CommonButtons__initFields(this: i64) -> i64 {

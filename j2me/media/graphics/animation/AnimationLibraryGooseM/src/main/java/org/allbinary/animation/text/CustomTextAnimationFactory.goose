@@ -17,6 +17,7 @@
 
 // jclass CustomTextAnimationFactory extends Object implements AnimationInterfaceFactoryInterface
 // jfield CustomTextAnimationFactory logUtil animationBehaviorFactory basicColor text initScaleHeight dx dy font scaleProperties
+// jrefs CustomTextAnimationFactory logUtil animationBehaviorFactory basicColor text font scaleProperties
 var CustomTextAnimationFactory__sinit: i64 = 0;
 recursive fn CustomTextAnimationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

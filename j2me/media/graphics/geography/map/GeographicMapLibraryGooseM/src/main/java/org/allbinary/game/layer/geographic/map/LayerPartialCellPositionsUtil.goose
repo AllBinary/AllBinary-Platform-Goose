@@ -19,7 +19,7 @@
 var LayerPartialCellPositionsUtil__sinit: i64 = 0;
 var LayerPartialCellPositionsUtil__sv_instance: i64 = 0;
 recursive fn LayerPartialCellPositionsUtil__sget_instance() -> i64 { LayerPartialCellPositionsUtil__clinit(); return LayerPartialCellPositionsUtil__sv_instance; }
-recursive fn LayerPartialCellPositionsUtil__sset_instance(v: i64) -> i64 { LayerPartialCellPositionsUtil__clinit(); if jexc != 0 { return 0; } LayerPartialCellPositionsUtil__sv_instance = v; return v; }
+recursive fn LayerPartialCellPositionsUtil__sset_instance(v: i64) -> i64 { LayerPartialCellPositionsUtil__clinit(); if jexc != 0 { return 0; } LayerPartialCellPositionsUtil__sv_instance = jr_rcSwap(LayerPartialCellPositionsUtil__sv_instance, v); return v; }
 recursive fn LayerPartialCellPositionsUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LayerPartialCellPositionsUtil__sinit == 2 { return jr_noClassDef("LayerPartialCellPositionsUtil"); }
@@ -32,7 +32,7 @@ recursive fn LayerPartialCellPositionsUtil__clinit() -> i64 {
 recursive fn LayerPartialCellPositionsUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = LayerPartialCellPositionsUtil__new_0(); if jexc != 0 { return 0; } LayerPartialCellPositionsUtil__sv_instance = jv; }
+    if true { let jv: i64 = LayerPartialCellPositionsUtil__new_0(); if jexc != 0 { return 0; } LayerPartialCellPositionsUtil__sv_instance = jr_rcSwap(LayerPartialCellPositionsUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn LayerPartialCellPositionsUtil__initFields(this: i64) -> i64 {

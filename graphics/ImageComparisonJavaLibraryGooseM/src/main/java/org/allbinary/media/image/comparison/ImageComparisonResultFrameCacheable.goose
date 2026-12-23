@@ -17,6 +17,7 @@
 
 // jclass ImageComparisonResultFrameCacheable extends Object implements CacheableInterface
 // jfield ImageComparisonResultFrameCacheable frame imageComparisonResult
+// jrefs ImageComparisonResultFrameCacheable frame imageComparisonResult
 var ImageComparisonResultFrameCacheable__sinit: i64 = 0;
 recursive fn ImageComparisonResultFrameCacheable__clinit() -> i64 {
     if jexc != 0 { return 0; }

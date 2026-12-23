@@ -17,6 +17,7 @@
 
 // jclass EmulatorCustomRenderer extends Object
 // jfield EmulatorCustomRenderer logUtil commonStrings renderStrings
+// jrefs EmulatorCustomRenderer logUtil commonStrings renderStrings
 var EmulatorCustomRenderer__sinit: i64 = 0;
 recursive fn EmulatorCustomRenderer__clinit() -> i64 {
     if jexc != 0 { return 0; }

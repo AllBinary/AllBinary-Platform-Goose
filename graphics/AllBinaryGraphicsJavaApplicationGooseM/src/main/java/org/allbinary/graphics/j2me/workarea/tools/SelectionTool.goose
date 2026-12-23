@@ -17,10 +17,11 @@
 
 // jclass SelectionTool extends Object implements GraphicItemInterface
 // jfield SelectionTool logUtil commonStrings canvasJPanel active controlIdDown rectColor startPoint endPoint
+// jrefs SelectionTool logUtil commonStrings canvasJPanel rectColor startPoint endPoint
 var SelectionTool__sinit: i64 = 0;
 var SelectionTool__sv_NAME: i64 = 0;
 recursive fn SelectionTool__sget_NAME() -> i64 { SelectionTool__clinit(); return SelectionTool__sv_NAME; }
-recursive fn SelectionTool__sset_NAME(v: i64) -> i64 { SelectionTool__clinit(); if jexc != 0 { return 0; } SelectionTool__sv_NAME = v; return v; }
+recursive fn SelectionTool__sset_NAME(v: i64) -> i64 { SelectionTool__clinit(); if jexc != 0 { return 0; } SelectionTool__sv_NAME = jr_rcSwap(SelectionTool__sv_NAME, v); return v; }
 recursive fn SelectionTool__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if SelectionTool__sinit == 2 { return jr_noClassDef("SelectionTool"); }
@@ -33,7 +34,7 @@ recursive fn SelectionTool__clinit() -> i64 {
 recursive fn SelectionTool__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    SelectionTool__sv_NAME = jr_str("Selection Tool");
+    SelectionTool__sv_NAME = jr_rcSwap(SelectionTool__sv_NAME, jr_str("Selection Tool"));
     return 0;
 }
 recursive fn SelectionTool__initFields(this: i64) -> i64 {

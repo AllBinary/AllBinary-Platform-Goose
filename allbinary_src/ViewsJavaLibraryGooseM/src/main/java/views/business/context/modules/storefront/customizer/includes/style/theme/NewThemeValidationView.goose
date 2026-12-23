@@ -17,6 +17,7 @@
 
 // jclass NewThemeValidationView extends CssCustomizerView implements ValidationComponentInterface
 // jfield NewThemeValidationView logUtil
+// jrefs NewThemeValidationView logUtil
 var NewThemeValidationView__sinit: i64 = 0;
 recursive fn NewThemeValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

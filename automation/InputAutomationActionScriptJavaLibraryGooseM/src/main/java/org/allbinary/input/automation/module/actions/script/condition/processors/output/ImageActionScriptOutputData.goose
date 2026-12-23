@@ -19,19 +19,19 @@
 var ImageActionScriptOutputData__sinit: i64 = 0;
 var ImageActionScriptOutputData__sv_NAME: i64 = 0;
 recursive fn ImageActionScriptOutputData__sget_NAME() -> i64 { ImageActionScriptOutputData__clinit(); return ImageActionScriptOutputData__sv_NAME; }
-recursive fn ImageActionScriptOutputData__sset_NAME(v: i64) -> i64 { ImageActionScriptOutputData__clinit(); if jexc != 0 { return 0; } ImageActionScriptOutputData__sv_NAME = v; return v; }
+recursive fn ImageActionScriptOutputData__sset_NAME(v: i64) -> i64 { ImageActionScriptOutputData__clinit(); if jexc != 0 { return 0; } ImageActionScriptOutputData__sv_NAME = jr_rcSwap(ImageActionScriptOutputData__sv_NAME, v); return v; }
 var ImageActionScriptOutputData__sv_SAVE: i64 = 0;
 recursive fn ImageActionScriptOutputData__sget_SAVE() -> i64 { ImageActionScriptOutputData__clinit(); return ImageActionScriptOutputData__sv_SAVE; }
-recursive fn ImageActionScriptOutputData__sset_SAVE(v: i64) -> i64 { ImageActionScriptOutputData__clinit(); if jexc != 0 { return 0; } ImageActionScriptOutputData__sv_SAVE = v; return v; }
+recursive fn ImageActionScriptOutputData__sset_SAVE(v: i64) -> i64 { ImageActionScriptOutputData__clinit(); if jexc != 0 { return 0; } ImageActionScriptOutputData__sv_SAVE = jr_rcSwap(ImageActionScriptOutputData__sv_SAVE, v); return v; }
 var ImageActionScriptOutputData__sv_DISPLAY: i64 = 0;
 recursive fn ImageActionScriptOutputData__sget_DISPLAY() -> i64 { ImageActionScriptOutputData__clinit(); return ImageActionScriptOutputData__sv_DISPLAY; }
-recursive fn ImageActionScriptOutputData__sset_DISPLAY(v: i64) -> i64 { ImageActionScriptOutputData__clinit(); if jexc != 0 { return 0; } ImageActionScriptOutputData__sv_DISPLAY = v; return v; }
+recursive fn ImageActionScriptOutputData__sset_DISPLAY(v: i64) -> i64 { ImageActionScriptOutputData__clinit(); if jexc != 0 { return 0; } ImageActionScriptOutputData__sv_DISPLAY = jr_rcSwap(ImageActionScriptOutputData__sv_DISPLAY, v); return v; }
 var ImageActionScriptOutputData__sv_TYPE: i64 = 0;
 recursive fn ImageActionScriptOutputData__sget_TYPE() -> i64 { ImageActionScriptOutputData__clinit(); return ImageActionScriptOutputData__sv_TYPE; }
-recursive fn ImageActionScriptOutputData__sset_TYPE(v: i64) -> i64 { ImageActionScriptOutputData__clinit(); if jexc != 0 { return 0; } ImageActionScriptOutputData__sv_TYPE = v; return v; }
+recursive fn ImageActionScriptOutputData__sset_TYPE(v: i64) -> i64 { ImageActionScriptOutputData__clinit(); if jexc != 0 { return 0; } ImageActionScriptOutputData__sv_TYPE = jr_rcSwap(ImageActionScriptOutputData__sv_TYPE, v); return v; }
 var ImageActionScriptOutputData__sv_TYPES: i64 = 0;
 recursive fn ImageActionScriptOutputData__sget_TYPES() -> i64 { ImageActionScriptOutputData__clinit(); return ImageActionScriptOutputData__sv_TYPES; }
-recursive fn ImageActionScriptOutputData__sset_TYPES(v: i64) -> i64 { ImageActionScriptOutputData__clinit(); if jexc != 0 { return 0; } ImageActionScriptOutputData__sv_TYPES = v; return v; }
+recursive fn ImageActionScriptOutputData__sset_TYPES(v: i64) -> i64 { ImageActionScriptOutputData__clinit(); if jexc != 0 { return 0; } ImageActionScriptOutputData__sv_TYPES = jr_rcSwap(ImageActionScriptOutputData__sv_TYPES, v); return v; }
 recursive fn ImageActionScriptOutputData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImageActionScriptOutputData__sinit == 2 { return jr_noClassDef("ImageActionScriptOutputData"); }
@@ -44,11 +44,11 @@ recursive fn ImageActionScriptOutputData__clinit() -> i64 {
 recursive fn ImageActionScriptOutputData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    ImageActionScriptOutputData__sv_NAME = jr_str("IMAGE_ACTION_OUTPUT_NAME");
-    ImageActionScriptOutputData__sv_SAVE = jr_str("SAVE_IMAGE_ACTION_OUTPUT_NAME");
-    ImageActionScriptOutputData__sv_DISPLAY = jr_str("DISPLAY_IMAGE_ACTION_OUTPUT_NAME");
-    ImageActionScriptOutputData__sv_TYPE = jr_str("TYPE_IMAGE_ACTION_OUTPUT_NAME");
-    ImageActionScriptOutputData__sv_TYPES = jr_str("TYPES_IMAGE_ACTION_OUTPUT_NAME");
+    ImageActionScriptOutputData__sv_NAME = jr_rcSwap(ImageActionScriptOutputData__sv_NAME, jr_str("IMAGE_ACTION_OUTPUT_NAME"));
+    ImageActionScriptOutputData__sv_SAVE = jr_rcSwap(ImageActionScriptOutputData__sv_SAVE, jr_str("SAVE_IMAGE_ACTION_OUTPUT_NAME"));
+    ImageActionScriptOutputData__sv_DISPLAY = jr_rcSwap(ImageActionScriptOutputData__sv_DISPLAY, jr_str("DISPLAY_IMAGE_ACTION_OUTPUT_NAME"));
+    ImageActionScriptOutputData__sv_TYPE = jr_rcSwap(ImageActionScriptOutputData__sv_TYPE, jr_str("TYPE_IMAGE_ACTION_OUTPUT_NAME"));
+    ImageActionScriptOutputData__sv_TYPES = jr_rcSwap(ImageActionScriptOutputData__sv_TYPES, jr_str("TYPES_IMAGE_ACTION_OUTPUT_NAME"));
     return 0;
 }
 recursive fn ImageActionScriptOutputData__initFields(this: i64) -> i64 {

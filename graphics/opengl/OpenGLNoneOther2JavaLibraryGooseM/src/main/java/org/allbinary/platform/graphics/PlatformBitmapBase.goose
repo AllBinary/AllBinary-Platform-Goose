@@ -17,10 +17,11 @@
 
 // jclass PlatformBitmapBase extends Object
 // jfield PlatformBitmapBase alpha basicColor
+// jrefs PlatformBitmapBase basicColor
 var PlatformBitmapBase__sinit: i64 = 0;
 var PlatformBitmapBase__sv_NULL_PLATFORM_BITMAP_BASE: i64 = 0;
 recursive fn PlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE() -> i64 { PlatformBitmapBase__clinit(); return PlatformBitmapBase__sv_NULL_PLATFORM_BITMAP_BASE; }
-recursive fn PlatformBitmapBase__sset_NULL_PLATFORM_BITMAP_BASE(v: i64) -> i64 { PlatformBitmapBase__clinit(); if jexc != 0 { return 0; } PlatformBitmapBase__sv_NULL_PLATFORM_BITMAP_BASE = v; return v; }
+recursive fn PlatformBitmapBase__sset_NULL_PLATFORM_BITMAP_BASE(v: i64) -> i64 { PlatformBitmapBase__clinit(); if jexc != 0 { return 0; } PlatformBitmapBase__sv_NULL_PLATFORM_BITMAP_BASE = jr_rcSwap(PlatformBitmapBase__sv_NULL_PLATFORM_BITMAP_BASE, v); return v; }
 recursive fn PlatformBitmapBase__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PlatformBitmapBase__sinit == 2 { return jr_noClassDef("PlatformBitmapBase"); }
@@ -33,7 +34,7 @@ recursive fn PlatformBitmapBase__clinit() -> i64 {
 recursive fn PlatformBitmapBase__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PlatformBitmapBase__new_0(); if jexc != 0 { return 0; } PlatformBitmapBase__sv_NULL_PLATFORM_BITMAP_BASE = jv; }
+    if true { let jv: i64 = PlatformBitmapBase__new_0(); if jexc != 0 { return 0; } PlatformBitmapBase__sv_NULL_PLATFORM_BITMAP_BASE = jr_rcSwap(PlatformBitmapBase__sv_NULL_PLATFORM_BITMAP_BASE, jv); }
     return 0;
 }
 recursive fn PlatformBitmapBase__initFields(this: i64) -> i64 {

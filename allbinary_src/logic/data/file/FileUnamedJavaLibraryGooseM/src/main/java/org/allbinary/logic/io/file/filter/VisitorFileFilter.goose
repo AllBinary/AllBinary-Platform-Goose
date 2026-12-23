@@ -17,6 +17,7 @@
 
 // jclass VisitorFileFilter extends Object implements FileFilter
 // jfield VisitorFileFilter booleanVisitorInterface
+// jrefs VisitorFileFilter booleanVisitorInterface
 var VisitorFileFilter__sinit: i64 = 0;
 recursive fn VisitorFileFilter__clinit() -> i64 {
     if jexc != 0 { return 0; }

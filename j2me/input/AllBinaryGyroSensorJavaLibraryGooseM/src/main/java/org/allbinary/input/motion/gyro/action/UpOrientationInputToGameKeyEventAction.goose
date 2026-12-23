@@ -19,7 +19,7 @@
 var UpOrientationInputToGameKeyEventAction__sinit: i64 = 0;
 var UpOrientationInputToGameKeyEventAction__sv_instance: i64 = 0;
 recursive fn UpOrientationInputToGameKeyEventAction__sget_instance() -> i64 { UpOrientationInputToGameKeyEventAction__clinit(); return UpOrientationInputToGameKeyEventAction__sv_instance; }
-recursive fn UpOrientationInputToGameKeyEventAction__sset_instance(v: i64) -> i64 { UpOrientationInputToGameKeyEventAction__clinit(); if jexc != 0 { return 0; } UpOrientationInputToGameKeyEventAction__sv_instance = v; return v; }
+recursive fn UpOrientationInputToGameKeyEventAction__sset_instance(v: i64) -> i64 { UpOrientationInputToGameKeyEventAction__clinit(); if jexc != 0 { return 0; } UpOrientationInputToGameKeyEventAction__sv_instance = jr_rcSwap(UpOrientationInputToGameKeyEventAction__sv_instance, v); return v; }
 recursive fn UpOrientationInputToGameKeyEventAction__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UpOrientationInputToGameKeyEventAction__sinit == 2 { return jr_noClassDef("UpOrientationInputToGameKeyEventAction"); }
@@ -32,7 +32,7 @@ recursive fn UpOrientationInputToGameKeyEventAction__clinit() -> i64 {
 recursive fn UpOrientationInputToGameKeyEventAction__clinitBody() -> i64 {
     GameKeyCompleteMotionGestureInputEvent__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } UpOrientationInputToGameKeyEventAction__sv_instance = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } UpOrientationInputToGameKeyEventAction__sv_instance = jr_rcSwap(UpOrientationInputToGameKeyEventAction__sv_instance, jv); }
     return 0;
 }
 recursive fn UpOrientationInputToGameKeyEventAction__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass CategoryPropertiesValidationView extends CategoryPropertiesView implements ValidationInterface
 // jfield CategoryPropertiesValidationView logUtil
+// jrefs CategoryPropertiesValidationView logUtil
 var CategoryPropertiesValidationView__sinit: i64 = 0;
 recursive fn CategoryPropertiesValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

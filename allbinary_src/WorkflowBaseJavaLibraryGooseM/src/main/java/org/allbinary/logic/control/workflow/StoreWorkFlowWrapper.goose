@@ -17,6 +17,7 @@
 
 // jclass StoreWorkFlowWrapper extends WorkFlowWrapper
 // jfield StoreWorkFlowWrapper logUtil
+// jrefs StoreWorkFlowWrapper logUtil
 var StoreWorkFlowWrapper__sinit: i64 = 0;
 recursive fn StoreWorkFlowWrapper__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -19,7 +19,7 @@
 var InventoryDbInitInfo__sinit: i64 = 0;
 var InventoryDbInitInfo__sv_INITFILE: i64 = 0;
 recursive fn InventoryDbInitInfo__sget_INITFILE() -> i64 { InventoryDbInitInfo__clinit(); return InventoryDbInitInfo__sv_INITFILE; }
-recursive fn InventoryDbInitInfo__sset_INITFILE(v: i64) -> i64 { InventoryDbInitInfo__clinit(); if jexc != 0 { return 0; } InventoryDbInitInfo__sv_INITFILE = v; return v; }
+recursive fn InventoryDbInitInfo__sset_INITFILE(v: i64) -> i64 { InventoryDbInitInfo__clinit(); if jexc != 0 { return 0; } InventoryDbInitInfo__sv_INITFILE = jr_rcSwap(InventoryDbInitInfo__sv_INITFILE, v); return v; }
 recursive fn InventoryDbInitInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InventoryDbInitInfo__sinit == 2 { return jr_noClassDef("InventoryDbInitInfo"); }
@@ -32,7 +32,7 @@ recursive fn InventoryDbInitInfo__clinit() -> i64 {
 recursive fn InventoryDbInitInfo__clinitBody() -> i64 {
     DbInitInfo__clinit();
     if jexc != 0 { return 0; }
-    InventoryDbInitInfo__sv_INITFILE = jr_str("inventorydbinitdata.dat");
+    InventoryDbInitInfo__sv_INITFILE = jr_rcSwap(InventoryDbInitInfo__sv_INITFILE, jr_str("inventorydbinitdata.dat"));
     return 0;
 }
 recursive fn InventoryDbInitInfo__initFields(this: i64) -> i64 {

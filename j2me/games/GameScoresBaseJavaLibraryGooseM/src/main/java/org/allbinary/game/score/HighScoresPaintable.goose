@@ -17,6 +17,7 @@
 
 // jclass HighScoresPaintable extends Paintable implements ColorChangeListener UpdateMyFontInterface
 // jfield HighScoresPaintable displayInfoSingleton myFontProcessor basicColor highScores anchor charHeight
+// jrefs HighScoresPaintable displayInfoSingleton myFontProcessor basicColor highScores
 var HighScoresPaintable__sinit: i64 = 0;
 recursive fn HighScoresPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

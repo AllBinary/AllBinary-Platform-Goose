@@ -3,10 +3,11 @@
 
 // jclass ThreadObjectUtil extends Object
 // jfield ThreadObjectUtil NULL_PRIORITY_RUNNABLE
+// jrefs ThreadObjectUtil NULL_PRIORITY_RUNNABLE
 var ThreadObjectUtil__sinit: i64 = 0;
 var ThreadObjectUtil__sv_instance: i64 = 0;
 recursive fn ThreadObjectUtil__sget_instance() -> i64 { ThreadObjectUtil__clinit(); return ThreadObjectUtil__sv_instance; }
-recursive fn ThreadObjectUtil__sset_instance(v: i64) -> i64 { ThreadObjectUtil__clinit(); if jexc != 0 { return 0; } ThreadObjectUtil__sv_instance = v; return v; }
+recursive fn ThreadObjectUtil__sset_instance(v: i64) -> i64 { ThreadObjectUtil__clinit(); if jexc != 0 { return 0; } ThreadObjectUtil__sv_instance = jr_rcSwap(ThreadObjectUtil__sv_instance, v); return v; }
 recursive fn ThreadObjectUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ThreadObjectUtil__sinit == 2 { return jr_noClassDef("ThreadObjectUtil"); }
@@ -19,7 +20,7 @@ recursive fn ThreadObjectUtil__clinit() -> i64 {
 recursive fn ThreadObjectUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ThreadObjectUtil__new_0(); if jexc != 0 { return 0; } ThreadObjectUtil__sv_instance = jv; }
+    if true { let jv: i64 = ThreadObjectUtil__new_0(); if jexc != 0 { return 0; } ThreadObjectUtil__sv_instance = jr_rcSwap(ThreadObjectUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn ThreadObjectUtil__initFields(this: i64) -> i64 {

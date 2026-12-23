@@ -17,6 +17,7 @@
 
 // jclass GenericProfileAction extends Object implements DomNodeInterface
 // jfield GenericProfileAction logUtil name genericProfileActionScript genericProfileActionJPanel
+// jrefs GenericProfileAction logUtil name genericProfileActionScript genericProfileActionJPanel
 var GenericProfileAction__sinit: i64 = 0;
 recursive fn GenericProfileAction__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -103,7 +104,7 @@ recursive fn GenericProfileAction__m_toHashMap_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, GenericProfileActionData__sget_NAME(), GenericProfileAction__uget_name(this));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(GenericProfileAction__uget_logUtil(this), jr_concat(jr_str("HashMap: "), jm_toString_0(l_hashMap)), this, jr_str("toHashMap()"));
+        jm_putF_3__hSOS(GenericProfileAction__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "HashMap: "), jm_toString_0(l_hashMap)))), this, jr_str("toHashMap()"));
         if jexc != 0 { return 0; }
         return l_hashMap;
     return 0;

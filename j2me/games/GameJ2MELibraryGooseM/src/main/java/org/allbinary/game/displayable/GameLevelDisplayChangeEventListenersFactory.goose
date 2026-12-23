@@ -17,10 +17,11 @@
 
 // jclass GameLevelDisplayChangeEventListenersFactory extends Object
 // jfield GameLevelDisplayChangeEventListenersFactory list
+// jrefs GameLevelDisplayChangeEventListenersFactory list
 var GameLevelDisplayChangeEventListenersFactory__sinit: i64 = 0;
 var GameLevelDisplayChangeEventListenersFactory__sv_instance: i64 = 0;
 recursive fn GameLevelDisplayChangeEventListenersFactory__sget_instance() -> i64 { GameLevelDisplayChangeEventListenersFactory__clinit(); return GameLevelDisplayChangeEventListenersFactory__sv_instance; }
-recursive fn GameLevelDisplayChangeEventListenersFactory__sset_instance(v: i64) -> i64 { GameLevelDisplayChangeEventListenersFactory__clinit(); if jexc != 0 { return 0; } GameLevelDisplayChangeEventListenersFactory__sv_instance = v; return v; }
+recursive fn GameLevelDisplayChangeEventListenersFactory__sset_instance(v: i64) -> i64 { GameLevelDisplayChangeEventListenersFactory__clinit(); if jexc != 0 { return 0; } GameLevelDisplayChangeEventListenersFactory__sv_instance = jr_rcSwap(GameLevelDisplayChangeEventListenersFactory__sv_instance, v); return v; }
 recursive fn GameLevelDisplayChangeEventListenersFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameLevelDisplayChangeEventListenersFactory__sinit == 2 { return jr_noClassDef("GameLevelDisplayChangeEventListenersFactory"); }
@@ -33,7 +34,7 @@ recursive fn GameLevelDisplayChangeEventListenersFactory__clinit() -> i64 {
 recursive fn GameLevelDisplayChangeEventListenersFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GameLevelDisplayChangeEventListenersFactory__new_0(); if jexc != 0 { return 0; } GameLevelDisplayChangeEventListenersFactory__sv_instance = jv; }
+    if true { let jv: i64 = GameLevelDisplayChangeEventListenersFactory__new_0(); if jexc != 0 { return 0; } GameLevelDisplayChangeEventListenersFactory__sv_instance = jr_rcSwap(GameLevelDisplayChangeEventListenersFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn GameLevelDisplayChangeEventListenersFactory__initFields(this: i64) -> i64 {

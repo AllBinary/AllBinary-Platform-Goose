@@ -19,10 +19,10 @@
 var PaymentProcessHelperFactory__sinit: i64 = 0;
 var PaymentProcessHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn PaymentProcessHelperFactory__sget_CLASSNAME() -> i64 { PaymentProcessHelperFactory__clinit(); return PaymentProcessHelperFactory__sv_CLASSNAME; }
-recursive fn PaymentProcessHelperFactory__sset_CLASSNAME(v: i64) -> i64 { PaymentProcessHelperFactory__clinit(); if jexc != 0 { return 0; } PaymentProcessHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn PaymentProcessHelperFactory__sset_CLASSNAME(v: i64) -> i64 { PaymentProcessHelperFactory__clinit(); if jexc != 0 { return 0; } PaymentProcessHelperFactory__sv_CLASSNAME = jr_rcSwap(PaymentProcessHelperFactory__sv_CLASSNAME, v); return v; }
 var PaymentProcessHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn PaymentProcessHelperFactory__sget_FACTORYNAME() -> i64 { PaymentProcessHelperFactory__clinit(); return PaymentProcessHelperFactory__sv_FACTORYNAME; }
-recursive fn PaymentProcessHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { PaymentProcessHelperFactory__clinit(); if jexc != 0 { return 0; } PaymentProcessHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn PaymentProcessHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { PaymentProcessHelperFactory__clinit(); if jexc != 0 { return 0; } PaymentProcessHelperFactory__sv_FACTORYNAME = jr_rcSwap(PaymentProcessHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn PaymentProcessHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PaymentProcessHelperFactory__sinit == 2 { return jr_noClassDef("PaymentProcessHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn PaymentProcessHelperFactory__clinit() -> i64 {
 recursive fn PaymentProcessHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    PaymentProcessHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.PaymentProcessHelper");
-    PaymentProcessHelperFactory__sv_FACTORYNAME = jr_str("PaymentProcessFactory");
+    PaymentProcessHelperFactory__sv_CLASSNAME = jr_rcSwap(PaymentProcessHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.PaymentProcessHelper"));
+    PaymentProcessHelperFactory__sv_FACTORYNAME = jr_rcSwap(PaymentProcessHelperFactory__sv_FACTORYNAME, jr_str("PaymentProcessFactory"));
     return 0;
 }
 recursive fn PaymentProcessHelperFactory__initFields(this: i64) -> i64 {

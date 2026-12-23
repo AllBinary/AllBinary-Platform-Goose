@@ -98,9 +98,9 @@ recursive fn DatabaseEncoder__s_decode_1__pS(p_value: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         loop {
-            var l_tokenizer: i64 = Tokenizer__new_1(jgetf_SPACE(CommonSeps__s_getInstance_0()));
+            var l_tokenizer: i64 = Tokenizer__new_1(jgetf_SPACE(CommonSeps__s_getInstance_0())); var jown_tokenizer: bool = true; defer jr_freeIf(l_tokenizer, jown_tokenizer);
             if jexc != 0 { break; }
-            var l_vector: i64 = jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0());
+            jown_tokenizer = false; var l_vector: i64 = jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0());
             if jexc != 0 { break; }
             var l_size: i64 = jm_size_0(l_vector);
             if jexc != 0 { break; }
@@ -109,12 +109,12 @@ recursive fn DatabaseEncoder__s_decode_1__pS(p_value: i64) -> i64 {
             var l_byteOfData: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N70020 = true;
+                var jfirst_N70023 = true;
                 loop {
-                    if !jfirst_N70020 {
+                    if !jfirst_N70023 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N70020 = false;
+                    jfirst_N70023 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jasg(l_byteOfData, jr_aget(jgetf_objectArray(l_vector), l_index));
                 if jexc != 0 { break; }

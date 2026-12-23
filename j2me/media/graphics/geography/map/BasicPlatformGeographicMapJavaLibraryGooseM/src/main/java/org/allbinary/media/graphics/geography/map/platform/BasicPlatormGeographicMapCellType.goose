@@ -17,6 +17,7 @@
 
 // jclass BasicPlatormGeographicMapCellType extends Object
 // jfield BasicPlatormGeographicMapCellType types
+// jrefs BasicPlatormGeographicMapCellType types
 var BasicPlatormGeographicMapCellType__sinit: i64 = 0;
 recursive fn BasicPlatormGeographicMapCellType__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -39,11 +40,11 @@ recursive fn BasicPlatormGeographicMapCellType__s_createType_1__pI(p_type: i64) 
     BasicPlatormGeographicMapCellType__clinit();
     if jexc != 0 { return 0; }
     var l_type: i64 = p_type;
-        var l_types: i64 = BasicArrayListS__new_1(1);
+        var l_types: i64 = BasicArrayListS__new_1(1); var jown_types: bool = true; defer jr_freeIf(l_types, jown_types);
         if jexc != 0 { return 0; }
-        jm_add_1__hO(l_types, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_type));
+        jown_types = false; jm_add_1__hO(l_types, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_type));
         if jexc != 0 { return 0; }
-        var l_basicPlatormGeographicMapCellType: i64 = BasicPlatormGeographicMapCellType__new_1(l_types);
+        jown_types = false; var l_basicPlatormGeographicMapCellType: i64 = BasicPlatormGeographicMapCellType__new_1(l_types);
         if jexc != 0 { return 0; }
         return l_basicPlatormGeographicMapCellType;
     return 0;
@@ -57,18 +58,18 @@ recursive fn BasicPlatormGeographicMapCellType__init_1(this: i64, p_types: i64) 
     if jexc != 0 { return 0; }
         var l_size: i64 = jm_size_0(l_types);
         if jexc != 0 { return 0; }
-        var l_typeArray: i64 = jr_newArray(l_size);
+        var l_typeArray: i64 = jr_newArray(l_size); var jown_typeArray: bool = true; defer jr_freeIf(l_typeArray, jown_typeArray);
         if jexc != 0 { return 0; }
         var l_typeAsInteger: i64 = 0;
         var l_type: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67249 = true;
+            var jfirst_N67256 = true;
             loop {
-                if !jfirst_N67249 {
+                if !jfirst_N67256 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67249 = false;
+                jfirst_N67256 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_typeAsInteger, (jm_get_1__hI(l_types, l_index)));
             if jexc != 0 { break; }
@@ -81,7 +82,7 @@ recursive fn BasicPlatormGeographicMapCellType__init_1(this: i64, p_types: i64) 
             }
         }
         if jexc != 0 { return 0; }
-        BasicPlatormGeographicMapCellType__uset_types(this, l_typeArray);
+        jown_typeArray = false; BasicPlatormGeographicMapCellType__uset_types(this, l_typeArray);
     return 0;
 }
 recursive fn BasicPlatormGeographicMapCellType__new_1(p_types: i64) -> i64 {
@@ -105,16 +106,16 @@ recursive fn BasicPlatormGeographicMapCellType__m_hasType_1__pI(this: i64, p_typ
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67756 = true;
+            var jfirst_N67764 = true;
             loop {
-                if !jfirst_N67756 {
+                if !jfirst_N67764 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67756 = false;
+                jfirst_N67764 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            let jcond_N67764: i64 = jb(jr_aget(BasicPlatormGeographicMapCellType__uget_types(this), l_index) == l_type);
+            let jcond_N67772: i64 = jb(jr_aget(BasicPlatormGeographicMapCellType__uget_types(this), l_index) == l_type);
             if jexc != 0 { break; }
-            if jt(jcond_N67764) {
+            if jt(jcond_N67772) {
                 return 1;
             }
             }

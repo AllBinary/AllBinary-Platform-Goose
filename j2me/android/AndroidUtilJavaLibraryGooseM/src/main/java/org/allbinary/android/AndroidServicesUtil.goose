@@ -17,10 +17,11 @@
 
 // jclass AndroidServicesUtil extends Object
 // jfield AndroidServicesUtil logUtil resourceUtil SERVICE_LIMIT_MAX IS_SERVICE_RUNNING SERVICE_NOT_FOUND_RUNNING
+// jrefs AndroidServicesUtil logUtil resourceUtil IS_SERVICE_RUNNING SERVICE_NOT_FOUND_RUNNING
 var AndroidServicesUtil__sinit: i64 = 0;
 var AndroidServicesUtil__sv_instance: i64 = 0;
 recursive fn AndroidServicesUtil__sget_instance() -> i64 { AndroidServicesUtil__clinit(); return AndroidServicesUtil__sv_instance; }
-recursive fn AndroidServicesUtil__sset_instance(v: i64) -> i64 { AndroidServicesUtil__clinit(); if jexc != 0 { return 0; } AndroidServicesUtil__sv_instance = v; return v; }
+recursive fn AndroidServicesUtil__sset_instance(v: i64) -> i64 { AndroidServicesUtil__clinit(); if jexc != 0 { return 0; } AndroidServicesUtil__sv_instance = jr_rcSwap(AndroidServicesUtil__sv_instance, v); return v; }
 recursive fn AndroidServicesUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AndroidServicesUtil__sinit == 2 { return jr_noClassDef("AndroidServicesUtil"); }
@@ -33,7 +34,7 @@ recursive fn AndroidServicesUtil__clinit() -> i64 {
 recursive fn AndroidServicesUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AndroidServicesUtil__new_0(); if jexc != 0 { return 0; } AndroidServicesUtil__sv_instance = jv; }
+    if true { let jv: i64 = AndroidServicesUtil__new_0(); if jexc != 0 { return 0; } AndroidServicesUtil__sv_instance = jr_rcSwap(AndroidServicesUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn AndroidServicesUtil__initFields(this: i64) -> i64 {
@@ -101,7 +102,7 @@ recursive fn AndroidServicesUtil__m_isServiceRunning_1__pS(this: i64, p_name: i6
             }
         }
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(AndroidServicesUtil__uget_logUtil(this), jr_concat(AndroidServicesUtil__uget_SERVICE_NOT_FOUND_RUNNING(this), l_name), this, AndroidServicesUtil__uget_IS_SERVICE_RUNNING(this));
+        jm_putF_3__hSOS(AndroidServicesUtil__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), AndroidServicesUtil__uget_SERVICE_NOT_FOUND_RUNNING(this)), l_name)), this, AndroidServicesUtil__uget_IS_SERVICE_RUNNING(this));
         if jexc != 0 { return 0; }
         return 0;
     return 0;

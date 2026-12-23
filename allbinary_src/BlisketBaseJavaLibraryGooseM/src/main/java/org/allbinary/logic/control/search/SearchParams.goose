@@ -17,6 +17,7 @@
 
 // jclass SearchParams extends Object
 // jfield SearchParams columnsAndSearchValues order sortBy listLength startPage endPage
+// jrefs SearchParams columnsAndSearchValues order sortBy listLength startPage endPage
 var SearchParams__sinit: i64 = 0;
 recursive fn SearchParams__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -57,17 +58,17 @@ recursive fn SearchParams__init_1(this: i64, p_request: i64) -> i64 {
         jm_setSortBy_1__hU(this, jm_getParameter_1__hS(l_request, SearchData__sget_SORTBY()));
         if jexc != 0 { return 0; }
         var l_index: i64 = 0;
-        var l_columnName: i64 = jm_getParameter_1__hS(l_request, jr_concat(SearchData__sget_COLUMNNAME(), jr_str("[0]")));
+        var l_columnName: i64 = jm_getParameter_1__hS(l_request, jr_cbE(jr_cbA(jr_cbS(jr_cb(), SearchData__sget_COLUMNNAME()), "[0]")));
         if jexc != 0 { return 0; }
-        var l_columnValue: i64 = jm_getParameter_1__hS(l_request, jr_concat(SearchData__sget_COLUMNVALUE(), jr_str("[0]")));
+        var l_columnValue: i64 = jm_getParameter_1__hS(l_request, jr_cbE(jr_cbA(jr_cbS(jr_cb(), SearchData__sget_COLUMNVALUE()), "[0]")));
         if jexc != 0 { return 0; }
         while jt(jb(l_columnName != 0)) {
             jm_add_2__hSS(this, l_columnName, l_columnValue);
             if jexc != 0 { break; }
             l_index = ji(l_index + 1);
-            jasg(l_columnName, jm_getParameter_1__hS(l_request, jr_concat(jr_concat(jr_concat(SearchData__sget_COLUMNNAME(), jr_str("[")), jr_strOfLong(l_index)), jr_str("]"))));
+            jasg(l_columnName, jm_getParameter_1__hS(l_request, jr_cbE(jr_cbA(jr_cbL(jr_cbA(jr_cbS(jr_cb(), SearchData__sget_COLUMNNAME()), "["), l_index), "]"))));
             if jexc != 0 { break; }
-            jasg(l_columnValue, jm_getParameter_1__hS(l_request, jr_concat(jr_concat(jr_concat(SearchData__sget_COLUMNVALUE(), jr_str("[")), jr_strOfLong(l_index)), jr_str("]"))));
+            jasg(l_columnValue, jm_getParameter_1__hS(l_request, jr_cbE(jr_cbA(jr_cbL(jr_cbA(jr_cbS(jr_cb(), SearchData__sget_COLUMNVALUE()), "["), l_index), "]"))));
             if jexc != 0 { break; }
         }
         if jexc != 0 { return 0; }

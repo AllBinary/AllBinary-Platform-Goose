@@ -19,7 +19,7 @@
 var NoShakeAnimationListener__sinit: i64 = 0;
 var NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER: i64 = 0;
 recursive fn NoShakeAnimationListener__sget_NO_SHAKE_ANIMATION_LISTENER() -> i64 { NoShakeAnimationListener__clinit(); return NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER; }
-recursive fn NoShakeAnimationListener__sset_NO_SHAKE_ANIMATION_LISTENER(v: i64) -> i64 { NoShakeAnimationListener__clinit(); if jexc != 0 { return 0; } NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER = v; return v; }
+recursive fn NoShakeAnimationListener__sset_NO_SHAKE_ANIMATION_LISTENER(v: i64) -> i64 { NoShakeAnimationListener__clinit(); if jexc != 0 { return 0; } NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER = jr_rcSwap(NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER, v); return v; }
 recursive fn NoShakeAnimationListener__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NoShakeAnimationListener__sinit == 2 { return jr_noClassDef("NoShakeAnimationListener"); }
@@ -32,7 +32,7 @@ recursive fn NoShakeAnimationListener__clinit() -> i64 {
 recursive fn NoShakeAnimationListener__clinitBody() -> i64 {
     ShakeAnimationListener__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = NoShakeAnimationListener__new_0(); if jexc != 0 { return 0; } NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER = jv; }
+    if true { let jv: i64 = NoShakeAnimationListener__new_0(); if jexc != 0 { return 0; } NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER = jr_rcSwap(NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER, jv); }
     return 0;
 }
 recursive fn NoShakeAnimationListener__initFields(this: i64) -> i64 {

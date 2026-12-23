@@ -19,7 +19,7 @@
 var NullThread__sinit: i64 = 0;
 var NullThread__sv_NULL_THREAD: i64 = 0;
 recursive fn NullThread__sget_NULL_THREAD() -> i64 { NullThread__clinit(); return NullThread__sv_NULL_THREAD; }
-recursive fn NullThread__sset_NULL_THREAD(v: i64) -> i64 { NullThread__clinit(); if jexc != 0 { return 0; } NullThread__sv_NULL_THREAD = v; return v; }
+recursive fn NullThread__sset_NULL_THREAD(v: i64) -> i64 { NullThread__clinit(); if jexc != 0 { return 0; } NullThread__sv_NULL_THREAD = jr_rcSwap(NullThread__sv_NULL_THREAD, v); return v; }
 recursive fn NullThread__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NullThread__sinit == 2 { return jr_noClassDef("NullThread"); }
@@ -32,7 +32,7 @@ recursive fn NullThread__clinit() -> i64 {
 recursive fn NullThread__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = Thread__new_0(); if jexc != 0 { return 0; } NullThread__sv_NULL_THREAD = jv; }
+    if true { let jv: i64 = Thread__new_0(); if jexc != 0 { return 0; } NullThread__sv_NULL_THREAD = jr_rcSwap(NullThread__sv_NULL_THREAD, jv); }
     return 0;
 }
 recursive fn NullThread__initFields(this: i64) -> i64 {

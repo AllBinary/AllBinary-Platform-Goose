@@ -17,6 +17,7 @@
 
 // jclass TableTag extends PropertiesTag
 // jfield TableTag logUtil enabled tagHelperFactoryInterface tagRequestHelperFactoryInterface requestObject current total
+// jrefs TableTag logUtil enabled tagHelperFactoryInterface tagRequestHelperFactoryInterface requestObject current total
 var TableTag__sinit: i64 = 0;
 recursive fn TableTag__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -328,163 +329,163 @@ recursive fn TableTag__m_doStartTag_0(this: i64) -> i64 {
             if jt(jcond_N75617) {
                 var l_request: i64 = jm_getRequest_0(TableTag__uget_pageContext(this));
                 if jexc != 0 { break; }
-                var l_stringBuffer: i64 = StringMaker__new_0();
+                var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jr_str("TableTag Helper: "));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("TableTag Helper: "));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getTagHelperFactoryInterface_0(this)));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getTagHelperFactoryInterface_0(this)));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jr_str(" Request URI: "));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" Request URI: "));
                 if jexc != 0 { break; }
-                jm_append_1__hU(l_stringBuffer, jm_getRequestURI_0(l_request));
+                jown_stringBuffer = false; jm_append_1__hU(l_stringBuffer, jm_getRequestURI_0(l_request));
                 if jexc != 0 { break; }
-                jm_putF_3__hSOS(TableTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(TableTag__uget_tagStrings(this)));
+                jown_stringBuffer = false; jm_putF_3__hSOS(TableTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(TableTag__uget_tagStrings(this)));
                 if jexc != 0 { break; }
             }
-            let jcond_N76047: i64 = jb(jm_getTagRequestHelperFactoryInterface_0(this) != 0);
+            let jcond_N76054: i64 = jb(jm_getTagRequestHelperFactoryInterface_0(this) != 0);
             if jexc != 0 { break; }
-            if jt(jcond_N76047) {
-                let jcond_N76221: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N76054) {
+                let jcond_N76228: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N76221) {
-                    jm_putF_3__hSOS(TableTag__uget_logUtil(this), jr_concat(jr_str("TableTag RequestHelper: "), jr_classNameOf(jm_getTagRequestHelperFactoryInterface_0(this))), this, jgetf_DO_START_TAG(TableTag__uget_tagStrings(this)));
+                if jt(jcond_N76228) {
+                    jm_putF_3__hSOS(TableTag__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "TableTag RequestHelper: "), jr_classNameOf(jm_getTagRequestHelperFactoryInterface_0(this))))), this, jgetf_DO_START_TAG(TableTag__uget_tagStrings(this)));
                     if jexc != 0 { break; }
                 }
             } else {
-                let jcond_N76080: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N76087: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N76080) {
+                if jt(jcond_N76087) {
                     jm_putF_3__hSOS(TableTag__uget_logUtil(this), jr_str("TableTag RequestHelper: null"), this, jgetf_DO_START_TAG(TableTag__uget_tagStrings(this)));
                     if jexc != 0 { break; }
                 }
             }
-            let jcond_N76399: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76407: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N76399) {
-                jm_putF_3__hSOS(TableTag__uget_logUtil(this), jr_concat(jr_str("TableTag this.getCommand(): "), jm_getCommand_0(this)), this, jgetf_DO_START_TAG(TableTag__uget_tagStrings(this)));
+            if jt(jcond_N76407) {
+                jm_putF_3__hSOS(TableTag__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "TableTag this.getCommand(): "), jm_getCommand_0(this)))), this, jgetf_DO_START_TAG(TableTag__uget_tagStrings(this)));
                 if jexc != 0 { break; }
             }
-            let jcond_N76550: i64 = jm_isEnabled_0(this);
+            let jcond_N76559: i64 = jm_isEnabled_0(this);
             if jexc != 0 { break; }
-            if jt(jcond_N76550) {
-                let jcond_N76572: i64 = jb(jm_getCommand_0(this) != 0);
+            if jt(jcond_N76559) {
+                let jcond_N76581: i64 = jb(jm_getCommand_0(this) != 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N76572) {
-                    let jcond_N76605: i64 = jb((((jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT(TableTag__uget_commonStrings(this))) == 0)) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT_INTO(SqlStrings__s_getInstance_0())) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DELETE(TableTag__uget_commonStrings(this))) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_UPDATE(TableTag__uget_commonStrings(this))) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_UPDATE(SqlStrings__s_getInstance_0())) == 0)));
+                if jt(jcond_N76581) {
+                    let jcond_N76614: i64 = jb((((jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT(TableTag__uget_commonStrings(this))) == 0)) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT_INTO(SqlStrings__s_getInstance_0())) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DELETE(TableTag__uget_commonStrings(this))) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_UPDATE(TableTag__uget_commonStrings(this))) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_UPDATE(SqlStrings__s_getInstance_0())) == 0)));
                     if jexc != 0 { break; }
-                    if jt(jcond_N76605) {
+                    if jt(jcond_N76614) {
                         TableTag__uset_requestObject(this, jm_getInstance_2__hOU(jm_getTagRequestHelperFactoryInterface_0(this), jm_getPropertiesHashMap_0(this), TableTag__uget_pageContext(this)));
                         if jexc != 0 { break; }
                     }
-                    let jcond_N77045: i64 = jb(jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT(TableTag__uget_commonStrings(this))) == 0)) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT_INTO(SqlStrings__s_getInstance_0())) == 0)));
+                    let jcond_N77054: i64 = jb(jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT(TableTag__uget_commonStrings(this))) == 0)) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT_INTO(SqlStrings__s_getInstance_0())) == 0)));
                     if jexc != 0 { break; }
-                    if jt(jcond_N77045) {
+                    if jt(jcond_N77054) {
                         jm_insert_0(this);
                         if jexc != 0 { break; }
                     } else {
-                    let jcond_N77188: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DELETE(TableTag__uget_commonStrings(this))) == 0);
+                    let jcond_N77197: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DELETE(TableTag__uget_commonStrings(this))) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N77188) {
+                    if jt(jcond_N77197) {
                         jm_delete_0(this);
                         if jexc != 0 { break; }
                     } else {
-                    let jcond_N77251: i64 = jb(jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_UPDATE(TableTag__uget_commonStrings(this))) == 0)) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_UPDATE(SqlStrings__s_getInstance_0())) == 0)));
+                    let jcond_N77260: i64 = jb(jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_UPDATE(TableTag__uget_commonStrings(this))) == 0)) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_UPDATE(SqlStrings__s_getInstance_0())) == 0)));
                     if jexc != 0 { break; }
-                    if jt(jcond_N77251) {
+                    if jt(jcond_N77260) {
                         jm_update_0(this);
                         if jexc != 0 { break; }
                     }
                     }
                     }
-                    let jcond_N77468: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) == 0);
+                    let jcond_N77477: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N77468) {
+                    if jt(jcond_N77477) {
                         var l_output: i64 = jm_backup_0(this);
                         if jexc != 0 { break; }
-                        let jcond_N79201: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
+                        let jcond_N79216: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jcond_N79201) {
-                            jm_print_1__hS(jm_getOut_0(TableTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")));
+                        if jt(jcond_N79216) {
+                            jm_print_1__hS(jm_getOut_0(TableTag__uget_pageContext(this)), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_output), "<br />"))));
                             if jexc != 0 { break; }
                         }
                         return /* junknown CONVERT */ TableTag__uget_SKIP_BODY(this);
                     } else {
-                    let jcond_N77528: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) == 0);
+                    let jcond_N77537: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N77528) {
+                    if jt(jcond_N77537) {
                         jm_put_2__hSO(jm_getPropertiesHashMap_0(this), jr_str("current"), jm_getCurrent_0(this));
                         if jexc != 0 { break; }
                         jm_put_2__hSO(jm_getPropertiesHashMap_0(this), jr_str("total"), jm_getTotal_0(this));
                         if jexc != 0 { break; }
                         var l_output: i64 = jm_restore_0(this);
                         if jexc != 0 { break; }
-                        let jcond_N79003: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
+                        let jcond_N79017: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jcond_N79003) {
-                            jm_print_1__hS(jm_getOut_0(TableTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")));
+                        if jt(jcond_N79017) {
+                            jm_print_1__hS(jm_getOut_0(TableTag__uget_pageContext(this)), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_output), "<br />"))));
                             if jexc != 0 { break; }
                         }
                         return /* junknown CONVERT */ TableTag__uget_SKIP_BODY(this);
                     } else {
-                    let jcond_N77588: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DROP(TableTag__uget_commonStrings(this))) == 0);
+                    let jcond_N77597: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DROP(TableTag__uget_commonStrings(this))) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N77588) {
+                    if jt(jcond_N77597) {
                         var l_output: i64 = jm_drop_0(this);
                         if jexc != 0 { break; }
-                        let jcond_N78703: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
+                        let jcond_N78716: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jcond_N78703) {
-                            jm_print_1__hS(jm_getOut_0(TableTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")));
+                        if jt(jcond_N78716) {
+                            jm_print_1__hS(jm_getOut_0(TableTag__uget_pageContext(this)), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_output), "<br />"))));
                             if jexc != 0 { break; }
                         }
                         return /* junknown CONVERT */ TableTag__uget_SKIP_BODY(this);
                     } else {
-                    let jcond_N77651: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_CREATE(TableTag__uget_commonStrings(this))) == 0);
+                    let jcond_N77660: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_CREATE(TableTag__uget_commonStrings(this))) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N77651) {
+                    if jt(jcond_N77660) {
                         var l_output: i64 = jm_create_0(this);
                         if jexc != 0 { break; }
-                        let jcond_N78505: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
+                        let jcond_N78517: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jcond_N78505) {
-                            jm_print_1__hS(jm_getOut_0(TableTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")));
+                        if jt(jcond_N78517) {
+                            jm_print_1__hS(jm_getOut_0(TableTag__uget_pageContext(this)), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_output), "<br />"))));
                             if jexc != 0 { break; }
                         }
                         return /* junknown CONVERT */ TableTag__uget_SKIP_BODY(this);
                     } else {
-                    let jcond_N77714: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT(TableTag__uget_commonStrings(this))) == 0);
+                    let jcond_N77723: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT(TableTag__uget_commonStrings(this))) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N77714) {
+                    if jt(jcond_N77723) {
                         var l_output: i64 = jm_insert_0(this);
                         if jexc != 0 { break; }
-                        let jcond_N78321: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
+                        let jcond_N78332: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jcond_N78321) {
-                            jm_print_1__hS(jm_getOut_0(TableTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")));
+                        if jt(jcond_N78332) {
+                            jm_print_1__hS(jm_getOut_0(TableTag__uget_pageContext(this)), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_output), "<br />"))));
                             if jexc != 0 { break; }
                         }
                     } else {
-                    let jcond_N77777: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DELETE(TableTag__uget_commonStrings(this))) == 0);
+                    let jcond_N77786: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DELETE(TableTag__uget_commonStrings(this))) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N77777) {
+                    if jt(jcond_N77786) {
                         var l_output: i64 = jm_delete_0(this);
                         if jexc != 0 { break; }
-                        let jcond_N78137: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
+                        let jcond_N78147: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jcond_N78137) {
-                            jm_print_1__hS(jm_getOut_0(TableTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")));
+                        if jt(jcond_N78147) {
+                            jm_print_1__hS(jm_getOut_0(TableTag__uget_pageContext(this)), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_output), "<br />"))));
                             if jexc != 0 { break; }
                         }
                     } else {
-                    let jcond_N77840: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_UPDATE(TableTag__uget_commonStrings(this))) == 0);
+                    let jcond_N77849: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_UPDATE(TableTag__uget_commonStrings(this))) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N77840) {
+                    if jt(jcond_N77849) {
                         var l_output: i64 = jm_update_0(this);
                         if jexc != 0 { break; }
-                        let jcond_N77953: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
+                        let jcond_N77962: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jcond_N77953) {
-                            jm_print_1__hS(jm_getOut_0(TableTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")));
+                        if jt(jcond_N77962) {
+                            jm_print_1__hS(jm_getOut_0(TableTag__uget_pageContext(this)), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_output), "<br />"))));
                             if jexc != 0 { break; }
                         }
                     }

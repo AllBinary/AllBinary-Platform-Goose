@@ -17,6 +17,7 @@
 
 // jclass XmlOptionItemsHelper extends BasicTable
 // jfield XmlOptionItemsHelper logUtil portion
+// jrefs XmlOptionItemsHelper logUtil portion
 var XmlOptionItemsHelper__sinit: i64 = 0;
 recursive fn XmlOptionItemsHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

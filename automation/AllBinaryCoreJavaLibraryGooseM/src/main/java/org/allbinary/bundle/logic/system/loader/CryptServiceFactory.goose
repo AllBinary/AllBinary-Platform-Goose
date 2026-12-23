@@ -17,6 +17,7 @@
 
 // jclass CryptServiceFactory extends Object implements ServiceFactory
 // jfield CryptServiceFactory logUtil commonStrings cryptService
+// jrefs CryptServiceFactory logUtil commonStrings cryptService
 var CryptServiceFactory__sinit: i64 = 0;
 recursive fn CryptServiceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

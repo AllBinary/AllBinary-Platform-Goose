@@ -39,7 +39,7 @@ recursive fn AllBinarySpriteRotationAnimation__init_3(this: i64, p_sprite: i64, 
     var l_sprite: i64 = p_sprite;
     var l_image: i64 = p_image;
     var l_animationBehavior: i64 = p_animationBehavior;
-        HackRotationSpriteIndexedAnimation__init_4(this, l_sprite, l_image, AngleInfo__s_getInstance_1__hI(jr_i16((jidiv(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getRawFrameCount_0(l_sprite))))), l_animationBehavior);
+        HackRotationSpriteIndexedAnimation__init_4(this, l_sprite, l_image, jr_dropArg(AngleInfo__s_getInstance_1__hI(jr_i16((jidiv(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getRawFrameCount_0(l_sprite)))))), l_animationBehavior);
         if jexc != 0 { return 0; }
         AllBinarySpriteRotationAnimation__initFields(this);
         if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass AndroidTitleProgressBar extends ProgressCanvas
 // jfield AndroidTitleProgressBar showTitleProgressBarRunnable dismissTitleProgressBarRunnable progressDialogPortionSetProgressRunnable progressDialogSetProgressRunnable progressActivity portion
+// jrefs AndroidTitleProgressBar showTitleProgressBarRunnable dismissTitleProgressBarRunnable progressDialogPortionSetProgressRunnable progressDialogSetProgressRunnable progressActivity
 var AndroidTitleProgressBar__sinit: i64 = 0;
 recursive fn AndroidTitleProgressBar__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -196,6 +197,7 @@ recursive fn AndroidTitleProgressBar__m_paint_1__pO(this: i64, p_graphics: i64) 
 
 // jclass AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable extends Object implements Runnable
 // jfield AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
+// jrefs AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
 // jouter AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
 var AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit: i64 = 0;
 recursive fn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit() -> i64 {
@@ -259,6 +261,7 @@ recursive fn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__m_run_
 
 // jclass AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable extends Object implements Runnable
 // jfield AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
+// jrefs AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
 // jouter AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
 var AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit: i64 = 0;
 recursive fn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit() -> i64 {
@@ -322,6 +325,7 @@ recursive fn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable_
 
 // jclass AndroidTitleProgressBar_ShowTitleProgressBarRunnable extends Object implements Runnable
 // jfield AndroidTitleProgressBar_ShowTitleProgressBarRunnable jouter androidTitleProgressBar
+// jrefs AndroidTitleProgressBar_ShowTitleProgressBarRunnable jouter androidTitleProgressBar
 // jouter AndroidTitleProgressBar_ShowTitleProgressBarRunnable AndroidTitleProgressBar
 var AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit: i64 = 0;
 recursive fn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit() -> i64 {
@@ -385,6 +389,7 @@ recursive fn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__m_run_0(this:
 
 // jclass AndroidTitleProgressBar_DismissTitleProgressBarRunnable extends Object implements Runnable
 // jfield AndroidTitleProgressBar_DismissTitleProgressBarRunnable jouter androidTitleProgressBar
+// jrefs AndroidTitleProgressBar_DismissTitleProgressBarRunnable jouter androidTitleProgressBar
 // jouter AndroidTitleProgressBar_DismissTitleProgressBarRunnable AndroidTitleProgressBar
 var AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit: i64 = 0;
 recursive fn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit() -> i64 {

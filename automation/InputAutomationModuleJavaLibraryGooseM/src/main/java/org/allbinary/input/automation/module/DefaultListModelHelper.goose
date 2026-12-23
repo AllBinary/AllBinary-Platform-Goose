@@ -17,6 +17,7 @@
 
 // jclass DefaultListModelHelper extends Object
 // jfield DefaultListModelHelper defaultListModel vector
+// jrefs DefaultListModelHelper defaultListModel vector
 var DefaultListModelHelper__sinit: i64 = 0;
 recursive fn DefaultListModelHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

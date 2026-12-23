@@ -19,7 +19,7 @@
 var BufferedImagePoolSingleton__sinit: i64 = 0;
 var BufferedImagePoolSingleton__sv_poolInterface: i64 = 0;
 recursive fn BufferedImagePoolSingleton__sget_poolInterface() -> i64 { BufferedImagePoolSingleton__clinit(); return BufferedImagePoolSingleton__sv_poolInterface; }
-recursive fn BufferedImagePoolSingleton__sset_poolInterface(v: i64) -> i64 { BufferedImagePoolSingleton__clinit(); if jexc != 0 { return 0; } BufferedImagePoolSingleton__sv_poolInterface = v; return v; }
+recursive fn BufferedImagePoolSingleton__sset_poolInterface(v: i64) -> i64 { BufferedImagePoolSingleton__clinit(); if jexc != 0 { return 0; } BufferedImagePoolSingleton__sv_poolInterface = jr_rcSwap(BufferedImagePoolSingleton__sv_poolInterface, v); return v; }
 recursive fn BufferedImagePoolSingleton__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BufferedImagePoolSingleton__sinit == 2 { return jr_noClassDef("BufferedImagePoolSingleton"); }
@@ -32,7 +32,7 @@ recursive fn BufferedImagePoolSingleton__clinit() -> i64 {
 recursive fn BufferedImagePoolSingleton__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    BufferedImagePoolSingleton__sv_poolInterface = 0;
+    BufferedImagePoolSingleton__sv_poolInterface = jr_rcSwap(BufferedImagePoolSingleton__sv_poolInterface, 0);
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();

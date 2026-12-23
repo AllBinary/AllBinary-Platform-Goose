@@ -17,6 +17,7 @@
 
 // jclass CommandRunnable extends Object implements Runnable
 // jfield CommandRunnable logUtil commonStrings commandFormInputProcessor command
+// jrefs CommandRunnable logUtil commonStrings commandFormInputProcessor command
 var CommandRunnable__sinit: i64 = 0;
 recursive fn CommandRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }

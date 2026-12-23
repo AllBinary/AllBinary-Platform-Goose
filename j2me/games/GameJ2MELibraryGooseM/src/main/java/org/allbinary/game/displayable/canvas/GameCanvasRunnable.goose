@@ -17,6 +17,7 @@
 
 // jclass GameCanvasRunnable extends GameRunnable
 // jfield GameCanvasRunnable logUtil gameTickDisplayInfoSingleton allBinaryGameCanvas gameTickTimeDelayHelper
+// jrefs GameCanvasRunnable logUtil gameTickDisplayInfoSingleton allBinaryGameCanvas gameTickTimeDelayHelper
 var GameCanvasRunnable__sinit: i64 = 0;
 recursive fn GameCanvasRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }

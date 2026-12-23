@@ -19,7 +19,7 @@
 var NullRecordStore__sinit: i64 = 0;
 var NullRecordStore__sv_NULL_RECORD_STORE: i64 = 0;
 recursive fn NullRecordStore__sget_NULL_RECORD_STORE() -> i64 { NullRecordStore__clinit(); return NullRecordStore__sv_NULL_RECORD_STORE; }
-recursive fn NullRecordStore__sset_NULL_RECORD_STORE(v: i64) -> i64 { NullRecordStore__clinit(); if jexc != 0 { return 0; } NullRecordStore__sv_NULL_RECORD_STORE = v; return v; }
+recursive fn NullRecordStore__sset_NULL_RECORD_STORE(v: i64) -> i64 { NullRecordStore__clinit(); if jexc != 0 { return 0; } NullRecordStore__sv_NULL_RECORD_STORE = jr_rcSwap(NullRecordStore__sv_NULL_RECORD_STORE, v); return v; }
 recursive fn NullRecordStore__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NullRecordStore__sinit == 2 { return jr_noClassDef("NullRecordStore"); }
@@ -32,7 +32,7 @@ recursive fn NullRecordStore__clinit() -> i64 {
 recursive fn NullRecordStore__clinitBody() -> i64 {
     RecordStore__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = NullRecordStore__new_0(); if jexc != 0 { return 0; } NullRecordStore__sv_NULL_RECORD_STORE = jv; }
+    if true { let jv: i64 = NullRecordStore__new_0(); if jexc != 0 { return 0; } NullRecordStore__sv_NULL_RECORD_STORE = jr_rcSwap(NullRecordStore__sv_NULL_RECORD_STORE, jv); }
     return 0;
 }
 recursive fn NullRecordStore__initFields(this: i64) -> i64 {

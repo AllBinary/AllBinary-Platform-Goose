@@ -17,6 +17,7 @@
 
 // jclass MyCanvasEventSource extends Object
 // jfield MyCanvasEventSource command treeNode angle
+// jrefs MyCanvasEventSource command treeNode
 var MyCanvasEventSource__sinit: i64 = 0;
 recursive fn MyCanvasEventSource__clinit() -> i64 {
     if jexc != 0 { return 0; }

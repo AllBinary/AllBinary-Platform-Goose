@@ -17,10 +17,11 @@
 
 // jclass LifePickedUpLayerInterfaceFactory extends PickedUpLayerInterfaceFactory implements PickupProcessorInterface
 // jfield LifePickedUpLayerInterfaceFactory pool
+// jrefs LifePickedUpLayerInterfaceFactory pool
 var LifePickedUpLayerInterfaceFactory__sinit: i64 = 0;
 var LifePickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface: i64 = 0;
 recursive fn LifePickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface() -> i64 { LifePickedUpLayerInterfaceFactory__clinit(); return LifePickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface; }
-recursive fn LifePickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(v: i64) -> i64 { LifePickedUpLayerInterfaceFactory__clinit(); if jexc != 0 { return 0; } LifePickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = v; return v; }
+recursive fn LifePickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(v: i64) -> i64 { LifePickedUpLayerInterfaceFactory__clinit(); if jexc != 0 { return 0; } LifePickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = jr_rcSwap(LifePickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface, v); return v; }
 recursive fn LifePickedUpLayerInterfaceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LifePickedUpLayerInterfaceFactory__sinit == 2 { return jr_noClassDef("LifePickedUpLayerInterfaceFactory"); }
@@ -33,7 +34,7 @@ recursive fn LifePickedUpLayerInterfaceFactory__clinit() -> i64 {
 recursive fn LifePickedUpLayerInterfaceFactory__clinitBody() -> i64 {
     PickedUpLayerInterfaceFactory__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(); if jexc != 0 { return 0; } LifePickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = jv; }
+    if true { let jv: i64 = CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(); if jexc != 0 { return 0; } LifePickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = jr_rcSwap(LifePickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface, jv); }
     return 0;
 }
 recursive fn LifePickedUpLayerInterfaceFactory__initFields(this: i64) -> i64 {

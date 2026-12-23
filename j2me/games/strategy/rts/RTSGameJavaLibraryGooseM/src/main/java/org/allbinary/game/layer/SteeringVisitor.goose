@@ -17,6 +17,7 @@
 
 // jclass SteeringVisitor extends Visitor
 // jfield SteeringVisitor list
+// jrefs SteeringVisitor list
 var SteeringVisitor__sinit: i64 = 0;
 recursive fn SteeringVisitor__clinit() -> i64 {
     if jexc != 0 { return 0; }

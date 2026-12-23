@@ -37,7 +37,7 @@ recursive fn InputAutomationModuleServiceConsumer__initFields(this: i64) -> i64 
 recursive fn InputAutomationModuleServiceConsumer__init_1(this: i64, p_bundleContext: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_bundleContext: i64 = p_bundleContext;
-        InputAutomationServiceConsumer__init_3(this, jm_getName_0(jr_str("InputAutomationModuleServiceInterface")), l_bundleContext, InputAutomationModuleOSGIServiceVisitor__new_0());
+        InputAutomationServiceConsumer__init_3(this, jm_getName_0(jr_str("InputAutomationModuleServiceInterface")), l_bundleContext, jr_dropArg(InputAutomationModuleOSGIServiceVisitor__new_0()));
         if jexc != 0 { return 0; }
         InputAutomationModuleServiceConsumer__initFields(this);
         if jexc != 0 { return 0; }

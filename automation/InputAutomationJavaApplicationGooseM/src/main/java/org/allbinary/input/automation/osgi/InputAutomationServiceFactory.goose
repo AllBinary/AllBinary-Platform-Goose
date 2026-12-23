@@ -17,10 +17,11 @@
 
 // jclass InputAutomationServiceFactory extends Object implements ServiceFactory
 // jfield InputAutomationServiceFactory logUtil commonStrings
+// jrefs InputAutomationServiceFactory logUtil commonStrings
 var InputAutomationServiceFactory__sinit: i64 = 0;
 var InputAutomationServiceFactory__sv_inputAutomationServiceFactory: i64 = 0;
 recursive fn InputAutomationServiceFactory__sget_inputAutomationServiceFactory() -> i64 { InputAutomationServiceFactory__clinit(); return InputAutomationServiceFactory__sv_inputAutomationServiceFactory; }
-recursive fn InputAutomationServiceFactory__sset_inputAutomationServiceFactory(v: i64) -> i64 { InputAutomationServiceFactory__clinit(); if jexc != 0 { return 0; } InputAutomationServiceFactory__sv_inputAutomationServiceFactory = v; return v; }
+recursive fn InputAutomationServiceFactory__sset_inputAutomationServiceFactory(v: i64) -> i64 { InputAutomationServiceFactory__clinit(); if jexc != 0 { return 0; } InputAutomationServiceFactory__sv_inputAutomationServiceFactory = jr_rcSwap(InputAutomationServiceFactory__sv_inputAutomationServiceFactory, v); return v; }
 recursive fn InputAutomationServiceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InputAutomationServiceFactory__sinit == 2 { return jr_noClassDef("InputAutomationServiceFactory"); }
@@ -33,7 +34,7 @@ recursive fn InputAutomationServiceFactory__clinit() -> i64 {
 recursive fn InputAutomationServiceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = InputAutomationServiceFactory__new_0(); if jexc != 0 { return 0; } InputAutomationServiceFactory__sv_inputAutomationServiceFactory = jv; }
+    if true { let jv: i64 = InputAutomationServiceFactory__new_0(); if jexc != 0 { return 0; } InputAutomationServiceFactory__sv_inputAutomationServiceFactory = jr_rcSwap(InputAutomationServiceFactory__sv_inputAutomationServiceFactory, jv); }
     return 0;
 }
 recursive fn InputAutomationServiceFactory__initFields(this: i64) -> i64 {

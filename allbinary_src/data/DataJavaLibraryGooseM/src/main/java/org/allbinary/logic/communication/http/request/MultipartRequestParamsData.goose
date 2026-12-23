@@ -19,7 +19,7 @@
 var MultipartRequestParamsData__sinit: i64 = 0;
 var MultipartRequestParamsData__sv_HASHMAP: i64 = 0;
 recursive fn MultipartRequestParamsData__sget_HASHMAP() -> i64 { MultipartRequestParamsData__clinit(); return MultipartRequestParamsData__sv_HASHMAP; }
-recursive fn MultipartRequestParamsData__sset_HASHMAP(v: i64) -> i64 { MultipartRequestParamsData__clinit(); if jexc != 0 { return 0; } MultipartRequestParamsData__sv_HASHMAP = v; return v; }
+recursive fn MultipartRequestParamsData__sset_HASHMAP(v: i64) -> i64 { MultipartRequestParamsData__clinit(); if jexc != 0 { return 0; } MultipartRequestParamsData__sv_HASHMAP = jr_rcSwap(MultipartRequestParamsData__sv_HASHMAP, v); return v; }
 recursive fn MultipartRequestParamsData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if MultipartRequestParamsData__sinit == 2 { return jr_noClassDef("MultipartRequestParamsData"); }
@@ -32,7 +32,7 @@ recursive fn MultipartRequestParamsData__clinit() -> i64 {
 recursive fn MultipartRequestParamsData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    MultipartRequestParamsData__sv_HASHMAP = jr_str("MULTIPART_REQUEST_HASHMAP");
+    MultipartRequestParamsData__sv_HASHMAP = jr_rcSwap(MultipartRequestParamsData__sv_HASHMAP, jr_str("MULTIPART_REQUEST_HASHMAP"));
     return 0;
 }
 recursive fn MultipartRequestParamsData__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass DynamicRaceTracksPathPrinter extends RaceTracksPathPrinter
 // jfield DynamicRaceTracksPathPrinter logUtil
+// jrefs DynamicRaceTracksPathPrinter logUtil
 var DynamicRaceTracksPathPrinter__sinit: i64 = 0;
 recursive fn DynamicRaceTracksPathPrinter__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -70,7 +71,7 @@ recursive fn DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI(this: i64, p_
                 if jexc != 0 { break; }
                 var l_list: i64 = jm_createList_4__hOOOI(PathGenerator__s_getInstance_0(), l_geographicMapInterface, RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_pathFindingInfo, 10);
                 if jexc != 0 { break; }
-                jr_println(jr_concat(jr_str("Track "), jr_strOfLong(l_index)));
+                jr_printlnF(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Track "), l_index)));
                 if jexc != 0 { break; }
                 jm_printPaths_1__hO(this, l_list);
                 if jexc != 0 { break; }

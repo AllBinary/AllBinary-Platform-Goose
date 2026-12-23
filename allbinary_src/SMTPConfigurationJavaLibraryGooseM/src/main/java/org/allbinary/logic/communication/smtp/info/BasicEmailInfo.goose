@@ -17,6 +17,7 @@
 
 // jclass BasicEmailInfo extends Object
 // jfield BasicEmailInfo logUtil subject textBody emailServerConfigurationInterface
+// jrefs BasicEmailInfo logUtil subject textBody emailServerConfigurationInterface
 var BasicEmailInfo__sinit: i64 = 0;
 recursive fn BasicEmailInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }

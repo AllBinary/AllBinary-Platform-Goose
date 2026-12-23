@@ -17,6 +17,7 @@
 
 // jclass UserEmailEventsConfigurationView extends Object implements DomNodeInterface
 // jfield UserEmailEventsConfigurationView logUtil commonStrings userEmailEventsConfigurationInterface
+// jrefs UserEmailEventsConfigurationView logUtil commonStrings userEmailEventsConfigurationInterface
 var UserEmailEventsConfigurationView__sinit: i64 = 0;
 recursive fn UserEmailEventsConfigurationView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -108,7 +109,7 @@ recursive fn UserEmailEventsConfigurationView__m_getUserEmailEventsConfiguration
 recursive fn UserEmailEventsConfigurationView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
-        var l_userEmailConfigurationMapping: i64 = UserEmailEventsConfigurationMapping__new_1(UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this));
+        var l_userEmailConfigurationMapping: i64 = UserEmailEventsConfigurationMapping__new_1(UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this)); defer jr_free(l_userEmailConfigurationMapping);
         if jexc != 0 { return 0; }
         var l_node: i64 = jm_createElement_1__hS(l_document, UserEmailEventsConfigurationData__sget_NAME());
         if jexc != 0 { return 0; }
@@ -116,10 +117,10 @@ recursive fn UserEmailEventsConfigurationView__m_toXmlNode_1__pO(this: i64, p_do
         if jexc != 0 { return 0; }
         var l_set: i64 = jm_keySet_0(l_emailEventHashMap);
         if jexc != 0 { return 0; }
-        let jcond_N71731: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N71732: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71731) {
-            jm_putF_3__hSOS(UserEmailEventsConfigurationView__uget_logUtil(this), jr_concat(jr_str("Number Of Email Events Specified in file: "), jr_strOfLong(jm_size_0(l_set))), this, jgetf_CONSTRUCTOR(UserEmailEventsConfigurationView__uget_commonStrings(this)));
+        if jt(jcond_N71732) {
+            jm_putF_3__hSOS(UserEmailEventsConfigurationView__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Number Of Email Events Specified in file: "), jm_size_0(l_set)))), this, jgetf_CONSTRUCTOR(UserEmailEventsConfigurationView__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
         var l_eventNameArray: i64 = jm_toArray_0(l_set);
@@ -128,12 +129,12 @@ recursive fn UserEmailEventsConfigurationView__m_toXmlNode_1__pO(this: i64, p_do
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72008 = true;
+            var jfirst_N72010 = true;
             loop {
-                if !jfirst_N72008 {
+                if !jfirst_N72010 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72008 = false;
+                jfirst_N72010 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_eventName: i64 = jr_aget(l_eventNameArray, l_index);
             if jexc != 0 { break; }

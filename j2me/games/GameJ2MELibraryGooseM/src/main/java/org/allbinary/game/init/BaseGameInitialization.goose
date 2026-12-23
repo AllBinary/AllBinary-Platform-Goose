@@ -17,10 +17,11 @@
 
 // jclass BaseGameInitialization extends Object implements GameInitializationInterface
 // jfield BaseGameInitialization resourceInitializationArray portion initialized EARLY_RESOURCES GAME_RESOURCES EARLY_CHANGABLE_RESOURCES GAME_CHANGABLE_RESOURCES gameInitialized allLoaded
+// jrefs BaseGameInitialization resourceInitializationArray
 var BaseGameInitialization__sinit: i64 = 0;
 var BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION: i64 = 0;
 recursive fn BaseGameInitialization__sget_NULL_BASE_GAME_INITIALIZATION() -> i64 { BaseGameInitialization__clinit(); return BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION; }
-recursive fn BaseGameInitialization__sset_NULL_BASE_GAME_INITIALIZATION(v: i64) -> i64 { BaseGameInitialization__clinit(); if jexc != 0 { return 0; } BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION = v; return v; }
+recursive fn BaseGameInitialization__sset_NULL_BASE_GAME_INITIALIZATION(v: i64) -> i64 { BaseGameInitialization__clinit(); if jexc != 0 { return 0; } BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION = jr_rcSwap(BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION, v); return v; }
 recursive fn BaseGameInitialization__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BaseGameInitialization__sinit == 2 { return jr_noClassDef("BaseGameInitialization"); }
@@ -33,7 +34,7 @@ recursive fn BaseGameInitialization__clinit() -> i64 {
 recursive fn BaseGameInitialization__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BaseGameInitialization__new_2(jr_newArray(0), 0); if jexc != 0 { return 0; } BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION = jv; }
+    if true { let jv: i64 = BaseGameInitialization__new_2(jr_newArrayR(0), 0); if jexc != 0 { return 0; } BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION = jr_rcSwap(BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION, jv); }
     return 0;
 }
 recursive fn BaseGameInitialization__initFields(this: i64) -> i64 {

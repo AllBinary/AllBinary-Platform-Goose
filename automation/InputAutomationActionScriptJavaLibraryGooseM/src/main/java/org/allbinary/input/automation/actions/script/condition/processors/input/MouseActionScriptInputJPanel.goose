@@ -17,6 +17,7 @@
 
 // jclass MouseActionScriptInputJPanel extends JPanel
 // jfield MouseActionScriptInputJPanel logUtil commonStrings mouseActionScriptInputInterface button1JCheckBox button2JCheckBox inputAutomationTypeJComboBox inputTypeJLabel jLabel1 jLabel2 jLabel3 jLabel4 jLabel5 jLabel6 mouseActionJButton mouseActionJDialog mouseDelayJTextField mouseXJTextField mouseYJTextField okJButton titleJLabel
+// jrefs MouseActionScriptInputJPanel logUtil commonStrings mouseActionScriptInputInterface button1JCheckBox button2JCheckBox inputAutomationTypeJComboBox inputTypeJLabel jLabel1 jLabel2 jLabel3 jLabel4 jLabel5 jLabel6 mouseActionJButton mouseActionJDialog mouseDelayJTextField mouseXJTextField mouseYJTextField okJButton titleJLabel
 var MouseActionScriptInputJPanel__sinit: i64 = 0;
 recursive fn MouseActionScriptInputJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -46,7 +47,7 @@ recursive fn MouseActionScriptInputJPanel__init_1(this: i64, p_mouseActionScript
     if jexc != 0 { return 0; }
     MouseActionScriptInputJPanel__initFields(this);
     if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(MouseActionScriptInputJPanel__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jr_strOf(l_mouseActionScriptInputInterface)), this, jgetf_CONSTRUCTOR(MouseActionScriptInputJPanel__uget_commonStrings(this)));
+        jm_putF_3__hSOS(MouseActionScriptInputJPanel__uget_logUtil(this), jr_cbE(jr_cbO(jr_cbS(jr_cb(), jgetf_START(CommonLabels__s_getInstance_0())), l_mouseActionScriptInputInterface)), this, jgetf_CONSTRUCTOR(MouseActionScriptInputJPanel__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         jm_initComponents_0(this);
         if jexc != 0 { return 0; }
@@ -127,63 +128,63 @@ recursive fn MouseActionScriptInputJPanel__m_update_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setTime_1__hI(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this), jm_intValue_0(Integer__s_valueOfString_1(jm_getText_0(MouseActionScriptInputJPanel__uget_mouseDelayJTextField(this)))));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(MouseActionScriptInputJPanel__uget_logUtil(this), jr_concat(jr_str("Button State: "), jr_strOfLong(jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)))), this, jr_str("update"));
+        jm_putF_3__hSOS(MouseActionScriptInputJPanel__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Button State: "), jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this))))), this, jr_str("update"));
         if jexc != 0 { return 0; }
-        let jcond_N71783: i64 = jm_isSelected_0(MouseActionScriptInputJPanel__uget_button1JCheckBox(this));
+        let jcond_N71784: i64 = jm_isSelected_0(MouseActionScriptInputJPanel__uget_button1JCheckBox(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71783) {
-            let jcond_N72050: i64 = jb(((jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)) & InputEvent__sget_BUTTON1_MASK())) == 0);
+        if jt(jcond_N71784) {
+            let jcond_N72052: i64 = jb(((jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)) & InputEvent__sget_BUTTON1_MASK())) == 0);
             if jexc != 0 { return 0; }
-            if jt(jcond_N72050) {
+            if jt(jcond_N72052) {
                 jm_setButtonClicks_1__hI(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this), (jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)) | InputEvent__sget_BUTTON1_MASK()));
                 if jexc != 0 { return 0; }
-                jm_putF_3__hSOS(MouseActionScriptInputJPanel__uget_logUtil(this), jr_concat(jr_str("Button 1 Selected: "), jr_strOfLong(jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)))), this, jr_str("update"));
+                jm_putF_3__hSOS(MouseActionScriptInputJPanel__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Button 1 Selected: "), jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this))))), this, jr_str("update"));
                 if jexc != 0 { return 0; }
             }
         } else {
-            let jcond_N71814: i64 = jb(((jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)) & InputEvent__sget_BUTTON1_MASK())) != 0);
+            let jcond_N71815: i64 = jb(((jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)) & InputEvent__sget_BUTTON1_MASK())) != 0);
             if jexc != 0 { return 0; }
-            if jt(jcond_N71814) {
+            if jt(jcond_N71815) {
                 jm_setButtonClicks_1__hI(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this), (jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)) ^ InputEvent__sget_BUTTON1_MASK()));
                 if jexc != 0 { return 0; }
-                jm_putF_3__hSOS(MouseActionScriptInputJPanel__uget_logUtil(this), jr_concat(jr_str("Button 1 Deselected: "), jr_strOfLong(jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)))), this, jr_str("update"));
+                jm_putF_3__hSOS(MouseActionScriptInputJPanel__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Button 1 Deselected: "), jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this))))), this, jr_str("update"));
                 if jexc != 0 { return 0; }
             }
         }
-        let jcond_N72282: i64 = jm_isSelected_0(MouseActionScriptInputJPanel__uget_button2JCheckBox(this));
+        let jcond_N72285: i64 = jm_isSelected_0(MouseActionScriptInputJPanel__uget_button2JCheckBox(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72282) {
-            let jcond_N72549: i64 = jb(((jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)) & InputEvent__sget_BUTTON2_MASK())) == 0);
+        if jt(jcond_N72285) {
+            let jcond_N72553: i64 = jb(((jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)) & InputEvent__sget_BUTTON2_MASK())) == 0);
             if jexc != 0 { return 0; }
-            if jt(jcond_N72549) {
+            if jt(jcond_N72553) {
                 jm_setButtonClicks_1__hI(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this), (jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)) | InputEvent__sget_BUTTON2_MASK()));
                 if jexc != 0 { return 0; }
-                jm_putF_3__hSOS(MouseActionScriptInputJPanel__uget_logUtil(this), jr_concat(jr_str("Button 2 Selected: "), jr_strOfLong(jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)))), this, jr_str("update"));
+                jm_putF_3__hSOS(MouseActionScriptInputJPanel__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Button 2 Selected: "), jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this))))), this, jr_str("update"));
                 if jexc != 0 { return 0; }
             }
         } else {
-            let jcond_N72313: i64 = jb(((jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)) & InputEvent__sget_BUTTON2_MASK())) != 0);
+            let jcond_N72316: i64 = jb(((jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)) & InputEvent__sget_BUTTON2_MASK())) != 0);
             if jexc != 0 { return 0; }
-            if jt(jcond_N72313) {
+            if jt(jcond_N72316) {
                 jm_setButtonClicks_1__hI(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this), (jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)) ^ InputEvent__sget_BUTTON2_MASK()));
                 if jexc != 0 { return 0; }
-                jm_putF_3__hSOS(MouseActionScriptInputJPanel__uget_logUtil(this), jr_concat(jr_str("Button 2 Deselected: "), jr_strOfLong(jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)))), this, jr_str("update"));
+                jm_putF_3__hSOS(MouseActionScriptInputJPanel__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Button 2 Deselected: "), jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this))))), this, jr_str("update"));
                 if jexc != 0 { return 0; }
             }
         }
         var l_mouseXString: i64 = jm_getText_0(MouseActionScriptInputJPanel__uget_mouseXJTextField(this));
         if jexc != 0 { return 0; }
-        let jcond_N72835: i64 = jb(jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_mouseXString))) && jt(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), l_mouseXString)));
+        let jcond_N72840: i64 = jb(jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_mouseXString))) && jt(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), l_mouseXString)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72835) {
+        if jt(jcond_N72840) {
             jsetf_x(jm_getPoint_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)), Integer__s_parseInt_1__hS(l_mouseXString));
             if jexc != 0 { return 0; }
         }
         var l_mouseYString: i64 = jm_getText_0(MouseActionScriptInputJPanel__uget_mouseYJTextField(this));
         if jexc != 0 { return 0; }
-        let jcond_N73068: i64 = jb(jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_mouseYString))) && jt(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), l_mouseYString)));
+        let jcond_N73073: i64 = jb(jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_mouseYString))) && jt(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), l_mouseYString)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73068) {
+        if jt(jcond_N73073) {
             jsetf_y(jm_getPoint_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)), Integer__s_parseInt_1__hS(l_mouseYString));
             if jexc != 0 { return 0; }
         }
@@ -338,6 +339,7 @@ recursive fn MouseActionScriptInputJPanel__m_mouseActionJButtonActionPerformed_1
 
 // jclass MouseActionScriptInputJPanel_1 extends ActionListener
 // jfield MouseActionScriptInputJPanel_1 jouter
+// jrefs MouseActionScriptInputJPanel_1 jouter
 // jouter MouseActionScriptInputJPanel_1 MouseActionScriptInputJPanel
 fn MouseActionScriptInputJPanel_1__clinit() -> i64 { return 0; }
 recursive fn MouseActionScriptInputJPanel_1__initFields(this: i64) -> i64 {
@@ -363,6 +365,7 @@ recursive fn MouseActionScriptInputJPanel_1__m_actionPerformed_1__pO(this: i64, 
 
 // jclass MouseActionScriptInputJPanel_2 extends ActionListener
 // jfield MouseActionScriptInputJPanel_2 jouter
+// jrefs MouseActionScriptInputJPanel_2 jouter
 // jouter MouseActionScriptInputJPanel_2 MouseActionScriptInputJPanel
 fn MouseActionScriptInputJPanel_2__clinit() -> i64 { return 0; }
 recursive fn MouseActionScriptInputJPanel_2__initFields(this: i64) -> i64 {
@@ -388,6 +391,7 @@ recursive fn MouseActionScriptInputJPanel_2__m_actionPerformed_1__pO(this: i64, 
 
 // jclass MouseActionScriptInputJPanel_3 extends ActionListener
 // jfield MouseActionScriptInputJPanel_3 jouter
+// jrefs MouseActionScriptInputJPanel_3 jouter
 // jouter MouseActionScriptInputJPanel_3 MouseActionScriptInputJPanel
 fn MouseActionScriptInputJPanel_3__clinit() -> i64 { return 0; }
 recursive fn MouseActionScriptInputJPanel_3__initFields(this: i64) -> i64 {

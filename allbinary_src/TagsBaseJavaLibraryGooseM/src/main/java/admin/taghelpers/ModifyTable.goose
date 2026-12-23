@@ -17,6 +17,7 @@
 
 // jclass ModifyTable extends Object implements ModifyTableInterface
 // jfield ModifyTable commonStrings tagStrings
+// jrefs ModifyTable commonStrings tagStrings
 var ModifyTable__sinit: i64 = 0;
 recursive fn ModifyTable__clinit() -> i64 {
     if jexc != 0 { return 0; }

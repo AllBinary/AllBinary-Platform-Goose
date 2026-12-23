@@ -17,6 +17,7 @@
 
 // jclass JListSwingWorker extends SwingWorker
 // jfield JListSwingWorker jList listModel
+// jrefs JListSwingWorker jList listModel
 var JListSwingWorker__sinit: i64 = 0;
 recursive fn JListSwingWorker__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -19,7 +19,7 @@
 var PrintLicenseInitInfo__sinit: i64 = 0;
 var PrintLicenseInitInfo__sv_PATH: i64 = 0;
 recursive fn PrintLicenseInitInfo__sget_PATH() -> i64 { PrintLicenseInitInfo__clinit(); return PrintLicenseInitInfo__sv_PATH; }
-recursive fn PrintLicenseInitInfo__sset_PATH(v: i64) -> i64 { PrintLicenseInitInfo__clinit(); if jexc != 0 { return 0; } PrintLicenseInitInfo__sv_PATH = v; return v; }
+recursive fn PrintLicenseInitInfo__sset_PATH(v: i64) -> i64 { PrintLicenseInitInfo__clinit(); if jexc != 0 { return 0; } PrintLicenseInitInfo__sv_PATH = jr_rcSwap(PrintLicenseInitInfo__sv_PATH, v); return v; }
 recursive fn PrintLicenseInitInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PrintLicenseInitInfo__sinit == 2 { return jr_noClassDef("PrintLicenseInitInfo"); }
@@ -32,7 +32,7 @@ recursive fn PrintLicenseInitInfo__clinit() -> i64 {
 recursive fn PrintLicenseInitInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    PrintLicenseInitInfo__sv_PATH = jr_str("G:\\mnt\\bc\\mydev\\work\\allbinary_src\\licensing\\data\\");
+    PrintLicenseInitInfo__sv_PATH = jr_rcSwap(PrintLicenseInitInfo__sv_PATH, jr_str("G:\\mnt\\bc\\mydev\\work\\allbinary_src\\licensing\\data\\"));
     return 0;
 }
 recursive fn PrintLicenseInitInfo__initFields(this: i64) -> i64 {
@@ -45,7 +45,7 @@ recursive fn PrintLicenseInitInfo__init_1(this: i64, p_options: i64) -> i64 {
     if jexc != 0 { return 0; }
     PrintLicenseInitInfo__initFields(this);
     if jexc != 0 { return 0; }
-        jm_setFilePath_1__hS(LicenseInitInfoUtil__s_getInstance_0(), jr_concat(PrintLicenseInitInfo__sget_PATH(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())));
+        jm_setFilePath_1__hS(LicenseInitInfoUtil__s_getInstance_0(), jr_cbE(jr_cbS(jr_cbS(jr_cb(), PrintLicenseInitInfo__sget_PATH()), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()))));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -66,7 +66,7 @@ recursive fn PrintLicenseInitInfo__m_getLicenseInitInfo_0(this: i64) -> i64 {
         if jt(jcond_N68237) {
             return jm_read_0(l_licenseInitInfoUtil);
         } else {
-            jr_println(jr_concat(jr_str("No Licence File at: "), jm_getFilePath_0(l_licenseInitInfoUtil)));
+            jr_printlnF(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "No Licence File at: "), jm_getFilePath_0(l_licenseInitInfoUtil))));
             if jexc != 0 { return 0; }
             return LicenseInitInfo__new_0();
         }
@@ -77,7 +77,7 @@ recursive fn PrintLicenseInitInfo__m_printInitInfo_0(this: i64) -> i64 {
         loop {
             var l_licenseInitInfo: i64 = jm_getLicenseInitInfo_0(this);
             if jexc != 0 { break; }
-            jr_println(jr_concat(jr_str("License ID: "), jm_getLicenseId_0(l_licenseInitInfo)));
+            jr_printlnF(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "License ID: "), jm_getLicenseId_0(l_licenseInitInfo))));
             if jexc != 0 { break; }
             var l_list: i64 = jm_getServerList_0(l_licenseInitInfo);
             if jexc != 0 { break; }
@@ -92,7 +92,7 @@ recursive fn PrintLicenseInitInfo__m_printInitInfo_0(this: i64) -> i64 {
                     }
                     jfirst_N68692 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                jr_println(jr_concat(jr_str("Lic Serv: "), jr_strOf(jm_get_1__hI(l_list, l_index))));
+                jr_printlnF(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Lic Serv: "), jm_get_1__hI(l_list, l_index))));
                 if jexc != 0 { break; }
                 }
             }
@@ -102,7 +102,7 @@ recursive fn PrintLicenseInitInfo__m_printInitInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jr_print(jr_concat(jr_str("Error: "), jr_strOf(l_e)));
+            jr_printF(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Error: "), l_e)));
             if jexc != 0 { return 0; }
             jm_printStackTrace_0(l_e);
             if jexc != 0 { return 0; }
@@ -114,9 +114,9 @@ recursive fn PrintLicenseInitInfo__s_main_1__pA(p_args: i64) -> i64 {
     PrintLicenseInitInfo__clinit();
     if jexc != 0 { return 0; }
     var l_args: i64 = p_args;
-        var l_initInfo: i64 = PrintLicenseInitInfo__new_1(l_args);
+        var l_initInfo: i64 = PrintLicenseInitInfo__new_1(l_args); var jown_initInfo: bool = true; defer jr_freeIf(l_initInfo, jown_initInfo);
         if jexc != 0 { return 0; }
-        jm_printInitInfo_0(l_initInfo);
+        jown_initInfo = false; jm_printInitInfo_0(l_initInfo);
         if jexc != 0 { return 0; }
     return 0;
 }

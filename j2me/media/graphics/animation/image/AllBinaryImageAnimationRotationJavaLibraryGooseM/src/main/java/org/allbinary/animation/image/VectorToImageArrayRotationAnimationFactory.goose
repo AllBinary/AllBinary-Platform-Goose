@@ -17,6 +17,7 @@
 
 // jclass VectorToImageArrayRotationAnimationFactory extends BaseImageAnimationFactory
 // jfield VectorToImageArrayRotationAnimationFactory imageArray angleIncrement
+// jrefs VectorToImageArrayRotationAnimationFactory imageArray
 var VectorToImageArrayRotationAnimationFactory__sinit: i64 = 0;
 recursive fn VectorToImageArrayRotationAnimationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -74,7 +75,7 @@ recursive fn VectorToImageArrayRotationAnimationFactory__m_getInstance_1__pI(thi
         let jcond_N74089: i64 = jb(jt(jb(jgetf_dx(VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)) || jt(jb(jgetf_dy(VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)));
         if jexc != 0 { return 0; }
         if jt(jcond_N74089) {
-            return AdjustedImageArrayRotationAnimation__new_6(VectorToImageArrayRotationAnimationFactory__uget_imageArray(this), AngleInfo__s_getInstance_1__hI(jr_i16(jm_getAngleIncrement_0(this))), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(VectorToImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this)));
+            return AdjustedImageArrayRotationAnimation__new_6(VectorToImageArrayRotationAnimationFactory__uget_imageArray(this), jr_dropArg(AngleInfo__s_getInstance_1__hI(jr_i16(jm_getAngleIncrement_0(this)))), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(VectorToImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this)));
         } else {
             return AdjustedImageArrayRotationAnimation__s_createAnimation_4__hAOIO(VectorToImageArrayRotationAnimationFactory__uget_imageArray(this), AngleInfo__s_getInstance_1__hI(jr_i16(VectorToImageArrayRotationAnimationFactory__uget_angleIncrement(this))), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(VectorToImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this)));
         }

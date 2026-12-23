@@ -17,6 +17,7 @@
 
 // jclass BasicHighScoresFactory extends HighScoresBase
 // jfield BasicHighScoresFactory logUtil abeClientInformation softwareInformation highScoresArray TOP SCORES PERSONAL_HIGH_SCORES WORLD_TOP_SCORES FETCH
+// jrefs BasicHighScoresFactory logUtil abeClientInformation softwareInformation highScoresArray TOP SCORES PERSONAL_HIGH_SCORES WORLD_TOP_SCORES FETCH
 var BasicHighScoresFactory__sinit: i64 = 0;
 recursive fn BasicHighScoresFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -35,7 +36,7 @@ recursive fn BasicHighScoresFactory__clinitBody() -> i64 {
 recursive fn BasicHighScoresFactory__initFields(this: i64) -> i64 {
     BasicHighScoresFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
-    BasicHighScoresFactory__uset_highScoresArray(this, jr_newArray(2));
+    BasicHighScoresFactory__uset_highScoresArray(this, jr_newArrayR(2));
     if jexc != 0 { return 0; }
     BasicHighScoresFactory__uset_TOP(this, jr_str("Top"));
     BasicHighScoresFactory__uset_SCORES(this, jr_str("Scores"));
@@ -101,6 +102,7 @@ recursive fn BasicHighScoresFactory__s_loaded_1__pI(p_index2: i64) -> i64 {
 
 // jclass BasicHighScoresFactory_1 extends ARunnable
 // jfield BasicHighScoresFactory_1 jouter c_gameInfo c_preload c_highScoresResultsListener
+// jrefs BasicHighScoresFactory_1 jouter
 // jouter BasicHighScoresFactory_1 BasicHighScoresFactory
 fn BasicHighScoresFactory_1__clinit() -> i64 { return 0; }
 recursive fn BasicHighScoresFactory_1__initFields(this: i64) -> i64 {

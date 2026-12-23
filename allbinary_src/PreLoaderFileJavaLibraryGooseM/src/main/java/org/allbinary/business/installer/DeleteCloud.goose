@@ -17,6 +17,7 @@
 
 // jclass DeleteCloud extends Object
 // jfield DeleteCloud logUtil
+// jrefs DeleteCloud logUtil
 var DeleteCloud__sinit: i64 = 0;
 recursive fn DeleteCloud__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -62,13 +63,13 @@ recursive fn DeleteCloud__m_delete_3__pSII(this: i64, p_prePath: i64, p_current:
             let jcond_N69311: i64 = jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_str("com.vobject.appengine.java.io"));
             if jexc != 0 { break; }
             if jt(jcond_N69311) {
-                var l_stringBuffer: i64 = StringMaker__new_0();
+                var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, l_prePath);
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_prePath);
                 if jexc != 0 { break; }
-                var l_path: i64 = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+                jown_stringBuffer = false; var l_path: i64 = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
                 if jexc != 0 { break; }
                 var l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO(l_path);
                 if jexc != 0 { break; }
@@ -76,15 +77,15 @@ recursive fn DeleteCloud__m_delete_3__pSII(this: i64, p_prePath: i64, p_current:
                 if jexc != 0 { break; }
                 var l_size: i64 = jm_size_0(l_fileBasicArrayList);
                 if jexc != 0 { break; }
-                jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+                jown_stringBuffer = false; jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jr_str("Searched: "));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Searched: "));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jm_toFileSystemString_0(l_path));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toFileSystemString_0(l_path));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jr_str(" BasicArrayList: "));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" BasicArrayList: "));
                 if jexc != 0 { break; }
-                jm_appendint_1__hI(l_stringBuffer, l_size);
+                jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_size);
                 if jexc != 0 { break; }
                 var l_portion: i64 = ji(jidiv(l_size, l_total) + 1);
                 if jexc != 0 { break; }
@@ -93,32 +94,32 @@ recursive fn DeleteCloud__m_delete_3__pSII(this: i64, p_prePath: i64, p_current:
                 if jt(jb(l_end > l_size)) {
                     l_end = l_size;
                 }
-                jm_append_1__hS(l_stringBuffer, jr_str(" Section: "));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" Section: "));
                 if jexc != 0 { break; }
-                jm_appendint_1__hI(l_stringBuffer, l_start);
+                jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_start);
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jr_str(" - "));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" - "));
                 if jexc != 0 { break; }
-                jm_appendint_1__hI(l_stringBuffer, l_end);
+                jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_end);
                 if jexc != 0 { break; }
-                jm_putF_3__hSOS(DeleteCloud__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("initialize()"));
+                jown_stringBuffer = false; jm_putF_3__hSOS(DeleteCloud__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("initialize()"));
                 if jexc != 0 { break; }
                 var l_nextFile: i64 = 0;
                 if true {
                     var l_index: i64 = l_start;
-                    var jfirst_N70428 = true;
+                    var jfirst_N70443 = true;
                     loop {
-                        if !jfirst_N70428 {
+                        if !jfirst_N70443 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N70428 = false;
+                        jfirst_N70443 = false;
                         if !jt(jb(l_index < l_end)) { break; }
                     jasg(l_nextFile, jm_get_1__hI(l_fileBasicArrayList, l_index));
                     if jexc != 0 { break; }
                     loop {
-                        let jcond_N70509: i64 = jb(jm_indexOf_1__hS__xString(jm_getPath_0(l_nextFile), jgetf_FILE(FileUploadData__s_getInstance_0())) < 0);
+                        let jcond_N70524: i64 = jb(jm_indexOf_1__hS__xString(jm_getPath_0(l_nextFile), jgetf_FILE(FileUploadData__s_getInstance_0())) < 0);
                         if jexc != 0 { break; }
-                        if jt(jcond_N70509) {
+                        if jt(jcond_N70524) {
                             jm_delete_0(l_nextFile);
                             if jexc != 0 { break; }
                         }
@@ -126,7 +127,7 @@ recursive fn DeleteCloud__m_delete_3__pSII(this: i64, p_prePath: i64, p_current:
                     }
                     if jexc != 0 && (jr_catch(jcid_Exception)) {
                         var l_e: i64 = jexc;
-                        jexc = 0;
+                        jexc = 0; defer jr_freeCaught(l_e, true);
                     }
                     if jexc != 0 { break; }
                     }

@@ -17,6 +17,7 @@
 
 // jclass GlobalsValidation extends Validation implements DomNodeInterface
 // jfield GlobalsValidation logUtil storeFrontInterface
+// jrefs GlobalsValidation logUtil storeFrontInterface
 var GlobalsValidation__sinit: i64 = 0;
 recursive fn GlobalsValidation__clinit() -> i64 {
     if jexc != 0 { return 0; }

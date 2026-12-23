@@ -17,6 +17,7 @@
 
 // jclass ColorChooser extends JPanel
 // jfield ColorChooser jColorChooser1
+// jrefs ColorChooser jColorChooser1
 var ColorChooser__sinit: i64 = 0;
 recursive fn ColorChooser__clinit() -> i64 {
     if jexc != 0 { return 0; }

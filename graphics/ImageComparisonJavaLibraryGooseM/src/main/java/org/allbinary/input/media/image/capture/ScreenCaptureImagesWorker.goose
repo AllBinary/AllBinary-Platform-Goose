@@ -17,6 +17,7 @@
 
 // jclass ScreenCaptureImagesWorker extends BasicEventHandler implements CaptureWorkerInterface
 // jfield ScreenCaptureImagesWorker logUtil commonStrings running screenScavangerRobot
+// jrefs ScreenCaptureImagesWorker logUtil commonStrings screenScavangerRobot
 var ScreenCaptureImagesWorker__sinit: i64 = 0;
 var ScreenCaptureImagesWorker__sv_index: i64 = 0;
 recursive fn ScreenCaptureImagesWorker__sget_index() -> i64 { ScreenCaptureImagesWorker__clinit(); return ScreenCaptureImagesWorker__sv_index; }
@@ -88,7 +89,7 @@ recursive fn ScreenCaptureImagesWorker__m_run_0(this: i64) -> i64 {
             var l_timeHelper: i64 = TimeDelayHelper__new_1(1000);
             if jexc != 0 { break; }
             loop {
-                let jcond_N71114: i64 = ScreenCaptureImagesWorker__u_isRunning_0(this); if jexc != 0 || !jt(jcond_N71114) { break; }
+                let jcond_N71118: i64 = ScreenCaptureImagesWorker__u_isRunning_0(this); if jexc != 0 || !jt(jcond_N71118) { break; }
                 jm_setStartTimeTNT_0(l_timeHelper);
                 if jexc != 0 { break; }
                 var l_bufferedImage: i64 = jr_aget(jm_getScreenAsBufferedImages_0(ScreenCaptureImagesWorker__uget_screenScavangerRobot(this)), 0);
@@ -97,13 +98,13 @@ recursive fn ScreenCaptureImagesWorker__m_run_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 ScreenCaptureImagesWorker__sset_index(jladd(ScreenCaptureImagesWorker__sget_index(), 1));
                 if jexc != 0 { break; }
-                jm_add_1__hO(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame));
+                jm_add_1__hO(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), jr_dropArg(BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame)));
                 if jexc != 0 { break; }
-                var l_capturedImageEvent: i64 = CapturedImageWorkerResultsEvent__new_3(this, l_frame, l_bufferedImage);
+                var l_capturedImageEvent: i64 = CapturedImageWorkerResultsEvent__new_3(this, l_frame, l_bufferedImage); var jown_capturedImageEvent: bool = true; defer jr_freeIf(l_capturedImageEvent, jown_capturedImageEvent);
                 if jexc != 0 { break; }
-                ScreenCaptureImagesWorker__u_fireEvent_1__hO(this, l_capturedImageEvent);
+                jown_capturedImageEvent = false; ScreenCaptureImagesWorker__u_fireEvent_1__hO(this, l_capturedImageEvent);
                 if jexc != 0 { break; }
-                jm_putF_3__hSOS(ScreenCaptureImagesWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this)));
+                jm_putF_3__hSOS(ScreenCaptureImagesWorker__uget_logUtil(this), jr_cbE(jr_cbL(jr_cbS(jr_cb(), jgetf_ELAPSED(CommonLabels__s_getInstance_0())), jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this)));
                 if jexc != 0 { break; }
                 jm_setRunning_1__hZ(this, 0);
                 if jexc != 0 { break; }

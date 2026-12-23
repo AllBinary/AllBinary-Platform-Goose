@@ -17,10 +17,11 @@
 
 // jclass TrackingEventCircularStaticPool extends Object
 // jfield TrackingEventCircularStaticPool EVENT_POOL
+// jrefs TrackingEventCircularStaticPool EVENT_POOL
 var TrackingEventCircularStaticPool__sinit: i64 = 0;
 var TrackingEventCircularStaticPool__sv_instance: i64 = 0;
 recursive fn TrackingEventCircularStaticPool__sget_instance() -> i64 { TrackingEventCircularStaticPool__clinit(); return TrackingEventCircularStaticPool__sv_instance; }
-recursive fn TrackingEventCircularStaticPool__sset_instance(v: i64) -> i64 { TrackingEventCircularStaticPool__clinit(); if jexc != 0 { return 0; } TrackingEventCircularStaticPool__sv_instance = v; return v; }
+recursive fn TrackingEventCircularStaticPool__sset_instance(v: i64) -> i64 { TrackingEventCircularStaticPool__clinit(); if jexc != 0 { return 0; } TrackingEventCircularStaticPool__sv_instance = jr_rcSwap(TrackingEventCircularStaticPool__sv_instance, v); return v; }
 recursive fn TrackingEventCircularStaticPool__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TrackingEventCircularStaticPool__sinit == 2 { return jr_noClassDef("TrackingEventCircularStaticPool"); }
@@ -33,7 +34,7 @@ recursive fn TrackingEventCircularStaticPool__clinit() -> i64 {
 recursive fn TrackingEventCircularStaticPool__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = TrackingEventCircularStaticPool__new_0(); if jexc != 0 { return 0; } TrackingEventCircularStaticPool__sv_instance = jv; }
+    if true { let jv: i64 = TrackingEventCircularStaticPool__new_0(); if jexc != 0 { return 0; } TrackingEventCircularStaticPool__sv_instance = jr_rcSwap(TrackingEventCircularStaticPool__sv_instance, jv); }
     return 0;
 }
 recursive fn TrackingEventCircularStaticPool__initFields(this: i64) -> i64 {
@@ -63,7 +64,7 @@ recursive fn TrackingEventCircularStaticPool__s_getInstance_0() -> i64 {
 }
 recursive fn TrackingEventCircularStaticPool__m_init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0());
+        jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), jr_dropArg(TrackingEventFactory__new_0()));
         if jexc != 0 { return 0; }
     return 0;
 }

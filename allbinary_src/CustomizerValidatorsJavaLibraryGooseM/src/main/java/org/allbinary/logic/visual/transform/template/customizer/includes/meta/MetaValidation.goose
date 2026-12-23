@@ -17,6 +17,7 @@
 
 // jclass MetaValidation extends Validation implements DomNodeInterface
 // jfield MetaValidation logUtil label name httpEquiv content
+// jrefs MetaValidation logUtil label name httpEquiv content
 var MetaValidation__sinit: i64 = 0;
 recursive fn MetaValidation__clinit() -> i64 {
     if jexc != 0 { return 0; }

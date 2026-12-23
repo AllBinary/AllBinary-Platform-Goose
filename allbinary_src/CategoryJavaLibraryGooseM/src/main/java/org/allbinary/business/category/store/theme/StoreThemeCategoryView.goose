@@ -60,18 +60,18 @@ recursive fn StoreThemeCategoryView__m_toXmlNode_1__pO(this: i64, p_document: i6
         if jexc != 0 { return 0; }
         var l_themeValidationArray: i64 = jm_toArray_0(jm_getThemes_0(l_storeThemeCategoryInterface));
         if jexc != 0 { return 0; }
-        Arrays__s_sort_2__hAO(l_themeValidationArray, ThemeComparator__new_0());
+        Arrays__s_sort_2__hAO(l_themeValidationArray, jr_dropArg(ThemeComparator__new_0()));
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_themeValidationArray);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69918 = true;
+            var jfirst_N69919 = true;
             loop {
-                if !jfirst_N69918 {
+                if !jfirst_N69919 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69918 = false;
+                jfirst_N69919 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_themeValidation: i64 = jr_aget(l_themeValidationArray, l_index);
             if jexc != 0 { break; }

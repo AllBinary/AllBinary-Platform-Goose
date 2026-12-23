@@ -17,10 +17,11 @@
 
 // jclass GeographicMapCellHistory extends Object implements UpdateMyFontInterface
 // jfield GeographicMapCellHistory logUtil booleanFactory list visitedList MISSED_INFO animation myFontProcessor totalVisited halfWidth fontHeight RED
+// jrefs GeographicMapCellHistory logUtil booleanFactory list visitedList MISSED_INFO animation myFontProcessor
 var GeographicMapCellHistory__sinit: i64 = 0;
 var GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY: i64 = 0;
 recursive fn GeographicMapCellHistory__sget_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY() -> i64 { GeographicMapCellHistory__clinit(); return GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY; }
-recursive fn GeographicMapCellHistory__sset_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY(v: i64) -> i64 { GeographicMapCellHistory__clinit(); if jexc != 0 { return 0; } GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = v; return v; }
+recursive fn GeographicMapCellHistory__sset_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY(v: i64) -> i64 { GeographicMapCellHistory__clinit(); if jexc != 0 { return 0; } GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = jr_rcSwap(GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY, v); return v; }
 recursive fn GeographicMapCellHistory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GeographicMapCellHistory__sinit == 2 { return jr_noClassDef("GeographicMapCellHistory"); }
@@ -33,7 +34,7 @@ recursive fn GeographicMapCellHistory__clinit() -> i64 {
 recursive fn GeographicMapCellHistory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jr_newArray(0); if jexc != 0 { return 0; } GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = jv; }
+    if true { let jv: i64 = jr_newArrayR(0); if jexc != 0 { return 0; } GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = jr_rcSwap(GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY, jv); }
     return 0;
 }
 recursive fn GeographicMapCellHistory__initFields(this: i64) -> i64 {

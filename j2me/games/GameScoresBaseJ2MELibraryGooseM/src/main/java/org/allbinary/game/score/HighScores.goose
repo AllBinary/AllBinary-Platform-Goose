@@ -17,6 +17,7 @@
 
 // jclass HighScores extends Object implements HighScoresInterface
 // jfield HighScores orderedHighScoresList name heading columnOneHeading columnTwoHeading
+// jrefs HighScores orderedHighScoresList name heading columnOneHeading columnTwoHeading
 var HighScores__sinit: i64 = 0;
 recursive fn HighScores__clinit() -> i64 {
     if jexc != 0 { return 0; }

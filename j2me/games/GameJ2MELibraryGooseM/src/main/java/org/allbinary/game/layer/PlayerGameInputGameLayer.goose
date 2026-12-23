@@ -17,6 +17,7 @@
 
 // jclass PlayerGameInputGameLayer extends AllBinaryGameLayer implements PlayerGameInputCompositeInterface
 // jfield PlayerGameInputGameLayer playerGameInput
+// jrefs PlayerGameInputGameLayer playerGameInput
 var PlayerGameInputGameLayer__sinit: i64 = 0;
 recursive fn PlayerGameInputGameLayer__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -38,11 +39,11 @@ recursive fn PlayerGameInputGameLayer__initFields(this: i64) -> i64 {
 recursive fn PlayerGameInputGameLayer__init_1(this: i64, p_playerInputId: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_playerInputId: i64 = p_playerInputId;
-        AllBinaryGameLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), StaticViewPosition__new_3(0, 0, 0));
+        AllBinaryGameLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), jr_dropArg(StaticViewPosition__new_3(0, 0, 0)));
         if jexc != 0 { return 0; }
         PlayerGameInputGameLayer__initFields(this);
         if jexc != 0 { return 0; }
-        PlayerGameInputGameLayer__uset_playerGameInput(this, PlayerGameInput__new_3(jm_getGameKeyEventList_0(this), BasicArrayListD__new_0(), l_playerInputId));
+        PlayerGameInputGameLayer__uset_playerGameInput(this, PlayerGameInput__new_3(jm_getGameKeyEventList_0(this), jr_dropArg(BasicArrayListD__new_0()), l_playerInputId));
         if jexc != 0 { return 0; }
         var l_canvasStrings: i64 = CanvasStrings__s_getInstance_0();
         if jexc != 0 { return 0; }

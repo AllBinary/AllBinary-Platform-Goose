@@ -17,6 +17,7 @@
 
 // jclass PaymentGatewaysView extends HttpStoreComponentView implements DomNodeInterface
 // jfield PaymentGatewaysView logUtil paymentGatewayVector
+// jrefs PaymentGatewaysView logUtil paymentGatewayVector
 var PaymentGatewaysView__sinit: i64 = 0;
 recursive fn PaymentGatewaysView__clinit() -> i64 {
     if jexc != 0 { return 0; }

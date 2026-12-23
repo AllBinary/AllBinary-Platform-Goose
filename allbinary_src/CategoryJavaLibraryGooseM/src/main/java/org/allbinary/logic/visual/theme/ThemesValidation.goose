@@ -17,6 +17,7 @@
 
 // jclass ThemesValidation extends Validation implements DomNodeInterface
 // jfield ThemesValidation themeVector
+// jrefs ThemesValidation themeVector
 var ThemesValidation__sinit: i64 = 0;
 recursive fn ThemesValidation__clinit() -> i64 {
     if jexc != 0 { return 0; }

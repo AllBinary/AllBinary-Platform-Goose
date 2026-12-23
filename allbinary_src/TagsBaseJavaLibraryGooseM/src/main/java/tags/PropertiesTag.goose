@@ -17,6 +17,7 @@
 
 // jclass PropertiesTag extends CommandTag
 // jfield PropertiesTag logUtil propertiesHashMap
+// jrefs PropertiesTag logUtil propertiesHashMap
 var PropertiesTag__sinit: i64 = 0;
 recursive fn PropertiesTag__clinit() -> i64 {
     if jexc != 0 { return 0; }

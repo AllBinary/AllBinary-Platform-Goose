@@ -17,6 +17,7 @@
 
 // jclass XmlOptionItemsHelperFactory extends TagHelperFactory
 // jfield XmlOptionItemsHelperFactory logUtil
+// jrefs XmlOptionItemsHelperFactory logUtil
 var XmlOptionItemsHelperFactory__sinit: i64 = 0;
 recursive fn XmlOptionItemsHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

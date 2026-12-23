@@ -17,6 +17,7 @@
 
 // jclass HighScoreCommandsBaseFactory extends Object
 // jfield HighScoreCommandsBaseFactory logUtil HIGH_SCORE_COMMANDS
+// jrefs HighScoreCommandsBaseFactory logUtil HIGH_SCORE_COMMANDS
 var HighScoreCommandsBaseFactory__sinit: i64 = 0;
 recursive fn HighScoreCommandsBaseFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

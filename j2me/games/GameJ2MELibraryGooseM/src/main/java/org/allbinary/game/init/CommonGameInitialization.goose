@@ -17,6 +17,7 @@
 
 // jclass CommonGameInitialization extends BaseGameInitialization
 // jfield CommonGameInitialization commonStrings
+// jrefs CommonGameInitialization commonStrings
 var CommonGameInitialization__sinit: i64 = 0;
 recursive fn CommonGameInitialization__clinit() -> i64 {
     if jexc != 0 { return 0; }

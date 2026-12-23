@@ -17,6 +17,7 @@
 
 // jclass RTSLayerInfoPaintable extends InitUpdatePaintable
 // jfield RTSLayerInfoPaintable initUpdatePaintable
+// jrefs RTSLayerInfoPaintable initUpdatePaintable
 var RTSLayerInfoPaintable__sinit: i64 = 0;
 recursive fn RTSLayerInfoPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

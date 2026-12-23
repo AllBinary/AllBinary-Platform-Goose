@@ -17,10 +17,11 @@
 
 // jclass FileExtensionData extends Object
 // jfield FileExtensionData DOT_JAVA_SOURCE JAVA_SOURCE
+// jrefs FileExtensionData DOT_JAVA_SOURCE JAVA_SOURCE
 var FileExtensionData__sinit: i64 = 0;
 var FileExtensionData__sv_instance: i64 = 0;
 recursive fn FileExtensionData__sget_instance() -> i64 { FileExtensionData__clinit(); return FileExtensionData__sv_instance; }
-recursive fn FileExtensionData__sset_instance(v: i64) -> i64 { FileExtensionData__clinit(); if jexc != 0 { return 0; } FileExtensionData__sv_instance = v; return v; }
+recursive fn FileExtensionData__sset_instance(v: i64) -> i64 { FileExtensionData__clinit(); if jexc != 0 { return 0; } FileExtensionData__sv_instance = jr_rcSwap(FileExtensionData__sv_instance, v); return v; }
 recursive fn FileExtensionData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if FileExtensionData__sinit == 2 { return jr_noClassDef("FileExtensionData"); }
@@ -33,7 +34,7 @@ recursive fn FileExtensionData__clinit() -> i64 {
 recursive fn FileExtensionData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = FileExtensionData__new_0(); if jexc != 0 { return 0; } FileExtensionData__sv_instance = jv; }
+    if true { let jv: i64 = FileExtensionData__new_0(); if jexc != 0 { return 0; } FileExtensionData__sv_instance = jr_rcSwap(FileExtensionData__sv_instance, jv); }
     return 0;
 }
 recursive fn FileExtensionData__initFields(this: i64) -> i64 {

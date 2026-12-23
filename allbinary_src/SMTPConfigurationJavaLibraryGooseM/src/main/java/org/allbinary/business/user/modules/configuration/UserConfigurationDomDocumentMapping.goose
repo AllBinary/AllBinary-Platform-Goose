@@ -17,6 +17,7 @@
 
 // jclass UserConfigurationDomDocumentMapping extends Object implements DomDocumentMappingInterface
 // jfield UserConfigurationDomDocumentMapping userConfigurationInterface
+// jrefs UserConfigurationDomDocumentMapping userConfigurationInterface
 var UserConfigurationDomDocumentMapping__sinit: i64 = 0;
 recursive fn UserConfigurationDomDocumentMapping__clinit() -> i64 {
     if jexc != 0 { return 0; }

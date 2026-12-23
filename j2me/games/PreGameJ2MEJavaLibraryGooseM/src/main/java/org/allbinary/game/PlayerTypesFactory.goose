@@ -17,10 +17,11 @@
 
 // jclass PlayerTypesFactory extends Object
 // jfield PlayerTypesFactory PLAYER_TYPE_ONE PLAYER_TYPE_TWO PLAYER_TYPE_THREE
+// jrefs PlayerTypesFactory PLAYER_TYPE_ONE PLAYER_TYPE_TWO PLAYER_TYPE_THREE
 var PlayerTypesFactory__sinit: i64 = 0;
 var PlayerTypesFactory__sv_SINGLETON: i64 = 0;
 recursive fn PlayerTypesFactory__sget_SINGLETON() -> i64 { PlayerTypesFactory__clinit(); return PlayerTypesFactory__sv_SINGLETON; }
-recursive fn PlayerTypesFactory__sset_SINGLETON(v: i64) -> i64 { PlayerTypesFactory__clinit(); if jexc != 0 { return 0; } PlayerTypesFactory__sv_SINGLETON = v; return v; }
+recursive fn PlayerTypesFactory__sset_SINGLETON(v: i64) -> i64 { PlayerTypesFactory__clinit(); if jexc != 0 { return 0; } PlayerTypesFactory__sv_SINGLETON = jr_rcSwap(PlayerTypesFactory__sv_SINGLETON, v); return v; }
 recursive fn PlayerTypesFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PlayerTypesFactory__sinit == 2 { return jr_noClassDef("PlayerTypesFactory"); }
@@ -33,7 +34,7 @@ recursive fn PlayerTypesFactory__clinit() -> i64 {
 recursive fn PlayerTypesFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PlayerTypesFactory__new_0(); if jexc != 0 { return 0; } PlayerTypesFactory__sv_SINGLETON = jv; }
+    if true { let jv: i64 = PlayerTypesFactory__new_0(); if jexc != 0 { return 0; } PlayerTypesFactory__sv_SINGLETON = jr_rcSwap(PlayerTypesFactory__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn PlayerTypesFactory__initFields(this: i64) -> i64 {

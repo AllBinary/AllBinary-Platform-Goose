@@ -17,10 +17,11 @@
 
 // jclass ImageArrayRotationUtil extends Object
 // jfield ImageArrayRotationUtil logUtil commonStrings TOTAL_ANGLE
+// jrefs ImageArrayRotationUtil logUtil commonStrings TOTAL_ANGLE
 var ImageArrayRotationUtil__sinit: i64 = 0;
 var ImageArrayRotationUtil__sv_instance: i64 = 0;
 recursive fn ImageArrayRotationUtil__sget_instance() -> i64 { ImageArrayRotationUtil__clinit(); return ImageArrayRotationUtil__sv_instance; }
-recursive fn ImageArrayRotationUtil__sset_instance(v: i64) -> i64 { ImageArrayRotationUtil__clinit(); if jexc != 0 { return 0; } ImageArrayRotationUtil__sv_instance = v; return v; }
+recursive fn ImageArrayRotationUtil__sset_instance(v: i64) -> i64 { ImageArrayRotationUtil__clinit(); if jexc != 0 { return 0; } ImageArrayRotationUtil__sv_instance = jr_rcSwap(ImageArrayRotationUtil__sv_instance, v); return v; }
 recursive fn ImageArrayRotationUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImageArrayRotationUtil__sinit == 2 { return jr_noClassDef("ImageArrayRotationUtil"); }
@@ -33,7 +34,7 @@ recursive fn ImageArrayRotationUtil__clinit() -> i64 {
 recursive fn ImageArrayRotationUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ImageArrayRotationUtil__new_0(); if jexc != 0 { return 0; } ImageArrayRotationUtil__sv_instance = jv; }
+    if true { let jv: i64 = ImageArrayRotationUtil__new_0(); if jexc != 0 { return 0; } ImageArrayRotationUtil__sv_instance = jr_rcSwap(ImageArrayRotationUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn ImageArrayRotationUtil__initFields(this: i64) -> i64 {
@@ -98,7 +99,7 @@ recursive fn ImageArrayRotationUtil__m_process_3__pOSO(this: i64, p_imageProcess
                 }
                 jfirst_N68537 = false;
                 let jcond_N68784: i64 = jb(l_index < jr_alen(l_bufferedImageArray)); if jexc != 0 || !jt(jcond_N68784) { break; }
-            jm_putF_3__hSOS(ImageArrayRotationUtil__uget_logUtil(this), jr_concat(ImageArrayRotationUtil__uget_TOTAL_ANGLE(this), jr_strOf(l_totalAngle)), this, jgetf_RUN(ImageArrayRotationUtil__uget_commonStrings(this)));
+            jm_putF_3__hSOS(ImageArrayRotationUtil__uget_logUtil(this), jr_cbE(jr_cbO(jr_cbS(jr_cb(), ImageArrayRotationUtil__uget_TOTAL_ANGLE(this)), l_totalAngle)), this, jgetf_RUN(ImageArrayRotationUtil__uget_commonStrings(this)));
             if jexc != 0 { break; }
             jasg(l_generatedBufferedImage, jm_getRotatedImage_2__hOI(ImageJ2SERotationUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_intValue_0(l_totalAngle)));
             if jexc != 0 { break; }

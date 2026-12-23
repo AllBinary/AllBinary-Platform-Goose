@@ -17,6 +17,7 @@
 
 // jclass Line extends Object
 // jfield Line p1 p2 deltaX deltaY
+// jrefs Line p1 p2
 var Line__sinit: i64 = 0;
 recursive fn Line__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass IdGeneratorEntity extends AbSqlBean implements IdGeneratorEntityInterface
 // jfield IdGeneratorEntity logUtil tableName tableData NAME VALUE
+// jrefs IdGeneratorEntity logUtil tableName tableData NAME VALUE
 var IdGeneratorEntity__sinit: i64 = 0;
 recursive fn IdGeneratorEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -46,7 +47,7 @@ recursive fn IdGeneratorEntity__init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         IdGeneratorEntity__initFields(this);
         if jexc != 0 { return 0; }
-        IdGeneratorEntity__uset_tableData(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CREATE_TABLE(IdGeneratorEntity__uget_sqlStrings(this))), IdGeneratorEntity__uget_tableName(this)), jgetf_START(IdGeneratorEntity__uget_sqlStrings(this))), IdGeneratorEntity__uget_NAME(this)), jgetf_MAX_CHAR_COLUMN_NOT_NULL(IdGeneratorEntity__uget_sqlTypeStrings(this))), IdGeneratorEntity__uget_VALUE(this)), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(IdGeneratorEntity__uget_sqlTypeStrings(this))), jgetf_PRIMARY_KEY(IdGeneratorEntity__uget_sqlStrings(this))), IdGeneratorEntity__uget_NAME(this)), jgetf_END(IdGeneratorEntity__uget_sqlStrings(this)))));
+        IdGeneratorEntity__uset_tableData(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_CREATE_TABLE(IdGeneratorEntity__uget_sqlStrings(this))), IdGeneratorEntity__uget_tableName(this)), jgetf_START(IdGeneratorEntity__uget_sqlStrings(this))), IdGeneratorEntity__uget_NAME(this)), jgetf_MAX_CHAR_COLUMN_NOT_NULL(IdGeneratorEntity__uget_sqlTypeStrings(this))), IdGeneratorEntity__uget_VALUE(this)), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(IdGeneratorEntity__uget_sqlTypeStrings(this))), jgetf_PRIMARY_KEY(IdGeneratorEntity__uget_sqlStrings(this))), IdGeneratorEntity__uget_NAME(this)), jgetf_END(IdGeneratorEntity__uget_sqlStrings(this)))));
         if jexc != 0 { return 0; }
         AbSqlBean__m_setTableName_1__hS(this, IdGeneratorEntity__uget_tableName(this));
         if jexc != 0 { return 0; }
@@ -69,9 +70,9 @@ recursive fn IdGeneratorEntity__m_get_1__pS(this: i64, p_name: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_hashMap: i64 = AbSqlBean__m_getRow_1__hO(this, l_keysAndValues);
         if jexc != 0 { return 0; }
-        let jcond_N72669: i64 = jb(jm_compareTo_1__hS__xString((jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_NAME(this))), l_name) != 0);
+        let jcond_N72670: i64 = jb(jm_compareTo_1__hS__xString((jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_NAME(this))), l_name) != 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N72669) {
+        if jt(jcond_N72670) {
             jthrow(Exception__new_1(jr_str("results do not match")));
             if jexc != 0 { return 0; }
         }

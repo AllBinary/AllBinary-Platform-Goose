@@ -17,6 +17,7 @@
 
 // jclass Vertex extends Object
 // jfield Vertex x y z
+// jrefs Vertex x y z
 var Vertex__sinit: i64 = 0;
 recursive fn Vertex__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -57,6 +58,7 @@ recursive fn Vertex__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
+// jnothis Vertex__m_toString_0
 recursive fn Vertex__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();

@@ -17,6 +17,7 @@
 
 // jclass OrderHistoryHelper extends BasicTable
 // jfield OrderHistoryHelper logUtil portion
+// jrefs OrderHistoryHelper logUtil portion
 var OrderHistoryHelper__sinit: i64 = 0;
 recursive fn OrderHistoryHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

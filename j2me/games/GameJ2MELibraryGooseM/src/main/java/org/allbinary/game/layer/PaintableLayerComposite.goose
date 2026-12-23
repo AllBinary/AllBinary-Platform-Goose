@@ -17,6 +17,7 @@
 
 // jclass PaintableLayerComposite extends Paintable
 // jfield PaintableLayerComposite paintableArray
+// jrefs PaintableLayerComposite paintableArray
 var PaintableLayerComposite__sinit: i64 = 0;
 recursive fn PaintableLayerComposite__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,10 +17,11 @@
 
 // jclass GameKeyMappingFactory extends Object
 // jfield GameKeyMappingFactory intKeyToGameKey
+// jrefs GameKeyMappingFactory intKeyToGameKey
 var GameKeyMappingFactory__sinit: i64 = 0;
 var GameKeyMappingFactory__sv_instance: i64 = 0;
 recursive fn GameKeyMappingFactory__sget_instance() -> i64 { GameKeyMappingFactory__clinit(); return GameKeyMappingFactory__sv_instance; }
-recursive fn GameKeyMappingFactory__sset_instance(v: i64) -> i64 { GameKeyMappingFactory__clinit(); if jexc != 0 { return 0; } GameKeyMappingFactory__sv_instance = v; return v; }
+recursive fn GameKeyMappingFactory__sset_instance(v: i64) -> i64 { GameKeyMappingFactory__clinit(); if jexc != 0 { return 0; } GameKeyMappingFactory__sv_instance = jr_rcSwap(GameKeyMappingFactory__sv_instance, v); return v; }
 recursive fn GameKeyMappingFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameKeyMappingFactory__sinit == 2 { return jr_noClassDef("GameKeyMappingFactory"); }
@@ -33,11 +34,11 @@ recursive fn GameKeyMappingFactory__clinit() -> i64 {
 recursive fn GameKeyMappingFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameKeyMappingFactory__sv_instance = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameKeyMappingFactory__sv_instance = jr_rcSwap(GameKeyMappingFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn GameKeyMappingFactory__initFields(this: i64) -> i64 {
-    GameKeyMappingFactory__uset_intKeyToGameKey(this, jr_newArray(jgetf_MAX(InputFactory__s_getInstance_0())));
+    GameKeyMappingFactory__uset_intKeyToGameKey(this, jr_newArrayR(jgetf_MAX(InputFactory__s_getInstance_0())));
     if jexc != 0 { return 0; }
     return 0;
 }

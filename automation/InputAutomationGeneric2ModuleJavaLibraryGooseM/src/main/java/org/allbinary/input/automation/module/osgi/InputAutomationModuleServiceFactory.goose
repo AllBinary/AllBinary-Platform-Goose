@@ -17,6 +17,7 @@
 
 // jclass InputAutomationModuleServiceFactory extends Object implements ServiceFactory
 // jfield InputAutomationModuleServiceFactory logUtil commonStrings inputAutomationModuleInterfaceArray
+// jrefs InputAutomationModuleServiceFactory logUtil commonStrings inputAutomationModuleInterfaceArray
 var InputAutomationModuleServiceFactory__sinit: i64 = 0;
 recursive fn InputAutomationModuleServiceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass ImageAnimation extends IndexedAnimation
 // jfield ImageAnimation image anchor
+// jrefs ImageAnimation image
 var ImageAnimation__sinit: i64 = 0;
 recursive fn ImageAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

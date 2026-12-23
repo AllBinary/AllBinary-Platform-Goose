@@ -9,6 +9,7 @@
 
 // jclass TouchButtonResource extends Object
 // jfield TouchButtonResource RESOURCE HINT
+// jrefs TouchButtonResource RESOURCE HINT
 var TouchButtonResource__sinit: i64 = 0;
 recursive fn TouchButtonResource__clinit() -> i64 {
     if jexc != 0 { return 0; }

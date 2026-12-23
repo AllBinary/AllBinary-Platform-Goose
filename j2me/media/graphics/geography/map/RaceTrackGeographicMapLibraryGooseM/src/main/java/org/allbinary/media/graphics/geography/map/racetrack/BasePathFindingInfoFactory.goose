@@ -17,6 +17,7 @@
 
 // jclass BasePathFindingInfoFactory extends Object
 // jfield BasePathFindingInfoFactory logUtil
+// jrefs BasePathFindingInfoFactory logUtil
 var BasePathFindingInfoFactory__sinit: i64 = 0;
 recursive fn BasePathFindingInfoFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -88,6 +89,7 @@ recursive fn BasePathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(thi
 
 // jclass RaceTrackGeographicMapCellPositionFactoryInitVisitor extends Object implements GeographicMapCellPositionFactoryInitVisitorInterface
 // jfield RaceTrackGeographicMapCellPositionFactoryInitVisitor startLineId finishLineId pathFindingInfoFactory geographicMapInterface pathFindingInfo mapArray
+// jrefs RaceTrackGeographicMapCellPositionFactoryInitVisitor pathFindingInfoFactory geographicMapInterface pathFindingInfo mapArray
 // jouter RaceTrackGeographicMapCellPositionFactoryInitVisitor BasePathFindingInfoFactory
 var RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit: i64 = 0;
 recursive fn RaceTrackGeographicMapCellPositionFactoryInitVisitor__clinit() -> i64 {
@@ -181,7 +183,7 @@ recursive fn RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pO
                     jexc = 0;
                     var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
                     if jexc != 0 { return 0; }
-                    jm_put_4__hSOSO(jgetf_logUtil(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory(this)), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_BRACKET_OPEN(l_commonSeps)), l_row), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), l_column), jr_str("] in [")), jr_alen(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray(this))), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), jr_alen(jr_aget(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray(this), 0))), jgetf_BRACKET_CLOSE(l_commonSeps))), this, jr_str("visit"), l_e);
+                    jm_put_4__hSOSO(jgetf_logUtil(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory(this)), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_BRACKET_OPEN(l_commonSeps)), l_row), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), l_column), jr_str("] in [")), jr_alen(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray(this))), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), jr_alen(jr_aget(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray(this), 0))), jgetf_BRACKET_CLOSE(l_commonSeps))), this, jr_str("visit"), l_e);
                     if jexc != 0 { return 0; }
                     jthrow(l_e);
                     if jexc != 0 { return 0; }

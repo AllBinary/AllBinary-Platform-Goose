@@ -17,6 +17,7 @@
 
 // jclass BufferedLineReader extends Object
 // jfield BufferedLineReader tmpIn
+// jrefs BufferedLineReader tmpIn
 var BufferedLineReader__sinit: i64 = 0;
 recursive fn BufferedLineReader__clinit() -> i64 {
     if jexc != 0 { return 0; }

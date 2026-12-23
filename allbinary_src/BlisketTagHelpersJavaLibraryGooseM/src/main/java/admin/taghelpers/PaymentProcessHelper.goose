@@ -17,6 +17,7 @@
 
 // jclass PaymentProcessHelper extends TagHelper
 // jfield PaymentProcessHelper paymentProcessorComponent
+// jrefs PaymentProcessHelper paymentProcessorComponent
 var PaymentProcessHelper__sinit: i64 = 0;
 recursive fn PaymentProcessHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass SpriteSplitterImageJPanel extends JPanel implements ImageProcessedVisitor
 // jfield SpriteSplitterImageJPanel logUtil commonStrings commonSeps imageStrings imageProcessorInput result generateJButton heightReductionTextField increaseHeightTextField increaseWidthTextField jLabel1 jLabel2 jLabel3 jLabel4 jLabel5 jLabel6 jLabel7 jLabel8 jPanel1 jPanel2 spriteTypeJComboBox totalAnimationsJComboBox totalFramesJComboBox widthReductionTextField writeOverOriginalJCheckBox
+// jrefs SpriteSplitterImageJPanel logUtil commonStrings commonSeps imageStrings imageProcessorInput result generateJButton heightReductionTextField increaseHeightTextField increaseWidthTextField jLabel1 jLabel2 jLabel3 jLabel4 jLabel5 jLabel6 jLabel7 jLabel8 jPanel1 jPanel2 spriteTypeJComboBox totalAnimationsJComboBox totalFramesJComboBox widthReductionTextField writeOverOriginalJCheckBox
 var SpriteSplitterImageJPanel__sinit: i64 = 0;
 recursive fn SpriteSplitterImageJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -94,51 +95,51 @@ recursive fn SpriteSplitterImageJPanel__m_initComponents_0(this: i64) -> i64 {
         SpriteSplitterImageJPanel__uset_totalFramesJComboBox(this, JComboBox__new_0());
         if jexc != 0 { return 0; }
         var l_size: i64 = 70;
-        var l_animationStringArray2: i64 = jr_newArray(ji(l_size - 1));
+        var l_animationStringArray2: i64 = jr_newArrayR(ji(l_size - 1)); var jown_animationStringArray2: bool = true; defer jr_freeIf(l_animationStringArray2, jown_animationStringArray2);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 1;
-            var jfirst_N73506 = true;
+            var jfirst_N73509 = true;
             loop {
-                if !jfirst_N73506 {
+                if !jfirst_N73509 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73506 = false;
+                jfirst_N73509 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_animationStringArray2, ji(l_index - 1), jr_strOfLong(l_index));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        jm_setModel_1__hO(SpriteSplitterImageJPanel__uget_totalFramesJComboBox(this), DefaultComboBoxModel__new_1(l_animationStringArray2));
+        jown_animationStringArray2 = false; jm_setModel_1__hO(SpriteSplitterImageJPanel__uget_totalFramesJComboBox(this), DefaultComboBoxModel__new_1(l_animationStringArray2));
         if jexc != 0 { return 0; }
         SpriteSplitterImageJPanel__uset_jLabel2(this, JLabel__new_0());
         if jexc != 0 { return 0; }
         SpriteSplitterImageJPanel__uset_totalAnimationsJComboBox(this, JComboBox__new_0());
         if jexc != 0 { return 0; }
-        var l_animationStringArray: i64 = jr_newArray(ji(l_size - 1));
+        var l_animationStringArray: i64 = jr_newArrayR(ji(l_size - 1)); var jown_animationStringArray: bool = true; defer jr_freeIf(l_animationStringArray, jown_animationStringArray);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 1;
-            var jfirst_N73887 = true;
+            var jfirst_N73894 = true;
             loop {
-                if !jfirst_N73887 {
+                if !jfirst_N73894 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73887 = false;
+                jfirst_N73894 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_animationStringArray, ji(l_index - 1), jr_strOfLong(l_index));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        jm_setModel_1__hO(SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox(this), DefaultComboBoxModel__new_1(l_animationStringArray));
+        jown_animationStringArray = false; jm_setModel_1__hO(SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox(this), DefaultComboBoxModel__new_1(l_animationStringArray));
         if jexc != 0 { return 0; }
         SpriteSplitterImageJPanel__uset_jLabel3(this, JLabel__new_0());
         if jexc != 0 { return 0; }
         SpriteSplitterImageJPanel__uset_spriteTypeJComboBox(this, JComboBox__new_0());
         if jexc != 0 { return 0; }
-        jm_setModel_1__hO(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this), DefaultComboBoxModel__new_1(jr_arrayOf([jgetf_DIRECTIONAL_ANIMATIONS(SpriteSplitterUtil__s_getInstance_0()), jgetf_HORIZONTAL_ANIMATIONS(SpriteSplitterUtil__s_getInstance_0()), jgetf_HORIZONTAL_SPRITE(SpriteSplitterUtil__s_getInstance_0())])));
+        jm_setModel_1__hO(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this), DefaultComboBoxModel__new_1(jr_arrayOfR([jgetf_DIRECTIONAL_ANIMATIONS(SpriteSplitterUtil__s_getInstance_0()), jgetf_HORIZONTAL_ANIMATIONS(SpriteSplitterUtil__s_getInstance_0()), jgetf_HORIZONTAL_SPRITE(SpriteSplitterUtil__s_getInstance_0())])));
         if jexc != 0 { return 0; }
         SpriteSplitterImageJPanel__uset_jLabel7(this, JLabel__new_0());
         if jexc != 0 { return 0; }
@@ -286,9 +287,9 @@ recursive fn SpriteSplitterImageJPanel__m_visit_3__pOSI(this: i64, p_generatedBu
         if jexc != 0 { return 0; }
         var l_file: i64 = jr_aget(jm_getFiles_0(SpriteSplitterImageJPanel__uget_imageProcessorInput(this)), l_index);
         if jexc != 0 { return 0; }
-        let jcond_N81589: i64 = jnot(jm_isSelected_0(SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox(this)));
+        let jcond_N81597: i64 = jnot(jm_isSelected_0(SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N81589) {
+        if jt(jcond_N81597) {
             var l_filePath: i64 = jm_getAbsolutePath_0(l_file);
             if jexc != 0 { return 0; }
             var l_extensionIndex: i64 = jm_indexOf_1__hS__xString(l_filePath, jgetf_PNG_EXTENSION(SpriteSplitterImageJPanel__uget_imageStrings(this)));
@@ -300,13 +301,14 @@ recursive fn SpriteSplitterImageJPanel__m_visit_3__pOSI(this: i64, p_generatedBu
         }
         var l_isWritten: i64 = ImageIO__s_write_3__hOSO__xRenderedImage_String_File(jgetf_result(this), jgetf_PNG(SpriteSplitterImageJPanel__uget_imageStrings(this)), l_file);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(SpriteSplitterImageJPanel__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("File: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_file)), jr_str(" Wrote: ")), l_isWritten)), this, jgetf_RUN(SpriteSplitterImageJPanel__uget_commonStrings(this)));
+        jm_putF_3__hSOS(SpriteSplitterImageJPanel__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("File: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_file)), jr_str(" Wrote: ")), l_isWritten)), this, jgetf_RUN(SpriteSplitterImageJPanel__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
 
 // jclass SpriteSplitterImageJPanel_1 extends Thread
 // jfield SpriteSplitterImageJPanel_1 jouter
+// jrefs SpriteSplitterImageJPanel_1 jouter
 // jouter SpriteSplitterImageJPanel_1 SpriteSplitterImageJPanel
 fn SpriteSplitterImageJPanel_1__clinit() -> i64 { return 0; }
 recursive fn SpriteSplitterImageJPanel_1__initFields(this: i64) -> i64 {
@@ -359,6 +361,7 @@ recursive fn SpriteSplitterImageJPanel_1__m_run_0(this: i64) -> i64 {
 
 // jclass SpriteSplitterImageJPanel_2 extends JPanel
 // jfield SpriteSplitterImageJPanel_2 jouter
+// jrefs SpriteSplitterImageJPanel_2 jouter
 // jouter SpriteSplitterImageJPanel_2 SpriteSplitterImageJPanel
 fn SpriteSplitterImageJPanel_2__clinit() -> i64 { return 0; }
 recursive fn SpriteSplitterImageJPanel_2__initFields(this: i64) -> i64 {
@@ -386,6 +389,7 @@ recursive fn SpriteSplitterImageJPanel_2__m_paint_1__pO(this: i64, p_graphics: i
 
 // jclass SpriteSplitterImageJPanel_3 extends ActionListener
 // jfield SpriteSplitterImageJPanel_3 jouter
+// jrefs SpriteSplitterImageJPanel_3 jouter
 // jouter SpriteSplitterImageJPanel_3 SpriteSplitterImageJPanel
 fn SpriteSplitterImageJPanel_3__clinit() -> i64 { return 0; }
 recursive fn SpriteSplitterImageJPanel_3__initFields(this: i64) -> i64 {
@@ -411,6 +415,7 @@ recursive fn SpriteSplitterImageJPanel_3__m_actionPerformed_1__pO(this: i64, p_e
 
 // jclass SpriteSplitterImageJPanel_4 extends ActionListener
 // jfield SpriteSplitterImageJPanel_4 jouter
+// jrefs SpriteSplitterImageJPanel_4 jouter
 // jouter SpriteSplitterImageJPanel_4 SpriteSplitterImageJPanel
 fn SpriteSplitterImageJPanel_4__clinit() -> i64 { return 0; }
 recursive fn SpriteSplitterImageJPanel_4__initFields(this: i64) -> i64 {
@@ -436,6 +441,7 @@ recursive fn SpriteSplitterImageJPanel_4__m_actionPerformed_1__pO(this: i64, p_e
 
 // jclass SpriteSplitterImageJPanel_5 extends ActionListener
 // jfield SpriteSplitterImageJPanel_5 jouter
+// jrefs SpriteSplitterImageJPanel_5 jouter
 // jouter SpriteSplitterImageJPanel_5 SpriteSplitterImageJPanel
 fn SpriteSplitterImageJPanel_5__clinit() -> i64 { return 0; }
 recursive fn SpriteSplitterImageJPanel_5__initFields(this: i64) -> i64 {
@@ -461,6 +467,7 @@ recursive fn SpriteSplitterImageJPanel_5__m_actionPerformed_1__pO(this: i64, p_e
 
 // jclass SpriteSplitterImageJPanel_6 extends ActionListener
 // jfield SpriteSplitterImageJPanel_6 jouter
+// jrefs SpriteSplitterImageJPanel_6 jouter
 // jouter SpriteSplitterImageJPanel_6 SpriteSplitterImageJPanel
 fn SpriteSplitterImageJPanel_6__clinit() -> i64 { return 0; }
 recursive fn SpriteSplitterImageJPanel_6__initFields(this: i64) -> i64 {
@@ -486,6 +493,7 @@ recursive fn SpriteSplitterImageJPanel_6__m_actionPerformed_1__pO(this: i64, p_e
 
 // jclass SpriteSplitterImageJPanel_7 extends ActionListener
 // jfield SpriteSplitterImageJPanel_7 jouter
+// jrefs SpriteSplitterImageJPanel_7 jouter
 // jouter SpriteSplitterImageJPanel_7 SpriteSplitterImageJPanel
 fn SpriteSplitterImageJPanel_7__clinit() -> i64 { return 0; }
 recursive fn SpriteSplitterImageJPanel_7__initFields(this: i64) -> i64 {
@@ -511,6 +519,7 @@ recursive fn SpriteSplitterImageJPanel_7__m_actionPerformed_1__pO(this: i64, p_e
 
 // jclass SpriteSplitterImageJPanel_8 extends ActionListener
 // jfield SpriteSplitterImageJPanel_8 jouter
+// jrefs SpriteSplitterImageJPanel_8 jouter
 // jouter SpriteSplitterImageJPanel_8 SpriteSplitterImageJPanel
 fn SpriteSplitterImageJPanel_8__clinit() -> i64 { return 0; }
 recursive fn SpriteSplitterImageJPanel_8__initFields(this: i64) -> i64 {
@@ -536,6 +545,7 @@ recursive fn SpriteSplitterImageJPanel_8__m_actionPerformed_1__pO(this: i64, p_e
 
 // jclass SpriteSplitterImageJPanel_9 extends ActionListener
 // jfield SpriteSplitterImageJPanel_9 jouter
+// jrefs SpriteSplitterImageJPanel_9 jouter
 // jouter SpriteSplitterImageJPanel_9 SpriteSplitterImageJPanel
 fn SpriteSplitterImageJPanel_9__clinit() -> i64 { return 0; }
 recursive fn SpriteSplitterImageJPanel_9__initFields(this: i64) -> i64 {

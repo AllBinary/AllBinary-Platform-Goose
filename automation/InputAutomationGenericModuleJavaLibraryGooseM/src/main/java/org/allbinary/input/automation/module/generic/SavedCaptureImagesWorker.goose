@@ -17,6 +17,7 @@
 
 // jclass SavedCaptureImagesWorker extends BasicEventHandler implements CaptureWorkerInterface
 // jfield SavedCaptureImagesWorker logUtil commonStrings running screenScavangerRobot savedCaptureGenericProfileDataWorkerType
+// jrefs SavedCaptureImagesWorker logUtil commonStrings screenScavangerRobot savedCaptureGenericProfileDataWorkerType
 var SavedCaptureImagesWorker__sinit: i64 = 0;
 var SavedCaptureImagesWorker__sv_index: i64 = 0;
 recursive fn SavedCaptureImagesWorker__sget_index() -> i64 { SavedCaptureImagesWorker__clinit(); return SavedCaptureImagesWorker__sv_index; }
@@ -90,43 +91,43 @@ recursive fn SavedCaptureImagesWorker__m_run_0(this: i64) -> i64 {
             var l_timeHelper: i64 = TimeDelayHelper__new_1(1000);
             if jexc != 0 { break; }
             loop {
-                let jcond_N73283: i64 = jm_isRunning_0(this); if jexc != 0 || !jt(jcond_N73283) { break; }
+                let jcond_N73295: i64 = jm_isRunning_0(this); if jexc != 0 || !jt(jcond_N73295) { break; }
                 jm_setStartTimeTNT_0(l_timeHelper);
                 if jexc != 0 { break; }
                 var l_frame: i64 = Long__new_1(SavedCaptureImagesWorker__uget_index(this));
                 if jexc != 0 { break; }
-                var l_filePathStringBuffer: i64 = StringMaker__new_0();
+                var l_filePathStringBuffer: i64 = StringMaker__new_0(); var jown_filePathStringBuffer: bool = true; defer jr_freeIf(l_filePathStringBuffer, jown_filePathStringBuffer);
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_filePathStringBuffer, jm_getPath_0(SavedCaptureImagesWorker__uget_savedCaptureGenericProfileDataWorkerType(this)));
+                jown_filePathStringBuffer = false; jm_append_1__hS(l_filePathStringBuffer, jm_getPath_0(SavedCaptureImagesWorker__uget_savedCaptureGenericProfileDataWorkerType(this)));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS(jm_toString_0(l_frame)));
+                jown_filePathStringBuffer = false; jm_append_1__hS(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS(jm_toString_0(l_frame)));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_filePathStringBuffer, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0())));
+                jown_filePathStringBuffer = false; jm_append_1__hS(l_filePathStringBuffer, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0())));
                 if jexc != 0 { break; }
-                var l_filePath: i64 = jm_toString_0(l_filePathStringBuffer);
+                jown_filePathStringBuffer = false; var l_filePath: i64 = jm_toString_0(l_filePathStringBuffer);
                 if jexc != 0 { break; }
-                jm_putF_3__hSOS(SavedCaptureImagesWorker__uget_logUtil(this), jr_concat(jr_str("Loading Image File Path: "), l_filePath), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this)));
+                jm_putF_3__hSOS(SavedCaptureImagesWorker__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Loading Image File Path: "), l_filePath))), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this)));
                 if jexc != 0 { break; }
                 var l_file: i64 = File__new_1(l_filePath);
                 if jexc != 0 { break; }
-                let jcond_N72766: i64 = jm_isFile_0(l_file);
+                let jcond_N72773: i64 = jm_isFile_0(l_file);
                 if jexc != 0 { break; }
-                if jt(jcond_N72766) {
+                if jt(jcond_N72773) {
                     var l_bufferedImage: i64 = ImageIO__s_read_1__hO__xFile(l_file);
                     if jexc != 0 { break; }
                     SavedCaptureImagesWorker__sset_index(jladd(SavedCaptureImagesWorker__sget_index(), 1));
                     if jexc != 0 { break; }
-                    jm_add_1__hO(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame));
+                    jm_add_1__hO(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), jr_dropArg(BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame)));
                     if jexc != 0 { break; }
-                    var l_capturedImageEvent: i64 = CapturedImageWorkerResultsEvent__new_3(this, l_frame, l_bufferedImage);
+                    var l_capturedImageEvent: i64 = CapturedImageWorkerResultsEvent__new_3(this, l_frame, l_bufferedImage); var jown_capturedImageEvent: bool = true; defer jr_freeIf(l_capturedImageEvent, jown_capturedImageEvent);
                     if jexc != 0 { break; }
-                    jm_fireEvent_1__hO(this, l_capturedImageEvent);
+                    jown_capturedImageEvent = false; jm_fireEvent_1__hO(this, l_capturedImageEvent);
                     if jexc != 0 { break; }
                 } else {
-                    jm_putF_3__hSOS(SavedCaptureImagesWorker__uget_logUtil(this), jr_concat(jr_str("Could Not Load File: "), l_filePath), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this)));
+                    jm_putF_3__hSOS(SavedCaptureImagesWorker__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Could Not Load File: "), l_filePath))), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }
-                jm_putF_3__hSOS(SavedCaptureImagesWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this)));
+                jm_putF_3__hSOS(SavedCaptureImagesWorker__uget_logUtil(this), jr_cbE(jr_cbL(jr_cbS(jr_cb(), jgetf_ELAPSED(CommonLabels__s_getInstance_0())), jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this)));
                 if jexc != 0 { break; }
                 jm_setRunning_1__hZ(this, 0);
                 if jexc != 0 { break; }

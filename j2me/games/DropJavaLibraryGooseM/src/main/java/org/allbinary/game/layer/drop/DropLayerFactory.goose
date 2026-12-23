@@ -17,10 +17,11 @@
 
 // jclass DropLayerFactory extends Object
 // jfield DropLayerFactory list basicArrayListUtil
+// jrefs DropLayerFactory list basicArrayListUtil
 var DropLayerFactory__sinit: i64 = 0;
 var DropLayerFactory__sv_DROP_LAYER_FACTORY: i64 = 0;
 recursive fn DropLayerFactory__sget_DROP_LAYER_FACTORY() -> i64 { DropLayerFactory__clinit(); return DropLayerFactory__sv_DROP_LAYER_FACTORY; }
-recursive fn DropLayerFactory__sset_DROP_LAYER_FACTORY(v: i64) -> i64 { DropLayerFactory__clinit(); if jexc != 0 { return 0; } DropLayerFactory__sv_DROP_LAYER_FACTORY = v; return v; }
+recursive fn DropLayerFactory__sset_DROP_LAYER_FACTORY(v: i64) -> i64 { DropLayerFactory__clinit(); if jexc != 0 { return 0; } DropLayerFactory__sv_DROP_LAYER_FACTORY = jr_rcSwap(DropLayerFactory__sv_DROP_LAYER_FACTORY, v); return v; }
 recursive fn DropLayerFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if DropLayerFactory__sinit == 2 { return jr_noClassDef("DropLayerFactory"); }
@@ -33,7 +34,7 @@ recursive fn DropLayerFactory__clinit() -> i64 {
 recursive fn DropLayerFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = DropLayerFactory__new_0(); if jexc != 0 { return 0; } DropLayerFactory__sv_DROP_LAYER_FACTORY = jv; }
+    if true { let jv: i64 = DropLayerFactory__new_0(); if jexc != 0 { return 0; } DropLayerFactory__sv_DROP_LAYER_FACTORY = jr_rcSwap(DropLayerFactory__sv_DROP_LAYER_FACTORY, jv); }
     return 0;
 }
 recursive fn DropLayerFactory__initFields(this: i64) -> i64 {

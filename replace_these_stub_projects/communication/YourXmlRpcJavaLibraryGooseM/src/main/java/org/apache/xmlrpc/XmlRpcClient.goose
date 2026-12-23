@@ -3,6 +3,7 @@
 
 // jclass XmlRpcClient extends Object implements XmlRpcHandler
 // jfield XmlRpcClient url
+// jrefs XmlRpcClient url
 var XmlRpcClient__sinit: i64 = 0;
 recursive fn XmlRpcClient__clinit() -> i64 {
     if jexc != 0 { return 0; }

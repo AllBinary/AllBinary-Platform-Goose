@@ -17,6 +17,7 @@
 
 // jclass CompositeGroup extends Object
 // jfield CompositeGroup logUtil groupInterface list
+// jrefs CompositeGroup logUtil groupInterface list
 var CompositeGroup__sinit: i64 = 0;
 recursive fn CompositeGroup__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -70,17 +71,17 @@ recursive fn CompositeGroup__m_add_1__pO(this: i64, p_groupInterface: i64) -> i6
         if jexc != 0 { return 0; }
         var l_groupCommonFactory: i64 = GroupCommonFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jgetf_ADDING_LABEL(l_groupCommonFactory));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_ADDING_LABEL(l_groupCommonFactory));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_toString_0(l_groupInterface));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_0(l_groupInterface));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jgetf_TO_LABEL(l_groupCommonFactory));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_TO_LABEL(l_groupCommonFactory));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), CompositeGroup__uget_groupInterface(this)));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), CompositeGroup__uget_groupInterface(this)));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(CompositeGroup__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_ADD(l_commonStrings));
+        jown_stringBuffer = false; jm_putF_3__hSOS(CompositeGroup__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_ADD(l_commonStrings));
         if jexc != 0 { return 0; }
         jm_add_1__hO(CompositeGroup__uget_list(this), l_groupInterface);
         if jexc != 0 { return 0; }
@@ -89,9 +90,9 @@ recursive fn CompositeGroup__m_add_1__pO(this: i64, p_groupInterface: i64) -> i6
 recursive fn CompositeGroup__m_isInGroup_1__pO(this: i64, p_groupInterface: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_groupInterface: i64 = p_groupInterface;
-        let jcond_N70783: i64 = jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface);
+        let jcond_N70790: i64 = jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface);
         if jexc != 0 { return 0; }
-        if jt(jcond_N70783) {
+        if jt(jcond_N70790) {
             return 1;
         } else {
             return 0;

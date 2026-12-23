@@ -16,6 +16,7 @@
 
 // jclass RTSLayerEvent extends AllBinaryEventObject
 // jfield RTSLayerEvent rtsLayer
+// jrefs RTSLayerEvent rtsLayer
 var RTSLayerEvent__sinit: i64 = 0;
 recursive fn RTSLayerEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

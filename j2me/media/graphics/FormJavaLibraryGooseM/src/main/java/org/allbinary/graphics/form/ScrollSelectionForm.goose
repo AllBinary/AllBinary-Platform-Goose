@@ -17,22 +17,23 @@
 
 // jclass ScrollSelectionForm extends PaintableForm
 // jfield ScrollSelectionForm rectangleCollisionUtil border halfBorder buttonBasicColor scrollSelectionFormFormTypeItemIndexPaintable formTypeItemIndexDx paintable adjustedExtraBorder
+// jrefs ScrollSelectionForm rectangleCollisionUtil buttonBasicColor scrollSelectionFormFormTypeItemIndexPaintable formTypeItemIndexDx paintable
 var ScrollSelectionForm__sinit: i64 = 0;
 var ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_FORM: i64 = 0;
 recursive fn ScrollSelectionForm__sget_NULL_SCROLL_SELECTION_FORM() -> i64 { ScrollSelectionForm__clinit(); return ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_FORM; }
-recursive fn ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_FORM(v: i64) -> i64 { ScrollSelectionForm__clinit(); if jexc != 0 { return 0; } ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_FORM = v; return v; }
+recursive fn ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_FORM(v: i64) -> i64 { ScrollSelectionForm__clinit(); if jexc != 0 { return 0; } ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_FORM = jr_rcSwap(ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_FORM, v); return v; }
 var ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_HORIZONTAL_FORM: i64 = 0;
 recursive fn ScrollSelectionForm__sget_NULL_SCROLL_SELECTION_HORIZONTAL_FORM() -> i64 { ScrollSelectionForm__clinit(); return ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_HORIZONTAL_FORM; }
-recursive fn ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_HORIZONTAL_FORM(v: i64) -> i64 { ScrollSelectionForm__clinit(); if jexc != 0 { return 0; } ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_HORIZONTAL_FORM = v; return v; }
+recursive fn ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_HORIZONTAL_FORM(v: i64) -> i64 { ScrollSelectionForm__clinit(); if jexc != 0 { return 0; } ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_HORIZONTAL_FORM = jr_rcSwap(ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_HORIZONTAL_FORM, v); return v; }
 var ScrollSelectionForm__sv_INSIDE_FORM: i64 = 0;
 recursive fn ScrollSelectionForm__sget_INSIDE_FORM() -> i64 { ScrollSelectionForm__clinit(); return ScrollSelectionForm__sv_INSIDE_FORM; }
-recursive fn ScrollSelectionForm__sset_INSIDE_FORM(v: i64) -> i64 { ScrollSelectionForm__clinit(); if jexc != 0 { return 0; } ScrollSelectionForm__sv_INSIDE_FORM = v; return v; }
+recursive fn ScrollSelectionForm__sset_INSIDE_FORM(v: i64) -> i64 { ScrollSelectionForm__clinit(); if jexc != 0 { return 0; } ScrollSelectionForm__sv_INSIDE_FORM = jr_rcSwap(ScrollSelectionForm__sv_INSIDE_FORM, v); return v; }
 var ScrollSelectionForm__sv_IS_IN_FORM: i64 = 0;
 recursive fn ScrollSelectionForm__sget_IS_IN_FORM() -> i64 { ScrollSelectionForm__clinit(); return ScrollSelectionForm__sv_IS_IN_FORM; }
-recursive fn ScrollSelectionForm__sset_IS_IN_FORM(v: i64) -> i64 { ScrollSelectionForm__clinit(); if jexc != 0 { return 0; } ScrollSelectionForm__sv_IS_IN_FORM = v; return v; }
+recursive fn ScrollSelectionForm__sset_IS_IN_FORM(v: i64) -> i64 { ScrollSelectionForm__clinit(); if jexc != 0 { return 0; } ScrollSelectionForm__sv_IS_IN_FORM = jr_rcSwap(ScrollSelectionForm__sv_IS_IN_FORM, v); return v; }
 var ScrollSelectionForm__sv_GET_SELECTED_INDEX: i64 = 0;
 recursive fn ScrollSelectionForm__sget_GET_SELECTED_INDEX() -> i64 { ScrollSelectionForm__clinit(); return ScrollSelectionForm__sv_GET_SELECTED_INDEX; }
-recursive fn ScrollSelectionForm__sset_GET_SELECTED_INDEX(v: i64) -> i64 { ScrollSelectionForm__clinit(); if jexc != 0 { return 0; } ScrollSelectionForm__sv_GET_SELECTED_INDEX = v; return v; }
+recursive fn ScrollSelectionForm__sset_GET_SELECTED_INDEX(v: i64) -> i64 { ScrollSelectionForm__clinit(); if jexc != 0 { return 0; } ScrollSelectionForm__sv_GET_SELECTED_INDEX = jr_rcSwap(ScrollSelectionForm__sv_GET_SELECTED_INDEX, v); return v; }
 recursive fn ScrollSelectionForm__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ScrollSelectionForm__sinit == 2 { return jr_noClassDef("ScrollSelectionForm"); }
@@ -45,11 +46,11 @@ recursive fn ScrollSelectionForm__clinit() -> i64 {
 recursive fn ScrollSelectionForm__clinitBody() -> i64 {
     PaintableForm__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_FORM = jv; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_HORIZONTAL_FORM = jv; }
-    ScrollSelectionForm__sv_INSIDE_FORM = jr_str(" inside form");
-    ScrollSelectionForm__sv_IS_IN_FORM = jr_str("isInForm");
-    ScrollSelectionForm__sv_GET_SELECTED_INDEX = jr_str("getSelectedIndexForPoint");
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_FORM = jr_rcSwap(ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_FORM, jv); }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_HORIZONTAL_FORM = jr_rcSwap(ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_HORIZONTAL_FORM, jv); }
+    ScrollSelectionForm__sv_INSIDE_FORM = jr_rcSwap(ScrollSelectionForm__sv_INSIDE_FORM, jr_str(" inside form"));
+    ScrollSelectionForm__sv_IS_IN_FORM = jr_rcSwap(ScrollSelectionForm__sv_IS_IN_FORM, jr_str("isInForm"));
+    ScrollSelectionForm__sv_GET_SELECTED_INDEX = jr_rcSwap(ScrollSelectionForm__sv_GET_SELECTED_INDEX, jr_str("getSelectedIndexForPoint"));
     return 0;
 }
 recursive fn ScrollSelectionForm__initFields(this: i64) -> i64 {
@@ -108,7 +109,7 @@ recursive fn ScrollSelectionForm__s_getNullScrollSelectionForm_0() -> i64 {
         let jcond_N81166: i64 = jb(ScrollSelectionForm__sget_NULL_SCROLL_SELECTION_FORM() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N81166) {
-            ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_FORM(ScrollSelectionForm__s_createForm_6__hSAOIOO(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_newArray(0), ItemPaintableFactory__s_getInstance_0(), 0, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())));
+            ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_FORM(ScrollSelectionForm__s_createForm_6__hSAOIOO(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_newArrayR(0), ItemPaintableFactory__s_getInstance_0(), 0, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())));
             if jexc != 0 { return 0; }
         }
         return ScrollSelectionForm__sget_NULL_SCROLL_SELECTION_FORM();
@@ -120,7 +121,7 @@ recursive fn ScrollSelectionForm__s_getNullScrollSelectionFormHorizontal_0() -> 
         let jcond_N81549: i64 = jb(ScrollSelectionForm__sget_NULL_SCROLL_SELECTION_HORIZONTAL_FORM() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N81549) {
-            ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_HORIZONTAL_FORM(ScrollSelectionForm__s_createForm_6__hSAOIOO(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_newArray(0), ItemPaintableFactory__s_getInstance_0(), 0, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())));
+            ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_HORIZONTAL_FORM(ScrollSelectionForm__s_createForm_6__hSAOIOO(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_newArrayR(0), ItemPaintableFactory__s_getInstance_0(), 0, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())));
             if jexc != 0 { return 0; }
         }
         return ScrollSelectionForm__sget_NULL_SCROLL_SELECTION_HORIZONTAL_FORM();
@@ -324,19 +325,19 @@ recursive fn ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(this: i64, p_
         if jexc != 0 { return 0; }
         var l_commonLabels: i64 = CommonLabels__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jgetf_START_LABEL(l_commonLabels));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_START_LABEL(l_commonLabels));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, l_start);
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_start);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jgetf_TOTAL_LABEL(l_commonLabels));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_TOTAL_LABEL(l_commonLabels));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, l_size);
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_size);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, ScrollSelectionForm__sget_GET_SELECTED_INDEX());
+        jown_stringBuffer = false; jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, ScrollSelectionForm__sget_GET_SELECTED_INDEX());
         if jexc != 0 { return 0; }
         var l_item: i64 = 0;
         var l_width: i64 = 0;
@@ -344,12 +345,12 @@ recursive fn ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(this: i64, p_
         var l_diffX: i64 = 0;
         if true {
             var l_index: i64 = l_start;
-            var jfirst_N85946 = true;
+            var jfirst_N85954 = true;
             loop {
-                if !jfirst_N85946 {
+                if !jfirst_N85954 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N85946 = false;
+                jfirst_N85954 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_item, jm_get_1__hI(this, l_index));
             if jexc != 0 { break; }
@@ -359,48 +360,48 @@ recursive fn ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(this: i64, p_
             if jexc != 0 { break; }
             jasg(l_diffX, jm_getDx_4__hIOII(ScrollSelectionForm__uget_formTypeItemIndexDx(this), l_index, l_item, l_dx, l_dy));
             if jexc != 0 { break; }
-            let jcond_N86164: i64 = jm_isInside_6__hIIIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(this), l_diffX, ji(l_dy - ScrollSelectionForm__uget_halfBorder(this)), ji(ji(l_diffX + l_width) + ScrollSelectionForm__uget_border(this)), ji(ji(ji(l_dy + l_height) + ScrollSelectionForm__uget_halfBorder(this)) + 1), jm_getX_0(l_point), jm_getY_0(l_point));
+            let jcond_N86172: i64 = jm_isInside_6__hIIIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(this), l_diffX, ji(l_dy - ScrollSelectionForm__uget_halfBorder(this)), ji(ji(l_diffX + l_width) + ScrollSelectionForm__uget_border(this)), ji(ji(ji(l_dy + l_height) + ScrollSelectionForm__uget_halfBorder(this)) + 1), jm_getX_0(l_point), jm_getY_0(l_point));
             if jexc != 0 { break; }
-            if jt(jcond_N86164) {
-                jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+            if jt(jcond_N86172) {
+                jown_stringBuffer = false; jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jgetf_ITEM_LABEL(l_commonLabels));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_ITEM_LABEL(l_commonLabels));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jm_getLabel_0(l_item));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getLabel_0(l_item));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jgetf_INDEX_LABEL(l_commonLabels));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_INDEX_LABEL(l_commonLabels));
                 if jexc != 0 { break; }
-                jm_appendint_1__hI(l_stringBuffer, l_index);
+                jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_index);
                 if jexc != 0 { break; }
-                jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, ScrollSelectionForm__sget_GET_SELECTED_INDEX());
+                jown_stringBuffer = false; jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, ScrollSelectionForm__sget_GET_SELECTED_INDEX());
                 if jexc != 0 { break; }
                 return l_index;
             }
-            let jcond_N86741: i64 = jb(ScrollSelectionForm__uget_formType(this) == jgetf_HORIZONTAL_FORM(l_formTypeFactory));
+            let jcond_N86756: i64 = jb(ScrollSelectionForm__uget_formType(this) == jgetf_HORIZONTAL_FORM(l_formTypeFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N86741) {
+            if jt(jcond_N86756) {
                 l_dx = ji(ji(l_dx + l_width) + ScrollSelectionForm__uget_border(this));
-                let jcond_N87109: i64 = jb(l_dx > jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(this)));
+                let jcond_N87124: i64 = jb(l_dx > jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(this)));
                 if jexc != 0 { break; }
-                if jt(jcond_N87109) {
+                if jt(jcond_N87124) {
                     break;
                 }
             } else {
-            let jcond_N86783: i64 = jb(ScrollSelectionForm__uget_formType(this) == jgetf_VERTICAL_CENTER_FORM(l_formTypeFactory));
+            let jcond_N86798: i64 = jb(ScrollSelectionForm__uget_formType(this) == jgetf_VERTICAL_CENTER_FORM(l_formTypeFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N86783) {
+            if jt(jcond_N86798) {
                 l_dy = ji(ji(l_dy + l_height) + ScrollSelectionForm__uget_border(this));
-                let jcond_N86986: i64 = jb(l_dy > jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(this)));
+                let jcond_N87001: i64 = jb(l_dy > jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(this)));
                 if jexc != 0 { break; }
-                if jt(jcond_N86986) {
+                if jt(jcond_N87001) {
                     break;
                 }
             } else {
-            let jcond_N86825: i64 = jb(ScrollSelectionForm__uget_formType(this) == jgetf_NULL_FORM_TYPE(l_formTypeFactory));
+            let jcond_N86840: i64 = jb(ScrollSelectionForm__uget_formType(this) == jgetf_NULL_FORM_TYPE(l_formTypeFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N86825) {
+            if jt(jcond_N86840) {
             } else {
                 jthrow(Exception__new_1(jgetf_UNK(l_formTypeFactory)));
                 if jexc != 0 { break; }
@@ -418,34 +419,34 @@ recursive fn ScrollSelectionForm__m_processInputKey_1__pI(this: i64, p_gameKeyCo
     var l_gameKeyCode: i64 = p_gameKeyCode;
         var l_formTypeFactory: i64 = FormTypeFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N87385: i64 = jb(jm_size_0(this) == 0);
+        let jcond_N87400: i64 = jb(jm_size_0(this) == 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N87385) {
+        if jt(jcond_N87400) {
             return (-1);
         }
         var l_index: i64 = jm_getSelectedIndex_0(this);
         if jexc != 0 { return 0; }
-        let jcond_N87478: i64 = jb(jt(jb(ScrollSelectionForm__uget_formType(this) == jgetf_HORIZONTAL_FORM(l_formTypeFactory))) || jt(jb(ScrollSelectionForm__uget_formType(this) == jgetf_TEMP_HORIZONTAL_FORM(l_formTypeFactory))));
+        let jcond_N87493: i64 = jb(jt(jb(ScrollSelectionForm__uget_formType(this) == jgetf_HORIZONTAL_FORM(l_formTypeFactory))) || jt(jb(ScrollSelectionForm__uget_formType(this) == jgetf_TEMP_HORIZONTAL_FORM(l_formTypeFactory))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N87478) {
+        if jt(jcond_N87493) {
             if jt(jb(l_gameKeyCode == Canvas__sget_RIGHT())) {
                 l_index = ji(l_index + 1);
             } else if jt(jb(l_gameKeyCode == Canvas__sget_LEFT())) {
                 l_index = ji(l_index - 1);
             }
         } else {
-        let jcond_N87566: i64 = jb(ScrollSelectionForm__uget_formType(this) == jgetf_VERTICAL_CENTER_FORM(l_formTypeFactory));
+        let jcond_N87581: i64 = jb(ScrollSelectionForm__uget_formType(this) == jgetf_VERTICAL_CENTER_FORM(l_formTypeFactory));
         if jexc != 0 { return 0; }
-        if jt(jcond_N87566) {
+        if jt(jcond_N87581) {
             if jt(jb(l_gameKeyCode == Canvas__sget_DOWN())) {
                 l_index = ji(l_index + 1);
             } else if jt(jb(l_gameKeyCode == Canvas__sget_UP())) {
                 l_index = ji(l_index - 1);
             }
         } else {
-        let jcond_N87608: i64 = jb(ScrollSelectionForm__uget_formType(this) == jgetf_NULL_FORM_TYPE(l_formTypeFactory));
+        let jcond_N87623: i64 = jb(ScrollSelectionForm__uget_formType(this) == jgetf_NULL_FORM_TYPE(l_formTypeFactory));
         if jexc != 0 { return 0; }
-        if jt(jcond_N87608) {
+        if jt(jcond_N87623) {
         } else {
             jthrow(Exception__new_1(jgetf_UNK(l_formTypeFactory)));
             if jexc != 0 { return 0; }
@@ -470,10 +471,10 @@ recursive fn ScrollSelectionForm__m_processInputKey_1__pI(this: i64, p_gameKeyCo
 recursive fn ScrollSelectionForm__m_isInForm_1__pO(this: i64, p_point: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_point: i64 = p_point;
-        let jcond_N88264: i64 = jm_isInside_6__hIIIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(this), ScrollSelectionForm__uget_x(this), ji(ScrollSelectionForm__uget_y(this) - ScrollSelectionForm__uget_halfBorder(this)), ji(jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this)), ji(jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this)), jm_getX_0(l_point), jm_getY_0(l_point));
+        let jcond_N88279: i64 = jm_isInside_6__hIIIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(this), ScrollSelectionForm__uget_x(this), ji(ScrollSelectionForm__uget_y(this) - ScrollSelectionForm__uget_halfBorder(this)), ji(jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this)), ji(jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this)), jm_getX_0(l_point), jm_getY_0(l_point));
         if jexc != 0 { return 0; }
-        if jt(jcond_N88264) {
-            jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this, ScrollSelectionForm__sget_IS_IN_FORM());
+        if jt(jcond_N88279) {
+            jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this, ScrollSelectionForm__sget_IS_IN_FORM());
             if jexc != 0 { return 0; }
             return 1;
         }

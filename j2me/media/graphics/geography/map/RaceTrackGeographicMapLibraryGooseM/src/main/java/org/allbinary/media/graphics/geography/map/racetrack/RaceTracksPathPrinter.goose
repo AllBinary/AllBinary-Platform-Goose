@@ -64,7 +64,7 @@ recursive fn RaceTracksPathPrinter__m_printPath_1__pO(this: i64, p_list: i64) ->
                 if !jt(jb(l_index < l_size)) { break; }
             var l_anyType: i64 = jm_get_1__hI(l_list, l_index);
             if jexc != 0 { break; }
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("pathList.add(cellPositionFactory.getInstance")), jm_toString_0(l_anyType)), jr_str(");"))), this, jr_str("printPath"));
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("pathList.add(cellPositionFactory.getInstance")), jm_toString_0(l_anyType)), jr_str(");"))), this, jr_str("printPath"));
             if jexc != 0 { break; }
             }
         }
@@ -78,14 +78,14 @@ recursive fn RaceTracksPathPrinter__m_printPaths_1__pO(this: i64, p_list: i64) -
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67433 = true;
+            var jfirst_N67434 = true;
             loop {
-                if !jfirst_N67433 {
+                if !jfirst_N67434 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67433 = false;
+                jfirst_N67434 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jr_println(jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(" Path ")), l_index), jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))));
+            jr_println(jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str(" Path ")), l_index), jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))));
             if jexc != 0 { break; }
             jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index));
             if jexc != 0 { break; }

@@ -17,6 +17,7 @@
 
 // jclass LayerInterfaceFactoryImageItem extends ABCustomImageItem
 // jfield LayerInterfaceFactoryImageItem animationArray layerInterfaceFactoryInterface
+// jrefs LayerInterfaceFactoryImageItem animationArray layerInterfaceFactoryInterface
 var LayerInterfaceFactoryImageItem__sinit: i64 = 0;
 recursive fn LayerInterfaceFactoryImageItem__clinit() -> i64 {
     if jexc != 0 { return 0; }

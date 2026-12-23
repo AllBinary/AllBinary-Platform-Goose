@@ -17,6 +17,7 @@
 
 // jclass PlayerGameInput extends GameInput implements GameKeyEventListenerInterface
 // jfield PlayerGameInput gameInputStrings playerInputId
+// jrefs PlayerGameInput gameInputStrings
 var PlayerGameInput__sinit: i64 = 0;
 recursive fn PlayerGameInput__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -85,7 +86,7 @@ recursive fn PlayerGameInput__m_onDownKeyEvent_1__pO(this: i64, p_gameKeyEvent: 
 recursive fn PlayerGameInput__m_onDownKey_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameKeyEvent))), this, jgetf_ON_DOWN_GAME_KEY(PlayerGameInput__uget_gameInputStrings(this)));
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameKeyEvent))), this, jgetf_ON_DOWN_GAME_KEY(PlayerGameInput__uget_gameInputStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }

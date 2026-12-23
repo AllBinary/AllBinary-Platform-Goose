@@ -17,6 +17,7 @@
 
 // jclass TouchButton extends Paintable
 // jfield TouchButton logUtil commonStrings touchButtonInput animationInterface rawRectangle xBorder yBorder rectangle cellPosition animationX animationY
+// jrefs TouchButton logUtil commonStrings touchButtonInput animationInterface rawRectangle rectangle cellPosition
 var TouchButton__sinit: i64 = 0;
 recursive fn TouchButton__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -61,7 +62,7 @@ recursive fn TouchButton__init_6(this: i64, p_touchButtonInput: i64, p_animation
         TouchButton__uset_yBorder(this, l_yBorder);
         jm_updateRectangle_0(this);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(TouchButton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Created: ")), jm_toString_0(this))), this, jgetf_CONSTRUCTOR(TouchButton__uget_commonStrings(this)));
+        jm_putF_3__hSOS(TouchButton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Created: ")), jm_toString_0(this))), this, jgetf_CONSTRUCTOR(TouchButton__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }

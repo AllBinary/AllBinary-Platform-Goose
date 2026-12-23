@@ -17,6 +17,7 @@
 
 // jclass InventoryTag extends TableTag
 // jfield InventoryTag storeName
+// jrefs InventoryTag storeName
 var InventoryTag__sinit: i64 = 0;
 recursive fn InventoryTag__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -41,9 +42,9 @@ recursive fn InventoryTag__init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         InventoryTag__initFields(this);
         if jexc != 0 { return 0; }
-        jm_setTagHelperFactory_1__hO(this, InventoryHelperFactory__new_0());
+        jm_setTagHelperFactory_1__hO(this, jr_dropArg(InventoryHelperFactory__new_0()));
         if jexc != 0 { return 0; }
-        jm_setTagRequestHelperFactory_1__hO(this, InventoryRequestHelperFactory__new_0());
+        jm_setTagRequestHelperFactory_1__hO(this, jr_dropArg(InventoryRequestHelperFactory__new_0()));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -64,15 +65,15 @@ recursive fn InventoryTag__m_setStoreName_1__pS(this: i64, p_value: i64) -> i64 
 recursive fn InventoryTag__m_doStartTag_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N68704: i64 = jm_isEnabled_0(this);
+            let jcond_N68706: i64 = jm_isEnabled_0(this);
             if jexc != 0 { break; }
-            if jt(jcond_N68704) {
-                let jcond_N68726: i64 = jb(jm_getCommand_0(this) != 0);
+            if jt(jcond_N68706) {
+                let jcond_N68728: i64 = jb(jm_getCommand_0(this) != 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N68726) {
-                    let jcond_N68759: i64 = jb(((jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) != 0)) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) != 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_CREATE(InventoryTag__uget_commonStrings(this))) != 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DROP(InventoryTag__uget_commonStrings(this))) != 0)));
+                if jt(jcond_N68728) {
+                    let jcond_N68761: i64 = jb(((jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) != 0)) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) != 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_CREATE(InventoryTag__uget_commonStrings(this))) != 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DROP(InventoryTag__uget_commonStrings(this))) != 0)));
                     if jexc != 0 { break; }
-                    if jt(jcond_N68759) {
+                    if jt(jcond_N68761) {
                         var l_parentTag: i64 = jm_getParent_0(this);
                         if jexc != 0 { break; }
                         jm_isValid_2__hOO(ParentInventoryTagHelper__s_getInstance_0(), this, l_parentTag);

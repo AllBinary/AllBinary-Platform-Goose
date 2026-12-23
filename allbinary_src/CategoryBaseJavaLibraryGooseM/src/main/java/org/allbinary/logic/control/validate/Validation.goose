@@ -17,6 +17,7 @@
 
 // jclass Validation extends Object implements ValidationInterface
 // jfield Validation commonStrings
+// jrefs Validation commonStrings
 var Validation__sinit: i64 = 0;
 recursive fn Validation__clinit() -> i64 {
     if jexc != 0 { return 0; }

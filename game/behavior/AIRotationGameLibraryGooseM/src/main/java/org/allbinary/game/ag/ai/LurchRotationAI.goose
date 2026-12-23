@@ -17,6 +17,7 @@
 
 // jclass LurchRotationAI extends LurchAI
 // jfield LurchRotationAI rotationAnimationInterface
+// jrefs LurchRotationAI rotationAnimationInterface
 var LurchRotationAI__sinit: i64 = 0;
 recursive fn LurchRotationAI__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass PickUpShippingModule extends Object implements ShippingInterface
 // jfield PickUpShippingModule commonStrings name description
+// jrefs PickUpShippingModule commonStrings name description
 var PickUpShippingModule__sinit: i64 = 0;
 recursive fn PickUpShippingModule__clinit() -> i64 {
     if jexc != 0 { return 0; }

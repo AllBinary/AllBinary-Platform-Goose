@@ -17,6 +17,7 @@
 
 // jclass DownloadItemsHelper extends BasicTable
 // jfield DownloadItemsHelper logUtil portion
+// jrefs DownloadItemsHelper logUtil portion
 var DownloadItemsHelper__sinit: i64 = 0;
 recursive fn DownloadItemsHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

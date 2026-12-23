@@ -17,6 +17,7 @@
 
 // jclass ImageArrayAnimation extends IndexedAnimation
 // jfield ImageArrayAnimation imageArray totalFrames circularIndexUtil anchor
+// jrefs ImageArrayAnimation imageArray circularIndexUtil
 var ImageArrayAnimation__sinit: i64 = 0;
 recursive fn ImageArrayAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

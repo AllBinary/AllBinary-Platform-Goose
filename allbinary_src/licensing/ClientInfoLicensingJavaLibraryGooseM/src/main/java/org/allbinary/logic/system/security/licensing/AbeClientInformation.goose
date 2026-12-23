@@ -17,6 +17,7 @@
 
 // jclass AbeClientInformation extends ClientInformation
 // jfield AbeClientInformation logUtil
+// jrefs AbeClientInformation logUtil
 var AbeClientInformation__sinit: i64 = 0;
 recursive fn AbeClientInformation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -79,7 +80,7 @@ recursive fn AbeClientInformation__m_init_0(this: i64) -> i64 {
             }
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { break; }
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Special Name: ")), jm_getSpecialName_0(this))), this, jgetf_CONSTRUCTOR(l_commonStrings));
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Special Name: ")), jm_getSpecialName_0(this))), this, jgetf_CONSTRUCTOR(l_commonStrings));
             if jexc != 0 { break; }
             break;
         }

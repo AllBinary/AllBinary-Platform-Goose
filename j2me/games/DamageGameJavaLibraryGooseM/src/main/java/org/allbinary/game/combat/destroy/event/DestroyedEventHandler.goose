@@ -17,10 +17,11 @@
 
 // jclass DestroyedEventHandler extends BasicEventHandler
 // jfield DestroyedEventHandler list
+// jrefs DestroyedEventHandler list
 var DestroyedEventHandler__sinit: i64 = 0;
 var DestroyedEventHandler__sv_instance: i64 = 0;
 recursive fn DestroyedEventHandler__sget_instance() -> i64 { DestroyedEventHandler__clinit(); return DestroyedEventHandler__sv_instance; }
-recursive fn DestroyedEventHandler__sset_instance(v: i64) -> i64 { DestroyedEventHandler__clinit(); if jexc != 0 { return 0; } DestroyedEventHandler__sv_instance = v; return v; }
+recursive fn DestroyedEventHandler__sset_instance(v: i64) -> i64 { DestroyedEventHandler__clinit(); if jexc != 0 { return 0; } DestroyedEventHandler__sv_instance = jr_rcSwap(DestroyedEventHandler__sv_instance, v); return v; }
 recursive fn DestroyedEventHandler__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if DestroyedEventHandler__sinit == 2 { return jr_noClassDef("DestroyedEventHandler"); }
@@ -33,7 +34,7 @@ recursive fn DestroyedEventHandler__clinit() -> i64 {
 recursive fn DestroyedEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = DestroyedEventHandler__new_0(); if jexc != 0 { return 0; } DestroyedEventHandler__sv_instance = jv; }
+    if true { let jv: i64 = DestroyedEventHandler__new_0(); if jexc != 0 { return 0; } DestroyedEventHandler__sv_instance = jr_rcSwap(DestroyedEventHandler__sv_instance, jv); }
     return 0;
 }
 recursive fn DestroyedEventHandler__initFields(this: i64) -> i64 {

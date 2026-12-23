@@ -17,6 +17,7 @@
 
 // jclass RTSPlayerGameInputProcessor extends GameInputProcessor
 // jfield RTSPlayerGameInputProcessor rtsPlayerGameInput
+// jrefs RTSPlayerGameInputProcessor rtsPlayerGameInput
 var RTSPlayerGameInputProcessor__sinit: i64 = 0;
 recursive fn RTSPlayerGameInputProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,10 +17,11 @@
 
 // jclass PlatformTextureBaseFactory extends Object
 // jfield PlatformTextureBaseFactory commonStrings
+// jrefs PlatformTextureBaseFactory commonStrings
 var PlatformTextureBaseFactory__sinit: i64 = 0;
 var PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY: i64 = 0;
 recursive fn PlatformTextureBaseFactory__sget_NULL_PLATFORM_TEXTURE_BASE_FACTORY() -> i64 { PlatformTextureBaseFactory__clinit(); return PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY; }
-recursive fn PlatformTextureBaseFactory__sset_NULL_PLATFORM_TEXTURE_BASE_FACTORY(v: i64) -> i64 { PlatformTextureBaseFactory__clinit(); if jexc != 0 { return 0; } PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY = v; return v; }
+recursive fn PlatformTextureBaseFactory__sset_NULL_PLATFORM_TEXTURE_BASE_FACTORY(v: i64) -> i64 { PlatformTextureBaseFactory__clinit(); if jexc != 0 { return 0; } PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY = jr_rcSwap(PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY, v); return v; }
 recursive fn PlatformTextureBaseFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PlatformTextureBaseFactory__sinit == 2 { return jr_noClassDef("PlatformTextureBaseFactory"); }
@@ -33,7 +34,7 @@ recursive fn PlatformTextureBaseFactory__clinit() -> i64 {
 recursive fn PlatformTextureBaseFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PlatformTextureBaseFactory__new_0(); if jexc != 0 { return 0; } PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY = jv; }
+    if true { let jv: i64 = PlatformTextureBaseFactory__new_0(); if jexc != 0 { return 0; } PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY = jr_rcSwap(PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY, jv); }
     return 0;
 }
 recursive fn PlatformTextureBaseFactory__initFields(this: i64) -> i64 {

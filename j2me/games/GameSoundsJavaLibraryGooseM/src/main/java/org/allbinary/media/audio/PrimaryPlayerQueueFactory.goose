@@ -19,7 +19,7 @@
 var PrimaryPlayerQueueFactory__sinit: i64 = 0;
 var PrimaryPlayerQueueFactory__sv_SINGLETON: i64 = 0;
 recursive fn PrimaryPlayerQueueFactory__sget_SINGLETON() -> i64 { PrimaryPlayerQueueFactory__clinit(); return PrimaryPlayerQueueFactory__sv_SINGLETON; }
-recursive fn PrimaryPlayerQueueFactory__sset_SINGLETON(v: i64) -> i64 { PrimaryPlayerQueueFactory__clinit(); if jexc != 0 { return 0; } PrimaryPlayerQueueFactory__sv_SINGLETON = v; return v; }
+recursive fn PrimaryPlayerQueueFactory__sset_SINGLETON(v: i64) -> i64 { PrimaryPlayerQueueFactory__clinit(); if jexc != 0 { return 0; } PrimaryPlayerQueueFactory__sv_SINGLETON = jr_rcSwap(PrimaryPlayerQueueFactory__sv_SINGLETON, v); return v; }
 recursive fn PrimaryPlayerQueueFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PrimaryPlayerQueueFactory__sinit == 2 { return jr_noClassDef("PrimaryPlayerQueueFactory"); }
@@ -32,7 +32,7 @@ recursive fn PrimaryPlayerQueueFactory__clinit() -> i64 {
 recursive fn PrimaryPlayerQueueFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PlayerQueue__new_1(4); if jexc != 0 { return 0; } PrimaryPlayerQueueFactory__sv_SINGLETON = jv; }
+    if true { let jv: i64 = PlayerQueue__new_1(4); if jexc != 0 { return 0; } PrimaryPlayerQueueFactory__sv_SINGLETON = jr_rcSwap(PrimaryPlayerQueueFactory__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn PrimaryPlayerQueueFactory__initFields(this: i64) -> i64 {

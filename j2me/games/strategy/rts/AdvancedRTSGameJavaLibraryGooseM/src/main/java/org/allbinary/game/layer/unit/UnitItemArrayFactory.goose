@@ -17,10 +17,11 @@
 
 // jclass UnitItemArrayFactory extends Object implements ItemArraySingletonFactoryInterface
 // jfield UnitItemArrayFactory commonSeps basicColor resources
+// jrefs UnitItemArrayFactory commonSeps basicColor resources
 var UnitItemArrayFactory__sinit: i64 = 0;
 var UnitItemArrayFactory__sv_ITEMS: i64 = 0;
 recursive fn UnitItemArrayFactory__sget_ITEMS() -> i64 { UnitItemArrayFactory__clinit(); return UnitItemArrayFactory__sv_ITEMS; }
-recursive fn UnitItemArrayFactory__sset_ITEMS(v: i64) -> i64 { UnitItemArrayFactory__clinit(); if jexc != 0 { return 0; } UnitItemArrayFactory__sv_ITEMS = v; return v; }
+recursive fn UnitItemArrayFactory__sset_ITEMS(v: i64) -> i64 { UnitItemArrayFactory__clinit(); if jexc != 0 { return 0; } UnitItemArrayFactory__sv_ITEMS = jr_rcSwap(UnitItemArrayFactory__sv_ITEMS, v); return v; }
 recursive fn UnitItemArrayFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if UnitItemArrayFactory__sinit == 2 { return jr_noClassDef("UnitItemArrayFactory"); }
@@ -33,7 +34,7 @@ recursive fn UnitItemArrayFactory__clinit() -> i64 {
 recursive fn UnitItemArrayFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_CUSTOM_ITEM_ARRAY(CustomItemUtil__s_getInstance_0()); if jexc != 0 { return 0; } UnitItemArrayFactory__sv_ITEMS = jv; }
+    if true { let jv: i64 = jgetf_CUSTOM_ITEM_ARRAY(CustomItemUtil__s_getInstance_0()); if jexc != 0 { return 0; } UnitItemArrayFactory__sv_ITEMS = jr_rcSwap(UnitItemArrayFactory__sv_ITEMS, jv); }
     return 0;
 }
 recursive fn UnitItemArrayFactory__initFields(this: i64) -> i64 {
@@ -85,7 +86,7 @@ recursive fn UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(this: i64, p_fl
         if jexc != 0 { return 0; }
         var l_image: i64 = jm_getWithKey_1__hS(l_IMAGE_CACHE, jgetf_RESOURCE_ICON(l_flagResources));
         if jexc != 0 { return 0; }
-        var l_item: i64 = LayerInterfaceFactoryImageItem__new_7(l_name, l_image, LcduiImageItem__sget_LAYOUT_DEFAULT(), jgetf_NAME(l_flagResources), UnitItemArrayFactory__uget_basicColor(this), jr_arrayOf([RTSLayerTextAnimation__new_2(jgetf_DRAGGABLE(RTSGameStrings__s_getInstance_0()), l_image)]), l_layerInterfaceFactoryInterface);
+        var l_item: i64 = LayerInterfaceFactoryImageItem__new_7(l_name, l_image, LcduiImageItem__sget_LAYOUT_DEFAULT(), jgetf_NAME(l_flagResources), UnitItemArrayFactory__uget_basicColor(this), jr_arrayOfR([RTSLayerTextAnimation__new_2(jgetf_DRAGGABLE(RTSGameStrings__s_getInstance_0()), l_image)]), l_layerInterfaceFactoryInterface);
         if jexc != 0 { return 0; }
         return l_item;
     return 0;

@@ -17,6 +17,7 @@
 
 // jclass Portion extends Object
 // jfield Portion current total
+// jrefs Portion current total
 var Portion__sinit: i64 = 0;
 recursive fn Portion__clinit() -> i64 {
     if jexc != 0 { return 0; }

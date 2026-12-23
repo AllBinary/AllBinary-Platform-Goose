@@ -3,10 +3,11 @@
 
 // jclass ToastUtil extends Object
 // jfield ToastUtil logUtil
+// jrefs ToastUtil logUtil
 var ToastUtil__sinit: i64 = 0;
 var ToastUtil__sv_instance: i64 = 0;
 recursive fn ToastUtil__sget_instance() -> i64 { ToastUtil__clinit(); return ToastUtil__sv_instance; }
-recursive fn ToastUtil__sset_instance(v: i64) -> i64 { ToastUtil__clinit(); if jexc != 0 { return 0; } ToastUtil__sv_instance = v; return v; }
+recursive fn ToastUtil__sset_instance(v: i64) -> i64 { ToastUtil__clinit(); if jexc != 0 { return 0; } ToastUtil__sv_instance = jr_rcSwap(ToastUtil__sv_instance, v); return v; }
 recursive fn ToastUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ToastUtil__sinit == 2 { return jr_noClassDef("ToastUtil"); }
@@ -19,7 +20,7 @@ recursive fn ToastUtil__clinit() -> i64 {
 recursive fn ToastUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ToastUtil__new_0(); if jexc != 0 { return 0; } ToastUtil__sv_instance = jv; }
+    if true { let jv: i64 = ToastUtil__new_0(); if jexc != 0 { return 0; } ToastUtil__sv_instance = jr_rcSwap(ToastUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn ToastUtil__initFields(this: i64) -> i64 {
@@ -53,13 +54,14 @@ recursive fn ToastUtil__m_makeToast_4__pOOSI(this: i64, p_view: i64, p_context: 
     var l_context: i64 = p_context;
     var l_message: i64 = p_message;
     var l_time: i64 = p_time;
-        jm_post_1__hO(l_view, MakeToast__new_3(l_context, l_message, l_time));
+        jm_post_1__hO(l_view, jr_dropArg(MakeToast__new_3(l_context, l_message, l_time)));
         if jexc != 0 { return 0; }
     return 0;
 }
 
 // jclass MakeToast extends Object implements Runnable
 // jfield MakeToast context string time
+// jrefs MakeToast context string
 // jouter MakeToast ToastUtil
 var MakeToast__sinit: i64 = 0;
 recursive fn MakeToast__clinit() -> i64 {

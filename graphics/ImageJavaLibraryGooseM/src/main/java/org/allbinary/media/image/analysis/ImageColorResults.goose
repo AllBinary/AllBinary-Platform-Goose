@@ -17,6 +17,7 @@
 
 // jclass ImageColorResults extends Object
 // jfield ImageColorResults colorRange colorAverage
+// jrefs ImageColorResults colorRange colorAverage
 var ImageColorResults__sinit: i64 = 0;
 recursive fn ImageColorResults__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -41,7 +42,7 @@ recursive fn ImageColorResults__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     ImageColorResults__initFields(this);
     if jexc != 0 { return 0; }
-        jm_setColorRange_1__hO(this, ColorRange__new_0());
+        jm_setColorRange_1__hO(this, jr_dropArg(ColorRange__new_0()));
         if jexc != 0 { return 0; }
         jm_setMaxRed_1__hI(jm_getColorRange_0(this), (-1));
         if jexc != 0 { return 0; }

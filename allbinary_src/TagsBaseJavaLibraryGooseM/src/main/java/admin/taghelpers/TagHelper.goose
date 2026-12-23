@@ -17,6 +17,7 @@
 
 // jclass TagHelper extends Object implements TagHelperInterface
 // jfield TagHelper commonStrings
+// jrefs TagHelper commonStrings
 var TagHelper__sinit: i64 = 0;
 recursive fn TagHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

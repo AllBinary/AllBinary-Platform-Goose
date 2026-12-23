@@ -17,6 +17,7 @@
 
 // jclass AllBinaryTiledLayer extends Layer implements NamedInterface PaintableInterface
 // jfield AllBinaryTiledLayer cellWidth cellHeight halfWidth halfHeight halfCellWidth halfCellHeight dataId
+// jrefs AllBinaryTiledLayer dataId
 var AllBinaryTiledLayer__sinit: i64 = 0;
 recursive fn AllBinaryTiledLayer__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -74,25 +75,25 @@ recursive fn AllBinaryTiledLayer__new_5(p_dataId: i64, p_width: i64, p_height: i
 recursive fn AllBinaryTiledLayer__m_setCells_1__pA(this: i64, p_mapTwoDArray: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_mapTwoDArray: i64 = p_mapTwoDArray;
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("Start: r: "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Start: r: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, jr_alen(l_mapTwoDArray));
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, jr_alen(l_mapTwoDArray));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str(" c: "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" c: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, jr_alen(jr_aget(l_mapTwoDArray, 0)));
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, jr_alen(jr_aget(l_mapTwoDArray, 0)));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str(" rows: "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" rows: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, jm_getRows_0(this));
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, jm_getRows_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str(" columns: "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" columns: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, jm_getColumns_0(this));
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, jm_getColumns_0(this));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(AllBinaryTiledLayer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("setCells"));
+        jown_stringBuffer = false; jm_putF_3__hSOS(AllBinaryTiledLayer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("setCells"));
         if jexc != 0 { return 0; }
         var l_rows: i64 = jm_getRows_0(this);
         if jexc != 0 { return 0; }
@@ -100,21 +101,21 @@ recursive fn AllBinaryTiledLayer__m_setCells_1__pA(this: i64, p_mapTwoDArray: i6
         if jexc != 0 { return 0; }
         if true {
             var l_col: i64 = 0;
-            var jfirst_N70420 = true;
+            var jfirst_N70431 = true;
             loop {
-                if !jfirst_N70420 {
+                if !jfirst_N70431 {
                     l_col = ji(l_col + 1);
                 }
-                jfirst_N70420 = false;
+                jfirst_N70431 = false;
                 if !jt(jb(l_col < l_columns)) { break; }
             if true {
                 var l_row: i64 = 0;
-                var jfirst_N70428 = true;
+                var jfirst_N70439 = true;
                 loop {
-                    if !jfirst_N70428 {
+                    if !jfirst_N70439 {
                         l_row = ji(l_row + 1);
                     }
-                    jfirst_N70428 = false;
+                    jfirst_N70439 = false;
                     if !jt(jb(l_row < l_rows)) { break; }
                 jm_setCell_3__hIII(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col));
                 if jexc != 0 { break; }
@@ -137,25 +138,25 @@ recursive fn AllBinaryTiledLayer__m_updateCells_3__pAII(this: i64, p_mapTwoDArra
         if jexc != 0 { return 0; }
         if true {
             var l_col: i64 = 0;
-            var jfirst_N70821 = true;
+            var jfirst_N70832 = true;
             loop {
-                if !jfirst_N70821 {
+                if !jfirst_N70832 {
                     l_col = ji(l_col + 1);
                 }
-                jfirst_N70821 = false;
+                jfirst_N70832 = false;
                 if !jt(jb(l_col < l_columns)) { break; }
             if true {
                 var l_row: i64 = 0;
-                var jfirst_N70829 = true;
+                var jfirst_N70840 = true;
                 loop {
-                    if !jfirst_N70829 {
+                    if !jfirst_N70840 {
                         l_row = ji(l_row + 1);
                     }
-                    jfirst_N70829 = false;
+                    jfirst_N70840 = false;
                     if !jt(jb(l_row < l_rows)) { break; }
-                let jcond_N70837: i64 = jb(l_fromTileId == jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col));
+                let jcond_N70848: i64 = jb(l_fromTileId == jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col));
                 if jexc != 0 { break; }
-                if jt(jcond_N70837) {
+                if jt(jcond_N70848) {
                     jr_aset(jr_aget(l_mapTwoDArray, l_row), l_col, l_toTileId);
                     if jexc != 0 { break; }
                     jm_setCell_3__hIII(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col));
@@ -262,9 +263,9 @@ recursive fn AllBinaryTiledLayer__m_isOnTileLayer_2__pII(this: i64, p_column: i6
     if jexc != 0 { return 0; }
     var l_column: i64 = p_column;
     var l_row: i64 = p_row;
-        let jcond_N72245: i64 = jb(((jt(jb(jm_getColumns_0(this) > l_column)) && jt(jb(jm_getRows_0(this) > l_row))) && jt(jb(l_row >= 0))) && jt(jb(l_column >= 0)));
+        let jcond_N72256: i64 = jb(((jt(jb(jm_getColumns_0(this) > l_column)) && jt(jb(jm_getRows_0(this) > l_row))) && jt(jb(l_row >= 0))) && jt(jb(l_column >= 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72245) {
+        if jt(jcond_N72256) {
             return 1;
         } else {
             return 0;

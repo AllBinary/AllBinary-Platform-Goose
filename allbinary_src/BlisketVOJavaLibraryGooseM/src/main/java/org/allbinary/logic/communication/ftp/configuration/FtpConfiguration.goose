@@ -17,6 +17,7 @@
 
 // jclass FtpConfiguration extends Object implements FtpConfigurationInterface
 // jfield FtpConfiguration ftpServer ftpPath ftpUserName ftpPassword
+// jrefs FtpConfiguration ftpServer ftpPath ftpUserName ftpPassword
 var FtpConfiguration__sinit: i64 = 0;
 recursive fn FtpConfiguration__clinit() -> i64 {
     if jexc != 0 { return 0; }

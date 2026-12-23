@@ -17,6 +17,7 @@
 
 // jclass SaveHighScoreRunnable extends Object implements Runnable
 // jfield SaveHighScoreRunnable progressCanvas isLast textBox
+// jrefs SaveHighScoreRunnable progressCanvas textBox
 var SaveHighScoreRunnable__sinit: i64 = 0;
 recursive fn SaveHighScoreRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }

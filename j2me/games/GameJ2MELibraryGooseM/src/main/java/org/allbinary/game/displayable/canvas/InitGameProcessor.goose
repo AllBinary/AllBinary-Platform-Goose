@@ -17,6 +17,7 @@
 
 // jclass InitGameProcessor extends Processor
 // jfield InitGameProcessor gameCanvas
+// jrefs InitGameProcessor gameCanvas
 var InitGameProcessor__sinit: i64 = 0;
 recursive fn InitGameProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

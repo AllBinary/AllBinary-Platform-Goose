@@ -56,9 +56,9 @@ recursive fn UserEmailEventListenerFactory__s_getInstance_3__pOOO(p_abeClientInf
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_userEmailEventConfigurationInterface: i64 = p_userEmailEventConfigurationInterface;
     var l_userInterface: i64 = p_userInterface;
-        var l_params: i64 = jr_newArray(1);
+        var l_params: i64 = jr_newArrayR(1);
         if jexc != 0 { return 0; }
-        var l_classes: i64 = jr_newArray(1);
+        var l_classes: i64 = jr_newArrayR(1);
         if jexc != 0 { return 0; }
         jr_aset(l_classes, 0, jr_str("UserInterface"));
         if jexc != 0 { return 0; }

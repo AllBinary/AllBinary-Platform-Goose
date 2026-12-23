@@ -17,6 +17,7 @@
 
 // jclass TouchButtonInput extends Input implements GameKeyEventSourceInterface
 // jfield TouchButtonInput logUtil gameKeyEventFactory TOUCH_BUTTON_SOURCE_ID gameKeyEvent
+// jrefs TouchButtonInput logUtil gameKeyEventFactory gameKeyEvent
 var TouchButtonInput__sinit: i64 = 0;
 recursive fn TouchButtonInput__clinit() -> i64 {
     if jexc != 0 { return 0; }

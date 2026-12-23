@@ -3,6 +3,7 @@
 
 // jclass StringMaker extends Object
 // jfield StringMaker charArray currentLength
+// jrefs StringMaker charArray
 var StringMaker__sinit: i64 = 0;
 recursive fn StringMaker__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -167,13 +168,13 @@ recursive fn StringMaker__m_ensureCapacity_1__pI(this: i64, p_minSize: i64) -> i
             if jt(jb(l_newCapacity < l_minSize)) {
                 l_newCapacity = l_minSize;
             }
-            var l_copy: i64 = jr_newArray(l_newCapacity);
+            var l_copy: i64 = jr_newArray(l_newCapacity); var jown_copy: bool = true; defer jr_freeIf(l_copy, jown_copy);
             if jexc != 0 { return 0; }
             var l_min: i64 = jm_min_2__hII(this, jr_alen(StringMaker__uget_charArray(this)), l_newCapacity);
             if jexc != 0 { return 0; }
             jr_arraycopy(StringMaker__uget_charArray(this), 0, l_copy, 0, l_min);
             if jexc != 0 { return 0; }
-            StringMaker__uset_charArray(this, l_copy);
+            jown_copy = false; StringMaker__uset_charArray(this, l_copy);
         }
     return 0;
 }
@@ -197,6 +198,7 @@ recursive fn StringMaker__m_length_0(this: i64) -> i64 {
         return StringMaker__uget_currentLength(this);
     return 0;
 }
+// jnothis StringMaker__m_toString_0
 recursive fn StringMaker__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return jr_newString3(StringMaker__uget_charArray(this), 0, StringMaker__uget_currentLength(this));

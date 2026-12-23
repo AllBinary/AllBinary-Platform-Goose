@@ -17,6 +17,7 @@
 
 // jclass RunAtEndAnimationListener extends Object implements AnimationListenerInterface
 // jfield RunAtEndAnimationListener runnable
+// jrefs RunAtEndAnimationListener runnable
 var RunAtEndAnimationListener__sinit: i64 = 0;
 recursive fn RunAtEndAnimationListener__clinit() -> i64 {
     if jexc != 0 { return 0; }

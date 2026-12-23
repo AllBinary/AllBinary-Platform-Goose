@@ -17,10 +17,11 @@
 
 // jclass MyRandomFactory extends Object
 // jfield MyRandomFactory mathUtil rand
+// jrefs MyRandomFactory mathUtil rand
 var MyRandomFactory__sinit: i64 = 0;
 var MyRandomFactory__sv_instance: i64 = 0;
 recursive fn MyRandomFactory__sget_instance() -> i64 { MyRandomFactory__clinit(); return MyRandomFactory__sv_instance; }
-recursive fn MyRandomFactory__sset_instance(v: i64) -> i64 { MyRandomFactory__clinit(); if jexc != 0 { return 0; } MyRandomFactory__sv_instance = v; return v; }
+recursive fn MyRandomFactory__sset_instance(v: i64) -> i64 { MyRandomFactory__clinit(); if jexc != 0 { return 0; } MyRandomFactory__sv_instance = jr_rcSwap(MyRandomFactory__sv_instance, v); return v; }
 recursive fn MyRandomFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if MyRandomFactory__sinit == 2 { return jr_noClassDef("MyRandomFactory"); }
@@ -33,7 +34,7 @@ recursive fn MyRandomFactory__clinit() -> i64 {
 recursive fn MyRandomFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = MyRandomFactory__new_0(); if jexc != 0 { return 0; } MyRandomFactory__sv_instance = jv; }
+    if true { let jv: i64 = MyRandomFactory__new_0(); if jexc != 0 { return 0; } MyRandomFactory__sv_instance = jr_rcSwap(MyRandomFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn MyRandomFactory__initFields(this: i64) -> i64 {
@@ -191,43 +192,43 @@ recursive fn MyRandomFactory__s_main_1__pA(p_args: i64) -> i64 {
     var l_args: i64 = p_args;
         var l_randomFactory: i64 = MyRandomFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_stringBuilder: i64 = StringMaker__new_0();
+        var l_stringBuilder: i64 = StringMaker__new_0(); var jown_stringBuilder: bool = true; defer jr_freeIf(l_stringBuilder, jown_stringBuilder);
         if jexc != 0 { return 0; }
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_size2: i64 = 100;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69639 = true;
+            var jfirst_N69641 = true;
             loop {
-                if !jfirst_N69639 {
+                if !jfirst_N69641 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69639 = false;
+                jfirst_N69641 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
-            jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jm_getAbsoluteNextInt_1__hI(l_randomFactory, 3)), jgetf_COMMA(l_commonSeps));
+            jown_stringBuilder = false; jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jm_getAbsoluteNextInt_1__hI(l_randomFactory, 3)), jgetf_COMMA(l_commonSeps));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        jr_println(jm_toString_0(l_stringBuilder));
+        jown_stringBuilder = false; jr_println(jm_toString_0(l_stringBuilder));
         if jexc != 0 { return 0; }
-        jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder));
+        jown_stringBuilder = false; jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder));
         if jexc != 0 { return 0; }
         var l_intArray: i64 = jr_newArray(52);
         if jexc != 0 { return 0; }
-        var l_intArray2: i64 = jr_newArray(52);
+        var l_intArray2: i64 = jr_newArray(52); var jown_intArray2: bool = true; defer jr_freeIf(l_intArray2, jown_intArray2);
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_intArray);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70091 = true;
+            var jfirst_N70099 = true;
             loop {
-                if !jfirst_N70091 {
+                if !jfirst_N70099 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70091 = false;
+                jfirst_N70099 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_intArray, l_index, l_index);
             if jexc != 0 { break; }
@@ -236,65 +237,65 @@ recursive fn MyRandomFactory__s_main_1__pA(p_args: i64) -> i64 {
             }
         }
         if jexc != 0 { return 0; }
-        jm_shuffle2_2__hAA(l_randomFactory, l_intArray, l_intArray2);
+        jown_intArray2 = false; jm_shuffle2_2__hAA(l_randomFactory, l_intArray, l_intArray2);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70308 = true;
+            var jfirst_N70317 = true;
             loop {
-                if !jfirst_N70308 {
+                if !jfirst_N70317 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70308 = false;
+                jfirst_N70317 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jr_aget(l_intArray, l_index)), jgetf_COMMA(l_commonSeps));
+            jown_stringBuilder = false; jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jr_aget(l_intArray, l_index)), jgetf_COMMA(l_commonSeps));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        jr_println(jm_toString_0(l_stringBuilder));
+        jown_stringBuilder = false; jr_println(jm_toString_0(l_stringBuilder));
         if jexc != 0 { return 0; }
-        jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder));
+        jown_stringBuilder = false; jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70580 = true;
+            var jfirst_N70592 = true;
             loop {
-                if !jfirst_N70580 {
+                if !jfirst_N70592 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70580 = false;
+                jfirst_N70592 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jr_aget(l_intArray2, l_index)), jgetf_COMMA(l_commonSeps));
+            jown_stringBuilder = false; jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jr_aget(l_intArray2, l_index)), jgetf_COMMA(l_commonSeps));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        jr_println(jm_toString_0(l_stringBuilder));
+        jown_stringBuilder = false; jr_println(jm_toString_0(l_stringBuilder));
         if jexc != 0 { return 0; }
         var l_found: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70829 = true;
+            var jfirst_N70843 = true;
             loop {
-                if !jfirst_N70829 {
+                if !jfirst_N70843 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70829 = false;
+                jfirst_N70843 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_found = 0;
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N70861 = true;
+                var jfirst_N70875 = true;
                 loop {
-                    if !jfirst_N70861 {
+                    if !jfirst_N70875 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N70861 = false;
+                    jfirst_N70875 = false;
                     if !jt(jb(l_index2 < l_size)) { break; }
-                let jcond_N70869: i64 = jb(jr_aget(l_intArray, l_index2) == l_index);
+                let jcond_N70883: i64 = jb(jr_aget(l_intArray, l_index2) == l_index);
                 if jexc != 0 { break; }
-                if jt(jcond_N70869) {
+                if jt(jcond_N70883) {
                     l_found = 1;
                 }
                 }

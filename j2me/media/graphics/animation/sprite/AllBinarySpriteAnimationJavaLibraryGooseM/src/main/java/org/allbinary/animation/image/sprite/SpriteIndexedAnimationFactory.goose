@@ -17,6 +17,7 @@
 
 // jclass SpriteIndexedAnimationFactory extends BaseImageAnimationFactory implements ProceduralAnimationInterfaceFactoryInterface
 // jfield SpriteIndexedAnimationFactory animationFactorySpriteScaleUtil basicColorArray
+// jrefs SpriteIndexedAnimationFactory animationFactorySpriteScaleUtil basicColorArray
 var SpriteIndexedAnimationFactory__sinit: i64 = 0;
 recursive fn SpriteIndexedAnimationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

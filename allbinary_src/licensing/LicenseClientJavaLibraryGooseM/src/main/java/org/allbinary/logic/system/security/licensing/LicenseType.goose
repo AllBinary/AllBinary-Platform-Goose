@@ -17,6 +17,7 @@
 
 // jclass LicenseType extends Object
 // jfield LicenseType name
+// jrefs LicenseType name
 var LicenseType__sinit: i64 = 0;
 recursive fn LicenseType__clinit() -> i64 {
     if jexc != 0 { return 0; }

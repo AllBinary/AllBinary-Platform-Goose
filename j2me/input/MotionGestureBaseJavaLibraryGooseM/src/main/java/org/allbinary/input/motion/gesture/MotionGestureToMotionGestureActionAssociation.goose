@@ -17,6 +17,7 @@
 
 // jclass MotionGestureToMotionGestureActionAssociation extends Object
 // jfield MotionGestureToMotionGestureActionAssociation list motionGestureAction
+// jrefs MotionGestureToMotionGestureActionAssociation list motionGestureAction
 var MotionGestureToMotionGestureActionAssociation__sinit: i64 = 0;
 recursive fn MotionGestureToMotionGestureActionAssociation__clinit() -> i64 {
     if jexc != 0 { return 0; }

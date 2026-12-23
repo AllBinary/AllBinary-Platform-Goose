@@ -17,6 +17,7 @@
 
 // jclass EditValidationUserView extends UserView implements ValidationComponentInterface
 // jfield EditValidationUserView logUtil userName
+// jrefs EditValidationUserView logUtil userName
 var EditValidationUserView__sinit: i64 = 0;
 recursive fn EditValidationUserView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -48,7 +49,7 @@ recursive fn EditValidationUserView__init_1(this: i64, p_transformInfoInterface:
         if jexc != 0 { return 0; }
         var l_hashMap: i64 = jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest));
         if jexc != 0 { return 0; }
-        EditValidationUserView__uset_userName(this, jm_get_0(UserName__new_1(l_hashMap)));
+        EditValidationUserView__uset_userName(this, jm_get_0(jr_dropArg(UserName__new_1(l_hashMap))));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -63,9 +64,9 @@ recursive fn EditValidationUserView__new_1(p_transformInfoInterface: i64) -> i64
 recursive fn EditValidationUserView__m_isValid_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N72912: i64 = jb(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), EditValidationUserView__uget_userName(this))) == 1);
+            let jcond_N72913: i64 = jb(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), EditValidationUserView__uget_userName(this))) == 1);
             if jexc != 0 { break; }
-            if jt(jcond_N72912) {
+            if jt(jcond_N72913) {
                 EditValidationUserView__uset_user(this, jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), EditValidationUserView__uget_userName(this)));
                 if jexc != 0 { break; }
                 if jt(jb(EditValidationUserView__uget_user(this) == 0)) {
@@ -80,9 +81,9 @@ recursive fn EditValidationUserView__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73186: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73187: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73186) {
+            if jt(jcond_N73187) {
                 jm_put_4__hSOSO(EditValidationUserView__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(EditValidationUserView__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -96,12 +97,12 @@ recursive fn EditValidationUserView__m_validationInfo_0(this: i64) -> i64 {
         loop {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { break; }
-            let jcond_N73457: i64 = jb(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), EditValidationUserView__uget_userName(this))) == 1);
+            let jcond_N73458: i64 = jb(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), EditValidationUserView__uget_userName(this))) == 1);
             if jexc != 0 { break; }
-            if jt(jcond_N73457) {
-                let jcond_N73595: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N73458) {
+                let jcond_N73596: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N73595) {
+                if jt(jcond_N73596) {
                     jm_putF_3__hSOS(EditValidationUserView__uget_logUtil(this), jr_str("User Name is valid"), this, jr_str("validationInfo()"));
                     if jexc != 0 { break; }
                 }
@@ -117,12 +118,12 @@ recursive fn EditValidationUserView__m_validationInfo_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 if true { let jrv: i64 = jm_toString_0(l_stringBuffer); if jexc != 0 { break; } return jrv; }
             }
-            let jcond_N73869: i64 = jb(jm_booleanValue_0(jm_isValid_0(EditValidationUserView__uget_user(this))) == 0);
+            let jcond_N73870: i64 = jb(jm_booleanValue_0(jm_isValid_0(EditValidationUserView__uget_user(this))) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N73869) {
-                let jcond_N73925: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N73870) {
+                let jcond_N73926: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N73925) {
+                if jt(jcond_N73926) {
                     jm_putF_3__hSOS(EditValidationUserView__uget_logUtil(this), jr_str("User exists but is invalid - Probably manually modified"), this, jr_str("validationInfo()"));
                     if jexc != 0 { break; }
                 }
@@ -137,9 +138,9 @@ recursive fn EditValidationUserView__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74159: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74160: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74159) {
+            if jt(jcond_N74160) {
                 jm_put_4__hSOSO(EditValidationUserView__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }

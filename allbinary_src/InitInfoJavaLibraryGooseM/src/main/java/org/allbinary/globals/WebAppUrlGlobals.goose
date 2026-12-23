@@ -17,6 +17,7 @@
 
 // jclass WebAppUrlGlobals extends UrlGlobalsInterface
 // jfield WebAppUrlGlobals path isWebappPathSet
+// jrefs WebAppUrlGlobals path
 var WebAppUrlGlobals__sinit: i64 = 0;
 recursive fn WebAppUrlGlobals__clinit() -> i64 {
     if jexc != 0 { return 0; }

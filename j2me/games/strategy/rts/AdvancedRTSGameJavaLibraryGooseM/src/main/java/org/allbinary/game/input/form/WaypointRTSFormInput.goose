@@ -17,6 +17,7 @@
 
 // jclass WaypointRTSFormInput extends RTSFormInput
 // jfield WaypointRTSFormInput WAYPOINT_EVENT dragToSpotGameNotificationEvent spotTakenGameNotificationEvent buildingCollisionGameNotificationEvent roadCollisionGameNotificationEvent newWaypointGameNotificationEvent noMoneyGameNotificationEvent isPrimaryWaypointCreator stickyAssociatedRtsLayer
+// jrefs WaypointRTSFormInput WAYPOINT_EVENT dragToSpotGameNotificationEvent spotTakenGameNotificationEvent buildingCollisionGameNotificationEvent roadCollisionGameNotificationEvent newWaypointGameNotificationEvent noMoneyGameNotificationEvent stickyAssociatedRtsLayer
 var WaypointRTSFormInput__sinit: i64 = 0;
 recursive fn WaypointRTSFormInput__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -178,7 +179,7 @@ recursive fn WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI(this: i
     var l_layerManager: i64 = p_layerManager;
     var l_item: i64 = p_item;
     var l_index: i64 = p_index;
-        jm_putF_3__hSOS(WaypointRTSFormInput__uget_logUtil(this), jr_concat(jr_str("Set Sticking Item: "), jr_strOf(l_item)), this, jr_str("processSticky"));
+        jm_putF_3__hSOS(WaypointRTSFormInput__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Set Sticking Item: "), l_item))), this, jr_str("processSticky"));
         if jexc != 0 { return 0; }
         jm_setSelectedStickyItem_1__hO(this, l_item);
         if jexc != 0 { return 0; }
@@ -197,7 +198,7 @@ recursive fn WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this: i64, p_rtsPlaye
     var l_layerManager: i64 = p_layerManager;
     var l_layerInterface: i64 = p_layerInterface;
     var l_itemIndex: i64 = p_itemIndex;
-        jm_putF_3__hSOS(WaypointRTSFormInput__uget_logUtil(this), jr_concat(jr_str("Layer: "), jr_strOf(l_layerInterface)), this, jr_str("attemptBuild"));
+        jm_putF_3__hSOS(WaypointRTSFormInput__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Layer: "), l_layerInterface))), this, jr_str("attemptBuild"));
         if jexc != 0 { return 0; }
         if jt(jb(l_layerInterface == 0)) {
             jm_put_4__hSOSO(WaypointRTSFormInput__uget_logUtil(this), jr_str("Layer was null"), this, jr_str("attemptBuild"), Exception__new_0());
@@ -208,14 +209,14 @@ recursive fn WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this: i64, p_rtsPlaye
         if jexc != 0 { return 0; }
         var l_list: i64 = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea);
         if jexc != 0 { return 0; }
-        let jcond_N93772: i64 = jb(jt(jm_anyCellPositionWithDrop_1__hO(DropCellPositionHistory__s_getInstance_0(), l_list)) || jt(jm_anyCellPositionWithDrop_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_list)));
+        let jcond_N93774: i64 = jb(jt(jm_anyCellPositionWithDrop_1__hO(DropCellPositionHistory__s_getInstance_0(), l_list)) || jt(jm_anyCellPositionWithDrop_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_list)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N93772) {
+        if jt(jcond_N93774) {
             jm_add_1__hO(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
             if jexc != 0 { return 0; }
-            let jcond_N93912: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
+            let jcond_N93914: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
             if jexc != 0 { return 0; }
-            if jt(jcond_N93912) {
+            if jt(jcond_N93914) {
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), WaypointRTSFormInput__uget_buildingCollisionGameNotificationEvent(this));
                 if jexc != 0 { return 0; }
             }
@@ -230,20 +231,20 @@ recursive fn WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this: i64, p_rtsPlaye
         if true {
             var l_index: i64 = jm_size_0(l_list);
             if jexc != 0 { return 0; }
-            var jfirst_N94242 = true;
+            var jfirst_N94244 = true;
             loop {
-                jfirst_N94242 = false;
+                jfirst_N94244 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             jasg(l_geographicMapCellType, jm_getCellTypeAt_1__hO(l_geographicMapInterface, jm_get_1__hI(l_list, l_index)));
             if jexc != 0 { break; }
-            let jcond_N94338: i64 = jm_isPath_1__hO(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType);
+            let jcond_N94340: i64 = jm_isPath_1__hO(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType);
             if jexc != 0 { break; }
-            if jt(jcond_N94338) {
+            if jt(jcond_N94340) {
                 jm_add_1__hO(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
                 if jexc != 0 { break; }
-                let jcond_N94422: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
+                let jcond_N94424: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
                 if jexc != 0 { break; }
-                if jt(jcond_N94422) {
+                if jt(jcond_N94424) {
                     jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), WaypointRTSFormInput__uget_roadCollisionGameNotificationEvent(this));
                     if jexc != 0 { break; }
                 }
@@ -256,25 +257,25 @@ recursive fn WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this: i64, p_rtsPlaye
         if jexc != 0 { return 0; }
         var l_capital: i64 = jm_getCapital_0(l_rtsPlayerLayerInterface);
         if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("Trying to Build: "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Trying to Build: "));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_layerInterface));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getName_0(l_layerInterface));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str(" for: $"));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" for: $"));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, l_cost);
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_cost);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str(" with "));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" with "));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hI(l_stringBuffer, jm_getTotalMoney_0(l_capital));
+        jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, jm_getTotalMoney_0(l_capital));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(WaypointRTSFormInput__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("attemptBuild"));
+        jown_stringBuffer = false; jm_putF_3__hSOS(WaypointRTSFormInput__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("attemptBuild"));
         if jexc != 0 { return 0; }
-        let jcond_N95021: i64 = jb(l_cost <= jm_getTotalMoney_0(l_capital));
+        let jcond_N95032: i64 = jb(l_cost <= jm_getTotalMoney_0(l_capital));
         if jexc != 0 { return 0; }
-        if jt(jcond_N95021) {
+        if jt(jcond_N95032) {
             jm_construct_1__hO(l_layerInterface, l_rtsPlayerLayerInterface);
             if jexc != 0 { return 0; }
             jr_aset(WaypointRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this), l_itemIndex, CollidableDestroyableDamageableLayer__s_getNullInstance_0());
@@ -300,9 +301,9 @@ recursive fn WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this: i64, p_rtsPlaye
             var l_waypointAvancedRTSGameLayer: i64 = l_waypointLayer;
             jm_add_1__hO(l_rtsPlayerLayerInterface, jm_getSound_0(jm_getWaypoint_0(jm_getWaypointBehavior_0(l_waypointAvancedRTSGameLayer))));
             if jexc != 0 { return 0; }
-            let jcond_N95956: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
+            let jcond_N95967: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
             if jexc != 0 { return 0; }
-            if jt(jcond_N95956) {
+            if jt(jcond_N95967) {
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), WaypointRTSFormInput__uget_newWaypointGameNotificationEvent(this));
                 if jexc != 0 { return 0; }
             }
@@ -310,9 +311,9 @@ recursive fn WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this: i64, p_rtsPlaye
         } else {
             jm_add_1__hO(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
             if jexc != 0 { return 0; }
-            let jcond_N95109: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
+            let jcond_N95120: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
             if jexc != 0 { return 0; }
-            if jt(jcond_N95109) {
+            if jt(jcond_N95120) {
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), WaypointRTSFormInput__uget_noMoneyGameNotificationEvent(this));
                 if jexc != 0 { return 0; }
             }

@@ -17,6 +17,7 @@
 
 // jclass ProgressPaintable extends Paintable
 // jfield ProgressPaintable progressCanvas
+// jrefs ProgressPaintable progressCanvas
 var ProgressPaintable__sinit: i64 = 0;
 recursive fn ProgressPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

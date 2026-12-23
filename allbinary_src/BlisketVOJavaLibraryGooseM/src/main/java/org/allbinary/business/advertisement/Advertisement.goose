@@ -17,6 +17,7 @@
 
 // jclass Advertisement extends Object implements AdvertisementInterface
 // jfield Advertisement artist artistLink title dateAdded directory framedLink rank listPrice ourPrice image product thumbnail displayInBrowserContraintsInterface
+// jrefs Advertisement artist artistLink title dateAdded directory framedLink listPrice ourPrice image product thumbnail displayInBrowserContraintsInterface
 var Advertisement__sinit: i64 = 0;
 recursive fn Advertisement__clinit() -> i64 {
     if jexc != 0 { return 0; }

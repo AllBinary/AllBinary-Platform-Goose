@@ -17,6 +17,7 @@
 
 // jclass AdvertisementImage extends Object implements AdvertisementImageInterface
 // jfield AdvertisementImage imageFileName imageUrl constraint
+// jrefs AdvertisementImage imageFileName imageUrl constraint
 var AdvertisementImage__sinit: i64 = 0;
 recursive fn AdvertisementImage__clinit() -> i64 {
     if jexc != 0 { return 0; }

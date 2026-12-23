@@ -17,6 +17,7 @@
 
 // jclass RotationSpriteImageJPanel extends JPanel implements ImageProcessorInputCompositeInterface
 // jfield RotationSpriteImageJPanel logUtil commonStrings imageStrings imageProcessorInput result generateJButton jLabel1 jLabel2 jLabel3 jPanel1 jPanel2 jPanel3 totalAngleJComboBox totalFramesJComboBox writeOverOriginalJCheckBox
+// jrefs RotationSpriteImageJPanel logUtil commonStrings imageStrings imageProcessorInput result generateJButton jLabel1 jLabel2 jLabel3 jPanel1 jPanel2 jPanel3 totalAngleJComboBox totalFramesJComboBox writeOverOriginalJCheckBox
 var RotationSpriteImageJPanel__sinit: i64 = 0;
 recursive fn RotationSpriteImageJPanel__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -97,7 +98,7 @@ recursive fn RotationSpriteImageJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setVerticalGroup_1__hU(l_jPanel1Layout, jm_add_3__hIII(jm_createParallelGroup_1__hU(l_jPanel1Layout, GroupLayout__sget_LEADING()), 0, 227, Short__sget_MAX_VALUE()));
         if jexc != 0 { return 0; }
-        jm_setModel_1__hO(RotationSpriteImageJPanel__uget_totalFramesJComboBox(this), DefaultComboBoxModel__new_1(jr_arrayOf([jgetf_FOUR(CommonPhoneStrings__s_getInstance_0()), jgetf_NINE(CommonPhoneStrings__s_getInstance_0()), jr_str("18"), jr_str("20"), jr_str("36")])));
+        jm_setModel_1__hO(RotationSpriteImageJPanel__uget_totalFramesJComboBox(this), DefaultComboBoxModel__new_1(jr_arrayOfR([jgetf_FOUR(CommonPhoneStrings__s_getInstance_0()), jgetf_NINE(CommonPhoneStrings__s_getInstance_0()), jr_str("18"), jr_str("20"), jr_str("36")])));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(RotationSpriteImageJPanel__uget_jLabel1(this), jr_str("Total Frames:"));
         if jexc != 0 { return 0; }
@@ -105,7 +106,7 @@ recursive fn RotationSpriteImageJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addActionListener_1__hO(RotationSpriteImageJPanel__uget_generateJButton(this), RotationSpriteImageJPanel_3__new_1(this));
         if jexc != 0 { return 0; }
-        jm_setModel_1__hO(RotationSpriteImageJPanel__uget_totalAngleJComboBox(this), DefaultComboBoxModel__new_1(jr_arrayOf([jr_str("360"), jr_str("90")])));
+        jm_setModel_1__hO(RotationSpriteImageJPanel__uget_totalAngleJComboBox(this), DefaultComboBoxModel__new_1(jr_arrayOfR([jr_str("360"), jr_str("90")])));
         if jexc != 0 { return 0; }
         jm_addActionListener_1__hO(RotationSpriteImageJPanel__uget_totalAngleJComboBox(this), RotationSpriteImageJPanel_4__new_1(this));
         if jexc != 0 { return 0; }
@@ -167,6 +168,7 @@ recursive fn RotationSpriteImageJPanel__m_setImageProcessorInput_1__pO(this: i64
 
 // jclass RotationSpriteImageJPanel_1 extends Thread
 // jfield RotationSpriteImageJPanel_1 jouter
+// jrefs RotationSpriteImageJPanel_1 jouter
 // jouter RotationSpriteImageJPanel_1 RotationSpriteImageJPanel
 fn RotationSpriteImageJPanel_1__clinit() -> i64 { return 0; }
 recursive fn RotationSpriteImageJPanel_1__initFields(this: i64) -> i64 {
@@ -222,14 +224,14 @@ recursive fn RotationSpriteImageJPanel_1__m_run_0(this: i64) -> i64 {
                             if jexc != 0 { break; }
                             jasg(l_filePath, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jr_str("sprite")), jgetf_PNG_EXTENSION(RotationSpriteImageJPanel_1__uget_imageStrings(this)))));
                             if jexc != 0 { break; }
-                            jm_putF_3__hSOS(l_logUtil, jr_concat(jr_str("New File Path: "), l_filePath), this, jgetf_RUN(RotationSpriteImageJPanel_1__uget_commonStrings(this)));
+                            jm_putF_3__hSOS(l_logUtil, jr_cbE(jr_cbS(jr_cbA(jr_cb(), "New File Path: "), l_filePath)), this, jgetf_RUN(RotationSpriteImageJPanel_1__uget_commonStrings(this)));
                             if jexc != 0 { break; }
                             jasg(l_file, File__new_1(l_filePath));
                             if jexc != 0 { break; }
                         }
                         var l_isWritten: i64 = ImageIO__s_write_3__hOSO__xRenderedImage_String_File(jgetf_result(RotationSpriteImageJPanel_1__uget_jouter(this)), jgetf_PNG(RotationSpriteImageJPanel_1__uget_imageStrings(this)), l_file);
                         if jexc != 0 { break; }
-                        jm_putF_3__hSOS(l_logUtil, jr_concat(jr_concat(jr_concat(jr_str("File: "), jr_strOf(l_file)), jr_str(" Wrote: ")), jr_strOfBool(l_isWritten)), this, jgetf_RUN(RotationSpriteImageJPanel_1__uget_commonStrings(this)));
+                        jm_putF_3__hSOS(l_logUtil, jr_cbE(jr_cbZ(jr_cbA(jr_cbO(jr_cbA(jr_cb(), "File: "), l_file), " Wrote: "), l_isWritten)), this, jgetf_RUN(RotationSpriteImageJPanel_1__uget_commonStrings(this)));
                         if jexc != 0 { break; }
                         }
                     }
@@ -248,6 +250,7 @@ recursive fn RotationSpriteImageJPanel_1__m_run_0(this: i64) -> i64 {
 
 // jclass RotationSpriteImageJPanel_2 extends JPanel
 // jfield RotationSpriteImageJPanel_2 jouter
+// jrefs RotationSpriteImageJPanel_2 jouter
 // jouter RotationSpriteImageJPanel_2 RotationSpriteImageJPanel
 fn RotationSpriteImageJPanel_2__clinit() -> i64 { return 0; }
 recursive fn RotationSpriteImageJPanel_2__initFields(this: i64) -> i64 {
@@ -275,6 +278,7 @@ recursive fn RotationSpriteImageJPanel_2__m_paint_1__pO(this: i64, p_graphics: i
 
 // jclass RotationSpriteImageJPanel_3 extends ActionListener
 // jfield RotationSpriteImageJPanel_3 jouter
+// jrefs RotationSpriteImageJPanel_3 jouter
 // jouter RotationSpriteImageJPanel_3 RotationSpriteImageJPanel
 fn RotationSpriteImageJPanel_3__clinit() -> i64 { return 0; }
 recursive fn RotationSpriteImageJPanel_3__initFields(this: i64) -> i64 {
@@ -300,6 +304,7 @@ recursive fn RotationSpriteImageJPanel_3__m_actionPerformed_1__pO(this: i64, p_e
 
 // jclass RotationSpriteImageJPanel_4 extends ActionListener
 // jfield RotationSpriteImageJPanel_4 jouter
+// jrefs RotationSpriteImageJPanel_4 jouter
 // jouter RotationSpriteImageJPanel_4 RotationSpriteImageJPanel
 fn RotationSpriteImageJPanel_4__clinit() -> i64 { return 0; }
 recursive fn RotationSpriteImageJPanel_4__initFields(this: i64) -> i64 {

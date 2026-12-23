@@ -17,6 +17,7 @@
 
 // jclass ConstantVelocityNotifyViewChangeMovement extends Movement
 // jfield ConstantVelocityNotifyViewChangeMovement basicVelocityProperties speedBasicDecimal axisMathVectorUtil
+// jrefs ConstantVelocityNotifyViewChangeMovement basicVelocityProperties speedBasicDecimal axisMathVectorUtil
 var ConstantVelocityNotifyViewChangeMovement__sinit: i64 = 0;
 recursive fn ConstantVelocityNotifyViewChangeMovement__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -19,7 +19,7 @@
 var LogConfigTypes__sinit: i64 = 0;
 var LogConfigTypes__sv_LOGGING: i64 = 0;
 recursive fn LogConfigTypes__sget_LOGGING() -> i64 { LogConfigTypes__clinit(); return LogConfigTypes__sv_LOGGING; }
-recursive fn LogConfigTypes__sset_LOGGING(v: i64) -> i64 { LogConfigTypes__clinit(); if jexc != 0 { return 0; } LogConfigTypes__sv_LOGGING = v; return v; }
+recursive fn LogConfigTypes__sset_LOGGING(v: i64) -> i64 { LogConfigTypes__clinit(); if jexc != 0 { return 0; } LogConfigTypes__sv_LOGGING = jr_rcSwap(LogConfigTypes__sv_LOGGING, v); return v; }
 recursive fn LogConfigTypes__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LogConfigTypes__sinit == 2 { return jr_noClassDef("LogConfigTypes"); }
@@ -32,7 +32,7 @@ recursive fn LogConfigTypes__clinit() -> i64 {
 recursive fn LogConfigTypes__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicArrayListD__new_0(); if jexc != 0 { return 0; } LogConfigTypes__sv_LOGGING = jv; }
+    if true { let jv: i64 = BasicArrayListD__new_0(); if jexc != 0 { return 0; } LogConfigTypes__sv_LOGGING = jr_rcSwap(LogConfigTypes__sv_LOGGING, jv); }
     return 0;
 }
 recursive fn LogConfigTypes__initFields(this: i64) -> i64 {

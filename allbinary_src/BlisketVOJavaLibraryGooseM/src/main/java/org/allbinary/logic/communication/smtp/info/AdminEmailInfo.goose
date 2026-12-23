@@ -17,6 +17,7 @@
 
 // jclass AdminEmailInfo extends BasicEmailInfo
 // jfield AdminEmailInfo logUtil
+// jrefs AdminEmailInfo logUtil
 var AdminEmailInfo__sinit: i64 = 0;
 recursive fn AdminEmailInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }

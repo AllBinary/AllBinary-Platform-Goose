@@ -17,6 +17,7 @@
 
 // jclass HtmlInput extends HtmlTag
 // jfield HtmlInput END STARTINPUT ENDINPUT TYPE NAME before type name after
+// jrefs HtmlInput END STARTINPUT ENDINPUT TYPE NAME before type name after
 var HtmlInput__sinit: i64 = 0;
 recursive fn HtmlInput__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -64,6 +65,7 @@ recursive fn HtmlInput__new_4(p_before: i64, p_type: i64, p_name: i64, p_after: 
     if jexc != 0 { return 0; }
     return this;
 }
+// jnothis HtmlInput__m_toString_0
 recursive fn HtmlInput__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
@@ -75,40 +77,40 @@ recursive fn HtmlInput__m_toString_0(this: i64) -> i64 {
         var l_attributeSize: i64 = jr_alen(l_attributeKeys);
         if jexc != 0 { return 0; }
         l_result = HtmlInput__uget_before(this);
-        l_result = jr_concat(l_result, HtmlInput__uget_STARTINPUT(this));
-        l_result = jr_concat(l_result, HtmlInput__uget_TYPE(this));
-        l_result = jr_concat(l_result, HtmlInput__uget_type(this));
-        l_result = jr_concat(l_result, jr_str("\" "));
-        l_result = jr_concat(l_result, HtmlInput__uget_NAME(this));
-        l_result = jr_concat(l_result, HtmlInput__uget_name(this));
-        l_result = jr_concat(l_result, jr_str("\" "));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlInput__uget_STARTINPUT(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlInput__uget_TYPE(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlInput__uget_type(this)));
+        l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), "\" "));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlInput__uget_NAME(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlInput__uget_name(this)));
+        l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), "\" "));
         if true {
             var l_i: i64 = 0;
-            var jfirst_N67261 = true;
+            var jfirst_N67262 = true;
             loop {
-                if !jfirst_N67261 {
+                if !jfirst_N67262 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N67261 = false;
+                jfirst_N67262 = false;
                 if !jt(jb(l_i < l_attributeSize)) { break; }
             var l_key: i64 = jr_aget(l_attributeKeys, l_i);
             if jexc != 0 { break; }
             var l_value: i64 = jm_get_1__hS(HtmlInput__uget_otherAttributes(this), l_key);
             if jexc != 0 { break; }
-            let jcond_N67415: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
+            let jcond_N67416: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
             if jexc != 0 { break; }
-            if jt(jcond_N67415) {
-                l_result = jr_concat(l_result, l_key);
-                l_result = jr_concat(l_result, jr_str("=\""));
-                l_result = jr_concat(l_result, l_value);
-                l_result = jr_concat(l_result, jr_str("\" "));
+            if jt(jcond_N67416) {
+                l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), l_key));
+                l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), "=\""));
+                l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), l_value));
+                l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), "\" "));
             }
             }
         }
         if jexc != 0 { return 0; }
-        l_result = jr_concat(l_result, HtmlInput__uget_END(this));
-        l_result = jr_concat(l_result, HtmlInput__uget_ENDINPUT(this));
-        l_result = jr_concat(l_result, HtmlInput__uget_after(this));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlInput__uget_END(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlInput__uget_ENDINPUT(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlInput__uget_after(this)));
         return l_result;
     return 0;
 }

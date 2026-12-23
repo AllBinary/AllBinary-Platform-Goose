@@ -17,6 +17,7 @@
 
 // jclass HtmlCell extends HtmlTag
 // jfield HtmlCell END START ENDTAG HEIGHT WIDTH height width before body after
+// jrefs HtmlCell END START ENDTAG HEIGHT WIDTH height width before body after
 var HtmlCell__sinit: i64 = 0;
 recursive fn HtmlCell__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -78,6 +79,7 @@ recursive fn HtmlCell__m_addText_1__pS(this: i64, p_body: i64) -> i64 {
         HtmlCell__uset_body(this, l_body);
     return 0;
 }
+// jnothis HtmlCell__m_toString_0
 recursive fn HtmlCell__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
@@ -89,36 +91,36 @@ recursive fn HtmlCell__m_toString_0(this: i64) -> i64 {
         var l_attributeSize: i64 = jr_alen(l_attributeKeys);
         if jexc != 0 { return 0; }
         l_result = HtmlCell__uget_before(this);
-        l_result = jr_concat(l_result, HtmlCell__uget_START(this));
-        l_result = jr_concat(l_result, jr_str(" "));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlCell__uget_START(this)));
+        l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), " "));
         if true {
             var l_i: i64 = 0;
-            var jfirst_N67385 = true;
+            var jfirst_N67386 = true;
             loop {
-                if !jfirst_N67385 {
+                if !jfirst_N67386 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N67385 = false;
+                jfirst_N67386 = false;
                 if !jt(jb(l_i < l_attributeSize)) { break; }
             var l_key: i64 = jr_aget(l_attributeKeys, l_i);
             if jexc != 0 { break; }
             var l_value: i64 = jm_get_1__hS(HtmlCell__uget_otherAttributes(this), l_key);
             if jexc != 0 { break; }
-            let jcond_N67539: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
+            let jcond_N67540: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
             if jexc != 0 { break; }
-            if jt(jcond_N67539) {
-                l_result = jr_concat(l_result, l_key);
-                l_result = jr_concat(l_result, jr_str("=\""));
-                l_result = jr_concat(l_result, l_value);
-                l_result = jr_concat(l_result, jr_str("\" "));
+            if jt(jcond_N67540) {
+                l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), l_key));
+                l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), "=\""));
+                l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), l_value));
+                l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), "\" "));
             }
             }
         }
         if jexc != 0 { return 0; }
-        l_result = jr_concat(l_result, HtmlCell__uget_END(this));
-        l_result = jr_concat(l_result, HtmlCell__uget_body(this));
-        l_result = jr_concat(l_result, HtmlCell__uget_ENDTAG(this));
-        l_result = jr_concat(l_result, HtmlCell__uget_after(this));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlCell__uget_END(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlCell__uget_body(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlCell__uget_ENDTAG(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlCell__uget_after(this)));
         return l_result;
     return 0;
 }

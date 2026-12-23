@@ -19,7 +19,7 @@
 var DemoGameMidletEventHandler__sinit: i64 = 0;
 var DemoGameMidletEventHandler__sv_gameKeyEventHandler: i64 = 0;
 recursive fn DemoGameMidletEventHandler__sget_gameKeyEventHandler() -> i64 { DemoGameMidletEventHandler__clinit(); return DemoGameMidletEventHandler__sv_gameKeyEventHandler; }
-recursive fn DemoGameMidletEventHandler__sset_gameKeyEventHandler(v: i64) -> i64 { DemoGameMidletEventHandler__clinit(); if jexc != 0 { return 0; } DemoGameMidletEventHandler__sv_gameKeyEventHandler = v; return v; }
+recursive fn DemoGameMidletEventHandler__sset_gameKeyEventHandler(v: i64) -> i64 { DemoGameMidletEventHandler__clinit(); if jexc != 0 { return 0; } DemoGameMidletEventHandler__sv_gameKeyEventHandler = jr_rcSwap(DemoGameMidletEventHandler__sv_gameKeyEventHandler, v); return v; }
 recursive fn DemoGameMidletEventHandler__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if DemoGameMidletEventHandler__sinit == 2 { return jr_noClassDef("DemoGameMidletEventHandler"); }
@@ -32,7 +32,7 @@ recursive fn DemoGameMidletEventHandler__clinit() -> i64 {
 recursive fn DemoGameMidletEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = DemoGameMidletEventHandler__new_0(); if jexc != 0 { return 0; } DemoGameMidletEventHandler__sv_gameKeyEventHandler = jv; }
+    if true { let jv: i64 = DemoGameMidletEventHandler__new_0(); if jexc != 0 { return 0; } DemoGameMidletEventHandler__sv_gameKeyEventHandler = jr_rcSwap(DemoGameMidletEventHandler__sv_gameKeyEventHandler, jv); }
     return 0;
 }
 recursive fn DemoGameMidletEventHandler__initFields(this: i64) -> i64 {

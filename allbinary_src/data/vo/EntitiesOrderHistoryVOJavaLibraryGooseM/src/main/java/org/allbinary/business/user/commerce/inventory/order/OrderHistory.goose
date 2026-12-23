@@ -17,6 +17,7 @@
 
 // jclass OrderHistory extends Order implements OrderHistoryInterface
 // jfield OrderHistory userName shippingAddress billingAddress payment shipDate orderDate transDate cancelDate status subTotal shippingCost taxes total
+// jrefs OrderHistory userName shippingAddress billingAddress payment shipDate orderDate transDate cancelDate status subTotal shippingCost taxes total
 var OrderHistory__sinit: i64 = 0;
 recursive fn OrderHistory__clinit() -> i64 {
     if jexc != 0 { return 0; }

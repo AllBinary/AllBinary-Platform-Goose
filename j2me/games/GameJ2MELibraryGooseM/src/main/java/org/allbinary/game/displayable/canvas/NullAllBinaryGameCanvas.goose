@@ -19,7 +19,7 @@
 var NullAllBinaryGameCanvas__sinit: i64 = 0;
 var NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS: i64 = 0;
 recursive fn NullAllBinaryGameCanvas__sget_NULL_ALLBINARY_GAME_CANVAS() -> i64 { NullAllBinaryGameCanvas__clinit(); return NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS; }
-recursive fn NullAllBinaryGameCanvas__sset_NULL_ALLBINARY_GAME_CANVAS(v: i64) -> i64 { NullAllBinaryGameCanvas__clinit(); if jexc != 0 { return 0; } NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS = v; return v; }
+recursive fn NullAllBinaryGameCanvas__sset_NULL_ALLBINARY_GAME_CANVAS(v: i64) -> i64 { NullAllBinaryGameCanvas__clinit(); if jexc != 0 { return 0; } NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS = jr_rcSwap(NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS, v); return v; }
 recursive fn NullAllBinaryGameCanvas__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NullAllBinaryGameCanvas__sinit == 2 { return jr_noClassDef("NullAllBinaryGameCanvas"); }
@@ -32,7 +32,7 @@ recursive fn NullAllBinaryGameCanvas__clinit() -> i64 {
 recursive fn NullAllBinaryGameCanvas__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = NullAllBinaryGameCanvas__new_0(); if jexc != 0 { return 0; } NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS = jv; }
+    if true { let jv: i64 = NullAllBinaryGameCanvas__new_0(); if jexc != 0 { return 0; } NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS = jr_rcSwap(NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS, jv); }
     return 0;
 }
 recursive fn NullAllBinaryGameCanvas__initFields(this: i64) -> i64 {

@@ -19,7 +19,7 @@
 var SimulatedBuildingPropertiesFactory__sinit: i64 = 0;
 var SimulatedBuildingPropertiesFactory__sv_instanceC: i64 = 0;
 recursive fn SimulatedBuildingPropertiesFactory__sget_instanceC() -> i64 { SimulatedBuildingPropertiesFactory__clinit(); return SimulatedBuildingPropertiesFactory__sv_instanceC; }
-recursive fn SimulatedBuildingPropertiesFactory__sset_instanceC(v: i64) -> i64 { SimulatedBuildingPropertiesFactory__clinit(); if jexc != 0 { return 0; } SimulatedBuildingPropertiesFactory__sv_instanceC = v; return v; }
+recursive fn SimulatedBuildingPropertiesFactory__sset_instanceC(v: i64) -> i64 { SimulatedBuildingPropertiesFactory__clinit(); if jexc != 0 { return 0; } SimulatedBuildingPropertiesFactory__sv_instanceC = jr_rcSwap(SimulatedBuildingPropertiesFactory__sv_instanceC, v); return v; }
 recursive fn SimulatedBuildingPropertiesFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if SimulatedBuildingPropertiesFactory__sinit == 2 { return jr_noClassDef("SimulatedBuildingPropertiesFactory"); }
@@ -32,7 +32,7 @@ recursive fn SimulatedBuildingPropertiesFactory__clinit() -> i64 {
 recursive fn SimulatedBuildingPropertiesFactory__clinitBody() -> i64 {
     BuildingPropertiesFactory__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = SimulatedBuildingPropertiesFactory__new_0(); if jexc != 0 { return 0; } SimulatedBuildingPropertiesFactory__sv_instanceC = jv; }
+    if true { let jv: i64 = SimulatedBuildingPropertiesFactory__new_0(); if jexc != 0 { return 0; } SimulatedBuildingPropertiesFactory__sv_instanceC = jr_rcSwap(SimulatedBuildingPropertiesFactory__sv_instanceC, jv); }
     return 0;
 }
 recursive fn SimulatedBuildingPropertiesFactory__initFields(this: i64) -> i64 {

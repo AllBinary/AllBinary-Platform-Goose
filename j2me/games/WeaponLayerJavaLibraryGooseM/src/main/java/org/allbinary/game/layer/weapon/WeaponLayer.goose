@@ -17,6 +17,7 @@
 
 // jclass WeaponLayer extends MultiPlayerGameLayer implements TickableInterface
 // jfield WeaponLayer animationInterface initAnimationInterface destroyedAnimationInterface sourceLayerInterface totalDamage initDamage destroyed scoreableInterface movement weaponProperties multiPlayerType collidableWeaponBehavior
+// jrefs WeaponLayer animationInterface initAnimationInterface destroyedAnimationInterface sourceLayerInterface scoreableInterface movement weaponProperties collidableWeaponBehavior
 var WeaponLayer__sinit: i64 = 0;
 recursive fn WeaponLayer__clinit() -> i64 {
     if jexc != 0 { return 0; }

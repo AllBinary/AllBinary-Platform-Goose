@@ -17,6 +17,7 @@
 
 // jclass MyFrame extends JFrame implements FileJDialogListenerInterface HashMapJDialogListenerInterface KeyListener
 // jfield MyFrame logUtil commonStrings guiLog xslHelper JAVA_TEMPLATE SAVEEXTENSION JAVAEXTENSION fileJDialog rotateJDialog animateJButton autoDamageJMenuItem autoExplodeJMenuItem autoGrowJMenuItem autoRotateGenerationJMenuItem autoSheildMenuItem autoShrinkJMenuItem centerJMenuItem copyJMenuItem1 exitJMenuItem explodeAllJMenuItem exportJMenuItem1 fileJMenu frameJMenu generateJMenu insertAfterJMenuItem insertBeforeJMenuItem jButton1 jButton2 jButton3 jButton4 jButton41 jButton5 jMenu1 jMenuItem1 jPanel1 jTabbedPane jToolBar1 mainJPanel menuJMenuBar newJMenuItem nextFrameJMenuItem objectJMenu openJButton openJMenuItem playJButton previousFrameJMenuItem removeJMenuItem saveAsJMenuItem saveJButton saveJMenuItem statusJPanel stopJjButton viewJMenu zoomInJMenuItem zoomOutJMenuItem
+// jrefs MyFrame logUtil commonStrings guiLog xslHelper JAVA_TEMPLATE SAVEEXTENSION JAVAEXTENSION fileJDialog rotateJDialog animateJButton autoDamageJMenuItem autoExplodeJMenuItem autoGrowJMenuItem autoRotateGenerationJMenuItem autoSheildMenuItem autoShrinkJMenuItem centerJMenuItem copyJMenuItem1 exitJMenuItem explodeAllJMenuItem exportJMenuItem1 fileJMenu frameJMenu generateJMenu insertAfterJMenuItem insertBeforeJMenuItem jButton1 jButton2 jButton3 jButton4 jButton41 jButton5 jMenu1 jMenuItem1 jPanel1 jTabbedPane jToolBar1 mainJPanel menuJMenuBar newJMenuItem nextFrameJMenuItem objectJMenu openJButton openJMenuItem playJButton previousFrameJMenuItem removeJMenuItem saveAsJMenuItem saveJButton saveJMenuItem statusJPanel stopJjButton viewJMenu zoomInJMenuItem zoomOutJMenuItem
 var MyFrame__sinit: i64 = 0;
 var MyFrame__sv_MAXWORKAREAS: i64 = 0;
 recursive fn MyFrame__sget_MAXWORKAREAS() -> i64 { MyFrame__clinit(); return MyFrame__sv_MAXWORKAREAS; }
@@ -26,16 +27,16 @@ recursive fn MyFrame__sget_numberOfWorkAreas() -> i64 { MyFrame__clinit(); retur
 recursive fn MyFrame__sset_numberOfWorkAreas(v: i64) -> i64 { MyFrame__clinit(); if jexc != 0 { return 0; } MyFrame__sv_numberOfWorkAreas = v; return v; }
 var MyFrame__sv_PATH: i64 = 0;
 recursive fn MyFrame__sget_PATH() -> i64 { MyFrame__clinit(); return MyFrame__sv_PATH; }
-recursive fn MyFrame__sset_PATH(v: i64) -> i64 { MyFrame__clinit(); if jexc != 0 { return 0; } MyFrame__sv_PATH = v; return v; }
+recursive fn MyFrame__sset_PATH(v: i64) -> i64 { MyFrame__clinit(); if jexc != 0 { return 0; } MyFrame__sv_PATH = jr_rcSwap(MyFrame__sv_PATH, v); return v; }
 var MyFrame__sv_SAVE_PATH: i64 = 0;
 recursive fn MyFrame__sget_SAVE_PATH() -> i64 { MyFrame__clinit(); return MyFrame__sv_SAVE_PATH; }
-recursive fn MyFrame__sset_SAVE_PATH(v: i64) -> i64 { MyFrame__clinit(); if jexc != 0 { return 0; } MyFrame__sv_SAVE_PATH = v; return v; }
+recursive fn MyFrame__sset_SAVE_PATH(v: i64) -> i64 { MyFrame__clinit(); if jexc != 0 { return 0; } MyFrame__sv_SAVE_PATH = jr_rcSwap(MyFrame__sv_SAVE_PATH, v); return v; }
 var MyFrame__sv_TEMPLATE_EXPORT_PATH: i64 = 0;
 recursive fn MyFrame__sget_TEMPLATE_EXPORT_PATH() -> i64 { MyFrame__clinit(); return MyFrame__sv_TEMPLATE_EXPORT_PATH; }
-recursive fn MyFrame__sset_TEMPLATE_EXPORT_PATH(v: i64) -> i64 { MyFrame__clinit(); if jexc != 0 { return 0; } MyFrame__sv_TEMPLATE_EXPORT_PATH = v; return v; }
+recursive fn MyFrame__sset_TEMPLATE_EXPORT_PATH(v: i64) -> i64 { MyFrame__clinit(); if jexc != 0 { return 0; } MyFrame__sv_TEMPLATE_EXPORT_PATH = jr_rcSwap(MyFrame__sv_TEMPLATE_EXPORT_PATH, v); return v; }
 var MyFrame__sv_statusJLabel: i64 = 0;
 recursive fn MyFrame__sget_statusJLabel() -> i64 { MyFrame__clinit(); return MyFrame__sv_statusJLabel; }
-recursive fn MyFrame__sset_statusJLabel(v: i64) -> i64 { MyFrame__clinit(); if jexc != 0 { return 0; } MyFrame__sv_statusJLabel = v; return v; }
+recursive fn MyFrame__sset_statusJLabel(v: i64) -> i64 { MyFrame__clinit(); if jexc != 0 { return 0; } MyFrame__sv_statusJLabel = jr_rcSwap(MyFrame__sv_statusJLabel, v); return v; }
 recursive fn MyFrame__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if MyFrame__sinit == 2 { return jr_noClassDef("MyFrame"); }
@@ -50,9 +51,9 @@ recursive fn MyFrame__clinitBody() -> i64 {
     if jexc != 0 { return 0; }
     MyFrame__sv_MAXWORKAREAS = 10;
     MyFrame__sv_numberOfWorkAreas = 0;
-    MyFrame__sv_PATH = jr_str("G:/mnt/bc/mydev/work/graphics/AllBinaryGraphicsJavaApplication");
-    MyFrame__sv_SAVE_PATH = jr_concat(MyFrame__sget_PATH(), jr_str("/save"));
-    MyFrame__sv_TEMPLATE_EXPORT_PATH = jr_concat(MyFrame__sget_PATH(), jr_str("/templates/export"));
+    MyFrame__sv_PATH = jr_rcSwap(MyFrame__sv_PATH, jr_str("G:/mnt/bc/mydev/work/graphics/AllBinaryGraphicsJavaApplication"));
+    MyFrame__sv_SAVE_PATH = jr_rcSwap(MyFrame__sv_SAVE_PATH, jr_cbE(jr_cbA(jr_cbS(jr_cb(), MyFrame__sget_PATH()), "/save")));
+    MyFrame__sv_TEMPLATE_EXPORT_PATH = jr_rcSwap(MyFrame__sv_TEMPLATE_EXPORT_PATH, jr_cbE(jr_cbA(jr_cbS(jr_cb(), MyFrame__sget_PATH()), "/templates/export")));
     return 0;
 }
 recursive fn MyFrame__initFields(this: i64) -> i64 {
@@ -255,9 +256,9 @@ recursive fn MyFrame__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_add_2__hOS__xComponent_Any(MyFrame__u_getContentPane_0(this), MyFrame__uget_jToolBar1(this), BorderLayout__sget_NORTH());
         if jexc != 0 { return 0; }
-        jm_setLayout_1__hO(MyFrame__uget_jPanel1(this), GridLayout__new_2(1, 0));
+        jm_setLayout_1__hO(MyFrame__uget_jPanel1(this), jr_dropArg(GridLayout__new_2(1, 0)));
         if jexc != 0 { return 0; }
-        jm_setLayout_1__hO(MyFrame__uget_mainJPanel(this), GridLayout__new_2(1, 0));
+        jm_setLayout_1__hO(MyFrame__uget_mainJPanel(this), jr_dropArg(GridLayout__new_2(1, 0)));
         if jexc != 0 { return 0; }
         jm_setMinimumSize_1__hO(MyFrame__uget_jTabbedPane(this), Dimension__new_2(550, 400));
         if jexc != 0 { return 0; }
@@ -269,7 +270,7 @@ recursive fn MyFrame__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_add_2__hOS__xComponent_Any(MyFrame__u_getContentPane_0(this), MyFrame__uget_jPanel1(this), BorderLayout__sget_CENTER());
         if jexc != 0 { return 0; }
-        jm_setLayout_1__hO(MyFrame__uget_statusJPanel(this), GridLayout__new_2(1, 0));
+        jm_setLayout_1__hO(MyFrame__uget_statusJPanel(this), jr_dropArg(GridLayout__new_2(1, 0)));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__sget_statusJLabel(), jr_str("Status Bar"));
         if jexc != 0 { return 0; }
@@ -431,7 +432,7 @@ recursive fn MyFrame__m_explodeAllJMenuItemMousePressed_1__pO(this: i64, p_evt: 
     if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         loop {
-            MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_EXPLODE(), 0)));
+            MyCanvasEventService__s_fire_1__hO(jr_dropArg(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_EXPLODE(), 0))));
             if jexc != 0 { break; }
             break;
         }
@@ -448,7 +449,7 @@ recursive fn MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO(this: i64, p_evt:
     if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         loop {
-            MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_AUTOEXPLODE(), 0)));
+            MyCanvasEventService__s_fire_1__hO(jr_dropArg(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_AUTOEXPLODE(), 0))));
             if jexc != 0 { break; }
             break;
         }
@@ -573,7 +574,7 @@ recursive fn MyFrame__m_centerJMenuItemActionPerformed_1__pO(this: i64, p_evt: i
     if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         loop {
-            MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_CENTER(), 0)));
+            MyCanvasEventService__s_fire_1__hO(jr_dropArg(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_CENTER(), 0))));
             if jexc != 0 { break; }
             break;
         }
@@ -621,22 +622,22 @@ recursive fn MyFrame__m_onFiles_1__pA(this: i64, p_files: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_files: i64 = p_files;
         loop {
-            jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_concat(jr_str("Reading: "), jr_strOf(l_files)), this, jr_str("onFiles"));
+            jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "Reading: "), l_files))), this, jr_str("onFiles"));
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N90692 = true;
+                var jfirst_N90699 = true;
                 loop {
-                    if !jfirst_N90692 {
+                    if !jfirst_N90699 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N90692 = false;
-                    let jcond_N90977: i64 = jb(l_index < jr_alen(l_files)); if jexc != 0 || !jt(jcond_N90977) { break; }
+                    jfirst_N90699 = false;
+                    let jcond_N90986: i64 = jb(l_index < jr_alen(l_files)); if jexc != 0 || !jt(jcond_N90986) { break; }
                 var l_document: i64 = jm_createDocument_1__hO(DomHelper__s_getInstance_0(), jr_aget(l_files, l_index));
                 if jexc != 0 { break; }
-                var l_workAreaJPanel: i64 = WorkAreaJPanel__new_2(WorkAreaDom__new_1(l_document), jm_getSize_0(this));
+                var l_workAreaJPanel: i64 = WorkAreaJPanel__new_2(jr_dropArg(WorkAreaDom__new_1(l_document)), jm_getSize_0(this));
                 if jexc != 0 { break; }
-                jm_setLayout_1__hO(l_workAreaJPanel, GridLayout__new_2(1, 1));
+                jm_setLayout_1__hO(l_workAreaJPanel, jr_dropArg(GridLayout__new_2(1, 1)));
                 if jexc != 0 { break; }
                 jm_add_1__hO__xWorkAreaJPanelInterface(this, l_workAreaJPanel);
                 if jexc != 0 { break; }
@@ -659,7 +660,7 @@ recursive fn MyFrame__m_onFiles_1__pA(this: i64, p_files: i64) -> i64 {
 recursive fn MyFrame__m_newGraphics_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            var l_newName: i64 = jr_concat(jr_str("graphic"), jr_strOfLong(MyFrame__sget_numberOfWorkAreas()));
+            var l_newName: i64 = jr_cbE(jr_cbL(jr_cbA(jr_cb(), "graphic"), MyFrame__sget_numberOfWorkAreas())); defer jr_drop(l_newName);
             if jexc != 0 { break; }
             var l_dim: i64 = jm_getSize_0(this);
             if jexc != 0 { break; }
@@ -670,9 +671,9 @@ recursive fn MyFrame__m_newGraphics_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N91456: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
+            let jcond_N91466: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
             if jexc != 0 { return 0; }
-            if jt(jcond_N91456) {
+            if jt(jcond_N91466) {
                 jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str("newJMenuItemActionPerformed"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -692,9 +693,9 @@ recursive fn MyFrame__m_openGraphics_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N91726: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
+            let jcond_N91736: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
             if jexc != 0 { return 0; }
-            if jt(jcond_N91726) {
+            if jt(jcond_N91736) {
                 jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str("open"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -707,22 +708,22 @@ recursive fn MyFrame__m_export_0(this: i64) -> i64 {
         loop {
             var l_workAreaJPanel: i64 = jm_getSelectedComponent_0(MyFrame__uget_jTabbedPane(this));
             if jexc != 0 { break; }
-            var l_file: i64 = File__new_1(jr_concat(jr_concat(jr_concat(MyFrame__uget_SAVE_PATH(this), jr_str("/")), jm_getName_0(l_workAreaJPanel)), MyFrame__uget_JAVAEXTENSION(this)));
+            var l_file: i64 = File__new_1(jr_cbE(jr_cbS(jr_cbS(jr_cbA(jr_cbS(jr_cb(), MyFrame__uget_SAVE_PATH(this)), "/"), jm_getName_0(l_workAreaJPanel)), MyFrame__uget_JAVAEXTENSION(this))));
             if jexc != 0 { break; }
             var l_document: i64 = jm_toDocument_0(l_workAreaJPanel);
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_concat(jr_str("Export: "), jm_toString_1__hO(DomHelper__s_getInstance_0(), l_document)), this, jr_str("exportJMenuItem1ActionPerformed"));
+            jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Export: "), jm_toString_1__hO(DomHelper__s_getInstance_0(), l_document)))), this, jr_str("exportJMenuItem1ActionPerformed"));
             if jexc != 0 { break; }
-            jm_export_3__hOSO(MyFrame__uget_xslHelper(this), l_file, jr_concat(jr_concat(MyFrame__sget_TEMPLATE_EXPORT_PATH(), jr_str("/")), MyFrame__uget_JAVA_TEMPLATE(this)), l_document);
+            jm_export_3__hOSO(MyFrame__uget_xslHelper(this), l_file, jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cbS(jr_cb(), MyFrame__sget_TEMPLATE_EXPORT_PATH()), "/"), MyFrame__uget_JAVA_TEMPLATE(this)))), l_document);
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N92341: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
+            let jcond_N92353: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
             if jexc != 0 { return 0; }
-            if jt(jcond_N92341) {
+            if jt(jcond_N92353) {
                 jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str("export"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -735,16 +736,16 @@ recursive fn MyFrame__m_save_0(this: i64) -> i64 {
         loop {
             var l_workAreaJPanel: i64 = jm_getSelectedComponent_0(MyFrame__uget_jTabbedPane(this));
             if jexc != 0 { break; }
-            jm_save_2__hOO(DomHelper__s_getInstance_0(), File__new_1(jr_concat(jr_concat(jr_concat(MyFrame__uget_SAVE_PATH(this), jr_str("/")), jm_getName_0(l_workAreaJPanel)), MyFrame__uget_SAVEEXTENSION(this))), jm_toDocument_0(l_workAreaJPanel));
+            jm_save_2__hOO(DomHelper__s_getInstance_0(), File__new_1(jr_cbE(jr_cbS(jr_cbS(jr_cbA(jr_cbS(jr_cb(), MyFrame__uget_SAVE_PATH(this)), "/"), jm_getName_0(l_workAreaJPanel)), MyFrame__uget_SAVEEXTENSION(this)))), jm_toDocument_0(l_workAreaJPanel));
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N92743: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
+            let jcond_N92755: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
             if jexc != 0 { return 0; }
-            if jt(jcond_N92743) {
+            if jt(jcond_N92755) {
                 jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jgetf_SAVE(MyFrame__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -774,12 +775,12 @@ recursive fn MyFrame__m_updateSelectedWorkArea_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N93369 = true;
+            var jfirst_N93381 = true;
             loop {
-                if !jfirst_N93369 {
+                if !jfirst_N93381 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N93369 = false;
+                jfirst_N93381 = false;
                 if !jt(jb(l_index < l_numberOfTabs)) { break; }
             var l_workAreaJPanel: i64 = jm_getComponentAt_1__hI__xint(MyFrame__uget_jTabbedPane(this), l_index);
             if jexc != 0 { break; }
@@ -802,9 +803,9 @@ recursive fn MyFrame__m_add_1__pO(this: i64, p_newCanvasInterface: i64) -> i64 {
         loop {
             MyFrame__uset_numberOfWorkAreas(this, ji(MyFrame__uget_numberOfWorkAreas(this) + 1));
             if jexc != 0 { break; }
-            let jcond_N93733: i64 = jb(MyFrame__uget_numberOfWorkAreas(this) == MyFrame__sget_MAXWORKAREAS());
+            let jcond_N93745: i64 = jb(MyFrame__uget_numberOfWorkAreas(this) == MyFrame__sget_MAXWORKAREAS());
             if jexc != 0 { break; }
-            if jt(jcond_N93733) {
+            if jt(jcond_N93745) {
                 jthrow(Exception__new_0());
                 if jexc != 0 { break; }
             }
@@ -823,9 +824,9 @@ recursive fn MyFrame__m_add_1__pO(this: i64, p_newCanvasInterface: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N94051: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_GRAPHICSCREATION());
+            let jcond_N94063: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_GRAPHICSCREATION());
             if jexc != 0 { return 0; }
-            if jt(jcond_N94051) {
+            if jt(jcond_N94063) {
                 jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str("addNewCanvas"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -877,6 +878,7 @@ recursive fn MyFrame__s_main_1__pA(p_args: i64) -> i64 {
 
 // jclass MyFrame_1 extends WindowAdapter
 // jfield MyFrame_1 jouter
+// jrefs MyFrame_1 jouter
 // jouter MyFrame_1 MyFrame
 fn MyFrame_1__clinit() -> i64 { return 0; }
 recursive fn MyFrame_1__initFields(this: i64) -> i64 {
@@ -902,6 +904,7 @@ recursive fn MyFrame_1__m_windowClosing_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_2 extends ActionListener
 // jfield MyFrame_2 jouter
+// jrefs MyFrame_2 jouter
 // jouter MyFrame_2 MyFrame
 fn MyFrame_2__clinit() -> i64 { return 0; }
 recursive fn MyFrame_2__initFields(this: i64) -> i64 {
@@ -927,6 +930,7 @@ recursive fn MyFrame_2__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_3 extends ActionListener
 // jfield MyFrame_3 jouter
+// jrefs MyFrame_3 jouter
 // jouter MyFrame_3 MyFrame
 fn MyFrame_3__clinit() -> i64 { return 0; }
 recursive fn MyFrame_3__initFields(this: i64) -> i64 {
@@ -952,6 +956,7 @@ recursive fn MyFrame_3__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_4 extends ActionListener
 // jfield MyFrame_4 jouter
+// jrefs MyFrame_4 jouter
 // jouter MyFrame_4 MyFrame
 fn MyFrame_4__clinit() -> i64 { return 0; }
 recursive fn MyFrame_4__initFields(this: i64) -> i64 {
@@ -977,6 +982,7 @@ recursive fn MyFrame_4__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_5 extends ActionListener
 // jfield MyFrame_5 jouter
+// jrefs MyFrame_5 jouter
 // jouter MyFrame_5 MyFrame
 fn MyFrame_5__clinit() -> i64 { return 0; }
 recursive fn MyFrame_5__initFields(this: i64) -> i64 {
@@ -1002,6 +1008,7 @@ recursive fn MyFrame_5__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_6 extends MouseAdapter
 // jfield MyFrame_6 jouter
+// jrefs MyFrame_6 jouter
 // jouter MyFrame_6 MyFrame
 fn MyFrame_6__clinit() -> i64 { return 0; }
 recursive fn MyFrame_6__initFields(this: i64) -> i64 {
@@ -1027,6 +1034,7 @@ recursive fn MyFrame_6__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_7 extends MouseAdapter
 // jfield MyFrame_7 jouter
+// jrefs MyFrame_7 jouter
 // jouter MyFrame_7 MyFrame
 fn MyFrame_7__clinit() -> i64 { return 0; }
 recursive fn MyFrame_7__initFields(this: i64) -> i64 {
@@ -1052,6 +1060,7 @@ recursive fn MyFrame_7__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_8 extends ChangeListener
 // jfield MyFrame_8 jouter
+// jrefs MyFrame_8 jouter
 // jouter MyFrame_8 MyFrame
 fn MyFrame_8__clinit() -> i64 { return 0; }
 recursive fn MyFrame_8__initFields(this: i64) -> i64 {
@@ -1077,6 +1086,7 @@ recursive fn MyFrame_8__m_stateChanged_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_9 extends ActionListener
 // jfield MyFrame_9 jouter
+// jrefs MyFrame_9 jouter
 // jouter MyFrame_9 MyFrame
 fn MyFrame_9__clinit() -> i64 { return 0; }
 recursive fn MyFrame_9__initFields(this: i64) -> i64 {
@@ -1102,6 +1112,7 @@ recursive fn MyFrame_9__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_10 extends ActionListener
 // jfield MyFrame_10 jouter
+// jrefs MyFrame_10 jouter
 // jouter MyFrame_10 MyFrame
 fn MyFrame_10__clinit() -> i64 { return 0; }
 recursive fn MyFrame_10__initFields(this: i64) -> i64 {
@@ -1127,6 +1138,7 @@ recursive fn MyFrame_10__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_11 extends ActionListener
 // jfield MyFrame_11 jouter
+// jrefs MyFrame_11 jouter
 // jouter MyFrame_11 MyFrame
 fn MyFrame_11__clinit() -> i64 { return 0; }
 recursive fn MyFrame_11__initFields(this: i64) -> i64 {
@@ -1152,6 +1164,7 @@ recursive fn MyFrame_11__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_12 extends MouseAdapter
 // jfield MyFrame_12 jouter
+// jrefs MyFrame_12 jouter
 // jouter MyFrame_12 MyFrame
 fn MyFrame_12__clinit() -> i64 { return 0; }
 recursive fn MyFrame_12__initFields(this: i64) -> i64 {
@@ -1177,6 +1190,7 @@ recursive fn MyFrame_12__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_13 extends ActionListener
 // jfield MyFrame_13 jouter
+// jrefs MyFrame_13 jouter
 // jouter MyFrame_13 MyFrame
 fn MyFrame_13__clinit() -> i64 { return 0; }
 recursive fn MyFrame_13__initFields(this: i64) -> i64 {
@@ -1202,6 +1216,7 @@ recursive fn MyFrame_13__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_14 extends ActionListener
 // jfield MyFrame_14 jouter
+// jrefs MyFrame_14 jouter
 // jouter MyFrame_14 MyFrame
 fn MyFrame_14__clinit() -> i64 { return 0; }
 recursive fn MyFrame_14__initFields(this: i64) -> i64 {
@@ -1227,6 +1242,7 @@ recursive fn MyFrame_14__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_15 extends MouseAdapter
 // jfield MyFrame_15 jouter
+// jrefs MyFrame_15 jouter
 // jouter MyFrame_15 MyFrame
 fn MyFrame_15__clinit() -> i64 { return 0; }
 recursive fn MyFrame_15__initFields(this: i64) -> i64 {
@@ -1252,6 +1268,7 @@ recursive fn MyFrame_15__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_16 extends MouseAdapter
 // jfield MyFrame_16 jouter
+// jrefs MyFrame_16 jouter
 // jouter MyFrame_16 MyFrame
 fn MyFrame_16__clinit() -> i64 { return 0; }
 recursive fn MyFrame_16__initFields(this: i64) -> i64 {
@@ -1277,6 +1294,7 @@ recursive fn MyFrame_16__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_17 extends MouseAdapter
 // jfield MyFrame_17 jouter
+// jrefs MyFrame_17 jouter
 // jouter MyFrame_17 MyFrame
 fn MyFrame_17__clinit() -> i64 { return 0; }
 recursive fn MyFrame_17__initFields(this: i64) -> i64 {
@@ -1302,6 +1320,7 @@ recursive fn MyFrame_17__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_18 extends ActionListener
 // jfield MyFrame_18 jouter
+// jrefs MyFrame_18 jouter
 // jouter MyFrame_18 MyFrame
 fn MyFrame_18__clinit() -> i64 { return 0; }
 recursive fn MyFrame_18__initFields(this: i64) -> i64 {
@@ -1327,6 +1346,7 @@ recursive fn MyFrame_18__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_19 extends ActionListener
 // jfield MyFrame_19 jouter
+// jrefs MyFrame_19 jouter
 // jouter MyFrame_19 MyFrame
 fn MyFrame_19__clinit() -> i64 { return 0; }
 recursive fn MyFrame_19__initFields(this: i64) -> i64 {
@@ -1352,6 +1372,7 @@ recursive fn MyFrame_19__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_20 extends MouseAdapter
 // jfield MyFrame_20 jouter
+// jrefs MyFrame_20 jouter
 // jouter MyFrame_20 MyFrame
 fn MyFrame_20__clinit() -> i64 { return 0; }
 recursive fn MyFrame_20__initFields(this: i64) -> i64 {
@@ -1377,6 +1398,7 @@ recursive fn MyFrame_20__m_mousePressed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_21 extends ActionListener
 // jfield MyFrame_21 jouter
+// jrefs MyFrame_21 jouter
 // jouter MyFrame_21 MyFrame
 fn MyFrame_21__clinit() -> i64 { return 0; }
 recursive fn MyFrame_21__initFields(this: i64) -> i64 {
@@ -1402,6 +1424,7 @@ recursive fn MyFrame_21__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
 
 // jclass MyFrame_22 extends MouseAdapter
 // jfield MyFrame_22 jouter
+// jrefs MyFrame_22 jouter
 // jouter MyFrame_22 MyFrame
 fn MyFrame_22__clinit() -> i64 { return 0; }
 recursive fn MyFrame_22__initFields(this: i64) -> i64 {

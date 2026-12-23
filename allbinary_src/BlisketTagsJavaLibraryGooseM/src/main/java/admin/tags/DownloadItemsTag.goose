@@ -40,9 +40,9 @@ recursive fn DownloadItemsTag__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     DownloadItemsTag__initFields(this);
     if jexc != 0 { return 0; }
-        jm_setTagHelperFactory_1__hO(this, DownloadItemsHelperFactory__new_0());
+        jm_setTagHelperFactory_1__hO(this, jr_dropArg(DownloadItemsHelperFactory__new_0()));
         if jexc != 0 { return 0; }
-        jm_setTagRequestHelperFactory_1__hO(this, DownloadItemsRequestHelperFactory__new_0());
+        jm_setTagRequestHelperFactory_1__hO(this, jr_dropArg(DownloadItemsRequestHelperFactory__new_0()));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -57,15 +57,15 @@ recursive fn DownloadItemsTag__new_0() -> i64 {
 recursive fn DownloadItemsTag__m_doStartTag_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N68353: i64 = jm_isEnabled_0(this);
+            let jcond_N68355: i64 = jm_isEnabled_0(this);
             if jexc != 0 { break; }
-            if jt(jcond_N68353) {
-                let jcond_N68375: i64 = jb(jm_getCommand_0(this) != 0);
+            if jt(jcond_N68355) {
+                let jcond_N68377: i64 = jb(jm_getCommand_0(this) != 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N68375) {
-                    let jcond_N68408: i64 = jb(((jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) != 0)) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) != 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_CREATE(DownloadItemsTag__uget_commonStrings(this))) != 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DROP(DownloadItemsTag__uget_commonStrings(this))) != 0)));
+                if jt(jcond_N68377) {
+                    let jcond_N68410: i64 = jb(((jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) != 0)) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) != 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_CREATE(DownloadItemsTag__uget_commonStrings(this))) != 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DROP(DownloadItemsTag__uget_commonStrings(this))) != 0)));
                     if jexc != 0 { break; }
-                    if jt(jcond_N68408) {
+                    if jt(jcond_N68410) {
                         var l_parentTag: i64 = jm_getParent_0(this);
                         if jexc != 0 { break; }
                         jm_isValid_2__hOO(ParentInventoryTagHelper__s_getInstance_0(), this, l_parentTag);

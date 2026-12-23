@@ -17,6 +17,7 @@
 
 // jclass BasicRandomAI extends BasicAI
 // jfield BasicRandomAI i_random inputProbability visitor keyArray myRandomFactory
+// jrefs BasicRandomAI inputProbability visitor keyArray myRandomFactory
 var BasicRandomAI__sinit: i64 = 0;
 recursive fn BasicRandomAI__clinit() -> i64 {
     if jexc != 0 { return 0; }

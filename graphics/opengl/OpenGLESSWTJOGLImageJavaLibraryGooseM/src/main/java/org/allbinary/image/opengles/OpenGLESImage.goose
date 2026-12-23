@@ -17,13 +17,14 @@
 
 // jclass OpenGLESImage extends Image implements OpenGLSurfaceChangedInterface
 // jfield OpenGLESImage logUtil commonStrings textureFactory openGLBitmap imageProcessor openGLESImageTranslate openGLESImageProperties
+// jrefs OpenGLESImage logUtil commonStrings textureFactory openGLBitmap imageProcessor openGLESImageTranslate openGLESImageProperties
 var OpenGLESImage__sinit: i64 = 0;
 var OpenGLESImage__sv_NULL_OPENGL_IMAGE: i64 = 0;
 recursive fn OpenGLESImage__sget_NULL_OPENGL_IMAGE() -> i64 { OpenGLESImage__clinit(); return OpenGLESImage__sv_NULL_OPENGL_IMAGE; }
-recursive fn OpenGLESImage__sset_NULL_OPENGL_IMAGE(v: i64) -> i64 { OpenGLESImage__clinit(); if jexc != 0 { return 0; } OpenGLESImage__sv_NULL_OPENGL_IMAGE = v; return v; }
+recursive fn OpenGLESImage__sset_NULL_OPENGL_IMAGE(v: i64) -> i64 { OpenGLESImage__clinit(); if jexc != 0 { return 0; } OpenGLESImage__sv_NULL_OPENGL_IMAGE = jr_rcSwap(OpenGLESImage__sv_NULL_OPENGL_IMAGE, v); return v; }
 var OpenGLESImage__sv_texture2dList: i64 = 0;
 recursive fn OpenGLESImage__sget_texture2dList() -> i64 { OpenGLESImage__clinit(); return OpenGLESImage__sv_texture2dList; }
-recursive fn OpenGLESImage__sset_texture2dList(v: i64) -> i64 { OpenGLESImage__clinit(); if jexc != 0 { return 0; } OpenGLESImage__sv_texture2dList = v; return v; }
+recursive fn OpenGLESImage__sset_texture2dList(v: i64) -> i64 { OpenGLESImage__clinit(); if jexc != 0 { return 0; } OpenGLESImage__sv_texture2dList = jr_rcSwap(OpenGLESImage__sv_texture2dList, v); return v; }
 var OpenGLESImage__sv_TYPE: i64 = 0;
 recursive fn OpenGLESImage__sget_TYPE() -> i64 { OpenGLESImage__clinit(); return OpenGLESImage__sv_TYPE; }
 recursive fn OpenGLESImage__sset_TYPE(v: i64) -> i64 { OpenGLESImage__clinit(); if jexc != 0 { return 0; } OpenGLESImage__sv_TYPE = v; return v; }
@@ -39,8 +40,8 @@ recursive fn OpenGLESImage__clinit() -> i64 {
 recursive fn OpenGLESImage__clinitBody() -> i64 {
     Image__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = OpenGLESImage__new_3(NullImage__sget_NULL_IMAGE(), PlatformBitmapBaseFactory__sget_NULL_PLATFORM_BITMAP_BASE_FACTORY(), PlatformTextureBaseFactory__sget_NULL_PLATFORM_TEXTURE_BASE_FACTORY()); if jexc != 0 { return 0; } OpenGLESImage__sv_NULL_OPENGL_IMAGE = jv; }
-    if true { let jv: i64 = BasicArrayListD__new_0(); if jexc != 0 { return 0; } OpenGLESImage__sv_texture2dList = jv; }
+    if true { let jv: i64 = OpenGLESImage__new_3(NullImage__sget_NULL_IMAGE(), PlatformBitmapBaseFactory__sget_NULL_PLATFORM_BITMAP_BASE_FACTORY(), PlatformTextureBaseFactory__sget_NULL_PLATFORM_TEXTURE_BASE_FACTORY()); if jexc != 0 { return 0; } OpenGLESImage__sv_NULL_OPENGL_IMAGE = jr_rcSwap(OpenGLESImage__sv_NULL_OPENGL_IMAGE, jv); }
+    if true { let jv: i64 = BasicArrayListD__new_0(); if jexc != 0 { return 0; } OpenGLESImage__sv_texture2dList = jr_rcSwap(OpenGLESImage__sv_texture2dList, jv); }
     OpenGLESImage__sv_TYPE = 4;
     return 0;
 }
@@ -108,19 +109,19 @@ recursive fn OpenGLESImage__m_initTexture_1__pO(this: i64, p_gl: i64) -> i64 {
         if jt(jcond_N76070) {
             jm_add_1__hO(OpenGLESImage__sget_texture2dList(), this);
             if jexc != 0 { return 0; }
-            var l_textures: i64 = jr_newArray(1);
+            var l_textures: i64 = jr_newArray(1); var jown_textures: bool = true; defer jr_freeIf(l_textures, jown_textures);
             if jexc != 0 { return 0; }
             jm_glEnable_1__hI(l_gl, GL10__sget_GL_TEXTURE_2D());
             if jexc != 0 { return 0; }
-            let jcond_N76272: i64 = jb(jgetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this)) != (-1));
+            let jcond_N76275: i64 = jb(jgetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this)) != (-1));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76272) {
+            if jt(jcond_N76275) {
                 jr_aset(l_textures, 0, jgetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this)));
                 if jexc != 0 { return 0; }
-                jm_glDeleteTextures_3__hIAI(l_gl, 1, l_textures, 0);
+                jown_textures = false; jm_glDeleteTextures_3__hIAI(l_gl, 1, l_textures, 0);
                 if jexc != 0 { return 0; }
             }
-            jm_glGenTextures_3__hIAI(l_gl, 1, l_textures, 0);
+            jown_textures = false; jm_glGenTextures_3__hIAI(l_gl, 1, l_textures, 0);
             if jexc != 0 { return 0; }
             jsetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this), jr_aget(l_textures, 0));
             if jexc != 0 { return 0; }

@@ -17,13 +17,14 @@
 
 // jclass ExceptionUtil extends Object
 // jfield ExceptionUtil NONE
+// jrefs ExceptionUtil NONE
 var ExceptionUtil__sinit: i64 = 0;
 var ExceptionUtil__sv_instance: i64 = 0;
 recursive fn ExceptionUtil__sget_instance() -> i64 { ExceptionUtil__clinit(); return ExceptionUtil__sv_instance; }
-recursive fn ExceptionUtil__sset_instance(v: i64) -> i64 { ExceptionUtil__clinit(); if jexc != 0 { return 0; } ExceptionUtil__sv_instance = v; return v; }
+recursive fn ExceptionUtil__sset_instance(v: i64) -> i64 { ExceptionUtil__clinit(); if jexc != 0 { return 0; } ExceptionUtil__sv_instance = jr_rcSwap(ExceptionUtil__sv_instance, v); return v; }
 var ExceptionUtil__sv_PRETEND_EXCEPTION: i64 = 0;
 recursive fn ExceptionUtil__sget_PRETEND_EXCEPTION() -> i64 { ExceptionUtil__clinit(); return ExceptionUtil__sv_PRETEND_EXCEPTION; }
-recursive fn ExceptionUtil__sset_PRETEND_EXCEPTION(v: i64) -> i64 { ExceptionUtil__clinit(); if jexc != 0 { return 0; } ExceptionUtil__sv_PRETEND_EXCEPTION = v; return v; }
+recursive fn ExceptionUtil__sset_PRETEND_EXCEPTION(v: i64) -> i64 { ExceptionUtil__clinit(); if jexc != 0 { return 0; } ExceptionUtil__sv_PRETEND_EXCEPTION = jr_rcSwap(ExceptionUtil__sv_PRETEND_EXCEPTION, v); return v; }
 recursive fn ExceptionUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ExceptionUtil__sinit == 2 { return jr_noClassDef("ExceptionUtil"); }
@@ -36,8 +37,8 @@ recursive fn ExceptionUtil__clinit() -> i64 {
 recursive fn ExceptionUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ExceptionUtil__new_0(); if jexc != 0 { return 0; } ExceptionUtil__sv_instance = jv; }
-    if true { let jv: i64 = Exception__new_1(jr_str("Not Really An Exception")); if jexc != 0 { return 0; } ExceptionUtil__sv_PRETEND_EXCEPTION = jv; }
+    if true { let jv: i64 = ExceptionUtil__new_0(); if jexc != 0 { return 0; } ExceptionUtil__sv_instance = jr_rcSwap(ExceptionUtil__sv_instance, jv); }
+    if true { let jv: i64 = Exception__new_1(jr_str("Not Really An Exception")); if jexc != 0 { return 0; } ExceptionUtil__sv_PRETEND_EXCEPTION = jr_rcSwap(ExceptionUtil__sv_PRETEND_EXCEPTION, jv); }
     return 0;
 }
 recursive fn ExceptionUtil__initFields(this: i64) -> i64 {

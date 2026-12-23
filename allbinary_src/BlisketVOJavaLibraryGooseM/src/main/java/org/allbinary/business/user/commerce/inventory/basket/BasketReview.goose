@@ -17,6 +17,7 @@
 
 // jclass BasketReview extends Object
 // jfield BasketReview items
+// jrefs BasketReview items
 var BasketReview__sinit: i64 = 0;
 recursive fn BasketReview__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -236,7 +237,7 @@ recursive fn BasketReview__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 
                 if !jt(jb(l_index < l_size)) { break; }
             var l_item: i64 = jr_aget(l_itemArray, l_index);
             if jexc != 0 { break; }
-            jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(ItemView__new_2(l_item, BasicArrayListD__new_0()), l_document));
+            jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(jr_dropArg(ItemView__new_2(l_item, jr_dropArg(BasicArrayListD__new_0()))), l_document));
             if jexc != 0 { break; }
             }
         }

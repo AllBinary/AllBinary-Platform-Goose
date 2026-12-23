@@ -17,6 +17,7 @@
 
 // jclass CategoryAbstractFactory extends Object implements CategoryFactoryInterface
 // jfield CategoryAbstractFactory logUtil commonStrings
+// jrefs CategoryAbstractFactory logUtil commonStrings
 var CategoryAbstractFactory__sinit: i64 = 0;
 recursive fn CategoryAbstractFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

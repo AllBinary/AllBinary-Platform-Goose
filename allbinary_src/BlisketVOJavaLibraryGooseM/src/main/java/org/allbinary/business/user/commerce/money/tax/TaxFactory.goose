@@ -17,10 +17,11 @@
 
 // jclass TaxFactory extends Object
 // jfield TaxFactory logUtil commonStrings TAXATIONFILENAME
+// jrefs TaxFactory logUtil commonStrings TAXATIONFILENAME
 var TaxFactory__sinit: i64 = 0;
 var TaxFactory__sv_instance: i64 = 0;
 recursive fn TaxFactory__sget_instance() -> i64 { TaxFactory__clinit(); return TaxFactory__sv_instance; }
-recursive fn TaxFactory__sset_instance(v: i64) -> i64 { TaxFactory__clinit(); if jexc != 0 { return 0; } TaxFactory__sv_instance = v; return v; }
+recursive fn TaxFactory__sset_instance(v: i64) -> i64 { TaxFactory__clinit(); if jexc != 0 { return 0; } TaxFactory__sv_instance = jr_rcSwap(TaxFactory__sv_instance, v); return v; }
 recursive fn TaxFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TaxFactory__sinit == 2 { return jr_noClassDef("TaxFactory"); }
@@ -33,7 +34,7 @@ recursive fn TaxFactory__clinit() -> i64 {
 recursive fn TaxFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = TaxFactory__new_0(); if jexc != 0 { return 0; } TaxFactory__sv_instance = jv; }
+    if true { let jv: i64 = TaxFactory__new_0(); if jexc != 0 { return 0; } TaxFactory__sv_instance = jr_rcSwap(TaxFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn TaxFactory__initFields(this: i64) -> i64 {
@@ -70,25 +71,25 @@ recursive fn TaxFactory__m_getInstance_2__pOO(this: i64, p_abeClientInformation:
     if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_storeFrontInterface: i64 = p_storeFrontInterface;
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0());
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0());
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_storeFrontInterface));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getName_0(l_storeFrontInterface));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("generic"));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("generic"));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_str("taxes"));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("taxes"));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
+        jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        var l_abPath: i64 = AbPath__new_2(jm_toString_0(l_stringBuffer), TaxFactory__uget_TAXATIONFILENAME(this));
+        jown_stringBuffer = false; var l_abPath: i64 = AbPath__new_2(jm_toString_0(l_stringBuffer), TaxFactory__uget_TAXATIONFILENAME(this));
         if jexc != 0 { return 0; }
         var l_transformInfoObjectConfigData: i64 = TransformInfoObjectConfigData__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -100,13 +101,13 @@ recursive fn TaxFactory__m_getInstance_2__pOO(this: i64, p_abeClientInformation:
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74329 = true;
+            var jfirst_N74340 = true;
             loop {
-                if !jfirst_N74329 {
+                if !jfirst_N74340 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74329 = false;
-                let jcond_N75031: i64 = jb(l_index < jm_getLength_0(l_taxNameNodeList)); if jexc != 0 || !jt(jcond_N75031) { break; }
+                jfirst_N74340 = false;
+                let jcond_N75042: i64 = jb(l_index < jm_getLength_0(l_taxNameNodeList)); if jexc != 0 || !jt(jcond_N75042) { break; }
             var l_node: i64 = jm_item_1__hI(l_taxNameNodeList, l_index);
             if jexc != 0 { break; }
             var l_nodeList: i64 = jm_getChildNodes_0(l_node);
@@ -119,17 +120,17 @@ recursive fn TaxFactory__m_getInstance_2__pOO(this: i64, p_abeClientInformation:
                     if jexc != 0 { break; }
                     return jm_getInstance_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className);
                 } else {
-                    let jcond_N74747: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()));
+                    let jcond_N74758: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N74747) {
+                    if jt(jcond_N74758) {
                         jm_putF_3__hSOS(TaxFactory__uget_logUtil(this), jr_str("Class Node Null"), this, jgetf_GET_INSTANCE(TaxFactory__uget_commonStrings(this)));
                         if jexc != 0 { break; }
                     }
                 }
             } else {
-                let jcond_N74494: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N74505: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N74494) {
+                if jt(jcond_N74505) {
                     jm_putF_3__hSOS(TaxFactory__uget_logUtil(this), jr_str("Tax Name Node Node Children"), this, jgetf_GET_INSTANCE(TaxFactory__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }

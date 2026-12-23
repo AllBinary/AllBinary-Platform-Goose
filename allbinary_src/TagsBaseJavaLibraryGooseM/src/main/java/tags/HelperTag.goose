@@ -17,6 +17,7 @@
 
 // jclass HelperTag extends PropertiesTag
 // jfield HelperTag logUtil tagHelperFactoryInterface anyType
+// jrefs HelperTag logUtil tagHelperFactoryInterface anyType
 var HelperTag__sinit: i64 = 0;
 recursive fn HelperTag__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -67,7 +68,7 @@ recursive fn HelperTag__m_setHelper_0(this: i64) -> i64 {
             let jcond_N68726: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
             if jt(jcond_N68726) {
-                jm_putF_3__hSOS(HelperTag__uget_logUtil(this), jr_concat(jr_str("Creating TagHelper with: \n"), jm_toString_0(jm_getPropertiesHashMap_0(this))), this, jr_str("doStartTag"));
+                jm_putF_3__hSOS(HelperTag__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Creating TagHelper with: \n"), jm_toString_0(jm_getPropertiesHashMap_0(this))))), this, jr_str("doStartTag"));
                 if jexc != 0 { return 0; }
             }
             HelperTag__uset_anyType(this, jm_getInstance_2__hOU(HelperTag__uget_tagHelperFactoryInterface(this), jm_getPropertiesHashMap_0(this), HelperTag__uget_pageContext(this)));
@@ -82,9 +83,9 @@ recursive fn HelperTag__m_getHelper_0(this: i64) -> i64 {
 }
 recursive fn HelperTag__m_doEndTag_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N69045: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N69046: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N69045) {
+        if jt(jcond_N69046) {
             jm_putF_3__hSOS(HelperTag__uget_logUtil(this), jr_str("Tag Ended"), this, jr_str("doEndTag"));
             if jexc != 0 { return 0; }
         }

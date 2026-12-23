@@ -17,6 +17,7 @@
 
 // jclass StaticPagesHelper extends BasicTable
 // jfield StaticPagesHelper logUtil portion
+// jrefs StaticPagesHelper logUtil portion
 var StaticPagesHelper__sinit: i64 = 0;
 recursive fn StaticPagesHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

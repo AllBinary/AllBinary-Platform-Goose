@@ -17,6 +17,7 @@
 
 // jclass PermissionItemsEntity extends AbSqlBean implements PermissionItemsEntityInterface
 // jfield PermissionItemsEntity logUtil basicItemData tableName
+// jrefs PermissionItemsEntity logUtil basicItemData tableName
 var PermissionItemsEntity__sinit: i64 = 0;
 recursive fn PermissionItemsEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }

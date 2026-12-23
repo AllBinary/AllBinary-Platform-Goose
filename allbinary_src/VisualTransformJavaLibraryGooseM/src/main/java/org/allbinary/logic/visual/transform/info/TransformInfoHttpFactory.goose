@@ -68,7 +68,7 @@ recursive fn TransformInfoHttpFactory__s_getInstance_2__pOO(p_propertiesHashMap:
                 if jt(jb(l_storeFrontInterface != 0)) {
                     if true { let jrv: i64 = TransformInfoHttpStore__new_b_3(l_storeFrontInterface, l_propertiesHashMap, l_pageContext); if jexc != 0 { break; } return jrv; }
                 } else {
-                    jthrow(Exception__new_1(jr_concat(jr_str("No StoreFront with: "), jm_getStoreName_0(l_weblisketSession))));
+                    jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "No StoreFront with: "), jm_getStoreName_0(l_weblisketSession)))));
                     if jexc != 0 { break; }
                 }
             } else {

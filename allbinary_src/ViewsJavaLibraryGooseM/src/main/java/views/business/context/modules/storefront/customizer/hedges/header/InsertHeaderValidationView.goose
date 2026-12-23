@@ -17,6 +17,7 @@
 
 // jclass InsertHeaderValidationView extends TopBarView implements ValidationComponentInterface
 // jfield InsertHeaderValidationView logUtil LOGOPATH
+// jrefs InsertHeaderValidationView logUtil LOGOPATH
 var InsertHeaderValidationView__sinit: i64 = 0;
 recursive fn InsertHeaderValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -49,7 +50,7 @@ recursive fn InsertHeaderValidationView__init_1(this: i64, p_transformInfoInterf
         if jexc != 0 { return 0; }
         var l_storeFrontInterface: i64 = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this)));
         if jexc != 0 { return 0; }
-        var l_fullPath: i64 = jr_concat(jr_concat(URLGLOBALS__s_getWebappPath_0(), jm_getCurrentHostNamePath_0(l_storeFrontInterface)), InsertHeaderValidationView__uget_LOGOPATH(this));
+        var l_fullPath: i64 = jr_cbE(jr_cbS(jr_cbS(jr_cbS(jr_cb(), URLGLOBALS__s_getWebappPath_0()), jm_getCurrentHostNamePath_0(l_storeFrontInterface)), InsertHeaderValidationView__uget_LOGOPATH(this))); defer jr_drop(l_fullPath);
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_multipartRequestHashMap, jgetf_IMAGEPATH(LogoData__s_getInstance_0()), l_fullPath);
         if jexc != 0 { return 0; }
@@ -73,17 +74,17 @@ recursive fn InsertHeaderValidationView__m_toXmlDoc_0(this: i64) -> i64 {
 recursive fn InsertHeaderValidationView__m_isValid_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N73912: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73913: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N73912) {
+            if jt(jcond_N73913) {
                 jm_putF_3__hSOS(InsertHeaderValidationView__uget_logUtil(this), jr_str("topbarValidation"), this, jgetf_IS_VALID(InsertHeaderValidationView__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
             var l_isValid: i64 = jm_isValid_0(InsertHeaderValidationView__uget_heading(this));
             if jexc != 0 { break; }
-            let jcond_N74100: i64 = jb(jm_booleanValue_0(l_isValid) == 1);
+            let jcond_N74101: i64 = jb(jm_booleanValue_0(l_isValid) == 1);
             if jexc != 0 { break; }
-            if jt(jcond_N74100) {
+            if jt(jcond_N74101) {
                 jm_insert_2(CustomizerUtil__s_getInstance_0(), jm_getTransformInfoInterface_0(this), jr_strOf(this));
                 if jexc != 0 { break; }
             }
@@ -93,9 +94,9 @@ recursive fn InsertHeaderValidationView__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74242: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74243: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74242) {
+            if jt(jcond_N74243) {
                 jm_put_4__hSOSO(InsertHeaderValidationView__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(InsertHeaderValidationView__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -117,9 +118,9 @@ recursive fn InsertHeaderValidationView__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74598: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74599: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74598) {
+            if jt(jcond_N74599) {
                 jm_put_4__hSOSO(InsertHeaderValidationView__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }

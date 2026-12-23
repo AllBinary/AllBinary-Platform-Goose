@@ -17,10 +17,11 @@
 
 // jclass RTSLayerUtil extends Object
 // jfield RTSLayerUtil logUtil groupCommonFactory MAX_RELOAD_TIME
+// jrefs RTSLayerUtil logUtil groupCommonFactory
 var RTSLayerUtil__sinit: i64 = 0;
 var RTSLayerUtil__sv_instance: i64 = 0;
 recursive fn RTSLayerUtil__sget_instance() -> i64 { RTSLayerUtil__clinit(); return RTSLayerUtil__sv_instance; }
-recursive fn RTSLayerUtil__sset_instance(v: i64) -> i64 { RTSLayerUtil__clinit(); if jexc != 0 { return 0; } RTSLayerUtil__sv_instance = v; return v; }
+recursive fn RTSLayerUtil__sset_instance(v: i64) -> i64 { RTSLayerUtil__clinit(); if jexc != 0 { return 0; } RTSLayerUtil__sv_instance = jr_rcSwap(RTSLayerUtil__sv_instance, v); return v; }
 recursive fn RTSLayerUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if RTSLayerUtil__sinit == 2 { return jr_noClassDef("RTSLayerUtil"); }
@@ -33,7 +34,7 @@ recursive fn RTSLayerUtil__clinit() -> i64 {
 recursive fn RTSLayerUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = RTSLayerUtil__new_0(); if jexc != 0 { return 0; } RTSLayerUtil__sv_instance = jv; }
+    if true { let jv: i64 = RTSLayerUtil__new_0(); if jexc != 0 { return 0; } RTSLayerUtil__sv_instance = jr_rcSwap(RTSLayerUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn RTSLayerUtil__initFields(this: i64) -> i64 {
@@ -218,7 +219,7 @@ recursive fn RTSLayerUtil__m_getDowngradeCost_1__pO(this: i64, p_rtsLayer: i64) 
         if jexc != 0 { return 0; }
         jasg(l_downgradeCost, jidiv(ji(l_downgradeCost * 9), 10));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(RTSLayerUtil__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Total Cost: ")), l_downgradeCost)), this, jr_str("getDowngradeCost"));
+        jm_putF_3__hSOS(RTSLayerUtil__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Total Cost: ")), l_downgradeCost)), this, jr_str("getDowngradeCost"));
         if jexc != 0 { return 0; }
         return l_downgradeCost;
     return 0;
@@ -237,12 +238,12 @@ recursive fn RTSLayerUtil__m_getUpgradeCost_1__pO(this: i64, p_rtsLayer: i64) ->
         var l_currentWeaponCost: i64 = 0;
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N83882 = true;
+            var jfirst_N83883 = true;
             loop {
-                if !jfirst_N83882 {
+                if !jfirst_N83883 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N83882 = false;
+                jfirst_N83883 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jasg(l_partInterface, jr_aget(l_partInterfaceArray, l_index));
             if jexc != 0 { break; }
@@ -256,7 +257,7 @@ recursive fn RTSLayerUtil__m_getUpgradeCost_1__pO(this: i64, p_rtsLayer: i64) ->
             }
         }
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(RTSLayerUtil__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Total Cost: ")), l_upgradeCost)), this, jr_str("getUpgradeCost"));
+        jm_putF_3__hSOS(RTSLayerUtil__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Total Cost: ")), l_upgradeCost)), this, jr_str("getUpgradeCost"));
         if jexc != 0 { return 0; }
         return l_upgradeCost;
     return 0;
@@ -268,12 +269,12 @@ recursive fn RTSLayerUtil__m_destroyAndClear_1__pO(this: i64, p_list: i64) -> i6
         if true {
             var l_index: i64 = ji(jm_size_0(l_list) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N84479 = true;
+            var jfirst_N84481 = true;
             loop {
-                if !jfirst_N84479 {
+                if !jfirst_N84481 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N84479 = false;
+                jfirst_N84481 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jasg(l_rtsLayer, jm_get_1__hI(l_list, l_index));
             if jexc != 0 { break; }
@@ -293,7 +294,7 @@ recursive fn RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(this: i64, p_base
         if jexc != 0 { return 0; }
         var l_layerManager: i64 = FakeLayerManager__new_1(GameInfo__sget_NONE());
         if jexc != 0 { return 0; }
-        jm_setGeographicMapInterface_1__hA(l_layerManager, jr_arrayOf([l_baseRaceTrackGeographicMap]));
+        jm_setGeographicMapInterface_1__hA(l_layerManager, jr_arrayOfR([l_baseRaceTrackGeographicMap]));
         if jexc != 0 { return 0; }
         jm_put_2__hOO(l_hashtable, AllBinaryGameLayerManager__sget_ID(), l_layerManager);
         if jexc != 0 { return 0; }

@@ -3,6 +3,7 @@
 
 // jclass MusicManager extends Object
 // jfield MusicManager PLAY FOR commonStrings musicStrings commonStateStrings basicArrayListUtil resourceUtil androidServicesUtil gameTickTimeDelayHelper timeDelayHelper timeDelayHelper2 songList currentSongSound nextSongSound leftVolume rightVolume musicServiceClass currentIntent
+// jrefs MusicManager PLAY FOR commonStrings musicStrings commonStateStrings basicArrayListUtil resourceUtil androidServicesUtil gameTickTimeDelayHelper timeDelayHelper timeDelayHelper2 songList currentSongSound nextSongSound musicServiceClass currentIntent
 var MusicManager__sinit: i64 = 0;
 recursive fn MusicManager__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -55,7 +56,7 @@ recursive fn MusicManager__init_2(this: i64, p_musicServiceClass: i64, p_songLis
     if jexc != 0 { return 0; }
     MusicManager__initFields(this);
     if jexc != 0 { return 0; }
-        PreLogUtil__s_put_3__hSOS(jr_concat(jgetf_CONTEXT(MusicManager__uget_commonStateStrings(this)), jr_strOf(jm_getContext_0(MusicManager__uget_resourceUtil(this)))), this, jgetf_CONSTRUCTOR(MusicManager__uget_commonStrings(this)));
+        PreLogUtil__s_put_3__hSOS(jr_cbE(jr_cbO(jr_cbS(jr_cb(), jgetf_CONTEXT(MusicManager__uget_commonStateStrings(this))), jm_getContext_0(MusicManager__uget_resourceUtil(this)))), this, jgetf_CONSTRUCTOR(MusicManager__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         MusicManager__uset_musicServiceClass(this, l_musicServiceClass);
         MusicManager__uset_currentIntent(this, Intent__new_2(jm_getContext_0(MusicManager__uget_resourceUtil(this)), l_musicServiceClass));
@@ -133,7 +134,7 @@ recursive fn MusicManager__m_show_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_duration: i64 = jm_getDuration_0(l_sound);
             if jexc != 0 { break; }
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_PLAY(this)), jm_getResource_0(l_sound)), MusicManager__uget_FOR(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), MusicManager__uget_PLAY(this)), jm_getResource_0(l_sound)), MusicManager__uget_FOR(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
             if jexc != 0 { break; }
             }
         }
@@ -145,9 +146,9 @@ recursive fn MusicManager__m_startNewSong_0(this: i64) -> i64 {
         loop {
             jm_stopService_1__hO(jm_getContext_0(MusicManager__uget_resourceUtil(this)), MusicManager__uget_currentIntent(this));
             if jexc != 0 { break; }
-            let jcond_N73479: i64 = jb(MusicManager__uget_nextSongSound(this) == NoSound__s_getInstance_0());
+            let jcond_N73480: i64 = jb(MusicManager__uget_nextSongSound(this) == NoSound__s_getInstance_0());
             if jexc != 0 { break; }
-            if jt(jcond_N73479) {
+            if jt(jcond_N73480) {
                 MusicManager__uset_currentSongSound(this, jm_getRandom_1__hO(MusicManager__uget_basicArrayListUtil(this), MusicManager__uget_songList(this)));
                 if jexc != 0 { break; }
             } else {
@@ -157,7 +158,7 @@ recursive fn MusicManager__m_startNewSong_0(this: i64) -> i64 {
             }
             var l_duration: i64 = jm_getDuration_0(MusicManager__uget_currentSongSound(this));
             if jexc != 0 { break; }
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_PLAY(this)), jm_getResource_0(MusicManager__uget_currentSongSound(this))), MusicManager__uget_FOR(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), MusicManager__uget_PLAY(this)), jm_getResource_0(MusicManager__uget_currentSongSound(this))), MusicManager__uget_FOR(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
             if jexc != 0 { break; }
             jsetf_delay(MusicManager__uget_timeDelayHelper(this), ji(l_duration));
             if jexc != 0 { break; }
@@ -180,7 +181,7 @@ recursive fn MusicManager__m_startNewSong_0(this: i64) -> i64 {
                 jasg(l_resource, jm_getResource_0(MusicManager__uget_currentSongSound(this)));
                 if jexc != 0 { return 0; }
             }
-            PreLogUtil__s_putOE_4__hSOSO(jr_concat(jgetf_EXCEPTION_LABEL(MusicManager__uget_commonStrings(this)), l_resource), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)), l_e);
+            PreLogUtil__s_putOE_4__hSOSO(jr_cbE(jr_cbS(jr_cbS(jr_cb(), jgetf_EXCEPTION_LABEL(MusicManager__uget_commonStrings(this))), l_resource)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -212,9 +213,9 @@ recursive fn MusicManager__s_resume_2__pOO(p_activity: i64, p_musicServiceClass:
     if jexc != 0 { return 0; }
     var l_activity: i64 = p_activity;
     var l_musicServiceClass: i64 = p_musicServiceClass;
-        let jcond_N74996: i64 = jm_isServiceRunning_1__hS(AndroidServicesUtil__s_getInstance_0(), jm_getName_0(l_musicServiceClass));
+        let jcond_N74998: i64 = jm_isServiceRunning_1__hS(AndroidServicesUtil__s_getInstance_0(), jm_getName_0(l_musicServiceClass));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74996) {
+        if jt(jcond_N74998) {
             var l_commonStateStrings: i64 = CommonStateStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
             var l_musicResumeIntent: i64 = Intent__new_2(l_activity, l_musicServiceClass);

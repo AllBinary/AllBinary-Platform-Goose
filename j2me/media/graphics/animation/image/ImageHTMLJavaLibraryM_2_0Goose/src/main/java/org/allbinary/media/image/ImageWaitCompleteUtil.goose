@@ -17,6 +17,7 @@
 
 // jclass ImageWaitCompleteUtil extends ImageCompleteUtil
 // jfield ImageWaitCompleteUtil logUtil timeDelayHelper allTimeDelayHelper
+// jrefs ImageWaitCompleteUtil logUtil timeDelayHelper allTimeDelayHelper
 var ImageWaitCompleteUtil__sinit: i64 = 0;
 recursive fn ImageWaitCompleteUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -73,7 +74,7 @@ recursive fn ImageWaitCompleteUtil__m_handleTimeout_1__pS(this: i64, p_name: i64
         let jcond_N73194: i64 = jm_isTimeTNT_0(ImageWaitCompleteUtil__uget_timeDelayHelper(this));
         if jexc != 0 { return 0; }
         if jt(jcond_N73194) {
-            jthrow(Exception__new_1(jr_concat(jr_str("isReady: Timeout Waiting or GameHtmlHasLoadedResourcesProcessor does not have this Image: "), l_name)));
+            jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "isReady: Timeout Waiting or GameHtmlHasLoadedResourcesProcessor does not have this Image: "), l_name))));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -91,7 +92,7 @@ recursive fn ImageWaitCompleteUtil__m_waitForATime_3__pOSO(this: i64, p_image: i
             let jcond_N73468: i64 = jm_isTimeTNT_0(l_timeDelayHelper);
             if jexc != 0 { break; }
             if jt(jcond_N73468) {
-                jthrow(Exception__new_1(jr_concat(jr_str("waitFor: Timeout Waiting or GameHtmlHasLoadedResourcesProcessor does not have this Image: "), l_name)));
+                jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "waitFor: Timeout Waiting or GameHtmlHasLoadedResourcesProcessor does not have this Image: "), l_name))));
                 if jexc != 0 { break; }
             }
         }
@@ -114,16 +115,16 @@ recursive fn ImageWaitCompleteUtil__m_waitForAll_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_objectArray);
         if jexc != 0 { return 0; }
-        PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("Image Total: "), jr_strOfLong(l_size)), this, jr_str("waitForAll"));
+        PreLogUtil__s_put_3__hSOS(jr_dropArg(jr_cbE(jr_cbL(jr_cbA(jr_cb(), "Image Total: "), l_size))), this, jr_str("waitForAll"));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74141 = true;
+            var jfirst_N74142 = true;
             loop {
-                if !jfirst_N74141 {
+                if !jfirst_N74142 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74141 = false;
+                jfirst_N74142 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_waitForATime_3__hOSO(this, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)), jr_aget(l_objectArray, l_index), ImageWaitCompleteUtil__uget_allTimeDelayHelper(this));
             if jexc != 0 { break; }

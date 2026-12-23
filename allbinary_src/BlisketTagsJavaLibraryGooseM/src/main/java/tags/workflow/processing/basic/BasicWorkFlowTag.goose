@@ -17,6 +17,7 @@
 
 // jclass BasicWorkFlowTag extends StoreWorkFlowTag
 // jfield BasicWorkFlowTag logUtil
+// jrefs BasicWorkFlowTag logUtil
 var BasicWorkFlowTag__sinit: i64 = 0;
 recursive fn BasicWorkFlowTag__clinit() -> i64 {
     if jexc != 0 { return 0; }

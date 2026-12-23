@@ -17,6 +17,7 @@
 
 // jclass GameCanvasPauseRunnable extends GameRunnable
 // jfield GameCanvasPauseRunnable logUtil allBinaryGameCanvas
+// jrefs GameCanvasPauseRunnable logUtil allBinaryGameCanvas
 var GameCanvasPauseRunnable__sinit: i64 = 0;
 recursive fn GameCanvasPauseRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }

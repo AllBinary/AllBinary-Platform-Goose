@@ -17,6 +17,7 @@
 
 // jclass HighScoresCanvasInputProcessor extends PlayerGameInput
 // jfield HighScoresCanvasInputProcessor highScoresCanvas
+// jrefs HighScoresCanvasInputProcessor highScoresCanvas
 var HighScoresCanvasInputProcessor__sinit: i64 = 0;
 recursive fn HighScoresCanvasInputProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -38,7 +39,7 @@ recursive fn HighScoresCanvasInputProcessor__initFields(this: i64) -> i64 {
 recursive fn HighScoresCanvasInputProcessor__init_1(this: i64, p_highScoresCanvas: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_highScoresCanvas: i64 = p_highScoresCanvas;
-        PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), (-1));
+        PlayerGameInput__init_3(this, jr_dropArg(BasicArrayListD__new_0()), jr_dropArg(BasicArrayListD__new_0()), (-1));
         if jexc != 0 { return 0; }
         HighScoresCanvasInputProcessor__initFields(this);
         if jexc != 0 { return 0; }

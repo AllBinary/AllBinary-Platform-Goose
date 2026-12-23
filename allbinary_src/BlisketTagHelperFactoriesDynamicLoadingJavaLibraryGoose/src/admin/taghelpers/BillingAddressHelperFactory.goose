@@ -19,10 +19,10 @@
 var BillingAddressHelperFactory__sinit: i64 = 0;
 var BillingAddressHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn BillingAddressHelperFactory__sget_CLASSNAME() -> i64 { BillingAddressHelperFactory__clinit(); return BillingAddressHelperFactory__sv_CLASSNAME; }
-recursive fn BillingAddressHelperFactory__sset_CLASSNAME(v: i64) -> i64 { BillingAddressHelperFactory__clinit(); if jexc != 0 { return 0; } BillingAddressHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn BillingAddressHelperFactory__sset_CLASSNAME(v: i64) -> i64 { BillingAddressHelperFactory__clinit(); if jexc != 0 { return 0; } BillingAddressHelperFactory__sv_CLASSNAME = jr_rcSwap(BillingAddressHelperFactory__sv_CLASSNAME, v); return v; }
 var BillingAddressHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn BillingAddressHelperFactory__sget_FACTORYNAME() -> i64 { BillingAddressHelperFactory__clinit(); return BillingAddressHelperFactory__sv_FACTORYNAME; }
-recursive fn BillingAddressHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { BillingAddressHelperFactory__clinit(); if jexc != 0 { return 0; } BillingAddressHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn BillingAddressHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { BillingAddressHelperFactory__clinit(); if jexc != 0 { return 0; } BillingAddressHelperFactory__sv_FACTORYNAME = jr_rcSwap(BillingAddressHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn BillingAddressHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BillingAddressHelperFactory__sinit == 2 { return jr_noClassDef("BillingAddressHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn BillingAddressHelperFactory__clinit() -> i64 {
 recursive fn BillingAddressHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    BillingAddressHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.BillingAddressHelper");
-    BillingAddressHelperFactory__sv_FACTORYNAME = jr_str("BillingAddressHelperFactory");
+    BillingAddressHelperFactory__sv_CLASSNAME = jr_rcSwap(BillingAddressHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.BillingAddressHelper"));
+    BillingAddressHelperFactory__sv_FACTORYNAME = jr_rcSwap(BillingAddressHelperFactory__sv_FACTORYNAME, jr_str("BillingAddressHelperFactory"));
     return 0;
 }
 recursive fn BillingAddressHelperFactory__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass TransformInfoObjectConfigGenerator extends Object implements TransformInfoObjectConfigGeneratorInterface
 // jfield TransformInfoObjectConfigGenerator commonStrings
+// jrefs TransformInfoObjectConfigGenerator commonStrings
 var TransformInfoObjectConfigGenerator__sinit: i64 = 0;
 recursive fn TransformInfoObjectConfigGenerator__clinit() -> i64 {
     if jexc != 0 { return 0; }

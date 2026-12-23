@@ -19,7 +19,7 @@
 var FileFactory__sinit: i64 = 0;
 var FileFactory__sv_instance: i64 = 0;
 recursive fn FileFactory__sget_instance() -> i64 { FileFactory__clinit(); return FileFactory__sv_instance; }
-recursive fn FileFactory__sset_instance(v: i64) -> i64 { FileFactory__clinit(); if jexc != 0 { return 0; } FileFactory__sv_instance = v; return v; }
+recursive fn FileFactory__sset_instance(v: i64) -> i64 { FileFactory__clinit(); if jexc != 0 { return 0; } FileFactory__sv_instance = jr_rcSwap(FileFactory__sv_instance, v); return v; }
 recursive fn FileFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if FileFactory__sinit == 2 { return jr_noClassDef("FileFactory"); }
@@ -32,7 +32,7 @@ recursive fn FileFactory__clinit() -> i64 {
 recursive fn FileFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = FileFactory__new_0(); if jexc != 0 { return 0; } FileFactory__sv_instance = jv; }
+    if true { let jv: i64 = FileFactory__new_0(); if jexc != 0 { return 0; } FileFactory__sv_instance = jr_rcSwap(FileFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn FileFactory__initFields(this: i64) -> i64 {

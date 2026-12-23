@@ -17,6 +17,7 @@
 
 // jclass OverlayPaintable extends InitUpdatePaintable
 // jfield OverlayPaintable logUtil
+// jrefs OverlayPaintable logUtil
 var OverlayPaintable__sinit: i64 = 0;
 recursive fn OverlayPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

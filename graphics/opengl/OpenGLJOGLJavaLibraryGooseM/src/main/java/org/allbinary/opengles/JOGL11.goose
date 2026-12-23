@@ -17,6 +17,7 @@
 
 // jclass JOGL11 extends JOGL10 implements GL11
 // jfield JOGL11 gl11
+// jrefs JOGL11 gl11
 var JOGL11__sinit: i64 = 0;
 recursive fn JOGL11__clinit() -> i64 {
     if jexc != 0 { return 0; }

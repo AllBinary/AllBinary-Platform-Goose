@@ -17,6 +17,7 @@
 
 // jclass SpriteIndexedAnimation extends IndexedAnimation implements ColorCompositeInterface
 // jfield SpriteIndexedAnimation sprite image basicColorArray
+// jrefs SpriteIndexedAnimation sprite image basicColorArray
 var SpriteIndexedAnimation__sinit: i64 = 0;
 recursive fn SpriteIndexedAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -51,7 +52,7 @@ recursive fn SpriteIndexedAnimation__init_4(this: i64, p_sprite: i64, p_image: i
         let jcond_N73422: i64 = jb(jt(jb(jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)) != 0)) && jt(jb(jm_getSize_0(this) != jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))));
         if jexc != 0 { return 0; }
         if jt(jcond_N73422) {
-            jthrow(Exception__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())), jm_getSize_0(this)), jr_str("!=")), jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this))))));
+            jthrow(Exception__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())), jm_getSize_0(this)), jr_str("!=")), jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this))))));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -74,16 +75,16 @@ recursive fn SpriteIndexedAnimation__m_setBasicColorP_1__pO(this: i64, p_basicCo
     var l_basicColor: i64 = p_basicColor;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73900 = true;
+            var jfirst_N73901 = true;
             loop {
-                if !jfirst_N73900 {
+                if !jfirst_N73901 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73900 = false;
-                let jcond_N74003: i64 = jb(l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this))); if jexc != 0 || !jt(jcond_N74003) { break; }
-            let jcond_N73908: i64 = jb(l_basicColor == jr_aget(SpriteIndexedAnimation__uget_basicColorArray(this), l_index));
+                jfirst_N73901 = false;
+                let jcond_N74004: i64 = jb(l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this))); if jexc != 0 || !jt(jcond_N74004) { break; }
+            let jcond_N73909: i64 = jb(l_basicColor == jr_aget(SpriteIndexedAnimation__uget_basicColorArray(this), l_index));
             if jexc != 0 { break; }
-            if jt(jcond_N73908) {
+            if jt(jcond_N73909) {
                 jm_setFrame_1__hI(this, l_index);
                 if jexc != 0 { break; }
                 break;
@@ -95,9 +96,9 @@ recursive fn SpriteIndexedAnimation__m_setBasicColorP_1__pO(this: i64, p_basicCo
 }
 recursive fn SpriteIndexedAnimation__m_getBasicColorP_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N74153: i64 = jb(jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)) < jm_getFrame_0(this));
+        let jcond_N74154: i64 = jb(jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)) < jm_getFrame_0(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74153) {
+        if jt(jcond_N74154) {
             return jr_aget(SpriteIndexedAnimation__uget_basicColorArray(this), jm_getFrame_0(this));
         } else {
             return jgetf_WHITE(BasicColorFactory__s_getInstance_0());
@@ -167,9 +168,9 @@ recursive fn SpriteIndexedAnimation__m_getFrame_0(this: i64) -> i64 {
 }
 recursive fn SpriteIndexedAnimation__m_isLastFrame_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N75197: i64 = jb(jm_getFrame_0(SpriteIndexedAnimation__uget_sprite(this)) == ji(jm_getSize_0(this) - 1));
+        let jcond_N75198: i64 = jb(jm_getFrame_0(SpriteIndexedAnimation__uget_sprite(this)) == ji(jm_getSize_0(this) - 1));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75197) {
+        if jt(jcond_N75198) {
             return 1;
         } else {
             return 0;

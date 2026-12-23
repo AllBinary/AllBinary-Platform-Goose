@@ -17,6 +17,7 @@
 
 // jclass ImageUnifierProperties extends Object
 // jfield ImageUnifierProperties rows columns imageUnifierCell
+// jrefs ImageUnifierProperties rows columns imageUnifierCell
 var ImageUnifierProperties__sinit: i64 = 0;
 recursive fn ImageUnifierProperties__clinit() -> i64 {
     if jexc != 0 { return 0; }

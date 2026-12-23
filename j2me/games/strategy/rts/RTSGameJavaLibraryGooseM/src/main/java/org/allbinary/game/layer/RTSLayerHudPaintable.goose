@@ -17,10 +17,11 @@
 
 // jclass RTSLayerHudPaintable extends SelectionHudPaintable implements UpdateMyFontInterface
 // jfield RTSLayerHudPaintable weaponProperties rtsLayer costY costY1 fontHeight
+// jrefs RTSLayerHudPaintable weaponProperties rtsLayer
 var RTSLayerHudPaintable__sinit: i64 = 0;
 var RTSLayerHudPaintable__sv_instance: i64 = 0;
 recursive fn RTSLayerHudPaintable__sget_instance() -> i64 { RTSLayerHudPaintable__clinit(); return RTSLayerHudPaintable__sv_instance; }
-recursive fn RTSLayerHudPaintable__sset_instance(v: i64) -> i64 { RTSLayerHudPaintable__clinit(); if jexc != 0 { return 0; } RTSLayerHudPaintable__sv_instance = v; return v; }
+recursive fn RTSLayerHudPaintable__sset_instance(v: i64) -> i64 { RTSLayerHudPaintable__clinit(); if jexc != 0 { return 0; } RTSLayerHudPaintable__sv_instance = jr_rcSwap(RTSLayerHudPaintable__sv_instance, v); return v; }
 recursive fn RTSLayerHudPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if RTSLayerHudPaintable__sinit == 2 { return jr_noClassDef("RTSLayerHudPaintable"); }
@@ -33,7 +34,7 @@ recursive fn RTSLayerHudPaintable__clinit() -> i64 {
 recursive fn RTSLayerHudPaintable__clinitBody() -> i64 {
     SelectionHudPaintable__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = RTSLayerHudPaintable__new_0(); if jexc != 0 { return 0; } RTSLayerHudPaintable__sv_instance = jv; }
+    if true { let jv: i64 = RTSLayerHudPaintable__new_0(); if jexc != 0 { return 0; } RTSLayerHudPaintable__sv_instance = jr_rcSwap(RTSLayerHudPaintable__sv_instance, jv); }
     return 0;
 }
 recursive fn RTSLayerHudPaintable__initFields(this: i64) -> i64 {

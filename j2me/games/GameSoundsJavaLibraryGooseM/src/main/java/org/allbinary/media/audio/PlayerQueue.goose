@@ -17,10 +17,11 @@
 
 // jclass PlayerQueue extends Object
 // jfield PlayerQueue commonStrings list max
+// jrefs PlayerQueue commonStrings list
 var PlayerQueue__sinit: i64 = 0;
 var PlayerQueue__sv_TOTAL: i64 = 0;
 recursive fn PlayerQueue__sget_TOTAL() -> i64 { PlayerQueue__clinit(); return PlayerQueue__sv_TOTAL; }
-recursive fn PlayerQueue__sset_TOTAL(v: i64) -> i64 { PlayerQueue__clinit(); if jexc != 0 { return 0; } PlayerQueue__sv_TOTAL = v; return v; }
+recursive fn PlayerQueue__sset_TOTAL(v: i64) -> i64 { PlayerQueue__clinit(); if jexc != 0 { return 0; } PlayerQueue__sv_TOTAL = jr_rcSwap(PlayerQueue__sv_TOTAL, v); return v; }
 recursive fn PlayerQueue__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PlayerQueue__sinit == 2 { return jr_noClassDef("PlayerQueue"); }
@@ -33,7 +34,7 @@ recursive fn PlayerQueue__clinit() -> i64 {
 recursive fn PlayerQueue__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    PlayerQueue__sv_TOTAL = jr_str("Sounds In Queue: ");
+    PlayerQueue__sv_TOTAL = jr_rcSwap(PlayerQueue__sv_TOTAL, jr_str("Sounds In Queue: "));
     return 0;
 }
 recursive fn PlayerQueue__initFields(this: i64) -> i64 {
@@ -75,7 +76,7 @@ recursive fn PlayerQueue__m_add_1__pO(this: i64, p_sound: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(PlayerQueue__uget_commonStrings(this)), this, jgetf_ADD(PlayerQueue__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
@@ -88,9 +89,9 @@ recursive fn PlayerQueue__m_process_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         loop {
             var l_played: i64 = 0;
-            let jcond_N68125: i64 = jb(jm_size_0(PlayerQueue__uget_list(this)) > 0);
+            let jcond_N68126: i64 = jb(jm_size_0(PlayerQueue__uget_list(this)) > 0);
             if jexc != 0 { break; }
-            if jt(jcond_N68125) {
+            if jt(jcond_N68126) {
                 jasg(l_sound, jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0));
                 if jexc != 0 { break; }
                 if jt(jb(l_sound != 0)) {
@@ -98,7 +99,7 @@ recursive fn PlayerQueue__m_process_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                 }
                 loop {
-                    let jcond_N68349: i64 = jb(jm_size_0(PlayerQueue__uget_list(this)) > PlayerQueue__uget_max(this)); if jexc != 0 || !jt(jcond_N68349) { break; }
+                    let jcond_N68350: i64 = jb(jm_size_0(PlayerQueue__uget_list(this)) > PlayerQueue__uget_max(this)); if jexc != 0 || !jt(jcond_N68350) { break; }
                     jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0);
                     if jexc != 0 { break; }
                 }
@@ -110,14 +111,14 @@ recursive fn PlayerQueue__m_process_0(this: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             var l_resource: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
             if jexc != 0 { return 0; }
             if jt(jb(l_sound != 0)) {
                 jasg(l_resource, jm_getResource_0(l_sound));
                 if jexc != 0 { return 0; }
             }
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PlayerQueue__uget_commonStrings(this))), l_resource)), this, jgetf_PROCESS(PlayerQueue__uget_commonStrings(this)));
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_EXCEPTION_LABEL(PlayerQueue__uget_commonStrings(this))), l_resource)), this, jgetf_PROCESS(PlayerQueue__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
             return 0;
         }

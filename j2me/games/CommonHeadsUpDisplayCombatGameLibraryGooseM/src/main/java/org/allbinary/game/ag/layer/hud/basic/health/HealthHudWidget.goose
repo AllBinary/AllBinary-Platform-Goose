@@ -17,6 +17,7 @@
 
 // jclass HealthHudWidget extends BasicHud implements PaintableInterface HealthListenerInterface
 // jfield HealthHudWidget healthScale animationInterface healthInterface max xArray gameTickTimeDelayHelper timeDelayHelper slowBeatTimeDelayHelper mediumBeatTimeDelayHelper fastBeatTimeDelayHelper
+// jrefs HealthHudWidget animationInterface healthInterface xArray gameTickTimeDelayHelper timeDelayHelper slowBeatTimeDelayHelper mediumBeatTimeDelayHelper fastBeatTimeDelayHelper
 var HealthHudWidget__sinit: i64 = 0;
 recursive fn HealthHudWidget__clinit() -> i64 {
     if jexc != 0 { return 0; }

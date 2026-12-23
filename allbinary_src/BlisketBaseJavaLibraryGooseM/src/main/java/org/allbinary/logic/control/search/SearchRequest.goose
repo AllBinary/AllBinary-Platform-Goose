@@ -17,6 +17,7 @@
 
 // jclass SearchRequest extends AbContext
 // jfield SearchRequest xslFile pageName contentType searchParams storeFront
+// jrefs SearchRequest xslFile pageName contentType searchParams storeFront
 var SearchRequest__sinit: i64 = 0;
 recursive fn SearchRequest__clinit() -> i64 {
     if jexc != 0 { return 0; }

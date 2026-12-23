@@ -19,7 +19,7 @@
 var LicenseInterfaceSingleton__sinit: i64 = 0;
 var LicenseInterfaceSingleton__sv_licenseInterface: i64 = 0;
 recursive fn LicenseInterfaceSingleton__sget_licenseInterface() -> i64 { LicenseInterfaceSingleton__clinit(); return LicenseInterfaceSingleton__sv_licenseInterface; }
-recursive fn LicenseInterfaceSingleton__sset_licenseInterface(v: i64) -> i64 { LicenseInterfaceSingleton__clinit(); if jexc != 0 { return 0; } LicenseInterfaceSingleton__sv_licenseInterface = v; return v; }
+recursive fn LicenseInterfaceSingleton__sset_licenseInterface(v: i64) -> i64 { LicenseInterfaceSingleton__clinit(); if jexc != 0 { return 0; } LicenseInterfaceSingleton__sv_licenseInterface = jr_rcSwap(LicenseInterfaceSingleton__sv_licenseInterface, v); return v; }
 recursive fn LicenseInterfaceSingleton__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LicenseInterfaceSingleton__sinit == 2 { return jr_noClassDef("LicenseInterfaceSingleton"); }
@@ -32,7 +32,7 @@ recursive fn LicenseInterfaceSingleton__clinit() -> i64 {
 recursive fn LicenseInterfaceSingleton__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AbeNoLicense__s_getInstance_0(); if jexc != 0 { return 0; } LicenseInterfaceSingleton__sv_licenseInterface = jv; }
+    if true { let jv: i64 = AbeNoLicense__s_getInstance_0(); if jexc != 0 { return 0; } LicenseInterfaceSingleton__sv_licenseInterface = jr_rcSwap(LicenseInterfaceSingleton__sv_licenseInterface, jv); }
     return 0;
 }
 recursive fn LicenseInterfaceSingleton__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass GeologicalGeographicMapCellPositionFactory extends Object implements GeographicMapCellPositionFactoryInterface
 // jfield GeologicalGeographicMapCellPositionFactory resourcePerMapCellType
+// jrefs GeologicalGeographicMapCellPositionFactory resourcePerMapCellType
 var GeologicalGeographicMapCellPositionFactory__sinit: i64 = 0;
 recursive fn GeologicalGeographicMapCellPositionFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

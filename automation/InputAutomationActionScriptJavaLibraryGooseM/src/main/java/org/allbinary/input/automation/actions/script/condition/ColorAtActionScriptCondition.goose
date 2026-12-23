@@ -17,10 +17,11 @@
 
 // jclass ColorAtActionScriptCondition extends BasicProfileActionScriptCondition implements ColorAtActionScriptConditionInterface
 // jfield ColorAtActionScriptCondition logUtil colorAtActionScriptConditionJPanel point colorRangeInterface
+// jrefs ColorAtActionScriptCondition logUtil colorAtActionScriptConditionJPanel point colorRangeInterface
 var ColorAtActionScriptCondition__sinit: i64 = 0;
 var ColorAtActionScriptCondition__sv_NAME: i64 = 0;
 recursive fn ColorAtActionScriptCondition__sget_NAME() -> i64 { ColorAtActionScriptCondition__clinit(); return ColorAtActionScriptCondition__sv_NAME; }
-recursive fn ColorAtActionScriptCondition__sset_NAME(v: i64) -> i64 { ColorAtActionScriptCondition__clinit(); if jexc != 0 { return 0; } ColorAtActionScriptCondition__sv_NAME = v; return v; }
+recursive fn ColorAtActionScriptCondition__sset_NAME(v: i64) -> i64 { ColorAtActionScriptCondition__clinit(); if jexc != 0 { return 0; } ColorAtActionScriptCondition__sv_NAME = jr_rcSwap(ColorAtActionScriptCondition__sv_NAME, v); return v; }
 recursive fn ColorAtActionScriptCondition__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ColorAtActionScriptCondition__sinit == 2 { return jr_noClassDef("ColorAtActionScriptCondition"); }
@@ -33,7 +34,7 @@ recursive fn ColorAtActionScriptCondition__clinit() -> i64 {
 recursive fn ColorAtActionScriptCondition__clinitBody() -> i64 {
     BasicProfileActionScriptCondition__clinit();
     if jexc != 0 { return 0; }
-    ColorAtActionScriptCondition__sv_NAME = jr_str("If Color At");
+    ColorAtActionScriptCondition__sv_NAME = jr_rcSwap(ColorAtActionScriptCondition__sv_NAME, jr_str("If Color At"));
     return 0;
 }
 recursive fn ColorAtActionScriptCondition__initFields(this: i64) -> i64 {
@@ -221,7 +222,7 @@ recursive fn ColorAtActionScriptCondition__m_toHashMap_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, ColorAtActionScriptConditionData__sget_MAX_BLUE(), jr_strOfLong(jm_getMaxBlue_0(jm_getColorRangeInterface_0(this))));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(ColorAtActionScriptCondition__uget_logUtil(this), jr_concat(jr_str("HashMap: "), jm_toString_0(l_hashMap)), this, jr_str("toHashMap()"));
+        jm_putF_3__hSOS(ColorAtActionScriptCondition__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "HashMap: "), jm_toString_0(l_hashMap)))), this, jr_str("toHashMap()"));
         if jexc != 0 { return 0; }
         return l_hashMap;
     return 0;
@@ -251,9 +252,9 @@ recursive fn ColorAtActionScriptCondition__m_shouldProcess_1__pL(this: i64, p_fr
         if jexc != 0 { return 0; }
         var l_color: i64 = jm_getColor_0(l_colorCacheable);
         if jexc != 0 { return 0; }
-        let jcond_N77399: i64 = jm_isInRange_1__hO(ColorAtActionScriptCondition__uget_colorRangeInterface(this), l_color);
+        let jcond_N77400: i64 = jm_isInRange_1__hO(ColorAtActionScriptCondition__uget_colorRangeInterface(this), l_color);
         if jexc != 0 { return 0; }
-        if jt(jcond_N77399) {
+        if jt(jcond_N77400) {
             return BasicProfileActionScriptCondition__m_shouldProcess_1__hO(this, Long__s_valueOf_1(l_frame));
         }
         return 0;

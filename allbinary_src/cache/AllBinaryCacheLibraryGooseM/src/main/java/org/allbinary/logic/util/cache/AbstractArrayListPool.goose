@@ -17,6 +17,7 @@
 
 // jclass AbstractArrayListPool extends Object implements PoolInterface
 // jfield AbstractArrayListPool commonStrings buffers cacheableInterfaceFactoryInterface
+// jrefs AbstractArrayListPool commonStrings buffers cacheableInterfaceFactoryInterface
 var AbstractArrayListPool__sinit: i64 = 0;
 recursive fn AbstractArrayListPool__clinit() -> i64 {
     if jexc != 0 { return 0; }

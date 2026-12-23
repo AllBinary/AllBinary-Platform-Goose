@@ -17,6 +17,7 @@
 
 // jclass StoreFrontOrdersHistoryStatisticsView extends Object implements DomNodeInterface
 // jfield StoreFrontOrdersHistoryStatisticsView storeFrontOrdersHistoryStatisticsInterface
+// jrefs StoreFrontOrdersHistoryStatisticsView storeFrontOrdersHistoryStatisticsInterface
 var StoreFrontOrdersHistoryStatisticsView__sinit: i64 = 0;
 recursive fn StoreFrontOrdersHistoryStatisticsView__clinit() -> i64 {
     if jexc != 0 { return 0; }

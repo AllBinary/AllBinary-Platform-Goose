@@ -17,6 +17,7 @@
 
 // jclass MultiSelectPaintable extends SelectionHudPaintable
 // jfield MultiSelectPaintable rootNameList totalCharArray rootNamesString TOTAL backgroundColor totalWidth textLine2Y
+// jrefs MultiSelectPaintable rootNameList totalCharArray rootNamesString TOTAL
 var MultiSelectPaintable__sinit: i64 = 0;
 recursive fn MultiSelectPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -105,30 +106,30 @@ recursive fn MultiSelectPaintable__m_update_1__pO(this: i64, p_list: i64) -> i64
         if jexc != 0 { return 0; }
         var l_COMMA_SEP: i64 = jgetf_COMMA_SEP(CommonSeps__s_getInstance_0());
         if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jm_size_0(MultiSelectPaintable__uget_rootNameList(this)) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N78322 = true;
+            var jfirst_N78324 = true;
             loop {
-                if !jfirst_N78322 {
+                if !jfirst_N78324 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N78322 = false;
+                jfirst_N78324 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_rootName: i64 = jm_get_1__hI(MultiSelectPaintable__uget_rootNameList(this), l_index);
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, l_rootName);
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_rootName);
             if jexc != 0 { break; }
             if jt(jb(l_index != 0)) {
-                jm_append_1__hS(l_stringBuffer, l_COMMA_SEP);
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_COMMA_SEP);
                 if jexc != 0 { break; }
             }
             }
         }
         if jexc != 0 { return 0; }
-        MultiSelectPaintable__uset_rootNamesString(this, jm_toString_0(l_stringBuffer));
+        jown_stringBuffer = false; MultiSelectPaintable__uset_rootNamesString(this, jm_toString_0(l_stringBuffer));
         if jexc != 0 { return 0; }
     return 0;
 }

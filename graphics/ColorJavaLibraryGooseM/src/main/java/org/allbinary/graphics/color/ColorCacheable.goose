@@ -17,6 +17,7 @@
 
 // jclass ColorCacheable extends Object implements CacheableInterface
 // jfield ColorCacheable key color
+// jrefs ColorCacheable key color
 var ColorCacheable__sinit: i64 = 0;
 recursive fn ColorCacheable__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass GameFeatureItemCommandListener extends Object implements ItemCommandListener
 // jfield GameFeatureItemCommandListener logUtil gameOptionsForm
+// jrefs GameFeatureItemCommandListener logUtil gameOptionsForm
 var GameFeatureItemCommandListener__sinit: i64 = 0;
 recursive fn GameFeatureItemCommandListener__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -62,7 +63,7 @@ recursive fn GameFeatureItemCommandListener__m_commandAction_2__pOO(this: i64, p
         loop {
             var l_itemLabel: i64 = jm_getLabel_0(l_item);
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(GameFeatureItemCommandListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()));
+            jm_putF_3__hSOS(GameFeatureItemCommandListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()));
             if jexc != 0 { break; }
             if jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) {
                 jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemCommandListener__uget_gameOptionsForm(this), l_item);

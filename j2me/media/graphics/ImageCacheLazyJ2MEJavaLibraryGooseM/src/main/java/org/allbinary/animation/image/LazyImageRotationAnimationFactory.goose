@@ -17,6 +17,7 @@
 
 // jclass LazyImageRotationAnimationFactory extends Object implements AnimationInterfaceFactoryInterface
 // jfield LazyImageRotationAnimationFactory layoutIndex animationInterfaceFactoryInterface scaleProperties
+// jrefs LazyImageRotationAnimationFactory animationInterfaceFactoryInterface scaleProperties
 var LazyImageRotationAnimationFactory__sinit: i64 = 0;
 recursive fn LazyImageRotationAnimationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

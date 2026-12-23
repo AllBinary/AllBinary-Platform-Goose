@@ -17,6 +17,7 @@
 
 // jclass ValidationViewHelper extends ViewHelper implements ValidationComponentInterface
 // jfield ValidationViewHelper logUtil viewInterface
+// jrefs ValidationViewHelper logUtil viewInterface
 var ValidationViewHelper__sinit: i64 = 0;
 recursive fn ValidationViewHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

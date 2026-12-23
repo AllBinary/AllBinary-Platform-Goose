@@ -17,6 +17,7 @@
 
 // jclass CustomTextAnimation extends TextAnimation implements TextInterface
 // jfield CustomTextAnimation fontDebugFactory fontSize font lastText hasChanged textWidth
+// jrefs CustomTextAnimation fontDebugFactory font lastText
 var CustomTextAnimation__sinit: i64 = 0;
 recursive fn CustomTextAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

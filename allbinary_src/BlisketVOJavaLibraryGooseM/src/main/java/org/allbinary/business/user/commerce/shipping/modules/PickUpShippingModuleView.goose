@@ -17,6 +17,7 @@
 
 // jclass PickUpShippingModuleView extends PickUpShippingModule implements DomNodeInterface
 // jfield PickUpShippingModuleView logUtil
+// jrefs PickUpShippingModuleView logUtil
 var PickUpShippingModuleView__sinit: i64 = 0;
 recursive fn PickUpShippingModuleView__clinit() -> i64 {
     if jexc != 0 { return 0; }

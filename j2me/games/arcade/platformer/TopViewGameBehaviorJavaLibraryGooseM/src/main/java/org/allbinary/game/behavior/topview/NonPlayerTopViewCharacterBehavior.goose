@@ -17,6 +17,7 @@
 
 // jclass NonPlayerTopViewCharacterBehavior extends TopViewCharacterBehavior
 // jfield NonPlayerTopViewCharacterBehavior geographicMapBehavior CLIFF
+// jrefs NonPlayerTopViewCharacterBehavior geographicMapBehavior CLIFF
 var NonPlayerTopViewCharacterBehavior__sinit: i64 = 0;
 recursive fn NonPlayerTopViewCharacterBehavior__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -19,7 +19,7 @@
 var ImageJ2MEScaleUtil__sinit: i64 = 0;
 var ImageJ2MEScaleUtil__sv_instance: i64 = 0;
 recursive fn ImageJ2MEScaleUtil__sget_instance() -> i64 { ImageJ2MEScaleUtil__clinit(); return ImageJ2MEScaleUtil__sv_instance; }
-recursive fn ImageJ2MEScaleUtil__sset_instance(v: i64) -> i64 { ImageJ2MEScaleUtil__clinit(); if jexc != 0 { return 0; } ImageJ2MEScaleUtil__sv_instance = v; return v; }
+recursive fn ImageJ2MEScaleUtil__sset_instance(v: i64) -> i64 { ImageJ2MEScaleUtil__clinit(); if jexc != 0 { return 0; } ImageJ2MEScaleUtil__sv_instance = jr_rcSwap(ImageJ2MEScaleUtil__sv_instance, v); return v; }
 recursive fn ImageJ2MEScaleUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImageJ2MEScaleUtil__sinit == 2 { return jr_noClassDef("ImageJ2MEScaleUtil"); }
@@ -32,7 +32,7 @@ recursive fn ImageJ2MEScaleUtil__clinit() -> i64 {
 recursive fn ImageJ2MEScaleUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ImageJ2MEScaleUtil__new_0(); if jexc != 0 { return 0; } ImageJ2MEScaleUtil__sv_instance = jv; }
+    if true { let jv: i64 = ImageJ2MEScaleUtil__new_0(); if jexc != 0 { return 0; } ImageJ2MEScaleUtil__sv_instance = jr_rcSwap(ImageJ2MEScaleUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn ImageJ2MEScaleUtil__initFields(this: i64) -> i64 {
@@ -65,7 +65,7 @@ recursive fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this: i64, p_images: i64, 
     var l_images: i64 = p_images;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
-        var l_scaledImages: i64 = jr_newArray(jr_alen(l_images));
+        var l_scaledImages: i64 = jr_newArrayR(jr_alen(l_images));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = jr_alen(l_images);

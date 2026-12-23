@@ -17,6 +17,7 @@
 
 // jclass ImageArrayAnimationFactory extends Object implements AnimationInterfaceFactoryInterface
 // jfield ImageArrayAnimationFactory dx dy imageArray animationBehaviorFactory
+// jrefs ImageArrayAnimationFactory imageArray animationBehaviorFactory
 var ImageArrayAnimationFactory__sinit: i64 = 0;
 recursive fn ImageArrayAnimationFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

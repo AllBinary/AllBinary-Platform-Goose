@@ -17,6 +17,7 @@
 
 // jclass TransformInfoHttpStore extends TransformInfoHttp implements TransformInfoHttpStoreInterface
 // jfield TransformInfoHttpStore logUtil
+// jrefs TransformInfoHttpStore logUtil
 var TransformInfoHttpStore__sinit: i64 = 0;
 recursive fn TransformInfoHttpStore__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -48,7 +49,7 @@ recursive fn TransformInfoHttpStore__init_2(this: i64, p_propertiesHashMap: i64,
         let jcond_N70836: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N70836) {
-            jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jr_concat(jr_str("Properties HashMap: "), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(TransformInfoHttpStore__uget_commonStrings(this)));
+            jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Properties HashMap: "), jm_toString_0(l_propertiesHashMap)))), this, jgetf_CONSTRUCTOR(TransformInfoHttpStore__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -70,20 +71,20 @@ recursive fn TransformInfoHttpStore__init_3(this: i64, p_databaseHashMap: i64, p
         if jexc != 0 { return 0; }
         TransformInfoHttpStore__initFields(this);
         if jexc != 0 { return 0; }
-        let jcond_N71105: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N71106: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71105) {
-            var l_stringBuffer: i64 = StringMaker__new_0();
+        if jt(jcond_N71106) {
+            var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jr_str("Database HashMap: "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Database HashMap: "));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_databaseHashMap));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_0(l_databaseHashMap));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jr_str("\nProperties HashMap: "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("\nProperties HashMap: "));
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_propertiesHashMap));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_toString_0(l_propertiesHashMap));
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("Constructor(HashMap, HashMap , PageContext)"));
+            jown_stringBuffer = false; jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("Constructor(HashMap, HashMap , PageContext)"));
             if jexc != 0 { return 0; }
         }
         jm_setStoreName_1__hS(this, jm_get_1__hS(l_databaseHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())));
@@ -107,10 +108,10 @@ recursive fn TransformInfoHttpStore__init_b_3(this: i64, p_storeFrontInterface: 
         if jexc != 0 { return 0; }
         TransformInfoHttpStore__initFields(this);
         if jexc != 0 { return 0; }
-        let jcond_N71638: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N71646: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71638) {
-            jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jr_concat(jr_str("Properties HashMap: "), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(TransformInfoHttpStore__uget_commonStrings(this)));
+        if jt(jcond_N71646) {
+            jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Properties HashMap: "), jm_toString_0(l_propertiesHashMap)))), this, jgetf_CONSTRUCTOR(TransformInfoHttpStore__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
         jm_setStoreName_1__hS(this, jm_getName_0(l_storeFrontInterface));

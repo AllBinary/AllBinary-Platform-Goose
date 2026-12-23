@@ -17,10 +17,11 @@
 
 // jclass HudResources extends Object
 // jfield HudResources RESOURCE_LIFE RESOURCE_HEALTH
+// jrefs HudResources RESOURCE_LIFE RESOURCE_HEALTH
 var HudResources__sinit: i64 = 0;
 var HudResources__sv_instance: i64 = 0;
 recursive fn HudResources__sget_instance() -> i64 { HudResources__clinit(); return HudResources__sv_instance; }
-recursive fn HudResources__sset_instance(v: i64) -> i64 { HudResources__clinit(); if jexc != 0 { return 0; } HudResources__sv_instance = v; return v; }
+recursive fn HudResources__sset_instance(v: i64) -> i64 { HudResources__clinit(); if jexc != 0 { return 0; } HudResources__sv_instance = jr_rcSwap(HudResources__sv_instance, v); return v; }
 recursive fn HudResources__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if HudResources__sinit == 2 { return jr_noClassDef("HudResources"); }
@@ -33,7 +34,7 @@ recursive fn HudResources__clinit() -> i64 {
 recursive fn HudResources__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = HudResources__new_0(); if jexc != 0 { return 0; } HudResources__sv_instance = jv; }
+    if true { let jv: i64 = HudResources__new_0(); if jexc != 0 { return 0; } HudResources__sv_instance = jr_rcSwap(HudResources__sv_instance, jv); }
     return 0;
 }
 recursive fn HudResources__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass Sound extends Object implements SoundInterface Runnable
 // jfield Sound resource player
+// jrefs Sound resource player
 var Sound__sinit: i64 = 0;
 recursive fn Sound__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -89,7 +90,7 @@ recursive fn Sound__m_run_0(this: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
             PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings));

@@ -5,7 +5,7 @@
 var AndroidNumberKeyToJ2MECanvasNumberKey__sinit: i64 = 0;
 var AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap: i64 = 0;
 recursive fn AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap() -> i64 { AndroidNumberKeyToJ2MECanvasNumberKey__clinit(); return AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap; }
-recursive fn AndroidNumberKeyToJ2MECanvasNumberKey__sset_androidtoJavaMicroEditionKeyMap(v: i64) -> i64 { AndroidNumberKeyToJ2MECanvasNumberKey__clinit(); if jexc != 0 { return 0; } AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap = v; return v; }
+recursive fn AndroidNumberKeyToJ2MECanvasNumberKey__sset_androidtoJavaMicroEditionKeyMap(v: i64) -> i64 { AndroidNumberKeyToJ2MECanvasNumberKey__clinit(); if jexc != 0 { return 0; } AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap = jr_rcSwap(AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap, v); return v; }
 recursive fn AndroidNumberKeyToJ2MECanvasNumberKey__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AndroidNumberKeyToJ2MECanvasNumberKey__sinit == 2 { return jr_noClassDef("AndroidNumberKeyToJ2MECanvasNumberKey"); }
@@ -18,7 +18,7 @@ recursive fn AndroidNumberKeyToJ2MECanvasNumberKey__clinit() -> i64 {
 recursive fn AndroidNumberKeyToJ2MECanvasNumberKey__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jr_newArray(17); if jexc != 0 { return 0; } AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap = jv; }
+    if true { let jv: i64 = jr_newArray(17); if jexc != 0 { return 0; } AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap = jr_rcSwap(AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap, jv); }
     return 0;
 }
 recursive fn AndroidNumberKeyToJ2MECanvasNumberKey__initFields(this: i64) -> i64 {

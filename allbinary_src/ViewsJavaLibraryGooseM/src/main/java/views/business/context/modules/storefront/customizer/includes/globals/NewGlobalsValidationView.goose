@@ -17,6 +17,7 @@
 
 // jclass NewGlobalsValidationView extends GlobalsView implements ValidationComponentInterface
 // jfield NewGlobalsValidationView logUtil
+// jrefs NewGlobalsValidationView logUtil
 var NewGlobalsValidationView__sinit: i64 = 0;
 recursive fn NewGlobalsValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

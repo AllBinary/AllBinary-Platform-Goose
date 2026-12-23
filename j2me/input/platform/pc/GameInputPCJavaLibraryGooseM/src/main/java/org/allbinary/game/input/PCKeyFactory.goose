@@ -17,10 +17,11 @@
 
 // jclass PCKeyFactory extends Object
 // jfield PCKeyFactory keyEventWrapper UNKNOWN ENTER _A _B _C _D _E _F _G _H _I _J _K _L _M _N _O _P _Q _R _S _T _U _V _W _X _Y _Z a b c d e f g h i j k l m n o p q r s t u v w x y z ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE DPAD_UP DPAD_DOWN DPAD_LEFT DPAD_RIGHT DPAD_UP2 DPAD_DOWN2 DPAD_LEFT2 DPAD_RIGHT2 COMMA SPACE DEL STAR QUESTION PERIOD ESCAPE BACK_SPACE
+// jrefs PCKeyFactory keyEventWrapper UNKNOWN ENTER _A _B _C _D _E _F _G _H _I _J _K _L _M _N _O _P _Q _R _S _T _U _V _W _X _Y _Z a b c d e f g h i j k l m n o p q r s t u v w x y z ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE DPAD_UP DPAD_DOWN DPAD_LEFT DPAD_RIGHT DPAD_UP2 DPAD_DOWN2 DPAD_LEFT2 DPAD_RIGHT2 COMMA SPACE DEL STAR QUESTION PERIOD ESCAPE BACK_SPACE
 var PCKeyFactory__sinit: i64 = 0;
 var PCKeyFactory__sv_SINGLETON: i64 = 0;
 recursive fn PCKeyFactory__sget_SINGLETON() -> i64 { PCKeyFactory__clinit(); return PCKeyFactory__sv_SINGLETON; }
-recursive fn PCKeyFactory__sset_SINGLETON(v: i64) -> i64 { PCKeyFactory__clinit(); if jexc != 0 { return 0; } PCKeyFactory__sv_SINGLETON = v; return v; }
+recursive fn PCKeyFactory__sset_SINGLETON(v: i64) -> i64 { PCKeyFactory__clinit(); if jexc != 0 { return 0; } PCKeyFactory__sv_SINGLETON = jr_rcSwap(PCKeyFactory__sv_SINGLETON, v); return v; }
 recursive fn PCKeyFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PCKeyFactory__sinit == 2 { return jr_noClassDef("PCKeyFactory"); }
@@ -33,7 +34,7 @@ recursive fn PCKeyFactory__clinit() -> i64 {
 recursive fn PCKeyFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = PCKeyFactory__new_0(); if jexc != 0 { return 0; } PCKeyFactory__sv_SINGLETON = jv; }
+    if true { let jv: i64 = PCKeyFactory__new_0(); if jexc != 0 { return 0; } PCKeyFactory__sv_SINGLETON = jr_rcSwap(PCKeyFactory__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn PCKeyFactory__initFields(this: i64) -> i64 {

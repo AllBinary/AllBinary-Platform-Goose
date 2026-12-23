@@ -17,6 +17,7 @@
 
 // jclass OrderStatusEmail extends Object
 // jfield OrderStatusEmail logUtil commonStrings abeClientInformation orderHistory storeFrontInterface user
+// jrefs OrderStatusEmail logUtil commonStrings abeClientInformation orderHistory storeFrontInterface user
 var OrderStatusEmail__sinit: i64 = 0;
 recursive fn OrderStatusEmail__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -82,9 +83,9 @@ recursive fn OrderStatusEmail__m_notifyStoreAdmin_0(this: i64) -> i64 {
                 jm_putF_3__hSOS(OrderStatusEmail__uget_logUtil(this), jr_str("Order Email"), this, jr_str("emailStoreAdmin"));
                 if jexc != 0 { break; }
             }
-            var l_adminEmailSubject: i64 = jr_concat(jr_concat(jr_str("Order "), jm_getStatus_0(OrderStatusEmail__uget_orderHistory(this))), jr_str(" Attempt"));
+            var l_adminEmailSubject: i64 = jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Order "), jm_getStatus_0(OrderStatusEmail__uget_orderHistory(this))), " Attempt")); defer jr_drop(l_adminEmailSubject);
             if jexc != 0 { break; }
-            var l_adminEmailTextBody: i64 = jr_concat(jr_concat(jr_concat(jr_str("Order attempt: "), jm_getId_0(OrderStatusEmail__uget_orderHistory(this))), jr_str(" Preprocessing by: ")), jm_getUserName_0(OrderStatusEmail__uget_user(this)));
+            var l_adminEmailTextBody: i64 = jr_cbE(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Order attempt: "), jm_getId_0(OrderStatusEmail__uget_orderHistory(this))), " Preprocessing by: "), jm_getUserName_0(OrderStatusEmail__uget_user(this)))); defer jr_drop(l_adminEmailTextBody);
             if jexc != 0 { break; }
             var l_adminBasicEmailInfo: i64 = AdminEmailInfo__new_2(l_adminEmailSubject, l_adminEmailTextBody);
             if jexc != 0 { break; }
@@ -109,9 +110,9 @@ recursive fn OrderStatusEmail__m_notifyStoreAdmin_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N75764: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75766: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75764) {
+            if jt(jcond_N75766) {
                 jm_put_4__hSOSO(OrderStatusEmail__uget_logUtil(this), jgetf_EXCEPTION(OrderStatusEmail__uget_commonStrings(this)), this, jr_str("emailAdmin"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -122,15 +123,15 @@ recursive fn OrderStatusEmail__m_notifyStoreAdmin_0(this: i64) -> i64 {
 recursive fn OrderStatusEmail__m_notifyUser_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N75973: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75975: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N75973) {
+            if jt(jcond_N75975) {
                 jm_putF_3__hSOS(OrderStatusEmail__uget_logUtil(this), jr_str("Email User"), this, jr_str("notifyUser()"));
                 if jexc != 0 { break; }
             }
-            var l_subject: i64 = jr_concat(jr_concat(jr_str("Order "), jm_getStatus_0(OrderStatusEmail__uget_orderHistory(this))), jr_str(" Attempt"));
+            var l_subject: i64 = jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Order "), jm_getStatus_0(OrderStatusEmail__uget_orderHistory(this))), " Attempt")); defer jr_drop(l_subject);
             if jexc != 0 { break; }
-            var l_textBody: i64 = jr_concat(jr_concat(jr_concat(jr_str("Order attempt: "), jm_getId_0(OrderStatusEmail__uget_orderHistory(this))), jr_str(" Preprocessing by: ")), jm_getUserName_0(OrderStatusEmail__uget_user(this)));
+            var l_textBody: i64 = jr_cbE(jr_cbS(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Order attempt: "), jm_getId_0(OrderStatusEmail__uget_orderHistory(this))), " Preprocessing by: "), jm_getUserName_0(OrderStatusEmail__uget_user(this)))); defer jr_drop(l_textBody);
             if jexc != 0 { break; }
             var l_basicEmailInfo: i64 = StoreEmailInfo__new_3(OrderStatusEmail__uget_storeFrontInterface(this), l_subject, l_textBody);
             if jexc != 0 { break; }
@@ -147,9 +148,9 @@ recursive fn OrderStatusEmail__m_notifyUser_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N76653: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76657: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76653) {
+            if jt(jcond_N76657) {
                 jm_put_4__hSOSO(OrderStatusEmail__uget_logUtil(this), jgetf_EXCEPTION(OrderStatusEmail__uget_commonStrings(this)), this, jr_str("notifyUser"), l_e);
                 if jexc != 0 { return 0; }
             }

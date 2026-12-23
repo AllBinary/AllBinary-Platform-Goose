@@ -17,6 +17,7 @@
 
 // jclass CompoundRotationAnimation extends RotationAnimation implements CompoundAnimationInterface
 // jfield CompoundRotationAnimation animationInterfaceArray
+// jrefs CompoundRotationAnimation animationInterfaceArray
 var CompoundRotationAnimation__sinit: i64 = 0;
 recursive fn CompoundRotationAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -39,7 +40,7 @@ recursive fn CompoundRotationAnimation__init_2(this: i64, p_animationInterfaceAr
     if jexc != 0 { return 0; }
     var l_animationInterfaceArray: i64 = p_animationInterfaceArray;
     var l_animationBehavior: i64 = p_animationBehavior;
-        RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), l_animationBehavior);
+        RotationAnimation__init_3(this, jr_dropArg(AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0()))), CircularIndexUtil__s_createInstance_1__hI(4), l_animationBehavior);
         if jexc != 0 { return 0; }
         CompoundRotationAnimation__initFields(this);
         if jexc != 0 { return 0; }
@@ -217,9 +218,9 @@ recursive fn CompoundRotationAnimation__m_set_1__pO(this: i64, p_gl: i64) -> i64
         if true {
             var l_index: i64 = jr_alen(CompoundRotationAnimation__uget_animationInterfaceArray(this));
             if jexc != 0 { return 0; }
-            var jfirst_N71861 = true;
+            var jfirst_N71862 = true;
             loop {
-                jfirst_N71861 = false;
+                jfirst_N71862 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             jm_set_1__hO(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
             if jexc != 0 { break; }

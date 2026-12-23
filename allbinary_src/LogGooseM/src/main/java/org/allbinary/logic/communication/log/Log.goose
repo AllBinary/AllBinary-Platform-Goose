@@ -17,6 +17,7 @@
 
 // jclass Log extends Object
 // jfield Log logFormatUtil specialMessage anyType functionName exception
+// jrefs Log logFormatUtil specialMessage anyType functionName exception
 var Log__sinit: i64 = 0;
 recursive fn Log__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -81,15 +82,16 @@ recursive fn Log__m_getThrowable_0(this: i64) -> i64 {
         return Log__uget_exception(this);
     return 0;
 }
+// jnothis Log__m_toString_0
 recursive fn Log__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_className: i64 = jgetf_EMPTY(CommonStrings__s_getInstance_0());
         if jexc != 0 { return 0; }
         var l_clazz: i64 = jr_classNameOf(Log__uget_anyType(this));
         if jexc != 0 { return 0; }
-        let jcond_N68035: i64 = jb(jm_getName_0(l_clazz) != 0);
+        let jcond_N68036: i64 = jb(jm_getName_0(l_clazz) != 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N68035) {
+        if jt(jcond_N68036) {
             jasg(l_className, jm_getName_0(l_clazz));
             if jexc != 0 { return 0; }
         }

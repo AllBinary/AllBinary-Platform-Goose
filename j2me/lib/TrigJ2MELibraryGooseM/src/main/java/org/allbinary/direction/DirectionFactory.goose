@@ -17,10 +17,11 @@
 
 // jclass DirectionFactory extends Object
 // jfield DirectionFactory NAME LEFT RIGHT DOWN UP UP_LEFT UP_RIGHT DOWN_LEFT DOWN_RIGHT NOT_BORDERED_WITH NO_DIRECTION TOP BOTTOM ALL_DIRECTION
+// jrefs DirectionFactory NAME LEFT RIGHT DOWN UP UP_LEFT UP_RIGHT DOWN_LEFT DOWN_RIGHT NOT_BORDERED_WITH NO_DIRECTION TOP BOTTOM ALL_DIRECTION
 var DirectionFactory__sinit: i64 = 0;
 var DirectionFactory__sv_instance: i64 = 0;
 recursive fn DirectionFactory__sget_instance() -> i64 { DirectionFactory__clinit(); return DirectionFactory__sv_instance; }
-recursive fn DirectionFactory__sset_instance(v: i64) -> i64 { DirectionFactory__clinit(); if jexc != 0 { return 0; } DirectionFactory__sv_instance = v; return v; }
+recursive fn DirectionFactory__sset_instance(v: i64) -> i64 { DirectionFactory__clinit(); if jexc != 0 { return 0; } DirectionFactory__sv_instance = jr_rcSwap(DirectionFactory__sv_instance, v); return v; }
 recursive fn DirectionFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if DirectionFactory__sinit == 2 { return jr_noClassDef("DirectionFactory"); }
@@ -33,7 +34,7 @@ recursive fn DirectionFactory__clinit() -> i64 {
 recursive fn DirectionFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = DirectionFactory__new_0(); if jexc != 0 { return 0; } DirectionFactory__sv_instance = jv; }
+    if true { let jv: i64 = DirectionFactory__new_0(); if jexc != 0 { return 0; } DirectionFactory__sv_instance = jr_rcSwap(DirectionFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn DirectionFactory__initFields(this: i64) -> i64 {
@@ -70,23 +71,23 @@ recursive fn DirectionFactory__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     DirectionFactory__initFields(this);
     if jexc != 0 { return 0; }
-        var l_stringBuffer: i64 = StringMaker__new_0();
+        var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
         if jexc != 0 { return 0; }
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
-        DirectionFactory__uset_UP_LEFT(this, Direction__new_4(jr_str("UP LEFT"), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_UP(this))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_LEFT(this)))), 4, 0));
+        jown_stringBuffer = false; DirectionFactory__uset_UP_LEFT(this, Direction__new_4(jr_str("UP LEFT"), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_UP(this))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_LEFT(this)))), 4, 0));
         if jexc != 0 { return 0; }
-        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+        jown_stringBuffer = false; jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
         if jexc != 0 { return 0; }
-        DirectionFactory__uset_UP_RIGHT(this, Direction__new_4(jr_str("UP RIGHT"), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_UP(this))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_RIGHT(this)))), 5, 0));
+        jown_stringBuffer = false; DirectionFactory__uset_UP_RIGHT(this, Direction__new_4(jr_str("UP RIGHT"), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_UP(this))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_RIGHT(this)))), 5, 0));
         if jexc != 0 { return 0; }
-        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+        jown_stringBuffer = false; jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
         if jexc != 0 { return 0; }
-        DirectionFactory__uset_DOWN_LEFT(this, Direction__new_4(jr_str("DOWN LEFT"), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_DOWN(this))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_LEFT(this)))), 6, 0));
+        jown_stringBuffer = false; DirectionFactory__uset_DOWN_LEFT(this, Direction__new_4(jr_str("DOWN LEFT"), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_DOWN(this))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_LEFT(this)))), 6, 0));
         if jexc != 0 { return 0; }
-        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+        jown_stringBuffer = false; jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
         if jexc != 0 { return 0; }
-        DirectionFactory__uset_DOWN_RIGHT(this, Direction__new_4(jr_str("DOWN RIGHT"), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_DOWN(this))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_RIGHT(this)))), 7, 0));
+        jown_stringBuffer = false; DirectionFactory__uset_DOWN_RIGHT(this, Direction__new_4(jr_str("DOWN RIGHT"), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_DOWN(this))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_RIGHT(this)))), 7, 0));
         if jexc != 0 { return 0; }
     return 0;
 }

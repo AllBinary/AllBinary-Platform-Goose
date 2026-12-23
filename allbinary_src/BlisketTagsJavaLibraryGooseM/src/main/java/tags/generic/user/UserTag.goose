@@ -17,6 +17,7 @@
 
 // jclass UserTag extends StoreValidationTransformTag
 // jfield UserTag role
+// jrefs UserTag role
 var UserTag__sinit: i64 = 0;
 recursive fn UserTag__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -65,7 +66,7 @@ recursive fn UserTag__m_doStartTag_0(this: i64) -> i64 {
             let jcond_N67898: i64 = jb(jm_getCommand_0(this) != 0);
             if jexc != 0 { break; }
             if jt(jcond_N67898) {
-                let jcond_N67931: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jr_concat(GLOBALS2__sget_EDIT(), GLOBALS2__sget_EDIT())) == 0);
+                let jcond_N67931: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), GLOBALS2__sget_EDIT()), GLOBALS2__sget_EDIT()))) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N67931) {
                     jm_setName_1__hS(this, jr_str("Edit Session Validation User View - i.e. User Profile Edit"));
@@ -145,7 +146,7 @@ recursive fn UserTag__m_doStartTag_0(this: i64) -> i64 {
                     jthrow(Exception__new_1(jr_str("View not implemented")));
                     if jexc != 0 { break; }
                 } else {
-                    jthrow(Exception__new_1(jr_concat(jr_str("No Such View Command: "), jm_getCommand_0(this))));
+                    jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "No Such View Command: "), jm_getCommand_0(this)))));
                     if jexc != 0 { break; }
                 }
                 }

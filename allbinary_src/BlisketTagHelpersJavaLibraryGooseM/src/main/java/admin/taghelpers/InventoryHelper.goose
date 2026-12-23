@@ -17,6 +17,7 @@
 
 // jclass InventoryHelper extends BasicTable
 // jfield InventoryHelper logUtil portion
+// jrefs InventoryHelper logUtil portion
 var InventoryHelper__sinit: i64 = 0;
 recursive fn InventoryHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }

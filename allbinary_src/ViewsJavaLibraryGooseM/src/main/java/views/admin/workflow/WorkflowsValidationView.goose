@@ -17,6 +17,7 @@
 
 // jclass WorkflowsValidationView extends WorkFlowsView implements ValidationComponentInterface
 // jfield WorkflowsValidationView logUtil
+// jrefs WorkflowsValidationView logUtil
 var WorkflowsValidationView__sinit: i64 = 0;
 recursive fn WorkflowsValidationView__clinit() -> i64 {
     if jexc != 0 { return 0; }

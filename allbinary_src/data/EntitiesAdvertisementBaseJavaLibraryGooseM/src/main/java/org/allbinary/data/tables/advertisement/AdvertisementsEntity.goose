@@ -17,6 +17,7 @@
 
 // jclass AdvertisementsEntity extends AbSqlBean implements AdvertisementsEntityInterface
 // jfield AdvertisementsEntity logUtil tableName _INDEX
+// jrefs AdvertisementsEntity logUtil tableName _INDEX
 var AdvertisementsEntity__sinit: i64 = 0;
 recursive fn AdvertisementsEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }

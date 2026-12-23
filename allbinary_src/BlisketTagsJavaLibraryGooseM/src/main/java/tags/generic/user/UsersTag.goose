@@ -17,6 +17,7 @@
 
 // jclass UsersTag extends StoreValidationTransformTag
 // jfield UsersTag role
+// jrefs UsersTag role
 var UsersTag__sinit: i64 = 0;
 recursive fn UsersTag__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -73,7 +74,7 @@ recursive fn UsersTag__m_doStartTag_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 if jt(jcond_N67700) {
                 } else {
-                    jthrow(Exception__new_1(jr_concat(jr_str("No Such View Command: "), jm_getCommand_0(this))));
+                    jthrow(Exception__new_1(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "No Such View Command: "), jm_getCommand_0(this)))));
                     if jexc != 0 { break; }
                 }
                 if true { let jrv: i64 = StoreValidationTransformTag__m_doStartTag_0(this); if jexc != 0 { break; } return jrv; }

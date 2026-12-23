@@ -19,10 +19,10 @@
 var InputAutomationModuleData__sinit: i64 = 0;
 var InputAutomationModuleData__sv_NAME: i64 = 0;
 recursive fn InputAutomationModuleData__sget_NAME() -> i64 { InputAutomationModuleData__clinit(); return InputAutomationModuleData__sv_NAME; }
-recursive fn InputAutomationModuleData__sset_NAME(v: i64) -> i64 { InputAutomationModuleData__clinit(); if jexc != 0 { return 0; } InputAutomationModuleData__sv_NAME = v; return v; }
+recursive fn InputAutomationModuleData__sset_NAME(v: i64) -> i64 { InputAutomationModuleData__clinit(); if jexc != 0 { return 0; } InputAutomationModuleData__sv_NAME = jr_rcSwap(InputAutomationModuleData__sv_NAME, v); return v; }
 var InputAutomationModuleData__sv_MODULE_NAME_END: i64 = 0;
 recursive fn InputAutomationModuleData__sget_MODULE_NAME_END() -> i64 { InputAutomationModuleData__clinit(); return InputAutomationModuleData__sv_MODULE_NAME_END; }
-recursive fn InputAutomationModuleData__sset_MODULE_NAME_END(v: i64) -> i64 { InputAutomationModuleData__clinit(); if jexc != 0 { return 0; } InputAutomationModuleData__sv_MODULE_NAME_END = v; return v; }
+recursive fn InputAutomationModuleData__sset_MODULE_NAME_END(v: i64) -> i64 { InputAutomationModuleData__clinit(); if jexc != 0 { return 0; } InputAutomationModuleData__sv_MODULE_NAME_END = jr_rcSwap(InputAutomationModuleData__sv_MODULE_NAME_END, v); return v; }
 recursive fn InputAutomationModuleData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InputAutomationModuleData__sinit == 2 { return jr_noClassDef("InputAutomationModuleData"); }
@@ -35,8 +35,8 @@ recursive fn InputAutomationModuleData__clinit() -> i64 {
 recursive fn InputAutomationModuleData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    InputAutomationModuleData__sv_NAME = jr_str("INPUT_AUTOMATION_MODULE");
-    InputAutomationModuleData__sv_MODULE_NAME_END = jr_str(" Module");
+    InputAutomationModuleData__sv_NAME = jr_rcSwap(InputAutomationModuleData__sv_NAME, jr_str("INPUT_AUTOMATION_MODULE"));
+    InputAutomationModuleData__sv_MODULE_NAME_END = jr_rcSwap(InputAutomationModuleData__sv_MODULE_NAME_END, jr_str(" Module"));
     return 0;
 }
 recursive fn InputAutomationModuleData__initFields(this: i64) -> i64 {

@@ -3,6 +3,7 @@
 
 // jclass FillAnimation extends IndexedAnimation
 // jfield FillAnimation pixelBuffer width height
+// jrefs FillAnimation pixelBuffer
 var FillAnimation__sinit: i64 = 0;
 recursive fn FillAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }

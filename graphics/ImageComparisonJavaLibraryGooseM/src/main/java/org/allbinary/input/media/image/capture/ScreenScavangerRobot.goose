@@ -17,6 +17,7 @@
 
 // jclass ScreenScavangerRobot extends Object
 // jfield ScreenScavangerRobot logUtil commonStrings
+// jrefs ScreenScavangerRobot logUtil commonStrings
 var ScreenScavangerRobot__sinit: i64 = 0;
 recursive fn ScreenScavangerRobot__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -65,7 +66,7 @@ recursive fn ScreenScavangerRobot__m_getScreenAsBufferedImages_0(this: i64) -> i
         if jexc != 0 { return 0; }
         var l_robotHashtable: i64 = jm_get_0(InputRobotFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
-        var l_bufferedImageArray: i64 = jr_newArray(1);
+        var l_bufferedImageArray: i64 = jr_newArrayR(1);
         if jexc != 0 { return 0; }
         var l_index: i64 = 0;
         var l_inputRobotInterface: i64 = jm_get_1__hS(l_robotHashtable, jr_str("Java Robot"));

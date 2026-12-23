@@ -17,6 +17,7 @@
 
 // jclass OpenGLESGL11ExtImage extends OpenGLESImage
 // jfield OpenGLESGL11ExtImage logUtil a rectangle
+// jrefs OpenGLESGL11ExtImage logUtil rectangle
 var OpenGLESGL11ExtImage__sinit: i64 = 0;
 recursive fn OpenGLESGL11ExtImage__clinit() -> i64 {
     if jexc != 0 { return 0; }

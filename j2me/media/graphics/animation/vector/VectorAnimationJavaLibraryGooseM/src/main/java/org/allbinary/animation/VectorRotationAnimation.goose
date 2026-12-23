@@ -39,7 +39,7 @@ recursive fn VectorRotationAnimation__init_3(this: i64, p_currentPoints: i64, p_
     var l_currentPoints: i64 = p_currentPoints;
     var l_basicColor: i64 = p_basicColor;
     var l_animationBehavior: i64 = p_animationBehavior;
-        VectorBaseRotationAnimation__init_4(this, AngleInfo__s_getInstance_1__hI(jr_i16((jidiv(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jr_alen(l_currentPoints))))), l_currentPoints, l_basicColor, l_animationBehavior);
+        VectorBaseRotationAnimation__init_4(this, jr_dropArg(AngleInfo__s_getInstance_1__hI(jr_i16((jidiv(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jr_alen(l_currentPoints)))))), l_currentPoints, l_basicColor, l_animationBehavior);
         if jexc != 0 { return 0; }
         VectorRotationAnimation__initFields(this);
         if jexc != 0 { return 0; }

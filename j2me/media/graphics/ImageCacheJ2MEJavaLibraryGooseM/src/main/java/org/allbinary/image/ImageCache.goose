@@ -17,10 +17,11 @@
 
 // jclass ImageCache extends ImageCacheBase
 // jfield ImageCache commonStrings tsUtil
+// jrefs ImageCache commonStrings tsUtil
 var ImageCache__sinit: i64 = 0;
 var ImageCache__sv_NULL_IMAGE_CACHE: i64 = 0;
 recursive fn ImageCache__sget_NULL_IMAGE_CACHE() -> i64 { ImageCache__clinit(); return ImageCache__sv_NULL_IMAGE_CACHE; }
-recursive fn ImageCache__sset_NULL_IMAGE_CACHE(v: i64) -> i64 { ImageCache__clinit(); if jexc != 0 { return 0; } ImageCache__sv_NULL_IMAGE_CACHE = v; return v; }
+recursive fn ImageCache__sset_NULL_IMAGE_CACHE(v: i64) -> i64 { ImageCache__clinit(); if jexc != 0 { return 0; } ImageCache__sv_NULL_IMAGE_CACHE = jr_rcSwap(ImageCache__sv_NULL_IMAGE_CACHE, v); return v; }
 recursive fn ImageCache__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ImageCache__sinit == 2 { return jr_noClassDef("ImageCache"); }
@@ -33,7 +34,7 @@ recursive fn ImageCache__clinit() -> i64 {
 recursive fn ImageCache__clinitBody() -> i64 {
     ImageCacheBase__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ImageCache__new_0(); if jexc != 0 { return 0; } ImageCache__sv_NULL_IMAGE_CACHE = jv; }
+    if true { let jv: i64 = ImageCache__new_0(); if jexc != 0 { return 0; } ImageCache__sv_NULL_IMAGE_CACHE = jr_rcSwap(ImageCache__sv_NULL_IMAGE_CACHE, jv); }
     return 0;
 }
 recursive fn ImageCache__initFields(this: i64) -> i64 {
@@ -90,7 +91,7 @@ recursive fn ImageCache__m_getIndex_1__pO(this: i64, p_key: i64) -> i64 {
             }
         }
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("unable to find key: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)));
+        jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("unable to find key: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
@@ -105,9 +106,9 @@ recursive fn ImageCache__m_get_3__pSII(this: i64, p_caller: i64, p_width: i64, p
         if jexc != 0 { return 0; }
         var l_image: i64 = jm_getFromAvailable_3__hIII(this, l_foundIndex, l_width, l_height);
         if jexc != 0 { return 0; }
-        let jcond_N76139: i64 = jb(l_image == NullImage__sget_NULL_IMAGE());
+        let jcond_N76140: i64 = jb(l_image == NullImage__sget_NULL_IMAGE());
         if jexc != 0 { return 0; }
-        if jt(jcond_N76139) {
+        if jt(jcond_N76140) {
             ImageCache__uset_volume(this, ji(ImageCache__uget_volume(this) + ji(l_width * l_height)));
             if jt(jb(ImageCache__uget_volume(this) > 32000)) {
                 jm_gc_0(ImageCache__uget_tsUtil(this));
@@ -117,9 +118,9 @@ recursive fn ImageCache__m_get_3__pSII(this: i64, p_caller: i64, p_width: i64, p
             jasg(l_image, jm_createImage_3__hSII(this, l_caller, l_width, l_height));
             if jexc != 0 { return 0; }
             var l_widths: i64 = ImageCache__uget_widths(this);
-            let jcond_N76444: i64 = jb(ImageCache__uget_nextIndex(this) > ji(jr_alen(l_widths) - 1));
+            let jcond_N76445: i64 = jb(ImageCache__uget_nextIndex(this) > ji(jr_alen(l_widths) - 1));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76444) {
+            if jt(jcond_N76445) {
                 if jt(jb(l_foundIndex == (-1))) {
                     l_foundIndex = ImageCache__uget_nextIndex(this);
                     jr_aset(l_widths, ImageCache__uget_nextIndex(this), l_width);
@@ -140,15 +141,15 @@ recursive fn ImageCache__m_getWithKey_1__pO(this: i64, p_key: i64) -> i64 {
     var l_key: i64 = p_key;
         var l_image: i64 = jm_getImage_1__hO(this, l_key);
         if jexc != 0 { return 0; }
-        let jcond_N76948: i64 = jb(l_image == NullImage__sget_NULL_IMAGE());
+        let jcond_N76949: i64 = jb(l_image == NullImage__sget_NULL_IMAGE());
         if jexc != 0 { return 0; }
-        if jt(jcond_N76948) {
+        if jt(jcond_N76949) {
             var l_resourceUtil: i64 = ResourceUtil__s_getInstance_0();
             if jexc != 0 { return 0; }
             var l_resourceInputStream: i64 = jm_getResourceAsStream_1__hS(l_resourceUtil, l_key);
             if jexc != 0 { return 0; }
             if jt(jb(l_resourceInputStream == 0)) {
-                jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Image resource is not available for key: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key)))));
+                jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Image resource is not available for key: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key)))));
                 if jexc != 0 { return 0; }
             }
             loop {
@@ -161,7 +162,7 @@ recursive fn ImageCache__m_getWithKey_1__pO(this: i64, p_key: i64) -> i64 {
                 jexc = 0;
                 jm_put_4__hSOSO(ImageCache__uget_logUtil(this), jr_str("Exception: Trying Again After GC"), this, jgetf_GET(ImageCache__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
-                jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("InputStream: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_resourceInputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)));
+                jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("InputStream: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_resourceInputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
                 jm_gc_0(ImageCache__uget_tsUtil(this));
                 if jexc != 0 { return 0; }
@@ -175,9 +176,9 @@ recursive fn ImageCache__m_getWithKey_1__pO(this: i64, p_key: i64) -> i64 {
                 if jexc != 0 { return 0; }
             }
             if jexc != 0 { return 0; }
-            let jcond_N77819: i64 = J2MEUtil__s_isHTML_0();
+            let jcond_N77822: i64 = J2MEUtil__s_isHTML_0();
             if jexc != 0 { return 0; }
-            if jt(jcond_N77819) {
+            if jt(jcond_N77822) {
             } else {
                 jm_close_0(l_resourceInputStream);
                 if jexc != 0 { return 0; }

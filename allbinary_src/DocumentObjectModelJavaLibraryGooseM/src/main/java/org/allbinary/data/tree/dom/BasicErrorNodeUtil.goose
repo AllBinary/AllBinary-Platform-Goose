@@ -65,7 +65,7 @@ recursive fn BasicErrorNodeUtil__s_get_2__pOS(p_document: i64, p_errorText: i64)
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             jthrow(Exception__new_1(jr_str("Error Node Creation Failure")));
             if jexc != 0 { return 0; }
         }

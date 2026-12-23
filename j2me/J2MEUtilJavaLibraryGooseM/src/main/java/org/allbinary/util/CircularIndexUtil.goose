@@ -20,7 +20,7 @@
 var CircularIndexUtil__sinit: i64 = 0;
 var CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL: i64 = 0;
 recursive fn CircularIndexUtil__sget_NULL_CIRCULAR_INDEX_UTIL() -> i64 { CircularIndexUtil__clinit(); return CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL; }
-recursive fn CircularIndexUtil__sset_NULL_CIRCULAR_INDEX_UTIL(v: i64) -> i64 { CircularIndexUtil__clinit(); if jexc != 0 { return 0; } CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL = v; return v; }
+recursive fn CircularIndexUtil__sset_NULL_CIRCULAR_INDEX_UTIL(v: i64) -> i64 { CircularIndexUtil__clinit(); if jexc != 0 { return 0; } CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL = jr_rcSwap(CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL, v); return v; }
 recursive fn CircularIndexUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CircularIndexUtil__sinit == 2 { return jr_noClassDef("CircularIndexUtil"); }
@@ -33,7 +33,7 @@ recursive fn CircularIndexUtil__clinit() -> i64 {
 recursive fn CircularIndexUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CircularIndexUtil__new_2(0, 0); if jexc != 0 { return 0; } CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL = jv; }
+    if true { let jv: i64 = CircularIndexUtil__new_2(0, 0); if jexc != 0 { return 0; } CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL = jr_rcSwap(CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL, jv); }
     return 0;
 }
 recursive fn CircularIndexUtil__initFields(this: i64) -> i64 {
@@ -126,6 +126,7 @@ recursive fn CircularIndexUtil__m_getSize_0(this: i64) -> i64 {
         return CircularIndexUtil__uget_size(this);
     return 0;
 }
+// jnothis CircularIndexUtil__m_toString_0
 recursive fn CircularIndexUtil__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0())), CircularIndexUtil__uget_index(this)), jr_str("lastIndex: ")), CircularIndexUtil__uget_lastIndex(this)), jr_str("size: ")), CircularIndexUtil__uget_size(this)));

@@ -17,6 +17,7 @@
 
 // jclass StartIntermissionPaintable extends InitUpdatePaintable implements UpdateMyFontInterface
 // jfield StartIntermissionPaintable fontDebugFactory basicSetColorUtil gameCanvas stringArray fontSize font lastWidth updateMyFontProcessor myFontProcessor basicColor color lineYOffsetArray hasChanged anchor fontHeightP BEGIN_LEVEL EMPTY_STRING
+// jrefs StartIntermissionPaintable fontDebugFactory basicSetColorUtil gameCanvas stringArray font lastWidth updateMyFontProcessor myFontProcessor basicColor lineYOffsetArray BEGIN_LEVEL EMPTY_STRING
 var StartIntermissionPaintable__sinit: i64 = 0;
 recursive fn StartIntermissionPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -138,17 +139,17 @@ recursive fn StartIntermissionPaintable__m_update_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_level: i64 = jm_getCurrentLevel_0(jm_getGameInfo_0(jm_getLayerManager_0(StartIntermissionPaintable__uget_gameCanvas(this))));
         if jexc != 0 { return 0; }
-        jr_aset(StartIntermissionPaintable__uget_stringArray(this), 0, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), StartIntermissionPaintable__uget_BEGIN_LEVEL(this)), l_level)));
+        jr_aset(StartIntermissionPaintable__uget_stringArray(this), 0, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), StartIntermissionPaintable__uget_BEGIN_LEVEL(this)), l_level)));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N84836 = true;
+            var jfirst_N84837 = true;
             loop {
-                if !jfirst_N84836 {
+                if !jfirst_N84837 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N84836 = false;
+                jfirst_N84837 = false;
                 if !jt(jb(l_index >= 1)) { break; }
             jr_aset(StartIntermissionPaintable__uget_stringArray(this), l_index, StartIntermissionPaintable__uget_EMPTY_STRING(this));
             if jexc != 0 { break; }

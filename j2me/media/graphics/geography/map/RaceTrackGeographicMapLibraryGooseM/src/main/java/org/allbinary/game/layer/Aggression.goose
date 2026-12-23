@@ -17,6 +17,7 @@
 
 // jclass Aggression extends Object
 // jfield Aggression ram projectile drops
+// jrefs Aggression ram projectile drops
 var Aggression__sinit: i64 = 0;
 recursive fn Aggression__clinit() -> i64 {
     if jexc != 0 { return 0; }

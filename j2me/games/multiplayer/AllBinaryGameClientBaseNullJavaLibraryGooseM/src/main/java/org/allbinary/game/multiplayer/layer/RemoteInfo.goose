@@ -14,7 +14,7 @@ recursive fn RemoteInfo__sget_NEW_PLAYER_ID() -> i64 { RemoteInfo__clinit(); ret
 recursive fn RemoteInfo__sset_NEW_PLAYER_ID(v: i64) -> i64 { RemoteInfo__clinit(); if jexc != 0 { return 0; } RemoteInfo__sv_NEW_PLAYER_ID = v; return v; }
 var RemoteInfo__sv_REMOTE_INFO: i64 = 0;
 recursive fn RemoteInfo__sget_REMOTE_INFO() -> i64 { RemoteInfo__clinit(); return RemoteInfo__sv_REMOTE_INFO; }
-recursive fn RemoteInfo__sset_REMOTE_INFO(v: i64) -> i64 { RemoteInfo__clinit(); if jexc != 0 { return 0; } RemoteInfo__sv_REMOTE_INFO = v; return v; }
+recursive fn RemoteInfo__sset_REMOTE_INFO(v: i64) -> i64 { RemoteInfo__clinit(); if jexc != 0 { return 0; } RemoteInfo__sv_REMOTE_INFO = jr_rcSwap(RemoteInfo__sv_REMOTE_INFO, v); return v; }
 recursive fn RemoteInfo__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if RemoteInfo__sinit == 2 { return jr_noClassDef("RemoteInfo"); }
@@ -28,7 +28,7 @@ recursive fn RemoteInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     RemoteInfo__sv_NEW_PLAYER_ID = 0;
-    if true { let jv: i64 = RemoteInfo__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), (-1), (-1), RemoteInfo__sget_NEW_PLAYER_ID()); if jexc != 0 { return 0; } RemoteInfo__sv_REMOTE_INFO = jv; }
+    if true { let jv: i64 = RemoteInfo__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), (-1), (-1), RemoteInfo__sget_NEW_PLAYER_ID()); if jexc != 0 { return 0; } RemoteInfo__sv_REMOTE_INFO = jr_rcSwap(RemoteInfo__sv_REMOTE_INFO, jv); }
     return 0;
 }
 recursive fn RemoteInfo__initFields(this: i64) -> i64 {

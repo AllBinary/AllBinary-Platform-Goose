@@ -17,6 +17,7 @@
 
 // jclass AdvancedPlayerOwnedRTSLayers extends PlayerOwnedRTSLayers
 // jfield AdvancedPlayerOwnedRTSLayers unitsList waypointsList buildingList baseList garrisonList houseList labList factoryList
+// jrefs AdvancedPlayerOwnedRTSLayers unitsList waypointsList buildingList baseList garrisonList houseList labList factoryList
 var AdvancedPlayerOwnedRTSLayers__sinit: i64 = 0;
 recursive fn AdvancedPlayerOwnedRTSLayers__clinit() -> i64 {
     if jexc != 0 { return 0; }

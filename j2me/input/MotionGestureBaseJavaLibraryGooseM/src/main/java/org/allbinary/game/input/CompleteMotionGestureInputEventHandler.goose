@@ -17,10 +17,11 @@
 
 // jclass CompleteMotionGestureInputEventHandler extends BasicEventHandler
 // jfield CompleteMotionGestureInputEventHandler list
+// jrefs CompleteMotionGestureInputEventHandler list
 var CompleteMotionGestureInputEventHandler__sinit: i64 = 0;
 var CompleteMotionGestureInputEventHandler__sv_SINGLETON: i64 = 0;
 recursive fn CompleteMotionGestureInputEventHandler__sget_SINGLETON() -> i64 { CompleteMotionGestureInputEventHandler__clinit(); return CompleteMotionGestureInputEventHandler__sv_SINGLETON; }
-recursive fn CompleteMotionGestureInputEventHandler__sset_SINGLETON(v: i64) -> i64 { CompleteMotionGestureInputEventHandler__clinit(); if jexc != 0 { return 0; } CompleteMotionGestureInputEventHandler__sv_SINGLETON = v; return v; }
+recursive fn CompleteMotionGestureInputEventHandler__sset_SINGLETON(v: i64) -> i64 { CompleteMotionGestureInputEventHandler__clinit(); if jexc != 0 { return 0; } CompleteMotionGestureInputEventHandler__sv_SINGLETON = jr_rcSwap(CompleteMotionGestureInputEventHandler__sv_SINGLETON, v); return v; }
 recursive fn CompleteMotionGestureInputEventHandler__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CompleteMotionGestureInputEventHandler__sinit == 2 { return jr_noClassDef("CompleteMotionGestureInputEventHandler"); }
@@ -33,7 +34,7 @@ recursive fn CompleteMotionGestureInputEventHandler__clinit() -> i64 {
 recursive fn CompleteMotionGestureInputEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CompleteMotionGestureInputEventHandler__new_0(); if jexc != 0 { return 0; } CompleteMotionGestureInputEventHandler__sv_SINGLETON = jv; }
+    if true { let jv: i64 = CompleteMotionGestureInputEventHandler__new_0(); if jexc != 0 { return 0; } CompleteMotionGestureInputEventHandler__sv_SINGLETON = jr_rcSwap(CompleteMotionGestureInputEventHandler__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn CompleteMotionGestureInputEventHandler__initFields(this: i64) -> i64 {

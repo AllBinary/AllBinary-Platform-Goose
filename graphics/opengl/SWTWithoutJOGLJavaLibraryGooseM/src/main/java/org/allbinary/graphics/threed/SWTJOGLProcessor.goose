@@ -17,10 +17,11 @@
 
 // jclass SWTJOGLProcessor extends Object implements Runnable
 // jfield SWTJOGLProcessor glHolder
+// jrefs SWTJOGLProcessor glHolder
 var SWTJOGLProcessor__sinit: i64 = 0;
 var SWTJOGLProcessor__sv_instance: i64 = 0;
 recursive fn SWTJOGLProcessor__sget_instance() -> i64 { SWTJOGLProcessor__clinit(); return SWTJOGLProcessor__sv_instance; }
-recursive fn SWTJOGLProcessor__sset_instance(v: i64) -> i64 { SWTJOGLProcessor__clinit(); if jexc != 0 { return 0; } SWTJOGLProcessor__sv_instance = v; return v; }
+recursive fn SWTJOGLProcessor__sset_instance(v: i64) -> i64 { SWTJOGLProcessor__clinit(); if jexc != 0 { return 0; } SWTJOGLProcessor__sv_instance = jr_rcSwap(SWTJOGLProcessor__sv_instance, v); return v; }
 recursive fn SWTJOGLProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if SWTJOGLProcessor__sinit == 2 { return jr_noClassDef("SWTJOGLProcessor"); }
@@ -33,7 +34,7 @@ recursive fn SWTJOGLProcessor__clinit() -> i64 {
 recursive fn SWTJOGLProcessor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = SWTJOGLProcessor__new_0(); if jexc != 0 { return 0; } SWTJOGLProcessor__sv_instance = jv; }
+    if true { let jv: i64 = SWTJOGLProcessor__new_0(); if jexc != 0 { return 0; } SWTJOGLProcessor__sv_instance = jr_rcSwap(SWTJOGLProcessor__sv_instance, jv); }
     return 0;
 }
 recursive fn SWTJOGLProcessor__initFields(this: i64) -> i64 {
@@ -173,6 +174,7 @@ recursive fn SWTJOGLProcessor__m_substringWidth_4__pOSII(this: i64, p_font: i64,
 
 // jclass SWTJOGLProcessor_1 extends GLHolder
 // jfield SWTJOGLProcessor_1 jouter
+// jrefs SWTJOGLProcessor_1 jouter
 // jouter SWTJOGLProcessor_1 SWTJOGLProcessor
 fn SWTJOGLProcessor_1__clinit() -> i64 { return 0; }
 recursive fn SWTJOGLProcessor_1__initFields(this: i64) -> i64 {

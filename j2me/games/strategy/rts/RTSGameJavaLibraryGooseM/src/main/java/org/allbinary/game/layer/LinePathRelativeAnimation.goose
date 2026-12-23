@@ -19,7 +19,7 @@
 var LinePathRelativeAnimation__sinit: i64 = 0;
 var LinePathRelativeAnimation__sv_instanceC: i64 = 0;
 recursive fn LinePathRelativeAnimation__sget_instanceC() -> i64 { LinePathRelativeAnimation__clinit(); return LinePathRelativeAnimation__sv_instanceC; }
-recursive fn LinePathRelativeAnimation__sset_instanceC(v: i64) -> i64 { LinePathRelativeAnimation__clinit(); if jexc != 0 { return 0; } LinePathRelativeAnimation__sv_instanceC = v; return v; }
+recursive fn LinePathRelativeAnimation__sset_instanceC(v: i64) -> i64 { LinePathRelativeAnimation__clinit(); if jexc != 0 { return 0; } LinePathRelativeAnimation__sv_instanceC = jr_rcSwap(LinePathRelativeAnimation__sv_instanceC, v); return v; }
 recursive fn LinePathRelativeAnimation__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LinePathRelativeAnimation__sinit == 2 { return jr_noClassDef("LinePathRelativeAnimation"); }
@@ -32,7 +32,7 @@ recursive fn LinePathRelativeAnimation__clinit() -> i64 {
 recursive fn LinePathRelativeAnimation__clinitBody() -> i64 {
     LinePathAnimation__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = LinePathRelativeAnimation__new_0(); if jexc != 0 { return 0; } LinePathRelativeAnimation__sv_instanceC = jv; }
+    if true { let jv: i64 = LinePathRelativeAnimation__new_0(); if jexc != 0 { return 0; } LinePathRelativeAnimation__sv_instanceC = jr_rcSwap(LinePathRelativeAnimation__sv_instanceC, jv); }
     return 0;
 }
 recursive fn LinePathRelativeAnimation__initFields(this: i64) -> i64 {

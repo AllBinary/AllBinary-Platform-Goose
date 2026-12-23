@@ -17,6 +17,7 @@
 
 // jclass OrderHelper extends TagHelper
 // jfield OrderHelper logUtil weblisketSession storeFrontInterface propertiesHashMap pageContext request
+// jrefs OrderHelper logUtil weblisketSession storeFrontInterface propertiesHashMap pageContext request
 var OrderHelper__sinit: i64 = 0;
 recursive fn OrderHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -149,7 +150,7 @@ recursive fn OrderHelper__m_setPaymentGateway_0(this: i64) -> i64 {
                 }
                 if jexc != 0 && (jr_catch(jcid_Exception)) {
                     var l_ex: i64 = jexc;
-                    jexc = 0;
+                    jexc = 0; defer jr_freeCaught(l_ex, true);
                     jm_append_1__hS(l_stringBuffer, jr_str(" Exception Getting"));
                     if jexc != 0 { return 0; }
                 }
@@ -171,10 +172,10 @@ recursive fn OrderHelper__m_process_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_result: i64 = jm_process_2__hSO(OrderProcessorUtil__s_getInstance_0(), jm_getUserName_0(OrderHelper__uget_weblisketSession(this)), l_order);
             if jexc != 0 { break; }
-            let jcond_N78117: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78118: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N78117) {
-                jm_putF_3__hSOS(OrderHelper__uget_logUtil(this), jr_concat(jr_str("Successfully Processed Order: "), l_result), this, jr_str("processOrder()"));
+            if jt(jcond_N78118) {
+                jm_putF_3__hSOS(OrderHelper__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Successfully Processed Order: "), l_result))), this, jr_str("processOrder()"));
                 if jexc != 0 { break; }
             }
             return l_result;
@@ -183,27 +184,27 @@ recursive fn OrderHelper__m_process_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            var l_stringBuffer: i64 = StringMaker__new_0();
+            var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
             if jexc != 0 { return 0; }
-            jm_append_1__hS(l_stringBuffer, jr_str("Failed to Process Order: "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Failed to Process Order: "));
             if jexc != 0 { return 0; }
             loop {
-                jm_append_1__hS(l_stringBuffer, jm_getId_0(jm_getOrder_0(OrderHelper__uget_weblisketSession(this))));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getId_0(jm_getOrder_0(OrderHelper__uget_weblisketSession(this))));
                 if jexc != 0 { break; }
                 break;
             }
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_ex: i64 = jexc;
-                jexc = 0;
-                jm_append_1__hS(l_stringBuffer, jr_str(" Exception Getting Id"));
+                jexc = 0; defer jr_freeCaught(l_ex, true);
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" Exception Getting Id"));
                 if jexc != 0 { return 0; }
             }
             if jexc != 0 { return 0; }
-            var l_error: i64 = jm_toString_0(l_stringBuffer);
+            jown_stringBuffer = false; var l_error: i64 = jm_toString_0(l_stringBuffer);
             if jexc != 0 { return 0; }
-            let jcond_N78549: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78558: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N78549) {
+            if jt(jcond_N78558) {
                 jm_put_4__hSOSO(OrderHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderHelper__uget_commonStrings(this)), this, jgetf_PROCESS(OrderHelper__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }

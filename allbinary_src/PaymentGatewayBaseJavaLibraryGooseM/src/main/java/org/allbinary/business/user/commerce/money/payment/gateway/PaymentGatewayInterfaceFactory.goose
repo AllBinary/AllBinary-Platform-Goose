@@ -17,6 +17,7 @@
 
 // jclass PaymentGatewayInterfaceFactory extends Object implements PaymentGatewayInterfaceFactoryInterface
 // jfield PaymentGatewayInterfaceFactory logUtil
+// jrefs PaymentGatewayInterfaceFactory logUtil
 var PaymentGatewayInterfaceFactory__sinit: i64 = 0;
 recursive fn PaymentGatewayInterfaceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -106,7 +107,7 @@ recursive fn PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap(this:
             let jcond_N71609: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
             if jt(jcond_N71609) {
-                jm_putF_3__hSOS(PaymentGatewayInterfaceFactory__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str("Getting PaymentGatewayInterface for PaymentType: "), jm_getName_0(l_paymentType)), jr_str(" with: ")), jr_strOf(l_hashMap)), this, jgetf_GET_INSTANCE(l_commonStrings));
+                jm_putF_3__hSOS(PaymentGatewayInterfaceFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Getting PaymentGatewayInterface for PaymentType: "), jm_getName_0(l_paymentType)), " with: "), l_hashMap))), this, jgetf_GET_INSTANCE(l_commonStrings));
                 if jexc != 0 { break; }
             }
             var l_paymentGatewayInterfaceFactoryInterface: i64 = jm_getPaymentGatewayInterfaceFactoryInterface_0(l_paymentType);
@@ -117,9 +118,9 @@ recursive fn PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap(this:
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71891: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71892: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71891) {
+            if jt(jcond_N71892) {
                 jm_put_4__hSOSO(PaymentGatewayInterfaceFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
                 if jexc != 0 { return 0; }
             }

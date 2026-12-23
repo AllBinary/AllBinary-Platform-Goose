@@ -17,6 +17,7 @@
 
 // jclass MetaView extends HttpStoreComponentView implements DomNodeInterface
 // jfield MetaView logUtil metasValidation
+// jrefs MetaView logUtil metasValidation
 var MetaView__sinit: i64 = 0;
 recursive fn MetaView__clinit() -> i64 {
     if jexc != 0 { return 0; }

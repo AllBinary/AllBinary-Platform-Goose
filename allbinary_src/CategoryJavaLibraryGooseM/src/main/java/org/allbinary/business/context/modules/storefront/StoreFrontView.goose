@@ -17,6 +17,7 @@
 
 // jclass StoreFrontView extends Object implements DomNodeInterface
 // jfield StoreFrontView logUtil storeFrontInterface
+// jrefs StoreFrontView logUtil storeFrontInterface
 var StoreFrontView__sinit: i64 = 0;
 recursive fn StoreFrontView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -49,7 +50,7 @@ recursive fn StoreFrontView__init_1(this: i64, p_storeFrontInterface: i64) -> i6
         if jt(jcond_N71000) {
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(StoreFrontView__uget_logUtil(this), jr_concat(jr_str("Constructing: StoreFrontView for: "), jm_getName_0(l_storeFrontInterface)), this, jgetf_GET_INSTANCE(l_commonStrings));
+            jm_putF_3__hSOS(StoreFrontView__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Constructing: StoreFrontView for: "), jm_getName_0(l_storeFrontInterface)))), this, jgetf_GET_INSTANCE(l_commonStrings));
             if jexc != 0 { return 0; }
         }
         StoreFrontView__uset_storeFrontInterface(this, l_storeFrontInterface);

@@ -17,6 +17,7 @@
 
 // jclass ImageHealthGraphic extends HealthGraphic
 // jfield ImageHealthGraphic image
+// jrefs ImageHealthGraphic image
 var ImageHealthGraphic__sinit: i64 = 0;
 recursive fn ImageHealthGraphic__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -45,7 +46,7 @@ recursive fn ImageHealthGraphic__init_4(this: i64, p_animationInterface: i64, p_
         if jexc != 0 { return 0; }
         ImageHealthGraphic__initFields(this);
         if jexc != 0 { return 0; }
-        ImageHealthGraphic__uset_image(this, jr_newArray(jm_getMaxHealth_0(ImageHealthGraphic__uget_healthInterface(this))));
+        ImageHealthGraphic__uset_image(this, jr_newArrayR(jm_getMaxHealth_0(ImageHealthGraphic__uget_healthInterface(this))));
         if jexc != 0 { return 0; }
         var l_imageCacheFactory: i64 = ImageCacheFactory__s_getInstance_0();
         if jexc != 0 { return 0; }

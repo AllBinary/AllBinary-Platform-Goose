@@ -17,6 +17,7 @@
 
 // jclass SaveImageComparisonWorker extends Object implements ImageComparisonResultsListener
 // jfield SaveImageComparisonWorker logUtil commonStrings running imageComparisonInfoVector
+// jrefs SaveImageComparisonWorker logUtil commonStrings imageComparisonInfoVector
 var SaveImageComparisonWorker__sinit: i64 = 0;
 recursive fn SaveImageComparisonWorker__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -101,11 +102,11 @@ recursive fn SaveImageComparisonWorker__m_run_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_putF_3__hSOS(SaveImageComparisonWorker__uget_logUtil(this), jm_toString_0(l_imageComparisonInfo), this, jgetf_RUN(SaveImageComparisonWorker__uget_commonStrings(this)));
             if jexc != 0 { break; }
-            jm_save_2__hOO(ComparisonImageInputOutput__new_0(), l_imageComparisonInfo, jm_getFrameTwo_0(l_imageComparisonInfo));
+            jm_save_2__hOO(jr_dropArg(ComparisonImageInputOutput__new_0()), l_imageComparisonInfo, jm_getFrameTwo_0(l_imageComparisonInfo));
             if jexc != 0 { break; }
             jm_remove_1__hO(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), l_imageComparisonInfo);
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(SaveImageComparisonWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(SaveImageComparisonWorker__uget_commonStrings(this)));
+            jm_putF_3__hSOS(SaveImageComparisonWorker__uget_logUtil(this), jr_cbE(jr_cbL(jr_cbS(jr_cb(), jgetf_ELAPSED(CommonLabels__s_getInstance_0())), jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(SaveImageComparisonWorker__uget_commonStrings(this)));
             if jexc != 0 { break; }
             jm_putF_3__hSOS(SaveImageComparisonWorker__uget_logUtil(this), jgetf_END(SaveImageComparisonWorker__uget_commonStrings(this)), this, jgetf_RUN(SaveImageComparisonWorker__uget_commonStrings(this)));
             if jexc != 0 { break; }

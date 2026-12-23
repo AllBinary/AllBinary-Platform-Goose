@@ -17,6 +17,7 @@
 
 // jclass ProgressCanvas extends RunnableCanvas implements PaintableInterface UpdateMyFontInterface
 // jfield ProgressCanvas hasPainted backgroundBasicColor GAUGE_PAINTABLE maxValue gauge TEXT updateMyFontProcessor myFontProcessor allbinaryMidlet value text background paintable inProgress IN_GAME_PROCESSOR inGameProcessor progressEndListener backgroundLabel START_BACKGROUND ADD_PORTION ADD_EARLY_PORTION
+// jrefs ProgressCanvas backgroundBasicColor GAUGE_PAINTABLE gauge TEXT updateMyFontProcessor myFontProcessor allbinaryMidlet text paintable IN_GAME_PROCESSOR inGameProcessor progressEndListener backgroundLabel START_BACKGROUND ADD_PORTION ADD_EARLY_PORTION
 var ProgressCanvas__sinit: i64 = 0;
 recursive fn ProgressCanvas__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -206,7 +207,7 @@ recursive fn ProgressCanvas__m_addEarlyPortion_3__pISI(this: i64, p_value: i64, 
     var l_value: i64 = p_value;
     var l_text: i64 = p_text;
     var l_index: i64 = p_index;
-        jm_setText_1__hS(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_text), jm_toString_0(jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_index)))));
+        jm_setText_1__hS(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), l_text), jm_toString_0(jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_index)))));
         if jexc != 0 { return 0; }
         jm_setValue_1__hD(ProgressCanvas__uget_gauge(this), jd2f(jd(jf(jm_getValue_0(ProgressCanvas__uget_gauge(this))) + jf(jd2f(jd(jf(jm_getMaxValue_0(this)) / jf(jd2f(jl2d(l_value)))))))));
         if jexc != 0 { return 0; }
@@ -217,7 +218,7 @@ recursive fn ProgressCanvas__m_addPortion_3__pISI(this: i64, p_value: i64, p_tex
     var l_value: i64 = p_value;
     var l_text: i64 = p_text;
     var l_index: i64 = p_index;
-        jm_setText_1__hS(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_text), jm_toString_0(jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_index)))));
+        jm_setText_1__hS(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), l_text), jm_toString_0(jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_index)))));
         if jexc != 0 { return 0; }
         PreLogUtil__s_put_3__hSOS(ProgressCanvas__uget_text(this), this, ProgressCanvas__uget_ADD_PORTION(this));
         if jexc != 0 { return 0; }
@@ -303,6 +304,7 @@ recursive fn ProgressCanvas__m_isBackground_0(this: i64) -> i64 {
 
 // jclass ProgressCanvas_1 extends Processor
 // jfield ProgressCanvas_1 jouter pathFindingThreadPool
+// jrefs ProgressCanvas_1 jouter pathFindingThreadPool
 // jouter ProgressCanvas_1 ProgressCanvas
 fn ProgressCanvas_1__clinit() -> i64 { return 0; }
 recursive fn ProgressCanvas_1__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass DisplayInBrowserContraints extends Object implements DisplayInBrowserContraintsInterface
 // jfield DisplayInBrowserContraints frameable mountable quickFrameable mountedLink
+// jrefs DisplayInBrowserContraints mountedLink
 var DisplayInBrowserContraints__sinit: i64 = 0;
 recursive fn DisplayInBrowserContraints__clinit() -> i64 {
     if jexc != 0 { return 0; }

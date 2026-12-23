@@ -19,7 +19,7 @@
 var OpenGLESImageProcessor__sinit: i64 = 0;
 var OpenGLESImageProcessor__sv_instance: i64 = 0;
 recursive fn OpenGLESImageProcessor__sget_instance() -> i64 { OpenGLESImageProcessor__clinit(); return OpenGLESImageProcessor__sv_instance; }
-recursive fn OpenGLESImageProcessor__sset_instance(v: i64) -> i64 { OpenGLESImageProcessor__clinit(); if jexc != 0 { return 0; } OpenGLESImageProcessor__sv_instance = v; return v; }
+recursive fn OpenGLESImageProcessor__sset_instance(v: i64) -> i64 { OpenGLESImageProcessor__clinit(); if jexc != 0 { return 0; } OpenGLESImageProcessor__sv_instance = jr_rcSwap(OpenGLESImageProcessor__sv_instance, v); return v; }
 recursive fn OpenGLESImageProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if OpenGLESImageProcessor__sinit == 2 { return jr_noClassDef("OpenGLESImageProcessor"); }
@@ -32,7 +32,7 @@ recursive fn OpenGLESImageProcessor__clinit() -> i64 {
 recursive fn OpenGLESImageProcessor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = OpenGLESImageProcessor__new_0(); if jexc != 0 { return 0; } OpenGLESImageProcessor__sv_instance = jv; }
+    if true { let jv: i64 = OpenGLESImageProcessor__new_0(); if jexc != 0 { return 0; } OpenGLESImageProcessor__sv_instance = jr_rcSwap(OpenGLESImageProcessor__sv_instance, jv); }
     return 0;
 }
 recursive fn OpenGLESImageProcessor__initFields(this: i64) -> i64 {

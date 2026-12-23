@@ -17,6 +17,7 @@
 
 // jclass CssElementValidation extends CssElementView implements ValidationInterface
 // jfield CssElementValidation logUtil
+// jrefs CssElementValidation logUtil
 var CssElementValidation__sinit: i64 = 0;
 recursive fn CssElementValidation__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -83,7 +84,7 @@ recursive fn CssElementValidation__m_isValid_0(this: i64) -> i64 {
             let jcond_N70525: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
             if jt(jcond_N70525) {
-                jm_putF_3__hSOS(CssElementValidation__uget_logUtil(this), jr_concat(jr_str("CssElementValidation: "), jr_strOf(l_valid)), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this)));
+                jm_putF_3__hSOS(CssElementValidation__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "CssElementValidation: "), l_valid))), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
             return l_valid;
@@ -92,9 +93,9 @@ recursive fn CssElementValidation__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N70705: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70706: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70705) {
+            if jt(jcond_N70706) {
                 jm_put_4__hSOSO(CssElementValidation__uget_logUtil(this), jr_str("Failed to validate data"), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -118,9 +119,9 @@ recursive fn CssElementValidation__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71087: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71088: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71087) {
+            if jt(jcond_N71088) {
                 jm_put_4__hSOSO(CssElementValidation__uget_logUtil(this), jr_str("Failed to generate validation info error"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }

@@ -17,6 +17,7 @@
 
 // jclass Component extends Object
 // jfield Component name
+// jrefs Component name
 var Component__sinit: i64 = 0;
 recursive fn Component__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -53,6 +54,7 @@ recursive fn Component__new_1(p_componentName: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
+// jnothis Component__m_toString_0
 recursive fn Component__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return Component__uget_name(this);

@@ -17,10 +17,11 @@
 
 // jclass BasicGeographicMapUtil extends Object
 // jfield BasicGeographicMapUtil logUtil
+// jrefs BasicGeographicMapUtil logUtil
 var BasicGeographicMapUtil__sinit: i64 = 0;
 var BasicGeographicMapUtil__sv_instance: i64 = 0;
 recursive fn BasicGeographicMapUtil__sget_instance() -> i64 { BasicGeographicMapUtil__clinit(); return BasicGeographicMapUtil__sv_instance; }
-recursive fn BasicGeographicMapUtil__sset_instance(v: i64) -> i64 { BasicGeographicMapUtil__clinit(); if jexc != 0 { return 0; } BasicGeographicMapUtil__sv_instance = v; return v; }
+recursive fn BasicGeographicMapUtil__sset_instance(v: i64) -> i64 { BasicGeographicMapUtil__clinit(); if jexc != 0 { return 0; } BasicGeographicMapUtil__sv_instance = jr_rcSwap(BasicGeographicMapUtil__sv_instance, v); return v; }
 recursive fn BasicGeographicMapUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicGeographicMapUtil__sinit == 2 { return jr_noClassDef("BasicGeographicMapUtil"); }
@@ -33,7 +34,7 @@ recursive fn BasicGeographicMapUtil__clinit() -> i64 {
 recursive fn BasicGeographicMapUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicGeographicMapUtil__new_0(); if jexc != 0 { return 0; } BasicGeographicMapUtil__sv_instance = jv; }
+    if true { let jv: i64 = BasicGeographicMapUtil__new_0(); if jexc != 0 { return 0; } BasicGeographicMapUtil__sv_instance = jr_rcSwap(BasicGeographicMapUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn BasicGeographicMapUtil__initFields(this: i64) -> i64 {
@@ -133,7 +134,7 @@ recursive fn BasicGeographicMapUtil__m_isSameCellPosition_2__pOO(this: i64, p_fr
 recursive fn BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA(this: i64, p_geographicMapInterfaceArray: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
-        var l_tiledLayerArray: i64 = jr_newArray(jr_alen(l_geographicMapInterfaceArray));
+        var l_tiledLayerArray: i64 = jr_newArrayR(jr_alen(l_geographicMapInterfaceArray));
         if jexc != 0 { return 0; }
         return jm_getAllBinaryTiledLayerArray_3__hAAI(this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0);
     return 0;

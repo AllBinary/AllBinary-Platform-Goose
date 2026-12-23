@@ -17,6 +17,7 @@
 
 // jclass InputMappingEvent extends AllBinaryEventObject
 // jfield InputMappingEvent inputToGameKeyMapping
+// jrefs InputMappingEvent inputToGameKeyMapping
 var InputMappingEvent__sinit: i64 = 0;
 recursive fn InputMappingEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }

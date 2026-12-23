@@ -17,6 +17,7 @@
 
 // jclass UnknownHardware extends Object implements HardwareComponentInterface
 // jfield UnknownHardware data
+// jrefs UnknownHardware data
 var UnknownHardware__sinit: i64 = 0;
 recursive fn UnknownHardware__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -59,6 +60,7 @@ recursive fn UnknownHardware__m_compareTo_1__pO(this: i64, p_componentInterface:
         return 1;
     return 0;
 }
+// jnothis UnknownHardware__m_toString_0
 recursive fn UnknownHardware__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return UnknownHardware__uget_data(this);

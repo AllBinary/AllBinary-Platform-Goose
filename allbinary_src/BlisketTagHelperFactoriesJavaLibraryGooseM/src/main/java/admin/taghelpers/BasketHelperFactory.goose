@@ -17,6 +17,7 @@
 
 // jclass BasketHelperFactory extends TagHelperFactory
 // jfield BasketHelperFactory logUtil
+// jrefs BasketHelperFactory logUtil
 var BasketHelperFactory__sinit: i64 = 0;
 recursive fn BasketHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

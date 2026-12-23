@@ -17,10 +17,11 @@
 
 // jclass GitProcessHelper extends Object
 // jfield GitProcessHelper trackedStrings
+// jrefs GitProcessHelper trackedStrings
 var GitProcessHelper__sinit: i64 = 0;
 var GitProcessHelper__sv_instance: i64 = 0;
 recursive fn GitProcessHelper__sget_instance() -> i64 { GitProcessHelper__clinit(); return GitProcessHelper__sv_instance; }
-recursive fn GitProcessHelper__sset_instance(v: i64) -> i64 { GitProcessHelper__clinit(); if jexc != 0 { return 0; } GitProcessHelper__sv_instance = v; return v; }
+recursive fn GitProcessHelper__sset_instance(v: i64) -> i64 { GitProcessHelper__clinit(); if jexc != 0 { return 0; } GitProcessHelper__sv_instance = jr_rcSwap(GitProcessHelper__sv_instance, v); return v; }
 recursive fn GitProcessHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GitProcessHelper__sinit == 2 { return jr_noClassDef("GitProcessHelper"); }
@@ -33,7 +34,7 @@ recursive fn GitProcessHelper__clinit() -> i64 {
 recursive fn GitProcessHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GitProcessHelper__new_0(); if jexc != 0 { return 0; } GitProcessHelper__sv_instance = jv; }
+    if true { let jv: i64 = GitProcessHelper__new_0(); if jexc != 0 { return 0; } GitProcessHelper__sv_instance = jr_rcSwap(GitProcessHelper__sv_instance, jv); }
     return 0;
 }
 recursive fn GitProcessHelper__initFields(this: i64) -> i64 {
@@ -89,7 +90,7 @@ recursive fn GitProcessHelper__m_trackedFiles_3__pSSS(this: i64, p_rootAsString:
         var l_exitCode: i64 = jm_waitFor_0(l_process);
         if jexc != 0 { return 0; }
         if jt(jb(l_exitCode != 0)) {
-            jthrow(IllegalStateException__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("git ls-files failed for ")), l_rootAsString), jr_str(" with exit code ")), l_exitCode))));
+            jthrow(IllegalStateException__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("git ls-files failed for ")), l_rootAsString), jr_str(" with exit code ")), l_exitCode))));
             if jexc != 0 { return 0; }
         }
         var l_files: i64 = ArrayList__new_0();
@@ -98,21 +99,21 @@ recursive fn GitProcessHelper__m_trackedFiles_3__pSSS(this: i64, p_rootAsString:
         var l_relativePath: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N78558 = true;
+            var jfirst_N78559 = true;
             loop {
-                if !jfirst_N78558 {
+                if !jfirst_N78559 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78558 = false;
-                let jcond_N78829: i64 = jb(l_index < jr_alen(l_output)); if jexc != 0 || !jt(jcond_N78829) { break; }
-            let jcond_N78566: i64 = jb(jr_aget(l_output, l_index) == 0);
+                jfirst_N78559 = false;
+                let jcond_N78830: i64 = jb(l_index < jr_alen(l_output)); if jexc != 0 || !jt(jcond_N78830) { break; }
+            let jcond_N78567: i64 = jb(jr_aget(l_output, l_index) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N78566) {
+            if jt(jcond_N78567) {
                 jasg(l_relativePath, jr_newString1(l_output));
                 if jexc != 0 { break; }
-                let jcond_N78708: i64 = jm_endsWith_1__hS(l_relativePath, l_suffix);
+                let jcond_N78709: i64 = jm_endsWith_1__hS(l_relativePath, l_suffix);
                 if jexc != 0 { break; }
-                if jt(jcond_N78708) {
+                if jt(jcond_N78709) {
                     jm_add_1__hS(l_files, l_relativePath);
                     if jexc != 0 { break; }
                 }
@@ -141,7 +142,7 @@ recursive fn GitProcessHelper__m_isTracked_1__pO(this: i64, p_file: i64) -> i64 
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             return 0;
         }
         if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass BaseGameStatistics extends Object
 // jfield BaseGameStatistics timeDelayHelper updateDelayHelper totalRefreshes totalFrames gameTickTimeDelayHelper DEFAULT_SCALE_FACTOR NOT EMPTY_STRING STRING_ARRAY SPACE_CHAR PLUS_CHAR X_CHAR CHAR_ARRAY primitiveLongSingleton
+// jrefs BaseGameStatistics timeDelayHelper updateDelayHelper gameTickTimeDelayHelper NOT EMPTY_STRING STRING_ARRAY CHAR_ARRAY primitiveLongSingleton
 var BaseGameStatistics__sinit: i64 = 0;
 recursive fn BaseGameStatistics__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -44,11 +45,11 @@ recursive fn BaseGameStatistics__initFields(this: i64) -> i64 {
     BaseGameStatistics__uset_NOT(this, jr_str("Not enough Time to Calculate"));
     BaseGameStatistics__uset_EMPTY_STRING(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
     if jexc != 0 { return 0; }
-    BaseGameStatistics__uset_STRING_ARRAY(this, jr_arrayOf([jr_str(" Total Time: "), BaseGameStatistics__uget_EMPTY_STRING(this), jr_str(" Total Frames: "), BaseGameStatistics__uget_EMPTY_STRING(this), jr_str(" Frames/10 Sec: "), BaseGameStatistics__uget_EMPTY_STRING(this), jr_str(" Total Paints: "), BaseGameStatistics__uget_EMPTY_STRING(this), jr_str(" Paints/10 Sec: "), BaseGameStatistics__uget_EMPTY_STRING(this)]));
+    BaseGameStatistics__uset_STRING_ARRAY(this, jr_arrayOfR([jr_str(" Total Time: "), BaseGameStatistics__uget_EMPTY_STRING(this), jr_str(" Total Frames: "), BaseGameStatistics__uget_EMPTY_STRING(this), jr_str(" Frames/10 Sec: "), BaseGameStatistics__uget_EMPTY_STRING(this), jr_str(" Total Paints: "), BaseGameStatistics__uget_EMPTY_STRING(this), jr_str(" Paints/10 Sec: "), BaseGameStatistics__uget_EMPTY_STRING(this)]));
     BaseGameStatistics__uset_SPACE_CHAR(this, 32);
     BaseGameStatistics__uset_PLUS_CHAR(this, 43);
     BaseGameStatistics__uset_X_CHAR(this, 88);
-    BaseGameStatistics__uset_CHAR_ARRAY(this, jr_arrayOf([jr_arrayOf([70, 114, 97, 109, 101, 115, 47, 49, 48, 32, 83, 101, 99, 58]), jr_arrayOf([88, 88]), jr_arrayOf([80, 97, 105, 110, 116, 115, 47, 49, 48, 32, 83, 101, 99, 58]), jr_arrayOf([88, 88])]));
+    BaseGameStatistics__uset_CHAR_ARRAY(this, jr_arrayOfR([jr_arrayOf([70, 114, 97, 109, 101, 115, 47, 49, 48, 32, 83, 101, 99, 58]), jr_arrayOf([88, 88]), jr_arrayOf([80, 97, 105, 110, 116, 115, 47, 49, 48, 32, 83, 101, 99, 58]), jr_arrayOf([88, 88])]));
     BaseGameStatistics__uset_primitiveLongSingleton(this, PrimitiveLongSingleton__s_getInstance_0());
     if jexc != 0 { return 0; }
     return 0;

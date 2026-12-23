@@ -17,10 +17,11 @@
 
 // jclass CollisionTypeFactory extends Object
 // jfield CollisionTypeFactory NONE DAMAGE PICKUP COLLISION
+// jrefs CollisionTypeFactory NONE DAMAGE PICKUP COLLISION
 var CollisionTypeFactory__sinit: i64 = 0;
 var CollisionTypeFactory__sv_SINGLETON: i64 = 0;
 recursive fn CollisionTypeFactory__sget_SINGLETON() -> i64 { CollisionTypeFactory__clinit(); return CollisionTypeFactory__sv_SINGLETON; }
-recursive fn CollisionTypeFactory__sset_SINGLETON(v: i64) -> i64 { CollisionTypeFactory__clinit(); if jexc != 0 { return 0; } CollisionTypeFactory__sv_SINGLETON = v; return v; }
+recursive fn CollisionTypeFactory__sset_SINGLETON(v: i64) -> i64 { CollisionTypeFactory__clinit(); if jexc != 0 { return 0; } CollisionTypeFactory__sv_SINGLETON = jr_rcSwap(CollisionTypeFactory__sv_SINGLETON, v); return v; }
 recursive fn CollisionTypeFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CollisionTypeFactory__sinit == 2 { return jr_noClassDef("CollisionTypeFactory"); }
@@ -33,7 +34,7 @@ recursive fn CollisionTypeFactory__clinit() -> i64 {
 recursive fn CollisionTypeFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CollisionTypeFactory__new_0(); if jexc != 0 { return 0; } CollisionTypeFactory__sv_SINGLETON = jv; }
+    if true { let jv: i64 = CollisionTypeFactory__new_0(); if jexc != 0 { return 0; } CollisionTypeFactory__sv_SINGLETON = jr_rcSwap(CollisionTypeFactory__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn CollisionTypeFactory__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass BasicWorkFlow extends Object implements WorkFlowInterface
 // jfield BasicWorkFlow logUtil commonStrings abeClientInformation validationDomNodeInterface propertiesHashMap pageContext
+// jrefs BasicWorkFlow logUtil commonStrings abeClientInformation validationDomNodeInterface propertiesHashMap pageContext
 var BasicWorkFlow__sinit: i64 = 0;
 recursive fn BasicWorkFlow__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -52,7 +53,7 @@ recursive fn BasicWorkFlow__init_2(this: i64, p_propertiesHashMap: i64, p_pageCo
         let jcond_N70367: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_WORKFLOW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N70367) {
-            jm_putF_3__hSOS(BasicWorkFlow__uget_logUtil(this), jr_concat(jr_str("Properties: "), jm_toString_0(l_propertiesHashMap)), this, jr_str("BasicWorkFlow()"));
+            jm_putF_3__hSOS(BasicWorkFlow__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Properties: "), jm_toString_0(l_propertiesHashMap)))), this, jr_str("BasicWorkFlow()"));
             if jexc != 0 { return 0; }
         }
         BasicWorkFlow__uset_propertiesHashMap(this, l_propertiesHashMap);
@@ -86,15 +87,15 @@ recursive fn BasicWorkFlow__m_getPageContext_0(this: i64) -> i64 {
 }
 recursive fn BasicWorkFlow__m_process_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N70953: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_WORKFLOW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N70954: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_WORKFLOW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N70953) {
+        if jt(jcond_N70954) {
             jm_putF_3__hSOS(BasicWorkFlow__uget_logUtil(this), jgetf_START(BasicWorkFlow__uget_commonStrings(this)), this, jgetf_PROCESS(BasicWorkFlow__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
-        let jcond_N71105: i64 = jm_booleanValue_0(jm_isValid_0(BasicWorkFlow__uget_validationDomNodeInterface(this)));
+        let jcond_N71106: i64 = jm_booleanValue_0(jm_isValid_0(BasicWorkFlow__uget_validationDomNodeInterface(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71105) {
+        if jt(jcond_N71106) {
             jm_print_1__hS(jm_getOut_0(BasicWorkFlow__uget_pageContext(this)), jm_view_0(BasicWorkFlow__uget_validationDomNodeInterface(this)));
             if jexc != 0 { return 0; }
             return Integer__s_valueOf_1__hU(TagSupport__sget_EVAL_BODY_INCLUDE());

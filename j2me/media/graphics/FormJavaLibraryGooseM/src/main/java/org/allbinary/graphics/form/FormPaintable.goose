@@ -17,6 +17,7 @@
 
 // jclass FormPaintable extends Paintable
 // jfield FormPaintable form
+// jrefs FormPaintable form
 var FormPaintable__sinit: i64 = 0;
 recursive fn FormPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

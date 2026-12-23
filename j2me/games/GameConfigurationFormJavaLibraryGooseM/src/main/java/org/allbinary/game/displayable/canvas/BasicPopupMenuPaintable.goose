@@ -17,10 +17,11 @@
 
 // jclass BasicPopupMenuPaintable extends Paintable implements UpdateMyFontInterface
 // jfield BasicPopupMenuPaintable basicSetColorUtil drawStringUtil label foregroundBasicColor myFontProcessor rectangle BORDER heightOffset offset animationInterface
+// jrefs BasicPopupMenuPaintable basicSetColorUtil drawStringUtil label foregroundBasicColor myFontProcessor rectangle animationInterface
 var BasicPopupMenuPaintable__sinit: i64 = 0;
 var BasicPopupMenuPaintable__sv_NAME: i64 = 0;
 recursive fn BasicPopupMenuPaintable__sget_NAME() -> i64 { BasicPopupMenuPaintable__clinit(); return BasicPopupMenuPaintable__sv_NAME; }
-recursive fn BasicPopupMenuPaintable__sset_NAME(v: i64) -> i64 { BasicPopupMenuPaintable__clinit(); if jexc != 0 { return 0; } BasicPopupMenuPaintable__sv_NAME = v; return v; }
+recursive fn BasicPopupMenuPaintable__sset_NAME(v: i64) -> i64 { BasicPopupMenuPaintable__clinit(); if jexc != 0 { return 0; } BasicPopupMenuPaintable__sv_NAME = jr_rcSwap(BasicPopupMenuPaintable__sv_NAME, v); return v; }
 recursive fn BasicPopupMenuPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicPopupMenuPaintable__sinit == 2 { return jr_noClassDef("BasicPopupMenuPaintable"); }
@@ -33,7 +34,7 @@ recursive fn BasicPopupMenuPaintable__clinit() -> i64 {
 recursive fn BasicPopupMenuPaintable__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
-    BasicPopupMenuPaintable__sv_NAME = jr_str("MENU");
+    BasicPopupMenuPaintable__sv_NAME = jr_rcSwap(BasicPopupMenuPaintable__sv_NAME, jr_str("MENU"));
     return 0;
 }
 recursive fn BasicPopupMenuPaintable__initFields(this: i64) -> i64 {

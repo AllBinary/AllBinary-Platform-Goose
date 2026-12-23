@@ -3,10 +3,11 @@
 
 // jclass GameAdStateFactory extends Object implements GameAdStateFactoryInterface
 // jfield GameAdStateFactory gameAdStateArray gameAdState
+// jrefs GameAdStateFactory gameAdStateArray gameAdState
 var GameAdStateFactory__sinit: i64 = 0;
 var GameAdStateFactory__sv_instance: i64 = 0;
 recursive fn GameAdStateFactory__sget_instance() -> i64 { GameAdStateFactory__clinit(); return GameAdStateFactory__sv_instance; }
-recursive fn GameAdStateFactory__sset_instance(v: i64) -> i64 { GameAdStateFactory__clinit(); if jexc != 0 { return 0; } GameAdStateFactory__sv_instance = v; return v; }
+recursive fn GameAdStateFactory__sset_instance(v: i64) -> i64 { GameAdStateFactory__clinit(); if jexc != 0 { return 0; } GameAdStateFactory__sv_instance = jr_rcSwap(GameAdStateFactory__sv_instance, v); return v; }
 recursive fn GameAdStateFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameAdStateFactory__sinit == 2 { return jr_noClassDef("GameAdStateFactory"); }
@@ -19,11 +20,11 @@ recursive fn GameAdStateFactory__clinit() -> i64 {
 recursive fn GameAdStateFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GameAdStateFactory__new_0(); if jexc != 0 { return 0; } GameAdStateFactory__sv_instance = jv; }
+    if true { let jv: i64 = GameAdStateFactory__new_0(); if jexc != 0 { return 0; } GameAdStateFactory__sv_instance = jr_rcSwap(GameAdStateFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn GameAdStateFactory__initFields(this: i64) -> i64 {
-    GameAdStateFactory__uset_gameAdStateArray(this, jr_arrayOf([GameAdState__new_1(AppNameLicensingAdConfiguration__new_0())]));
+    GameAdStateFactory__uset_gameAdStateArray(this, jr_arrayOfR([GameAdState__new_1(AppNameLicensingAdConfiguration__new_0())]));
     if jexc != 0 { return 0; }
     GameAdStateFactory__uset_gameAdState(this, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0));
     if jexc != 0 { return 0; }

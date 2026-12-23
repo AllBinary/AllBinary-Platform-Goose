@@ -17,6 +17,7 @@
 
 // jclass WorkFlowHelperFactory extends TagHelperFactory
 // jfield WorkFlowHelperFactory logUtil
+// jrefs WorkFlowHelperFactory logUtil
 var WorkFlowHelperFactory__sinit: i64 = 0;
 recursive fn WorkFlowHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

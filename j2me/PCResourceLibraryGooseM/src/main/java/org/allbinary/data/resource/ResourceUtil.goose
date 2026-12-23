@@ -17,10 +17,11 @@
 
 // jclass ResourceUtil extends Object
 // jfield ResourceUtil logUtil path ext
+// jrefs ResourceUtil logUtil path ext
 var ResourceUtil__sinit: i64 = 0;
 var ResourceUtil__sv_instance: i64 = 0;
 recursive fn ResourceUtil__sget_instance() -> i64 { ResourceUtil__clinit(); return ResourceUtil__sv_instance; }
-recursive fn ResourceUtil__sset_instance(v: i64) -> i64 { ResourceUtil__clinit(); if jexc != 0 { return 0; } ResourceUtil__sv_instance = v; return v; }
+recursive fn ResourceUtil__sset_instance(v: i64) -> i64 { ResourceUtil__clinit(); if jexc != 0 { return 0; } ResourceUtil__sv_instance = jr_rcSwap(ResourceUtil__sv_instance, v); return v; }
 recursive fn ResourceUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ResourceUtil__sinit == 2 { return jr_noClassDef("ResourceUtil"); }
@@ -33,7 +34,7 @@ recursive fn ResourceUtil__clinit() -> i64 {
 recursive fn ResourceUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ResourceUtil__new_0(); if jexc != 0 { return 0; } ResourceUtil__sv_instance = jv; }
+    if true { let jv: i64 = ResourceUtil__new_0(); if jexc != 0 { return 0; } ResourceUtil__sv_instance = jr_rcSwap(ResourceUtil__sv_instance, jv); }
     return 0;
 }
 recursive fn ResourceUtil__initFields(this: i64) -> i64 {
@@ -89,7 +90,7 @@ recursive fn ResourceUtil__m_getResourceAsStream_1__pS(this: i64, p_resource: i6
             jasg(l_inputStream, jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 1));
             if jexc != 0 { return 0; }
             if jt(jb(l_inputStream == 0)) {
-                jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Unable to obtain: ")), l_resource))));
+                jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Unable to obtain: ")), l_resource))));
                 if jexc != 0 { return 0; }
             }
         }
@@ -100,10 +101,10 @@ recursive fn ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this: i64, p_reso
     if jexc != 0 { return 0; }
     var l_resource: i64 = p_resource;
     var l_startIndex: i64 = p_startIndex;
-        var l_inputStream: i64 = FileInputStream__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), ResourceUtil__uget_path(this)), l_resource), ResourceUtil__uget_ext(this))));
+        var l_inputStream: i64 = FileInputStream__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), ResourceUtil__uget_path(this)), l_resource), ResourceUtil__uget_ext(this))));
         if jexc != 0 { return 0; }
         if jt(jb(l_inputStream != 0)) {
-            var l_byteArray: i64 = jr_newArray(jm_available_0(l_inputStream));
+            var l_byteArray: i64 = jr_newArray(jm_available_0(l_inputStream)); defer jr_drop(l_byteArray);
             if jexc != 0 { return 0; }
             jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray);
             if jexc != 0 { return 0; }

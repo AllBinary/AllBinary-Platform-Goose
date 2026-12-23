@@ -19,7 +19,7 @@
 var LoggingInitInfo__sinit: i64 = 0;
 var LoggingInitInfo__sv_logConfigInfoList: i64 = 0;
 recursive fn LoggingInitInfo__sget_logConfigInfoList() -> i64 { LoggingInitInfo__clinit(); return LoggingInitInfo__sv_logConfigInfoList; }
-recursive fn LoggingInitInfo__sset_logConfigInfoList(v: i64) -> i64 { LoggingInitInfo__clinit(); if jexc != 0 { return 0; } LoggingInitInfo__sv_logConfigInfoList = v; return v; }
+recursive fn LoggingInitInfo__sset_logConfigInfoList(v: i64) -> i64 { LoggingInitInfo__clinit(); if jexc != 0 { return 0; } LoggingInitInfo__sv_logConfigInfoList = jr_rcSwap(LoggingInitInfo__sv_logConfigInfoList, v); return v; }
 var LoggingInitInfo__sv_hasRead: i64 = 0;
 recursive fn LoggingInitInfo__sget_hasRead() -> i64 { LoggingInitInfo__clinit(); return LoggingInitInfo__sv_hasRead; }
 recursive fn LoggingInitInfo__sset_hasRead(v: i64) -> i64 { LoggingInitInfo__clinit(); if jexc != 0 { return 0; } LoggingInitInfo__sv_hasRead = v; return v; }
@@ -35,7 +35,7 @@ recursive fn LoggingInitInfo__clinit() -> i64 {
 recursive fn LoggingInitInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    LoggingInitInfo__sv_logConfigInfoList = 0;
+    LoggingInitInfo__sv_logConfigInfoList = jr_rcSwap(LoggingInitInfo__sv_logConfigInfoList, 0);
     LoggingInitInfo__sv_hasRead = 0;
     return 0;
 }
@@ -125,7 +125,7 @@ recursive fn LoggingInitInfo__m_isValid_0(this: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             return 0;
         }
     return 0;
@@ -157,20 +157,20 @@ recursive fn LoggingInitInfo__s_getTypeList_0() -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67863 = true;
+            var jfirst_N67864 = true;
             loop {
-                if !jfirst_N67863 {
+                if !jfirst_N67864 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67863 = false;
+                jfirst_N67864 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_logConfigInfo: i64 = jr_aget(jgetf_objectArray(LoggingInitInfo__sget_logConfigInfoList()), l_index);
             if jexc != 0 { break; }
             var l_logTypeVector: i64 = jm_getTypeVector_0(l_logConfigInfo);
             if jexc != 0 { break; }
-            let jcond_N68024: i64 = jm_isEnabled_0(l_logConfigInfo);
+            let jcond_N68025: i64 = jm_isEnabled_0(l_logConfigInfo);
             if jexc != 0 { break; }
-            if jt(jcond_N68024) {
+            if jt(jcond_N68025) {
                 jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector);
                 if jexc != 0 { break; }
             }
@@ -193,7 +193,7 @@ recursive fn LoggingInitInfo__m_toString_0(this: i64) -> i64 {
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
+            jexc = 0; defer jr_freeCaught(l_e, true);
             return jr_str("Error");
         }
     return 0;

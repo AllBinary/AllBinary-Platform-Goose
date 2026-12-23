@@ -17,10 +17,11 @@
 
 // jclass LayerInterfaceFactory extends Object
 // jfield LayerInterfaceFactory logUtil list HASHTABLE_LABEL
+// jrefs LayerInterfaceFactory logUtil list HASHTABLE_LABEL
 var LayerInterfaceFactory__sinit: i64 = 0;
 var LayerInterfaceFactory__sv_SINGLETON: i64 = 0;
 recursive fn LayerInterfaceFactory__sget_SINGLETON() -> i64 { LayerInterfaceFactory__clinit(); return LayerInterfaceFactory__sv_SINGLETON; }
-recursive fn LayerInterfaceFactory__sset_SINGLETON(v: i64) -> i64 { LayerInterfaceFactory__clinit(); if jexc != 0 { return 0; } LayerInterfaceFactory__sv_SINGLETON = v; return v; }
+recursive fn LayerInterfaceFactory__sset_SINGLETON(v: i64) -> i64 { LayerInterfaceFactory__clinit(); if jexc != 0 { return 0; } LayerInterfaceFactory__sv_SINGLETON = jr_rcSwap(LayerInterfaceFactory__sv_SINGLETON, v); return v; }
 recursive fn LayerInterfaceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if LayerInterfaceFactory__sinit == 2 { return jr_noClassDef("LayerInterfaceFactory"); }
@@ -33,7 +34,7 @@ recursive fn LayerInterfaceFactory__clinit() -> i64 {
 recursive fn LayerInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = LayerInterfaceFactory__new_0(); if jexc != 0 { return 0; } LayerInterfaceFactory__sv_SINGLETON = jv; }
+    if true { let jv: i64 = LayerInterfaceFactory__new_0(); if jexc != 0 { return 0; } LayerInterfaceFactory__sv_SINGLETON = jr_rcSwap(LayerInterfaceFactory__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn LayerInterfaceFactory__initFields(this: i64) -> i64 {
@@ -78,7 +79,7 @@ recursive fn LayerInterfaceFactory__m_getNexInstance_4__pOIII(this: i64, p_hasht
     var l_z: i64 = p_z;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(LayerInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_GET_INSTANCE(l_commonStrings));
+        jm_putF_3__hSOS(LayerInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), LayerInterfaceFactory__uget_HASHTABLE_LABEL(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_GET_INSTANCE(l_commonStrings));
         if jexc != 0 { return 0; }
         var l_typeInteger: i64 = jm_get_1__hO(l_hashtable, Layer__sget_ID());
         if jexc != 0 { return 0; }

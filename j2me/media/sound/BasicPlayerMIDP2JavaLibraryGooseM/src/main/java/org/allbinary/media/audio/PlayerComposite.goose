@@ -17,6 +17,7 @@
 
 // jclass PlayerComposite extends Object implements Controllable Player
 // jfield PlayerComposite logUtil commonStrings player timeElapsedHelper gameTickTimeDelayHelper
+// jrefs PlayerComposite logUtil commonStrings player timeElapsedHelper gameTickTimeDelayHelper
 var PlayerComposite__sinit: i64 = 0;
 recursive fn PlayerComposite__clinit() -> i64 {
     if jexc != 0 { return 0; }

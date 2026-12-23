@@ -17,6 +17,7 @@
 
 // jclass SelectionHudPaintable extends InitUpdatePaintable implements UpdateMyFontInterface
 // jfield SelectionHudPaintable y primitiveLongUtil updateMyFontProcessor myFontProcessor x textX imageX basicColor color width height name animationInterface backgroundColor
+// jrefs SelectionHudPaintable primitiveLongUtil updateMyFontProcessor myFontProcessor basicColor name animationInterface
 var SelectionHudPaintable__sinit: i64 = 0;
 recursive fn SelectionHudPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -85,17 +86,17 @@ recursive fn SelectionHudPaintable__m_update_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_commonButtons: i64 = CommonButtons__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_touchButtonLocationHelper: i64 = TouchButtonLocationHelper__new_0();
+        var l_touchButtonLocationHelper: i64 = TouchButtonLocationHelper__new_0(); var jown_touchButtonLocationHelper: bool = true; defer jr_freeIf(l_touchButtonLocationHelper, jown_touchButtonLocationHelper);
         if jexc != 0 { return 0; }
         var l_displayInfoSingleton: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
-        SelectionHudPaintable__uset_x(this, ji(jgetf_STANDARD_BUTTON_SIZE(l_commonButtons) + jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper)));
+        jown_touchButtonLocationHelper = false; SelectionHudPaintable__uset_x(this, ji(jgetf_STANDARD_BUTTON_SIZE(l_commonButtons) + jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper)));
         if jexc != 0 { return 0; }
         SelectionHudPaintable__uset_textX(this, ji(jm_getX_0(this) + 4));
         if jexc != 0 { return 0; }
         SelectionHudPaintable__uset_width(this, ji(jm_getLastWidth_0(l_displayInfoSingleton) - ji(jm_getX_0(this) * 2)));
         if jexc != 0 { return 0; }
-        SelectionHudPaintable__uset_imageX(this, ji(ji(jm_getWidth_0(this) + jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper)) - 10));
+        jown_touchButtonLocationHelper = false; SelectionHudPaintable__uset_imageX(this, ji(ji(jm_getWidth_0(this) + jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper)) - 10));
         if jexc != 0 { return 0; }
         SelectionHudPaintable__uset_myFontProcessor(this, SelectionHudPaintable__uget_updateMyFontProcessor(this));
     return 0;

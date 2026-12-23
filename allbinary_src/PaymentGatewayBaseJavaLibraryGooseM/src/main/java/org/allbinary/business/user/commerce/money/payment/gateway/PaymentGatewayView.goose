@@ -17,6 +17,7 @@
 
 // jclass PaymentGatewayView extends Object implements DomNodeInterface
 // jfield PaymentGatewayView logUtil commonStrings paymentGatewayInterface
+// jrefs PaymentGatewayView logUtil commonStrings paymentGatewayInterface
 var PaymentGatewayView__sinit: i64 = 0;
 recursive fn PaymentGatewayView__clinit() -> i64 {
     if jexc != 0 { return 0; }

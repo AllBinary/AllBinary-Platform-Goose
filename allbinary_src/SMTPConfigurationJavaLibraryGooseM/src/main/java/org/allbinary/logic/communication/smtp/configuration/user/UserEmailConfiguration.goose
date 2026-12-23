@@ -17,6 +17,7 @@
 
 // jclass UserEmailConfiguration extends Object implements UserEmailConfigurationInterface
 // jfield UserEmailConfiguration logUtil commonStrings userEmailEventsConfigurationInterface
+// jrefs UserEmailConfiguration logUtil commonStrings userEmailEventsConfigurationInterface
 var UserEmailConfiguration__sinit: i64 = 0;
 recursive fn UserEmailConfiguration__clinit() -> i64 {
     if jexc != 0 { return 0; }

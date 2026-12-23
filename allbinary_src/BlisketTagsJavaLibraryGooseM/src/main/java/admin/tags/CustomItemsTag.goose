@@ -40,9 +40,9 @@ recursive fn CustomItemsTag__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     CustomItemsTag__initFields(this);
     if jexc != 0 { return 0; }
-        jm_setTagHelperFactory_1__hO(this, CustomItemsHelperFactory__new_0());
+        jm_setTagHelperFactory_1__hO(this, jr_dropArg(CustomItemsHelperFactory__new_0()));
         if jexc != 0 { return 0; }
-        jm_setTagRequestHelperFactory_1__hO(this, CustomItemsRequestHelperFactory__new_0());
+        jm_setTagRequestHelperFactory_1__hO(this, jr_dropArg(CustomItemsRequestHelperFactory__new_0()));
         if jexc != 0 { return 0; }
     return 0;
 }

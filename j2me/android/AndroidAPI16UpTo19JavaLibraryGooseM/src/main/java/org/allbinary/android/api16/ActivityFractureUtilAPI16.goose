@@ -19,7 +19,7 @@
 var ActivityFractureUtilAPI16__sinit: i64 = 0;
 var ActivityFractureUtilAPI16__sv_instance16: i64 = 0;
 recursive fn ActivityFractureUtilAPI16__sget_instance16() -> i64 { ActivityFractureUtilAPI16__clinit(); return ActivityFractureUtilAPI16__sv_instance16; }
-recursive fn ActivityFractureUtilAPI16__sset_instance16(v: i64) -> i64 { ActivityFractureUtilAPI16__clinit(); if jexc != 0 { return 0; } ActivityFractureUtilAPI16__sv_instance16 = v; return v; }
+recursive fn ActivityFractureUtilAPI16__sset_instance16(v: i64) -> i64 { ActivityFractureUtilAPI16__clinit(); if jexc != 0 { return 0; } ActivityFractureUtilAPI16__sv_instance16 = jr_rcSwap(ActivityFractureUtilAPI16__sv_instance16, v); return v; }
 recursive fn ActivityFractureUtilAPI16__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ActivityFractureUtilAPI16__sinit == 2 { return jr_noClassDef("ActivityFractureUtilAPI16"); }
@@ -32,7 +32,7 @@ recursive fn ActivityFractureUtilAPI16__clinit() -> i64 {
 recursive fn ActivityFractureUtilAPI16__clinitBody() -> i64 {
     ActivityFractureUtilAPI5__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ActivityFractureUtilAPI16__new_0(); if jexc != 0 { return 0; } ActivityFractureUtilAPI16__sv_instance16 = jv; }
+    if true { let jv: i64 = ActivityFractureUtilAPI16__new_0(); if jexc != 0 { return 0; } ActivityFractureUtilAPI16__sv_instance16 = jr_rcSwap(ActivityFractureUtilAPI16__sv_instance16, jv); }
     return 0;
 }
 recursive fn ActivityFractureUtilAPI16__initFields(this: i64) -> i64 {

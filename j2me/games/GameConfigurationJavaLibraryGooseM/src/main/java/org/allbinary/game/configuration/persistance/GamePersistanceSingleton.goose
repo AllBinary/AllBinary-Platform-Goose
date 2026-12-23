@@ -19,7 +19,7 @@
 var GamePersistanceSingleton__sinit: i64 = 0;
 var GamePersistanceSingleton__sv_GAME_PERSISTANCE: i64 = 0;
 recursive fn GamePersistanceSingleton__sget_GAME_PERSISTANCE() -> i64 { GamePersistanceSingleton__clinit(); return GamePersistanceSingleton__sv_GAME_PERSISTANCE; }
-recursive fn GamePersistanceSingleton__sset_GAME_PERSISTANCE(v: i64) -> i64 { GamePersistanceSingleton__clinit(); if jexc != 0 { return 0; } GamePersistanceSingleton__sv_GAME_PERSISTANCE = v; return v; }
+recursive fn GamePersistanceSingleton__sset_GAME_PERSISTANCE(v: i64) -> i64 { GamePersistanceSingleton__clinit(); if jexc != 0 { return 0; } GamePersistanceSingleton__sv_GAME_PERSISTANCE = jr_rcSwap(GamePersistanceSingleton__sv_GAME_PERSISTANCE, v); return v; }
 recursive fn GamePersistanceSingleton__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GamePersistanceSingleton__sinit == 2 { return jr_noClassDef("GamePersistanceSingleton"); }
@@ -32,7 +32,7 @@ recursive fn GamePersistanceSingleton__clinit() -> i64 {
 recursive fn GamePersistanceSingleton__clinitBody() -> i64 {
     KeyValuePersistance__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GamePersistanceSingleton__new_0(); if jexc != 0 { return 0; } GamePersistanceSingleton__sv_GAME_PERSISTANCE = jv; }
+    if true { let jv: i64 = GamePersistanceSingleton__new_0(); if jexc != 0 { return 0; } GamePersistanceSingleton__sv_GAME_PERSISTANCE = jr_rcSwap(GamePersistanceSingleton__sv_GAME_PERSISTANCE, jv); }
     return 0;
 }
 recursive fn GamePersistanceSingleton__initFields(this: i64) -> i64 {

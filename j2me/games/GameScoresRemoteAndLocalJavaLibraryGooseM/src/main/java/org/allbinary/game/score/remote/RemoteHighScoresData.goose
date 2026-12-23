@@ -17,10 +17,11 @@
 
 // jclass RemoteHighScoresData extends Object
 // jfield RemoteHighScoresData HIGH_SCORES CUSTOMER_USER_NAME DISPLAY_NAME SCORE GAME_INFO GAME_CONFIGURATION
+// jrefs RemoteHighScoresData HIGH_SCORES CUSTOMER_USER_NAME DISPLAY_NAME SCORE GAME_INFO GAME_CONFIGURATION
 var RemoteHighScoresData__sinit: i64 = 0;
 var RemoteHighScoresData__sv_SINGLETON: i64 = 0;
 recursive fn RemoteHighScoresData__sget_SINGLETON() -> i64 { RemoteHighScoresData__clinit(); return RemoteHighScoresData__sv_SINGLETON; }
-recursive fn RemoteHighScoresData__sset_SINGLETON(v: i64) -> i64 { RemoteHighScoresData__clinit(); if jexc != 0 { return 0; } RemoteHighScoresData__sv_SINGLETON = v; return v; }
+recursive fn RemoteHighScoresData__sset_SINGLETON(v: i64) -> i64 { RemoteHighScoresData__clinit(); if jexc != 0 { return 0; } RemoteHighScoresData__sv_SINGLETON = jr_rcSwap(RemoteHighScoresData__sv_SINGLETON, v); return v; }
 recursive fn RemoteHighScoresData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if RemoteHighScoresData__sinit == 2 { return jr_noClassDef("RemoteHighScoresData"); }
@@ -33,7 +34,7 @@ recursive fn RemoteHighScoresData__clinit() -> i64 {
 recursive fn RemoteHighScoresData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = RemoteHighScoresData__new_0(); if jexc != 0 { return 0; } RemoteHighScoresData__sv_SINGLETON = jv; }
+    if true { let jv: i64 = RemoteHighScoresData__new_0(); if jexc != 0 { return 0; } RemoteHighScoresData__sv_SINGLETON = jr_rcSwap(RemoteHighScoresData__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn RemoteHighScoresData__initFields(this: i64) -> i64 {

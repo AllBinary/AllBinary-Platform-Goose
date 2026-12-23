@@ -17,6 +17,7 @@
 
 // jclass PaymentTransactionKeys extends Object
 // jfield PaymentTransactionKeys key
+// jrefs PaymentTransactionKeys key
 var PaymentTransactionKeys__sinit: i64 = 0;
 recursive fn PaymentTransactionKeys__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -53,6 +54,7 @@ recursive fn PaymentTransactionKeys__new_1(p_value: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
+// jnothis PaymentTransactionKeys__m_toString_0
 recursive fn PaymentTransactionKeys__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return PaymentTransactionKeys__uget_key(this);

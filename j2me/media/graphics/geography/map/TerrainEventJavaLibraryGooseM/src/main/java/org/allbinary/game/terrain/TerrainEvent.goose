@@ -17,6 +17,7 @@
 
 // jclass TerrainEvent extends AllBinaryEventObject
 // jfield TerrainEvent basicTerrainInfo
+// jrefs TerrainEvent basicTerrainInfo
 var TerrainEvent__sinit: i64 = 0;
 recursive fn TerrainEvent__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -56,6 +57,7 @@ recursive fn TerrainEvent__new_1(p_basicTerrainInfo: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
+// jnothis TerrainEvent__m_toString_0
 recursive fn TerrainEvent__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();

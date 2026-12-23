@@ -17,10 +17,11 @@
 
 // jclass InputAutomationJFrame extends JFrame implements InputAutomationConfigurationModuleChangeListener InputAutomationRobotChangeListener HelpSetListener
 // jfield InputAutomationJFrame logUtil commonStrings inputAutomationModuleConfigurations inputAutomationModuleFactory inputAutomationModuleInterface runnableInterface thread helpSet uri aboutJMenuItem automationModuleConfigurationJPanel gameRobotJTabbedPane helpJMenuItem inputAutomationModuleJList inputAutomationModuleJPanel jScrollPane1 mainJMenuBar modulesJMenuItem noModuleSelectedJDialog noModuleSelectedJLabel optionsJMenu processingJMenu startJMenuItem stopJMenuItem stopOnFocusJCheckBoxMenuItem subscriptionJMenuItem toolsJMenu updatesJMenuItem
+// jrefs InputAutomationJFrame logUtil commonStrings inputAutomationModuleConfigurations inputAutomationModuleFactory inputAutomationModuleInterface runnableInterface thread helpSet uri aboutJMenuItem automationModuleConfigurationJPanel gameRobotJTabbedPane helpJMenuItem inputAutomationModuleJList inputAutomationModuleJPanel jScrollPane1 mainJMenuBar modulesJMenuItem noModuleSelectedJDialog noModuleSelectedJLabel optionsJMenu processingJMenu startJMenuItem stopJMenuItem stopOnFocusJCheckBoxMenuItem subscriptionJMenuItem toolsJMenu updatesJMenuItem
 var InputAutomationJFrame__sinit: i64 = 0;
 var InputAutomationJFrame__sv_INPUTAUTOMATION_JFRAME: i64 = 0;
 recursive fn InputAutomationJFrame__sget_INPUTAUTOMATION_JFRAME() -> i64 { InputAutomationJFrame__clinit(); return InputAutomationJFrame__sv_INPUTAUTOMATION_JFRAME; }
-recursive fn InputAutomationJFrame__sset_INPUTAUTOMATION_JFRAME(v: i64) -> i64 { InputAutomationJFrame__clinit(); if jexc != 0 { return 0; } InputAutomationJFrame__sv_INPUTAUTOMATION_JFRAME = v; return v; }
+recursive fn InputAutomationJFrame__sset_INPUTAUTOMATION_JFRAME(v: i64) -> i64 { InputAutomationJFrame__clinit(); if jexc != 0 { return 0; } InputAutomationJFrame__sv_INPUTAUTOMATION_JFRAME = jr_rcSwap(InputAutomationJFrame__sv_INPUTAUTOMATION_JFRAME, v); return v; }
 recursive fn InputAutomationJFrame__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InputAutomationJFrame__sinit == 2 { return jr_noClassDef("InputAutomationJFrame"); }
@@ -56,7 +57,7 @@ recursive fn InputAutomationJFrame__init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_url: i64 = jm_getResource_1__hS(jr_classNameOf(this), jr_str("/help/Help.hs"));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_concat(jr_str("URL: "), jr_strOf(l_url)), this, jgetf_CONSTRUCTOR(InputAutomationJFrame__uget_commonStrings(this)));
+        jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "URL: "), l_url))), this, jgetf_CONSTRUCTOR(InputAutomationJFrame__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         InputAutomationJFrame__uset_helpSet(this, jm_getHelpSet_1__hO__xURL(JavaHelpUtil__s_getInstance_0(), l_url));
         if jexc != 0 { return 0; }
@@ -336,7 +337,7 @@ recursive fn InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO(this
     if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         loop {
-            jm_start_0(DesktopBundle__new_0());
+            jm_start_0(jr_dropArg(DesktopBundle__new_0()));
             if jexc != 0 { break; }
             break;
         }
@@ -376,9 +377,9 @@ recursive fn InputAutomationJFrame__m_formWindowLostFocus_1__pO(this: i64, p_evt
 recursive fn InputAutomationJFrame__m_formWindowGainedFocus_1__pO(this: i64, p_evt: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-        let jcond_N89546: i64 = jm_isSelected_0(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this));
+        let jcond_N89548: i64 = jm_isSelected_0(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N89546) {
+        if jt(jcond_N89548) {
             jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_str("Stopping"), this, jr_str("focusGained"));
             if jexc != 0 { return 0; }
             if jt(jb(InputAutomationJFrame__uget_runnableInterface(this) != 0)) {
@@ -417,7 +418,7 @@ recursive fn InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__
                 if jexc != 0 { break; }
                 jm_setEnabledAt_2__hIZ(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), 1, 1);
                 if jexc != 0 { break; }
-                jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_concat(jr_concat(jr_str("Setting Module: "), l_gameAutomationRobotModuleNameString), jr_str(" and Configuration JPanel")), this, jr_str("gameAutomationRobotModuleJListValueChanged"));
+                jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Setting Module: "), l_gameAutomationRobotModuleNameString), " and Configuration JPanel"))), this, jr_str("gameAutomationRobotModuleJListValueChanged"));
                 if jexc != 0 { break; }
             } else {
                 jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_str("Module name was null"), this, jr_str("gameAutomationRobotModuleJListValueChanged"));
@@ -512,13 +513,13 @@ recursive fn InputAutomationJFrame__s_create_1__pO(p_inputAutomationBundleActiva
     var l_inputAutomationBundleActivatorListenerInterface: i64 = p_inputAutomationBundleActivatorListenerInterface;
         LogConfigTypeFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_appUrlGlobals: i64 = AppUrlGlobals__new_0();
+        var l_appUrlGlobals: i64 = AppUrlGlobals__new_0(); var jown_appUrlGlobals: bool = true; defer jr_freeIf(l_appUrlGlobals, jown_appUrlGlobals);
         if jexc != 0 { return 0; }
-        jm_setWebappPath_1__hS(l_appUrlGlobals, jr_str("G:/mnt/bc/mydev/work_automation/automation/run/"));
+        jown_appUrlGlobals = false; jm_setWebappPath_1__hS(l_appUrlGlobals, jr_str("G:/mnt/bc/mydev/work_automation/automation/run/"));
         if jexc != 0 { return 0; }
-        URLGLOBALS__s_init_1__hO(l_appUrlGlobals);
+        jown_appUrlGlobals = false; URLGLOBALS__s_init_1__hO(l_appUrlGlobals);
         if jexc != 0 { return 0; }
-        WebappClassLoaderInfo__s_setLoader_1__hO(jm_getClassLoader_0(jr_classNameOf(l_appUrlGlobals)));
+        jown_appUrlGlobals = false; WebappClassLoaderInfo__s_setLoader_1__hO(jm_getClassLoader_0(jr_classNameOf(l_appUrlGlobals)));
         if jexc != 0 { return 0; }
         EventQueue__s_invokeLater_1__hO(InputAutomationJFrame_13__new_2(0, l_inputAutomationBundleActivatorListenerInterface));
         if jexc != 0 { return 0; }
@@ -617,7 +618,7 @@ recursive fn InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationConfigurat
                 if jexc != 0 { break; }
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { break; }
-                jm_putF_3__hSOS(l_logUtil, jr_concat(jr_str("inputAutomationModuleConfigurationList: "), jr_strOf(l_inputAutomationModuleConfigurationList)), this, jgetf_INIT(l_commonStrings));
+                jm_putF_3__hSOS(l_logUtil, jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "inputAutomationModuleConfigurationList: "), l_inputAutomationModuleConfigurationList))), this, jgetf_INIT(l_commonStrings));
                 if jexc != 0 { break; }
                 jthrow(Exception__new_0());
                 if jexc != 0 { break; }
@@ -642,6 +643,7 @@ recursive fn InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationConfigurat
 
 // jclass InputAutomationJFrame_1 extends WindowFocusListener
 // jfield InputAutomationJFrame_1 jouter
+// jrefs InputAutomationJFrame_1 jouter
 // jouter InputAutomationJFrame_1 InputAutomationJFrame
 fn InputAutomationJFrame_1__clinit() -> i64 { return 0; }
 recursive fn InputAutomationJFrame_1__initFields(this: i64) -> i64 {
@@ -674,6 +676,7 @@ recursive fn InputAutomationJFrame_1__m_windowLostFocus_1__pO(this: i64, p_evt: 
 
 // jclass InputAutomationJFrame_2 extends FocusAdapter
 // jfield InputAutomationJFrame_2 jouter
+// jrefs InputAutomationJFrame_2 jouter
 // jouter InputAutomationJFrame_2 InputAutomationJFrame
 fn InputAutomationJFrame_2__clinit() -> i64 { return 0; }
 recursive fn InputAutomationJFrame_2__initFields(this: i64) -> i64 {
@@ -706,6 +709,7 @@ recursive fn InputAutomationJFrame_2__m_focusLost_1__pO(this: i64, p_evt: i64) -
 
 // jclass InputAutomationJFrame_3 extends ListSelectionListener
 // jfield InputAutomationJFrame_3 jouter
+// jrefs InputAutomationJFrame_3 jouter
 // jouter InputAutomationJFrame_3 InputAutomationJFrame
 fn InputAutomationJFrame_3__clinit() -> i64 { return 0; }
 recursive fn InputAutomationJFrame_3__initFields(this: i64) -> i64 {
@@ -731,6 +735,7 @@ recursive fn InputAutomationJFrame_3__m_valueChanged_1__pO(this: i64, p_evt: i64
 
 // jclass InputAutomationJFrame_4 extends ActionListener
 // jfield InputAutomationJFrame_4 jouter
+// jrefs InputAutomationJFrame_4 jouter
 // jouter InputAutomationJFrame_4 InputAutomationJFrame
 fn InputAutomationJFrame_4__clinit() -> i64 { return 0; }
 recursive fn InputAutomationJFrame_4__initFields(this: i64) -> i64 {
@@ -756,6 +761,7 @@ recursive fn InputAutomationJFrame_4__m_actionPerformed_1__pO(this: i64, p_evt: 
 
 // jclass InputAutomationJFrame_5 extends ActionListener
 // jfield InputAutomationJFrame_5 jouter
+// jrefs InputAutomationJFrame_5 jouter
 // jouter InputAutomationJFrame_5 InputAutomationJFrame
 fn InputAutomationJFrame_5__clinit() -> i64 { return 0; }
 recursive fn InputAutomationJFrame_5__initFields(this: i64) -> i64 {
@@ -781,6 +787,7 @@ recursive fn InputAutomationJFrame_5__m_actionPerformed_1__pO(this: i64, p_evt: 
 
 // jclass InputAutomationJFrame_6 extends ActionListener
 // jfield InputAutomationJFrame_6 jouter
+// jrefs InputAutomationJFrame_6 jouter
 // jouter InputAutomationJFrame_6 InputAutomationJFrame
 fn InputAutomationJFrame_6__clinit() -> i64 { return 0; }
 recursive fn InputAutomationJFrame_6__initFields(this: i64) -> i64 {
@@ -806,6 +813,7 @@ recursive fn InputAutomationJFrame_6__m_actionPerformed_1__pO(this: i64, p_evt: 
 
 // jclass InputAutomationJFrame_7 extends ActionListener
 // jfield InputAutomationJFrame_7 jouter
+// jrefs InputAutomationJFrame_7 jouter
 // jouter InputAutomationJFrame_7 InputAutomationJFrame
 fn InputAutomationJFrame_7__clinit() -> i64 { return 0; }
 recursive fn InputAutomationJFrame_7__initFields(this: i64) -> i64 {
@@ -831,6 +839,7 @@ recursive fn InputAutomationJFrame_7__m_actionPerformed_1__pO(this: i64, p_evt: 
 
 // jclass InputAutomationJFrame_8 extends ActionListener
 // jfield InputAutomationJFrame_8 jouter
+// jrefs InputAutomationJFrame_8 jouter
 // jouter InputAutomationJFrame_8 InputAutomationJFrame
 fn InputAutomationJFrame_8__clinit() -> i64 { return 0; }
 recursive fn InputAutomationJFrame_8__initFields(this: i64) -> i64 {
@@ -856,6 +865,7 @@ recursive fn InputAutomationJFrame_8__m_actionPerformed_1__pO(this: i64, p_evt: 
 
 // jclass InputAutomationJFrame_9 extends ActionListener
 // jfield InputAutomationJFrame_9 jouter
+// jrefs InputAutomationJFrame_9 jouter
 // jouter InputAutomationJFrame_9 InputAutomationJFrame
 fn InputAutomationJFrame_9__clinit() -> i64 { return 0; }
 recursive fn InputAutomationJFrame_9__initFields(this: i64) -> i64 {
@@ -881,6 +891,7 @@ recursive fn InputAutomationJFrame_9__m_actionPerformed_1__pO(this: i64, p_evt: 
 
 // jclass InputAutomationJFrame_10 extends ActionListener
 // jfield InputAutomationJFrame_10 jouter
+// jrefs InputAutomationJFrame_10 jouter
 // jouter InputAutomationJFrame_10 InputAutomationJFrame
 fn InputAutomationJFrame_10__clinit() -> i64 { return 0; }
 recursive fn InputAutomationJFrame_10__initFields(this: i64) -> i64 {
@@ -906,6 +917,7 @@ recursive fn InputAutomationJFrame_10__m_actionPerformed_1__pO(this: i64, p_evt:
 
 // jclass InputAutomationJFrame_11 extends ActionListener
 // jfield InputAutomationJFrame_11 jouter
+// jrefs InputAutomationJFrame_11 jouter
 // jouter InputAutomationJFrame_11 InputAutomationJFrame
 fn InputAutomationJFrame_11__clinit() -> i64 { return 0; }
 recursive fn InputAutomationJFrame_11__initFields(this: i64) -> i64 {
@@ -931,6 +943,7 @@ recursive fn InputAutomationJFrame_11__m_actionPerformed_1__pO(this: i64, p_evt:
 
 // jclass InputAutomationJFrame_12 extends ActionListener
 // jfield InputAutomationJFrame_12 jouter
+// jrefs InputAutomationJFrame_12 jouter
 // jouter InputAutomationJFrame_12 InputAutomationJFrame
 fn InputAutomationJFrame_12__clinit() -> i64 { return 0; }
 recursive fn InputAutomationJFrame_12__initFields(this: i64) -> i64 {
@@ -956,6 +969,7 @@ recursive fn InputAutomationJFrame_12__m_actionPerformed_1__pO(this: i64, p_evt:
 
 // jclass InputAutomationJFrame_13 extends ARunnable
 // jfield InputAutomationJFrame_13 jouter c_inputAutomationBundleActivatorListenerInterface
+// jrefs InputAutomationJFrame_13 jouter
 // jouter InputAutomationJFrame_13 InputAutomationJFrame
 fn InputAutomationJFrame_13__clinit() -> i64 { return 0; }
 recursive fn InputAutomationJFrame_13__initFields(this: i64) -> i64 {

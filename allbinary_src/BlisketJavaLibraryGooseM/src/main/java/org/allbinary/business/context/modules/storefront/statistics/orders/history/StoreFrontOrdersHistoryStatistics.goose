@@ -17,6 +17,7 @@
 
 // jclass StoreFrontOrdersHistoryStatistics extends Object implements StoreFrontOrdersHistoryStatisticsInterface
 // jfield StoreFrontOrdersHistoryStatistics numberOfOrdersLong subTotalMoney shippingCostMoney taxesMoney totalMoney
+// jrefs StoreFrontOrdersHistoryStatistics numberOfOrdersLong subTotalMoney shippingCostMoney taxesMoney totalMoney
 var StoreFrontOrdersHistoryStatistics__sinit: i64 = 0;
 recursive fn StoreFrontOrdersHistoryStatistics__clinit() -> i64 {
     if jexc != 0 { return 0; }

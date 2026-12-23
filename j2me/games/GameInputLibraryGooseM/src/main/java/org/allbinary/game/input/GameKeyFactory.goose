@@ -17,10 +17,11 @@
 
 // jclass GameKeyFactory extends Object
 // jfield GameKeyFactory NONE UP DOWN LEFT RIGHT KEY_POUND KEY_STAR KEY_NUM0 KEY_NUM1 KEY_NUM2 KEY_NUM3 KEY_NUM4 KEY_NUM5 KEY_NUM6 KEY_NUM7 KEY_NUM8 KEY_NUM9 GAME_A GAME_B GAME_C GAME_D FIRE LEVEL_DOWN LEVEL_UP
+// jrefs GameKeyFactory NONE UP DOWN LEFT RIGHT KEY_POUND KEY_STAR KEY_NUM0 KEY_NUM1 KEY_NUM2 KEY_NUM3 KEY_NUM4 KEY_NUM5 KEY_NUM6 KEY_NUM7 KEY_NUM8 KEY_NUM9 GAME_A GAME_B GAME_C GAME_D FIRE LEVEL_DOWN LEVEL_UP
 var GameKeyFactory__sinit: i64 = 0;
 var GameKeyFactory__sv_instance: i64 = 0;
 recursive fn GameKeyFactory__sget_instance() -> i64 { GameKeyFactory__clinit(); return GameKeyFactory__sv_instance; }
-recursive fn GameKeyFactory__sset_instance(v: i64) -> i64 { GameKeyFactory__clinit(); if jexc != 0 { return 0; } GameKeyFactory__sv_instance = v; return v; }
+recursive fn GameKeyFactory__sset_instance(v: i64) -> i64 { GameKeyFactory__clinit(); if jexc != 0 { return 0; } GameKeyFactory__sv_instance = jr_rcSwap(GameKeyFactory__sv_instance, v); return v; }
 recursive fn GameKeyFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameKeyFactory__sinit == 2 { return jr_noClassDef("GameKeyFactory"); }
@@ -33,7 +34,7 @@ recursive fn GameKeyFactory__clinit() -> i64 {
 recursive fn GameKeyFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameKeyFactory__sv_instance = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameKeyFactory__sv_instance = jr_rcSwap(GameKeyFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn GameKeyFactory__initFields(this: i64) -> i64 {

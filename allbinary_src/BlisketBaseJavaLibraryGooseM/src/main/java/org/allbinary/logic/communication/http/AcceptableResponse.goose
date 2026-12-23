@@ -17,6 +17,7 @@
 
 // jclass AcceptableResponse extends Object
 // jfield AcceptableResponse logUtil commonStrings
+// jrefs AcceptableResponse logUtil commonStrings
 var AcceptableResponse__sinit: i64 = 0;
 recursive fn AcceptableResponse__clinit() -> i64 {
     if jexc != 0 { return 0; }

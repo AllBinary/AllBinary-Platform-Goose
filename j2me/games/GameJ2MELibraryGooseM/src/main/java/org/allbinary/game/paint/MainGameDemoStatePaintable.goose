@@ -17,6 +17,7 @@
 
 // jclass MainGameDemoStatePaintable extends Paintable
 // jfield MainGameDemoStatePaintable ownershipPaintableInterface menuPaintableInterface
+// jrefs MainGameDemoStatePaintable ownershipPaintableInterface menuPaintableInterface
 var MainGameDemoStatePaintable__sinit: i64 = 0;
 recursive fn MainGameDemoStatePaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

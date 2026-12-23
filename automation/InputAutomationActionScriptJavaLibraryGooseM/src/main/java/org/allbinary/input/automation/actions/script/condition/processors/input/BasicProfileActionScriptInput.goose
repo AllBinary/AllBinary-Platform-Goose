@@ -17,6 +17,7 @@
 
 // jclass BasicProfileActionScriptInput extends BasicProfileActionScriptProcessor implements ProfileActionScriptInputInterface
 // jfield BasicProfileActionScriptInput logUtil inputRobotInterface time
+// jrefs BasicProfileActionScriptInput logUtil inputRobotInterface
 var BasicProfileActionScriptInput__sinit: i64 = 0;
 recursive fn BasicProfileActionScriptInput__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -45,7 +46,7 @@ recursive fn BasicProfileActionScriptInput__init_2(this: i64, p_label: i64, p_no
         if jexc != 0 { return 0; }
         BasicProfileActionScriptInput__initFields(this);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(BasicProfileActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(BasicProfileActionScriptInput__uget_commonStrings(this)), l_label), this, jgetf_CONSTRUCTOR(BasicProfileActionScriptInput__uget_commonStrings(this)));
+        jm_putF_3__hSOS(BasicProfileActionScriptInput__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), jgetf_START(BasicProfileActionScriptInput__uget_commonStrings(this))), l_label)), this, jgetf_CONSTRUCTOR(BasicProfileActionScriptInput__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         var l_actionNode: i64 = DomSearchHelper__s_getNode_2__hSO(GenericProfileActionScriptInputData__sget_TYPE(), jm_getChildNodes_0(l_node));
         if jexc != 0 { return 0; }
@@ -81,7 +82,7 @@ recursive fn BasicProfileActionScriptInput__init_1(this: i64, p_label: i64) -> i
         if jexc != 0 { return 0; }
         BasicProfileActionScriptInput__initFields(this);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(BasicProfileActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(BasicProfileActionScriptInput__uget_commonStrings(this)), l_label), this, jgetf_CONSTRUCTOR(BasicProfileActionScriptInput__uget_commonStrings(this)));
+        jm_putF_3__hSOS(BasicProfileActionScriptInput__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), jgetf_START(BasicProfileActionScriptInput__uget_commonStrings(this))), l_label)), this, jgetf_CONSTRUCTOR(BasicProfileActionScriptInput__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         var l_inputRobotFactory: i64 = InputRobotFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -124,7 +125,7 @@ recursive fn BasicProfileActionScriptInput__m_BasicProfileActionScriptInput_toHa
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, GenericProfileActionScriptInputData__sget_DELAY(), jr_strOfLong(jm_getTime_0(this)));
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(BasicProfileActionScriptInput__uget_logUtil(this), jr_concat(jr_str("HashMap: "), jm_toString_0(l_hashMap)), this, jr_str("toHashMap()"));
+        jm_putF_3__hSOS(BasicProfileActionScriptInput__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "HashMap: "), jm_toString_0(l_hashMap)))), this, jr_str("toHashMap()"));
         if jexc != 0 { return 0; }
         return l_hashMap;
     return 0;
@@ -156,9 +157,9 @@ recursive fn BasicProfileActionScriptInput__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str(" Input Type: "));
         if jexc != 0 { return 0; }
-        let jcond_N74423: i64 = jb(jm_getInputRobotInterface_0(this) != 0);
+        let jcond_N74424: i64 = jb(jm_getInputRobotInterface_0(this) != 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N74423) {
+        if jt(jcond_N74424) {
             jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getInputRobotInterface_0(this)));
             if jexc != 0 { return 0; }
         } else {

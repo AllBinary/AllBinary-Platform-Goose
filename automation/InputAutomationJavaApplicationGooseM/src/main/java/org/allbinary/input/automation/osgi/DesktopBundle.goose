@@ -17,10 +17,11 @@
 
 // jclass DesktopBundle extends Object
 // jfield DesktopBundle bundle
+// jrefs DesktopBundle bundle
 var DesktopBundle__sinit: i64 = 0;
 var DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME: i64 = 0;
 recursive fn DesktopBundle__sget_DESKTOP_SYMBOLIC_NAME() -> i64 { DesktopBundle__clinit(); return DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME; }
-recursive fn DesktopBundle__sset_DESKTOP_SYMBOLIC_NAME(v: i64) -> i64 { DesktopBundle__clinit(); if jexc != 0 { return 0; } DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME = v; return v; }
+recursive fn DesktopBundle__sset_DESKTOP_SYMBOLIC_NAME(v: i64) -> i64 { DesktopBundle__clinit(); if jexc != 0 { return 0; } DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME = jr_rcSwap(DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME, v); return v; }
 recursive fn DesktopBundle__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if DesktopBundle__sinit == 2 { return jr_noClassDef("DesktopBundle"); }
@@ -33,7 +34,7 @@ recursive fn DesktopBundle__clinit() -> i64 {
 recursive fn DesktopBundle__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME = jr_str("org.knopflerfish.bundle.desktop");
+    DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME = jr_rcSwap(DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME, jr_str("org.knopflerfish.bundle.desktop"));
     return 0;
 }
 recursive fn DesktopBundle__initFields(this: i64) -> i64 {

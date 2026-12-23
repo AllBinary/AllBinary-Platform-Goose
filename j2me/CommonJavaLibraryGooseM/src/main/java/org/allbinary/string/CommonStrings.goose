@@ -17,10 +17,11 @@
 
 // jclass CommonStrings extends Object
 // jfield CommonStrings EMPTY CREATE_IMAGE PLEASE_WAIT PLEASE_WAIT_FOR_SERVER PERIODS LOADING CONSTRUCTOR START END EXCEPTION EXCEPTION_LABEL CLEANUP INIT CLOSE UP DOWN LEFT RIGHT DIRECTION_NAME CREATE REMOVE UPDATE DELETE delete LOAD SAVE ADD DROP INSERT VISIT START_METHOD_NAME END_METHOD_NAME GET PROCESS GET_INSTANCE GET_LIST RUN START_RUNNABLE RUNNING END_RUNNABLE DISABLE ENABLE SUCCESS FAILURE NOT_IMPLEMENTED UNKNOWN ON_EVENT IS_VALID TOSTRING ADD_LISTENER REMOVE_LISTENER SIZE
+// jrefs CommonStrings EMPTY CREATE_IMAGE PLEASE_WAIT PLEASE_WAIT_FOR_SERVER PERIODS LOADING CONSTRUCTOR START END EXCEPTION EXCEPTION_LABEL CLEANUP INIT CLOSE UP DOWN LEFT RIGHT DIRECTION_NAME CREATE REMOVE UPDATE DELETE delete LOAD SAVE ADD DROP INSERT VISIT START_METHOD_NAME END_METHOD_NAME GET PROCESS GET_INSTANCE GET_LIST RUN START_RUNNABLE RUNNING END_RUNNABLE DISABLE ENABLE SUCCESS FAILURE NOT_IMPLEMENTED UNKNOWN ON_EVENT IS_VALID TOSTRING ADD_LISTENER REMOVE_LISTENER SIZE
 var CommonStrings__sinit: i64 = 0;
 var CommonStrings__sv_instance: i64 = 0;
 recursive fn CommonStrings__sget_instance() -> i64 { CommonStrings__clinit(); return CommonStrings__sv_instance; }
-recursive fn CommonStrings__sset_instance(v: i64) -> i64 { CommonStrings__clinit(); if jexc != 0 { return 0; } CommonStrings__sv_instance = v; return v; }
+recursive fn CommonStrings__sset_instance(v: i64) -> i64 { CommonStrings__clinit(); if jexc != 0 { return 0; } CommonStrings__sv_instance = jr_rcSwap(CommonStrings__sv_instance, v); return v; }
 recursive fn CommonStrings__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if CommonStrings__sinit == 2 { return jr_noClassDef("CommonStrings"); }
@@ -33,7 +34,7 @@ recursive fn CommonStrings__clinit() -> i64 {
 recursive fn CommonStrings__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = CommonStrings__new_0(); if jexc != 0 { return 0; } CommonStrings__sv_instance = jv; }
+    if true { let jv: i64 = CommonStrings__new_0(); if jexc != 0 { return 0; } CommonStrings__sv_instance = jr_rcSwap(CommonStrings__sv_instance, jv); }
     return 0;
 }
 recursive fn CommonStrings__initFields(this: i64) -> i64 {
@@ -55,7 +56,7 @@ recursive fn CommonStrings__initFields(this: i64) -> i64 {
     CommonStrings__uset_DOWN(this, jr_str("down"));
     CommonStrings__uset_LEFT(this, jr_str("left"));
     CommonStrings__uset_RIGHT(this, jr_str("right"));
-    CommonStrings__uset_DIRECTION_NAME(this, jr_arrayOf([CommonStrings__uget_DOWN(this), CommonStrings__uget_LEFT(this), CommonStrings__uget_RIGHT(this), CommonStrings__uget_UP(this)]));
+    CommonStrings__uset_DIRECTION_NAME(this, jr_arrayOfR([CommonStrings__uget_DOWN(this), CommonStrings__uget_LEFT(this), CommonStrings__uget_RIGHT(this), CommonStrings__uget_UP(this)]));
     CommonStrings__uset_CREATE(this, jr_str("Create"));
     CommonStrings__uset_REMOVE(this, jr_str("Remove"));
     CommonStrings__uset_UPDATE(this, jr_str("Update"));

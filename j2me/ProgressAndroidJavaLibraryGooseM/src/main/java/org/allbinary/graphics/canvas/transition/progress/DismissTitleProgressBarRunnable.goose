@@ -17,6 +17,7 @@
 
 // jclass DismissTitleProgressBarRunnable extends ProgressRunnable
 // jfield DismissTitleProgressBarRunnable logUtil ZOOM_OUT_AND_IN
+// jrefs DismissTitleProgressBarRunnable logUtil ZOOM_OUT_AND_IN
 var DismissTitleProgressBarRunnable__sinit: i64 = 0;
 recursive fn DismissTitleProgressBarRunnable__clinit() -> i64 {
     if jexc != 0 { return 0; }

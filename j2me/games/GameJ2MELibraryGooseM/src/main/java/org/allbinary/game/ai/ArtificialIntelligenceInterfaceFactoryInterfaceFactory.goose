@@ -17,10 +17,11 @@
 
 // jclass ArtificialIntelligenceInterfaceFactoryInterfaceFactory extends Object
 // jfield ArtificialIntelligenceInterfaceFactoryInterfaceFactory list
+// jrefs ArtificialIntelligenceInterfaceFactoryInterfaceFactory list
 var ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sinit: i64 = 0;
 var ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON: i64 = 0;
 recursive fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON() -> i64 { ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit(); return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON; }
-recursive fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sset_SINGLETON(v: i64) -> i64 { ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit(); if jexc != 0 { return 0; } ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON = v; return v; }
+recursive fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sset_SINGLETON(v: i64) -> i64 { ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit(); if jexc != 0 { return 0; } ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON = jr_rcSwap(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON, v); return v; }
 recursive fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sinit == 2 { return jr_noClassDef("ArtificialIntelligenceInterfaceFactoryInterfaceFactory"); }
@@ -33,7 +34,7 @@ recursive fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit() ->
 recursive fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = ArtificialIntelligenceInterfaceFactoryInterfaceFactory__new_0(); if jexc != 0 { return 0; } ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON = jv; }
+    if true { let jv: i64 = ArtificialIntelligenceInterfaceFactoryInterfaceFactory__new_0(); if jexc != 0 { return 0; } ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON = jr_rcSwap(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__initFields(this: i64) -> i64 {

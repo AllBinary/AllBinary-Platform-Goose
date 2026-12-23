@@ -3,10 +3,11 @@
 
 // jclass AnalogLocationInput extends Object
 // jfield AnalogLocationInput playerId customGPoint rz rightTrigger leftTrigger
+// jrefs AnalogLocationInput customGPoint
 var AnalogLocationInput__sinit: i64 = 0;
 var AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT: i64 = 0;
 recursive fn AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT() -> i64 { AnalogLocationInput__clinit(); return AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT; }
-recursive fn AnalogLocationInput__sset_NULL_ANALOG_LOCATION_INPUT(v: i64) -> i64 { AnalogLocationInput__clinit(); if jexc != 0 { return 0; } AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT = v; return v; }
+recursive fn AnalogLocationInput__sset_NULL_ANALOG_LOCATION_INPUT(v: i64) -> i64 { AnalogLocationInput__clinit(); if jexc != 0 { return 0; } AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT = jr_rcSwap(AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT, v); return v; }
 recursive fn AnalogLocationInput__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AnalogLocationInput__sinit == 2 { return jr_noClassDef("AnalogLocationInput"); }
@@ -19,7 +20,7 @@ recursive fn AnalogLocationInput__clinit() -> i64 {
 recursive fn AnalogLocationInput__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AnalogLocationInput__new_1((-1)); if jexc != 0 { return 0; } AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT = jv; }
+    if true { let jv: i64 = AnalogLocationInput__new_1((-1)); if jexc != 0 { return 0; } AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT = jr_rcSwap(AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT, jv); }
     return 0;
 }
 recursive fn AnalogLocationInput__initFields(this: i64) -> i64 {

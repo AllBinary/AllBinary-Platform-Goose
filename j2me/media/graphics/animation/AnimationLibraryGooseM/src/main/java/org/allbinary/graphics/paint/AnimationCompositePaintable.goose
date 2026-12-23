@@ -17,6 +17,7 @@
 
 // jclass AnimationCompositePaintable extends InitUpdatePaintable
 // jfield AnimationCompositePaintable animationInterface
+// jrefs AnimationCompositePaintable animationInterface
 var AnimationCompositePaintable__sinit: i64 = 0;
 recursive fn AnimationCompositePaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }

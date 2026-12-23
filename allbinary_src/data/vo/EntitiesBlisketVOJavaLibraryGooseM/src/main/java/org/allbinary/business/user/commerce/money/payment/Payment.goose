@@ -17,6 +17,7 @@
 
 // jclass Payment extends Object implements PaymentInterface DomNodeInterface
 // jfield Payment name expiration encryption number id type tenderType transactionType aba account accountType authorizationCode checkNumber checkType driversLicense magneticInkCheckReader isDefault
+// jrefs Payment name expiration encryption number id type tenderType transactionType aba account accountType authorizationCode checkNumber checkType driversLicense magneticInkCheckReader
 var Payment__sinit: i64 = 0;
 recursive fn Payment__clinit() -> i64 {
     if jexc != 0 { return 0; }

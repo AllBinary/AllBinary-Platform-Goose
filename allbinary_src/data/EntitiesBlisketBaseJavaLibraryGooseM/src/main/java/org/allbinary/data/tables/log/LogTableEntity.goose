@@ -17,6 +17,7 @@
 
 // jclass LogTableEntity extends AbSqlBean implements LogTableEntityInterface
 // jfield LogTableEntity tableName
+// jrefs LogTableEntity tableName
 var LogTableEntity__sinit: i64 = 0;
 recursive fn LogTableEntity__clinit() -> i64 {
     if jexc != 0 { return 0; }

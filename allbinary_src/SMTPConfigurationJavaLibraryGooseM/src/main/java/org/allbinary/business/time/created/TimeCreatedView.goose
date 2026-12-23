@@ -17,6 +17,7 @@
 
 // jclass TimeCreatedView extends Object implements DomNodeInterface
 // jfield TimeCreatedView timeCreated
+// jrefs TimeCreatedView timeCreated
 var TimeCreatedView__sinit: i64 = 0;
 recursive fn TimeCreatedView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -61,7 +62,7 @@ recursive fn TimeCreatedView__init_b_1(this: i64, p_node: i64) -> i64 {
     if jexc != 0 { return 0; }
     TimeCreatedView__initFields(this);
     if jexc != 0 { return 0; }
-        jm_setTimeCreated_1__hO(this, TimeCreated__new_1(DomNodeHelper__s_getTextNodeValue_1__hO(l_node)));
+        jm_setTimeCreated_1__hO(this, jr_dropArg(TimeCreated__new_1(DomNodeHelper__s_getTextNodeValue_1__hO(l_node))));
         if jexc != 0 { return 0; }
     return 0;
 }

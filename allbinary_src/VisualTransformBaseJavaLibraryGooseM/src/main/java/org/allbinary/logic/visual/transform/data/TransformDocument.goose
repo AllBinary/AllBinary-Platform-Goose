@@ -17,6 +17,7 @@
 
 // jclass TransformDocument extends Object implements TransformDocumentInterface
 // jfield TransformDocument logUtil commonStrings baseNode document
+// jrefs TransformDocument logUtil commonStrings baseNode document
 var TransformDocument__sinit: i64 = 0;
 recursive fn TransformDocument__clinit() -> i64 {
     if jexc != 0 { return 0; }

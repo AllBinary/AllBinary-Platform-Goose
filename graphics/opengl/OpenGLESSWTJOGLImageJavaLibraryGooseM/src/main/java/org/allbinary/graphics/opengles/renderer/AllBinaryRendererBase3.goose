@@ -17,6 +17,7 @@
 
 // jclass AllBinaryRendererBase3 extends Object
 // jfield AllBinaryRendererBase3 list
+// jrefs AllBinaryRendererBase3 list
 var AllBinaryRendererBase3__sinit: i64 = 0;
 recursive fn AllBinaryRendererBase3__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -20,7 +20,7 @@
 var BottomLimiter__sinit: i64 = 0;
 var BottomLimiter__sv_instance: i64 = 0;
 recursive fn BottomLimiter__sget_instance() -> i64 { BottomLimiter__clinit(); return BottomLimiter__sv_instance; }
-recursive fn BottomLimiter__sset_instance(v: i64) -> i64 { BottomLimiter__clinit(); if jexc != 0 { return 0; } BottomLimiter__sv_instance = v; return v; }
+recursive fn BottomLimiter__sset_instance(v: i64) -> i64 { BottomLimiter__clinit(); if jexc != 0 { return 0; } BottomLimiter__sv_instance = jr_rcSwap(BottomLimiter__sv_instance, v); return v; }
 recursive fn BottomLimiter__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BottomLimiter__sinit == 2 { return jr_noClassDef("BottomLimiter"); }
@@ -33,7 +33,7 @@ recursive fn BottomLimiter__clinit() -> i64 {
 recursive fn BottomLimiter__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BottomLimiter__new_0(); if jexc != 0 { return 0; } BottomLimiter__sv_instance = jv; }
+    if true { let jv: i64 = BottomLimiter__new_0(); if jexc != 0 { return 0; } BottomLimiter__sv_instance = jr_rcSwap(BottomLimiter__sv_instance, jv); }
     return 0;
 }
 recursive fn BottomLimiter__initFields(this: i64) -> i64 {

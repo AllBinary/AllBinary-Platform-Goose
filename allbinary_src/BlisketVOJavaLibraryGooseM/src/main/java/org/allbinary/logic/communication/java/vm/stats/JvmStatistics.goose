@@ -17,6 +17,7 @@
 
 // jclass JvmStatistics extends Object
 // jfield JvmStatistics runtime
+// jrefs JvmStatistics runtime
 var JvmStatistics__sinit: i64 = 0;
 recursive fn JvmStatistics__clinit() -> i64 {
     if jexc != 0 { return 0; }

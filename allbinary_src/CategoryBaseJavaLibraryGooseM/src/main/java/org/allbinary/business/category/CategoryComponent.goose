@@ -77,7 +77,7 @@ recursive fn CategoryComponent__m_toXmlDoc_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_document: i64 = DomDocumentHelper__s_create_0();
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hO(l_document, jm_toXmlNode_1__hO(CategoryView__new_1(jm_getCategoryInterface_0(this)), l_document));
+        jm_appendChild_1__hO(l_document, jm_toXmlNode_1__hO(jr_dropArg(CategoryView__new_1(jm_getCategoryInterface_0(this))), l_document));
         if jexc != 0 { return 0; }
         return l_document;
     return 0;

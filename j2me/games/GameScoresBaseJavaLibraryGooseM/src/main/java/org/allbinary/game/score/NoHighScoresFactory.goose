@@ -17,10 +17,11 @@
 
 // jclass NoHighScoresFactory extends HighScoresBase
 // jfield NoHighScoresFactory logUtil NO_HIGH_SCORES
+// jrefs NoHighScoresFactory logUtil NO_HIGH_SCORES
 var NoHighScoresFactory__sinit: i64 = 0;
 var NoHighScoresFactory__sv_instance: i64 = 0;
 recursive fn NoHighScoresFactory__sget_instance() -> i64 { NoHighScoresFactory__clinit(); return NoHighScoresFactory__sv_instance; }
-recursive fn NoHighScoresFactory__sset_instance(v: i64) -> i64 { NoHighScoresFactory__clinit(); if jexc != 0 { return 0; } NoHighScoresFactory__sv_instance = v; return v; }
+recursive fn NoHighScoresFactory__sset_instance(v: i64) -> i64 { NoHighScoresFactory__clinit(); if jexc != 0 { return 0; } NoHighScoresFactory__sv_instance = jr_rcSwap(NoHighScoresFactory__sv_instance, v); return v; }
 recursive fn NoHighScoresFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NoHighScoresFactory__sinit == 2 { return jr_noClassDef("NoHighScoresFactory"); }
@@ -33,13 +34,13 @@ recursive fn NoHighScoresFactory__clinit() -> i64 {
 recursive fn NoHighScoresFactory__clinitBody() -> i64 {
     HighScoresBase__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = NoHighScoresFactory__new_0(); if jexc != 0 { return 0; } NoHighScoresFactory__sv_instance = jv; }
+    if true { let jv: i64 = NoHighScoresFactory__new_0(); if jexc != 0 { return 0; } NoHighScoresFactory__sv_instance = jr_rcSwap(NoHighScoresFactory__sv_instance, jv); }
     return 0;
 }
 recursive fn NoHighScoresFactory__initFields(this: i64) -> i64 {
     NoHighScoresFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
-    NoHighScoresFactory__uset_NO_HIGH_SCORES(this, jr_newArray(0));
+    NoHighScoresFactory__uset_NO_HIGH_SCORES(this, jr_newArrayR(0));
     if jexc != 0 { return 0; }
     return 0;
 }

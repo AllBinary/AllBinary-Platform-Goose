@@ -17,6 +17,7 @@
 
 // jclass Time extends Object
 // jfield Time timeLong
+// jrefs Time timeLong
 var Time__sinit: i64 = 0;
 recursive fn Time__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass GeographicMapTopViewGameLayerBehavior1 extends GeographicMapTopViewLayerBehavior
 // jfield GeographicMapTopViewGameLayerBehavior1 logUtil gravityUtil geographicMapBehavior autoStepBlocks offsetY previousGeographicMapCellPosition
+// jrefs GeographicMapTopViewGameLayerBehavior1 logUtil gravityUtil geographicMapBehavior previousGeographicMapCellPosition
 var GeographicMapTopViewGameLayerBehavior1__sinit: i64 = 0;
 recursive fn GeographicMapTopViewGameLayerBehavior1__clinit() -> i64 {
     if jexc != 0 { return 0; }

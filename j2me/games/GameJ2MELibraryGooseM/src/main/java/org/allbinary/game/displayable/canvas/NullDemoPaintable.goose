@@ -19,7 +19,7 @@
 var NullDemoPaintable__sinit: i64 = 0;
 var NullDemoPaintable__sv_NULL_DEMO_PAINTABLE: i64 = 0;
 recursive fn NullDemoPaintable__sget_NULL_DEMO_PAINTABLE() -> i64 { NullDemoPaintable__clinit(); return NullDemoPaintable__sv_NULL_DEMO_PAINTABLE; }
-recursive fn NullDemoPaintable__sset_NULL_DEMO_PAINTABLE(v: i64) -> i64 { NullDemoPaintable__clinit(); if jexc != 0 { return 0; } NullDemoPaintable__sv_NULL_DEMO_PAINTABLE = v; return v; }
+recursive fn NullDemoPaintable__sset_NULL_DEMO_PAINTABLE(v: i64) -> i64 { NullDemoPaintable__clinit(); if jexc != 0 { return 0; } NullDemoPaintable__sv_NULL_DEMO_PAINTABLE = jr_rcSwap(NullDemoPaintable__sv_NULL_DEMO_PAINTABLE, v); return v; }
 recursive fn NullDemoPaintable__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NullDemoPaintable__sinit == 2 { return jr_noClassDef("NullDemoPaintable"); }
@@ -32,7 +32,7 @@ recursive fn NullDemoPaintable__clinit() -> i64 {
 recursive fn NullDemoPaintable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = NullDemoPaintable__new_0(); if jexc != 0 { return 0; } NullDemoPaintable__sv_NULL_DEMO_PAINTABLE = jv; }
+    if true { let jv: i64 = NullDemoPaintable__new_0(); if jexc != 0 { return 0; } NullDemoPaintable__sv_NULL_DEMO_PAINTABLE = jr_rcSwap(NullDemoPaintable__sv_NULL_DEMO_PAINTABLE, jv); }
     return 0;
 }
 recursive fn NullDemoPaintable__initFields(this: i64) -> i64 {

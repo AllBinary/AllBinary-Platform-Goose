@@ -46,13 +46,13 @@ recursive fn WaypointLayer__init_10(this: i64, p_remoteInfo: i64, p_parentLayer:
     var l_rectangle: i64 = p_rectangle;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        AdvancedRTSGameLayer__init_18(this, l_remoteInfo, l_parentLayer, AdvancedRTSProperties__s_createProperties_0(), l_groupInterface, l_rootName, l_name, Health__new_1(1000), NullRTSFormInputFactory__s_getInstance_0(), l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_proceduralAnimationInterfaceFactoryInterface, l_rectangle, l_x, l_y, TileLayerPositionIntoViewPosition__new_0());
+        AdvancedRTSGameLayer__init_18(this, l_remoteInfo, l_parentLayer, jr_dropArg(AdvancedRTSProperties__s_createProperties_0()), l_groupInterface, l_rootName, l_name, Health__new_1(1000), NullRTSFormInputFactory__s_getInstance_0(), l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_proceduralAnimationInterfaceFactoryInterface, l_rectangle, l_x, l_y, jr_dropArg(TileLayerPositionIntoViewPosition__new_0()));
         if jexc != 0 { return 0; }
         WaypointLayer__initFields(this);
         if jexc != 0 { return 0; }
-        jm_setCollidableInferface_1__hO(this, CollidableWaypointBehavior__new_1(1));
+        jm_setCollidableInferface_1__hO(this, jr_dropArg(CollidableWaypointBehavior__new_1(1)));
         if jexc != 0 { return 0; }
-        jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()));
+        jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), jr_dropArg(Waypoint__new_2(this, AttackSound__s_getInstance_0())));
         if jexc != 0 { return 0; }
         jm_setAnimationInterface_1__hO(this, WaypointLayer__uget_indexedButShouldBeRotationAnimationInterface(this));
         if jexc != 0 { return 0; }
@@ -77,9 +77,9 @@ recursive fn WaypointLayer__m_construct_1__pO(this: i64, p_rtsPlayerLayerInterfa
 recursive fn WaypointLayer__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
-        let jcond_N81002: i64 = jm_isVisible_0(this);
+        let jcond_N81006: i64 = jm_isVisible_0(this);
         if jexc != 0 { return 0; }
-        if jt(jcond_N81002) {
+        if jt(jcond_N81006) {
             AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics);
             if jexc != 0 { return 0; }
         }
@@ -119,9 +119,9 @@ recursive fn WaypointLayer__m_setDestroyed_1__pZ(this: i64, p_destroyed: i64) ->
     var l_destroyed: i64 = p_destroyed;
         AdvancedRTSGameLayer__m_setDestroyed_1__hZ(this, l_destroyed);
         if jexc != 0 { return 0; }
-        let jcond_N81474: i64 = jm_isDestroyed_0(this);
+        let jcond_N81478: i64 = jm_isDestroyed_0(this);
         if jexc != 0 { return 0; }
-        if jt(jcond_N81474) {
+        if jt(jcond_N81478) {
             jm_removeLayer_1__hO(WaypointCellPositionHistory__s_getInstance_0(), this);
             if jexc != 0 { return 0; }
         }

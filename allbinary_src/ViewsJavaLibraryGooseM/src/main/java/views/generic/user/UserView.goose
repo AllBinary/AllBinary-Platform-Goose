@@ -17,6 +17,7 @@
 
 // jclass UserView extends HttpStoreComponentView
 // jfield UserView logUtil user
+// jrefs UserView logUtil user
 var UserView__sinit: i64 = 0;
 recursive fn UserView__clinit() -> i64 {
     if jexc != 0 { return 0; }

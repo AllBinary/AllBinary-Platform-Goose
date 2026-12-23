@@ -17,6 +17,7 @@
 
 // jclass FedExShippingModule extends Object implements ShippingInterface
 // jfield FedExShippingModule name description
+// jrefs FedExShippingModule name description
 var FedExShippingModule__sinit: i64 = 0;
 recursive fn FedExShippingModule__clinit() -> i64 {
     if jexc != 0 { return 0; }

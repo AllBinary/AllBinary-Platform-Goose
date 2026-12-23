@@ -17,10 +17,11 @@
 
 // jclass TestingInputSingleton extends AllBinaryGameLayer implements GameInputInterface
 // jfield TestingInputSingleton inputProcessorArray testInputPaintable
+// jrefs TestingInputSingleton inputProcessorArray testInputPaintable
 var TestingInputSingleton__sinit: i64 = 0;
 var TestingInputSingleton__sv_instance: i64 = 0;
 recursive fn TestingInputSingleton__sget_instance() -> i64 { TestingInputSingleton__clinit(); return TestingInputSingleton__sv_instance; }
-recursive fn TestingInputSingleton__sset_instance(v: i64) -> i64 { TestingInputSingleton__clinit(); if jexc != 0 { return 0; } TestingInputSingleton__sv_instance = v; return v; }
+recursive fn TestingInputSingleton__sset_instance(v: i64) -> i64 { TestingInputSingleton__clinit(); if jexc != 0 { return 0; } TestingInputSingleton__sv_instance = jr_rcSwap(TestingInputSingleton__sv_instance, v); return v; }
 recursive fn TestingInputSingleton__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if TestingInputSingleton__sinit == 2 { return jr_noClassDef("TestingInputSingleton"); }
@@ -33,11 +34,11 @@ recursive fn TestingInputSingleton__clinit() -> i64 {
 recursive fn TestingInputSingleton__clinitBody() -> i64 {
     AllBinaryGameLayer__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = TestingInputSingleton__new_0(); if jexc != 0 { return 0; } TestingInputSingleton__sv_instance = jv; }
+    if true { let jv: i64 = TestingInputSingleton__new_0(); if jexc != 0 { return 0; } TestingInputSingleton__sv_instance = jr_rcSwap(TestingInputSingleton__sv_instance, jv); }
     return 0;
 }
 recursive fn TestingInputSingleton__initFields(this: i64) -> i64 {
-    TestingInputSingleton__uset_inputProcessorArray(this, jr_newArray(jgetf_MAX(InputFactory__s_getInstance_0())));
+    TestingInputSingleton__uset_inputProcessorArray(this, jr_newArrayR(jgetf_MAX(InputFactory__s_getInstance_0())));
     if jexc != 0 { return 0; }
     TestingInputSingleton__uset_testInputPaintable(this, NullPaintable__s_getInstance_0());
     if jexc != 0 { return 0; }
@@ -51,7 +52,7 @@ recursive fn TestingInputSingleton__s_getInstance_0() -> i64 {
 }
 recursive fn TestingInputSingleton__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        AllBinaryGameLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RectangleFactory__sget_SINGLETON(), ViewPosition__s_getInstanceD_0());
+        AllBinaryGameLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RectangleFactory__sget_SINGLETON(), jr_dropArg(ViewPosition__s_getInstanceD_0()));
         if jexc != 0 { return 0; }
         TestingInputSingleton__initFields(this);
         if jexc != 0 { return 0; }
@@ -102,12 +103,12 @@ recursive fn TestingInputSingleton__m_processInputList_2__pOO(this: i64, p_allbi
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N79375 = true;
+            var jfirst_N79376 = true;
             loop {
-                if !jfirst_N79375 {
+                if !jfirst_N79376 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N79375 = false;
+                jfirst_N79376 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_gameKeyEvent, (jr_aget(jgetf_objectArray(l_list), l_index)));
             if jexc != 0 { break; }
@@ -144,6 +145,7 @@ recursive fn TestingInputSingleton__m_implmentsGameInputInterface_0(this: i64) -
 
 // jclass TestingInputSingleton_1 extends GameInputProcessor
 // jfield TestingInputSingleton_1 jouter c_testInputInterface
+// jrefs TestingInputSingleton_1 jouter
 // jouter TestingInputSingleton_1 TestingInputSingleton
 fn TestingInputSingleton_1__clinit() -> i64 { return 0; }
 recursive fn TestingInputSingleton_1__initFields(this: i64) -> i64 {
@@ -171,6 +173,7 @@ recursive fn TestingInputSingleton_1__m_processEvent_2__pOO(this: i64, p_allbina
 
 // jclass TestingInputSingleton_2 extends GameInputProcessor
 // jfield TestingInputSingleton_2 jouter c_testInputInterface
+// jrefs TestingInputSingleton_2 jouter
 // jouter TestingInputSingleton_2 TestingInputSingleton
 fn TestingInputSingleton_2__clinit() -> i64 { return 0; }
 recursive fn TestingInputSingleton_2__initFields(this: i64) -> i64 {
@@ -198,6 +201,7 @@ recursive fn TestingInputSingleton_2__m_processEvent_2__pOO(this: i64, p_allbina
 
 // jclass TestingInputSingleton_3 extends GameInputProcessor
 // jfield TestingInputSingleton_3 jouter c_testInputInterface
+// jrefs TestingInputSingleton_3 jouter
 // jouter TestingInputSingleton_3 TestingInputSingleton
 fn TestingInputSingleton_3__clinit() -> i64 { return 0; }
 recursive fn TestingInputSingleton_3__initFields(this: i64) -> i64 {
@@ -225,6 +229,7 @@ recursive fn TestingInputSingleton_3__m_processEvent_2__pOO(this: i64, p_allbina
 
 // jclass TestingInputSingleton_4 extends GameInputProcessor
 // jfield TestingInputSingleton_4 jouter c_testInputInterface
+// jrefs TestingInputSingleton_4 jouter
 // jouter TestingInputSingleton_4 TestingInputSingleton
 fn TestingInputSingleton_4__clinit() -> i64 { return 0; }
 recursive fn TestingInputSingleton_4__initFields(this: i64) -> i64 {
@@ -252,6 +257,7 @@ recursive fn TestingInputSingleton_4__m_processEvent_2__pOO(this: i64, p_allbina
 
 // jclass TestingInputSingleton_5 extends GameInputProcessor
 // jfield TestingInputSingleton_5 jouter c_testInputInterface
+// jrefs TestingInputSingleton_5 jouter
 // jouter TestingInputSingleton_5 TestingInputSingleton
 fn TestingInputSingleton_5__clinit() -> i64 { return 0; }
 recursive fn TestingInputSingleton_5__initFields(this: i64) -> i64 {
@@ -279,6 +285,7 @@ recursive fn TestingInputSingleton_5__m_processEvent_2__pOO(this: i64, p_allbina
 
 // jclass TestingInputSingleton_6 extends GameInputProcessor
 // jfield TestingInputSingleton_6 jouter c_testInputInterface
+// jrefs TestingInputSingleton_6 jouter
 // jouter TestingInputSingleton_6 TestingInputSingleton
 fn TestingInputSingleton_6__clinit() -> i64 { return 0; }
 recursive fn TestingInputSingleton_6__initFields(this: i64) -> i64 {

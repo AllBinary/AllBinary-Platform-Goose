@@ -56,7 +56,7 @@ recursive fn AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI
     var l_total: i64 = p_total;
         AllBinaryLayerCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(l_total));
         if jexc != 0 { return 0; }
-        AllBinaryLayerCircularPool__uset_OBJECT_ARRAY(this, jr_newArray(l_total));
+        AllBinaryLayerCircularPool__uset_OBJECT_ARRAY(this, jr_newArrayR(l_total));
         if jexc != 0 { return 0; }
         if true {
             var l_localIndex: i64 = 0;

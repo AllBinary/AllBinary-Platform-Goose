@@ -17,6 +17,7 @@
 
 // jclass Advertisements extends Object
 // jfield Advertisements bannerList pageList myRandomFactory
+// jrefs Advertisements bannerList pageList myRandomFactory
 var Advertisements__sinit: i64 = 0;
 recursive fn Advertisements__clinit() -> i64 {
     if jexc != 0 { return 0; }

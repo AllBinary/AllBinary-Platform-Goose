@@ -17,6 +17,7 @@
 
 // jclass RootCategoryPropertiesAbstract extends Object implements RootCategoryPropertiesInterface
 // jfield RootCategoryPropertiesAbstract category fileName
+// jrefs RootCategoryPropertiesAbstract category fileName
 var RootCategoryPropertiesAbstract__sinit: i64 = 0;
 recursive fn RootCategoryPropertiesAbstract__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -35,7 +36,7 @@ recursive fn RootCategoryPropertiesAbstract__clinitBody() -> i64 {
 recursive fn RootCategoryPropertiesAbstract__initFields(this: i64) -> i64 {
     RootCategoryPropertiesAbstract__uset_category(this, jgetf_ROOTCATEGORY(CategoryData__s_getInstance_0()));
     if jexc != 0 { return 0; }
-    RootCategoryPropertiesAbstract__uset_fileName(this, jr_concat(jr_concat(RootCategoryPropertiesAbstract__uget_category(this), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0())));
+    RootCategoryPropertiesAbstract__uset_fileName(this, jr_cbE(jr_cbS(jr_cbS(jr_cbS(jr_cb(), RootCategoryPropertiesAbstract__uget_category(this)), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0()))));
     if jexc != 0 { return 0; }
     return 0;
 }

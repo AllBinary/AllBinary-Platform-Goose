@@ -17,6 +17,7 @@
 
 // jclass ImmutableBasicArrayList extends BasicArrayListS
 // jfield ImmutableBasicArrayList name
+// jrefs ImmutableBasicArrayList name
 var ImmutableBasicArrayList__sinit: i64 = 0;
 recursive fn ImmutableBasicArrayList__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -70,6 +71,7 @@ recursive fn ImmutableBasicArrayList__m_addAt_2__pIO(this: i64, p_index: i64, p_
         if jexc != 0 { return 0; }
     return 0;
 }
+// jnothis ImmutableBasicArrayList__m_toString_0
 recursive fn ImmutableBasicArrayList__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return ImmutableBasicArrayList__uget_name(this);

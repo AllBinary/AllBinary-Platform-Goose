@@ -17,10 +17,11 @@
 
 // jclass PickupBehavior extends Object implements PickupBehaviorInterface
 // jfield PickupBehavior logUtil countedIndex ownerLayerInterface
+// jrefs PickupBehavior logUtil ownerLayerInterface
 var PickupBehavior__sinit: i64 = 0;
 var PickupBehavior__sv_NULL_PICKUP_BEHAVIOR: i64 = 0;
 recursive fn PickupBehavior__sget_NULL_PICKUP_BEHAVIOR() -> i64 { PickupBehavior__clinit(); return PickupBehavior__sv_NULL_PICKUP_BEHAVIOR; }
-recursive fn PickupBehavior__sset_NULL_PICKUP_BEHAVIOR(v: i64) -> i64 { PickupBehavior__clinit(); if jexc != 0 { return 0; } PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = v; return v; }
+recursive fn PickupBehavior__sset_NULL_PICKUP_BEHAVIOR(v: i64) -> i64 { PickupBehavior__clinit(); if jexc != 0 { return 0; } PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = jr_rcSwap(PickupBehavior__sv_NULL_PICKUP_BEHAVIOR, v); return v; }
 recursive fn PickupBehavior__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if PickupBehavior__sinit == 2 { return jr_noClassDef("PickupBehavior"); }
@@ -33,7 +34,7 @@ recursive fn PickupBehavior__clinit() -> i64 {
 recursive fn PickupBehavior__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } PickupBehavior__sv_NULL_PICKUP_BEHAVIOR = jr_rcSwap(PickupBehavior__sv_NULL_PICKUP_BEHAVIOR, jv); }
     return 0;
 }
 recursive fn PickupBehavior__initFields(this: i64) -> i64 {

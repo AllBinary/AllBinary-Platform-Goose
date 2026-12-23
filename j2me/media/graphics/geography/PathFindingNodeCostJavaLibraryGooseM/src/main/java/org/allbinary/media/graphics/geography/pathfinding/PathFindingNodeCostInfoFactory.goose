@@ -17,6 +17,7 @@
 
 // jclass PathFindingNodeCostInfoFactory extends PathFindingNodeCostInfoFactoryBase
 // jfield PathFindingNodeCostInfoFactory pathFindingNodeCostInfoAdjacencyList
+// jrefs PathFindingNodeCostInfoFactory pathFindingNodeCostInfoAdjacencyList
 var PathFindingNodeCostInfoFactory__sinit: i64 = 0;
 recursive fn PathFindingNodeCostInfoFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -42,7 +43,7 @@ recursive fn PathFindingNodeCostInfoFactory__init_1(this: i64, p_max: i64) -> i6
     if jexc != 0 { return 0; }
     PathFindingNodeCostInfoFactory__initFields(this);
     if jexc != 0 { return 0; }
-        PathFindingNodeCostInfoFactory__uset_pathFindingNodeCostInfoAdjacencyList(this, jr_newArray2(l_max, l_max));
+        PathFindingNodeCostInfoFactory__uset_pathFindingNodeCostInfoAdjacencyList(this, jr_newArray2R(l_max, l_max));
         if jexc != 0 { return 0; }
     return 0;
 }

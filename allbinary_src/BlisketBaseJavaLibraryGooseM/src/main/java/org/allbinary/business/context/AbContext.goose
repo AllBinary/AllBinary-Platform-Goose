@@ -17,6 +17,7 @@
 
 // jclass AbContext extends Object
 // jfield AbContext logUtil commonStrings propertiesHashMap pageContext
+// jrefs AbContext logUtil commonStrings propertiesHashMap pageContext
 var AbContext__sinit: i64 = 0;
 recursive fn AbContext__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -50,7 +51,7 @@ recursive fn AbContext__init_2(this: i64, p_propertiesHashMap: i64, p_pageContex
         let jcond_N68991: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jcond_N68991) {
-            jm_putF_3__hSOS(AbContext__uget_logUtil(this), jr_concat(jr_str("Properties HashMap: "), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(AbContext__uget_commonStrings(this)));
+            jm_putF_3__hSOS(AbContext__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Properties HashMap: "), jm_toString_0(l_propertiesHashMap)))), this, jgetf_CONSTRUCTOR(AbContext__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
         AbContext__uset_propertiesHashMap(this, l_propertiesHashMap);

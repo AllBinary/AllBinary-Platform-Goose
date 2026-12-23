@@ -17,6 +17,7 @@
 
 // jclass PaymentGatewayComponent extends HttpStoreComponentView
 // jfield PaymentGatewayComponent logUtil paymentGatewayInterface
+// jrefs PaymentGatewayComponent logUtil paymentGatewayInterface
 var PaymentGatewayComponent__sinit: i64 = 0;
 recursive fn PaymentGatewayComponent__clinit() -> i64 {
     if jexc != 0 { return 0; }

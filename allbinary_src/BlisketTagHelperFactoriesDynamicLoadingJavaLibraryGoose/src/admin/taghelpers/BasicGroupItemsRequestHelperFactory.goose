@@ -19,10 +19,10 @@
 var BasicGroupItemsRequestHelperFactory__sinit: i64 = 0;
 var BasicGroupItemsRequestHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn BasicGroupItemsRequestHelperFactory__sget_CLASSNAME() -> i64 { BasicGroupItemsRequestHelperFactory__clinit(); return BasicGroupItemsRequestHelperFactory__sv_CLASSNAME; }
-recursive fn BasicGroupItemsRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { BasicGroupItemsRequestHelperFactory__clinit(); if jexc != 0 { return 0; } BasicGroupItemsRequestHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn BasicGroupItemsRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { BasicGroupItemsRequestHelperFactory__clinit(); if jexc != 0 { return 0; } BasicGroupItemsRequestHelperFactory__sv_CLASSNAME = jr_rcSwap(BasicGroupItemsRequestHelperFactory__sv_CLASSNAME, v); return v; }
 var BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn BasicGroupItemsRequestHelperFactory__sget_FACTORYNAME() -> i64 { BasicGroupItemsRequestHelperFactory__clinit(); return BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME; }
-recursive fn BasicGroupItemsRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { BasicGroupItemsRequestHelperFactory__clinit(); if jexc != 0 { return 0; } BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn BasicGroupItemsRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { BasicGroupItemsRequestHelperFactory__clinit(); if jexc != 0 { return 0; } BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME = jr_rcSwap(BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn BasicGroupItemsRequestHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicGroupItemsRequestHelperFactory__sinit == 2 { return jr_noClassDef("BasicGroupItemsRequestHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn BasicGroupItemsRequestHelperFactory__clinit() -> i64 {
 recursive fn BasicGroupItemsRequestHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    BasicGroupItemsRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.BasicGroupItemsRequestHelper");
-    BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME = jr_str("BasicGroupItemsRequestHelperFactory");
+    BasicGroupItemsRequestHelperFactory__sv_CLASSNAME = jr_rcSwap(BasicGroupItemsRequestHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.BasicGroupItemsRequestHelper"));
+    BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME = jr_rcSwap(BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME, jr_str("BasicGroupItemsRequestHelperFactory"));
     return 0;
 }
 recursive fn BasicGroupItemsRequestHelperFactory__initFields(this: i64) -> i64 {

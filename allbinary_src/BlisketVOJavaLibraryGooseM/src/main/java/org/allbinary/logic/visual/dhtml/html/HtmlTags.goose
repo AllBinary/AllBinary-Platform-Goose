@@ -17,6 +17,7 @@
 
 // jclass HtmlTags extends Object
 // jfield HtmlTags htmlTagVector
+// jrefs HtmlTags htmlTagVector
 var HtmlTags__sinit: i64 = 0;
 recursive fn HtmlTags__clinit() -> i64 {
     if jexc != 0 { return 0; }

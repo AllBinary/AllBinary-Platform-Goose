@@ -19,10 +19,10 @@
 var BasketRequestHelperFactory__sinit: i64 = 0;
 var BasketRequestHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn BasketRequestHelperFactory__sget_CLASSNAME() -> i64 { BasketRequestHelperFactory__clinit(); return BasketRequestHelperFactory__sv_CLASSNAME; }
-recursive fn BasketRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { BasketRequestHelperFactory__clinit(); if jexc != 0 { return 0; } BasketRequestHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn BasketRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { BasketRequestHelperFactory__clinit(); if jexc != 0 { return 0; } BasketRequestHelperFactory__sv_CLASSNAME = jr_rcSwap(BasketRequestHelperFactory__sv_CLASSNAME, v); return v; }
 var BasketRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn BasketRequestHelperFactory__sget_FACTORYNAME() -> i64 { BasketRequestHelperFactory__clinit(); return BasketRequestHelperFactory__sv_FACTORYNAME; }
-recursive fn BasketRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { BasketRequestHelperFactory__clinit(); if jexc != 0 { return 0; } BasketRequestHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn BasketRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { BasketRequestHelperFactory__clinit(); if jexc != 0 { return 0; } BasketRequestHelperFactory__sv_FACTORYNAME = jr_rcSwap(BasketRequestHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn BasketRequestHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasketRequestHelperFactory__sinit == 2 { return jr_noClassDef("BasketRequestHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn BasketRequestHelperFactory__clinit() -> i64 {
 recursive fn BasketRequestHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    BasketRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.BasketRequestHelper");
-    BasketRequestHelperFactory__sv_FACTORYNAME = jr_str("BasketRequestHelperFactory");
+    BasketRequestHelperFactory__sv_CLASSNAME = jr_rcSwap(BasketRequestHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.BasketRequestHelper"));
+    BasketRequestHelperFactory__sv_FACTORYNAME = jr_rcSwap(BasketRequestHelperFactory__sv_FACTORYNAME, jr_str("BasketRequestHelperFactory"));
     return 0;
 }
 recursive fn BasketRequestHelperFactory__initFields(this: i64) -> i64 {

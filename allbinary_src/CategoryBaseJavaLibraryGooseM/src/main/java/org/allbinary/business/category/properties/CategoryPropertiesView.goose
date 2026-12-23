@@ -17,6 +17,7 @@
 
 // jclass CategoryPropertiesView extends Object implements DomNodeInterface
 // jfield CategoryPropertiesView categoryPropertiesInterface
+// jrefs CategoryPropertiesView categoryPropertiesInterface
 var CategoryPropertiesView__sinit: i64 = 0;
 recursive fn CategoryPropertiesView__clinit() -> i64 {
     if jexc != 0 { return 0; }

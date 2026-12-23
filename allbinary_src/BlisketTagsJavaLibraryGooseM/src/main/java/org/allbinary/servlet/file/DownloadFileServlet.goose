@@ -17,6 +17,7 @@
 
 // jclass DownloadFileServlet extends HttpServlet
 // jfield DownloadFileServlet logUtil commonStrings DOWNLOAD DEFAULT_BUFFER_SIZE
+// jrefs DownloadFileServlet logUtil commonStrings DOWNLOAD
 var DownloadFileServlet__sinit: i64 = 0;
 recursive fn DownloadFileServlet__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -83,7 +84,7 @@ recursive fn DownloadFileServlet__m_processRequest_2__pOO(this: i64, p_request: 
                 jm_sendError_1__hU(l_response, HttpServletResponse__sget_SC_NOT_FOUND());
                 if jexc != 0 { break; }
             }
-            var l_file: i64 = AbFile__s_createAbFile_1__hS(jr_concat(URLGLOBALS__s_getWebappPath_0(), l_filePath));
+            var l_file: i64 = AbFile__s_createAbFile_1__hS(jr_cbE(jr_cbS(jr_cbS(jr_cb(), URLGLOBALS__s_getWebappPath_0()), l_filePath)));
             if jexc != 0 { break; }
             let jcond_N73505: i64 = jnot(jm_exists_0(l_file));
             if jexc != 0 { break; }
@@ -117,15 +118,15 @@ recursive fn DownloadFileServlet__m_processRequest_2__pOO(this: i64, p_request: 
                     if jexc != 0 { break; }
                     jm_setHeader_2__hSS(l_response, jr_str("Content-Length"), jr_strOfLong(jm_length_0(l_file)));
                     if jexc != 0 { break; }
-                    var l_stringBuffer: i64 = StringMaker__new_0();
+                    var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
                     if jexc != 0 { break; }
-                    jm_append_1__hS(l_stringBuffer, jr_str("attachment; filename=\""));
+                    jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("attachment; filename=\""));
                     if jexc != 0 { break; }
-                    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_file));
+                    jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_getName_0(l_file));
                     if jexc != 0 { break; }
-                    jm_append_1__hS(l_stringBuffer, jgetf_QUOTE(CommonSeps__s_getInstance_0()));
+                    jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_QUOTE(CommonSeps__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    jm_setHeader_2__hSS(l_response, jr_str("Content-Disposition"), jm_toString_0(l_stringBuffer));
+                    jown_stringBuffer = false; jm_setHeader_2__hSS(l_response, jr_str("Content-Disposition"), jm_toString_0(l_stringBuffer));
                     if jexc != 0 { break; }
                     jm_get_3__hOUA(StreamUtil__s_getInstance_0(), l_inputStream, jm_getOutputStream_0(l_response), jr_newArray(16348));
                     if jexc != 0 { break; }
@@ -143,9 +144,9 @@ recursive fn DownloadFileServlet__m_processRequest_2__pOO(this: i64, p_request: 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74640: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74646: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N74640) {
+            if jt(jcond_N74646) {
                 jm_put_4__hSOSO(DownloadFileServlet__uget_logUtil(this), jgetf_EXCEPTION(DownloadFileServlet__uget_commonStrings(this)), this, jr_str("processRequest()"), l_e);
                 if jexc != 0 { break; }
             }

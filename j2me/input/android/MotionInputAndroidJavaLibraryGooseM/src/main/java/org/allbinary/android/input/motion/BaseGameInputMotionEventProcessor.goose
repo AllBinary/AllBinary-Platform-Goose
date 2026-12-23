@@ -17,6 +17,7 @@
 
 // jclass BaseGameInputMotionEventProcessor extends MotionEventProcessor
 // jfield BaseGameInputMotionEventProcessor commonStrings gameMotionGestureListener
+// jrefs BaseGameInputMotionEventProcessor commonStrings gameMotionGestureListener
 var BaseGameInputMotionEventProcessor__sinit: i64 = 0;
 recursive fn BaseGameInputMotionEventProcessor__clinit() -> i64 {
     if jexc != 0 { return 0; }

@@ -19,7 +19,7 @@
 var GenericModuleFactory__sinit: i64 = 0;
 var GenericModuleFactory__sv_NAME: i64 = 0;
 recursive fn GenericModuleFactory__sget_NAME() -> i64 { GenericModuleFactory__clinit(); return GenericModuleFactory__sv_NAME; }
-recursive fn GenericModuleFactory__sset_NAME(v: i64) -> i64 { GenericModuleFactory__clinit(); if jexc != 0 { return 0; } GenericModuleFactory__sv_NAME = v; return v; }
+recursive fn GenericModuleFactory__sset_NAME(v: i64) -> i64 { GenericModuleFactory__clinit(); if jexc != 0 { return 0; } GenericModuleFactory__sv_NAME = jr_rcSwap(GenericModuleFactory__sv_NAME, v); return v; }
 recursive fn GenericModuleFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GenericModuleFactory__sinit == 2 { return jr_noClassDef("GenericModuleFactory"); }
@@ -32,7 +32,7 @@ recursive fn GenericModuleFactory__clinit() -> i64 {
 recursive fn GenericModuleFactory__clinitBody() -> i64 {
     AbstractInputAutomationFactory__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jr_concat(jr_str("Generic"), InputAutomationModuleData__sget_MODULE_NAME_END()); if jexc != 0 { return 0; } GenericModuleFactory__sv_NAME = jv; }
+    if true { let jv: i64 = jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Generic"), InputAutomationModuleData__sget_MODULE_NAME_END())); if jexc != 0 { return 0; } GenericModuleFactory__sv_NAME = jr_rcSwap(GenericModuleFactory__sv_NAME, jv); }
     return 0;
 }
 recursive fn GenericModuleFactory__initFields(this: i64) -> i64 {

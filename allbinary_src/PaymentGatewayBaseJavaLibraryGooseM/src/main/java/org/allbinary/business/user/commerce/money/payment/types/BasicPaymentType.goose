@@ -17,6 +17,7 @@
 
 // jclass BasicPaymentType extends Object
 // jfield BasicPaymentType name value paymentGatewayInterfaceFactoryInterface paymentGatewayDomNodeFactoryInterface
+// jrefs BasicPaymentType name value paymentGatewayInterfaceFactoryInterface paymentGatewayDomNodeFactoryInterface
 var BasicPaymentType__sinit: i64 = 0;
 recursive fn BasicPaymentType__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -89,9 +90,9 @@ recursive fn BasicPaymentType__m_init_1__pS(this: i64, p_paymentMethod: i64) -> 
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, jr_str("-"), l_UNDERSCORE);
         if jexc != 0 { return 0; }
-        var l_replace: i64 = Replace__new_1(l_hashMap);
+        var l_replace: i64 = Replace__new_1(l_hashMap); var jown_replace: bool = true; defer jr_freeIf(l_replace, jown_replace);
         if jexc != 0 { return 0; }
-        BasicPaymentType__uset_name(this, jm_all_1__hS(l_replace, l_paymentMethod));
+        jown_replace = false; BasicPaymentType__uset_name(this, jm_all_1__hS(l_replace, l_paymentMethod));
         if jexc != 0 { return 0; }
         BasicPaymentType__uset_value(this, l_paymentMethod);
         jm_add_1__hO(BasicPaymentTypeUtil__s_getInstance_0(), this);
@@ -153,6 +154,7 @@ recursive fn BasicPaymentType__m_toHashMap_0(this: i64) -> i64 {
         return l_hashMap;
     return 0;
 }
+// jnothis BasicPaymentType__m_toString_0
 recursive fn BasicPaymentType__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         return BasicPaymentType__uget_name(this);

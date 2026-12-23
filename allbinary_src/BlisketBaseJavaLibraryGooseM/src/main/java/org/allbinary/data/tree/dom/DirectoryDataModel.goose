@@ -17,6 +17,7 @@
 
 // jclass DirectoryDataModel extends Object implements DomNodeInterface TransformInterface
 // jfield DirectoryDataModel fileBasicArrayList transformDocumentInterface NO_TYPE
+// jrefs DirectoryDataModel fileBasicArrayList transformDocumentInterface
 var DirectoryDataModel__sinit: i64 = 0;
 recursive fn DirectoryDataModel__clinit() -> i64 {
     if jexc != 0 { return 0; }

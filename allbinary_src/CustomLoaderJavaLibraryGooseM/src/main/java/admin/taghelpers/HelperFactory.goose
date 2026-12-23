@@ -17,6 +17,7 @@
 
 // jclass HelperFactory extends Object
 // jfield HelperFactory logUtil
+// jrefs HelperFactory logUtil
 var HelperFactory__sinit: i64 = 0;
 recursive fn HelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -64,9 +65,9 @@ recursive fn HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterf
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         loop {
-            var l_params: i64 = jr_newArray(2);
+            var l_params: i64 = jr_newArrayR(2);
             if jexc != 0 { break; }
-            var l_classes: i64 = jr_newArray(2);
+            var l_classes: i64 = jr_newArrayR(2); var jown_classes: bool = true; defer jr_freeIf(l_classes, jown_classes);
             if jexc != 0 { break; }
             var l_abeFactory: i64 = AbeFactory__s_getInstance_0();
             if jexc != 0 { break; }
@@ -78,7 +79,7 @@ recursive fn HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterf
             if jexc != 0 { break; }
             jr_aset(l_params, 1, l_httpServletRequest);
             if jexc != 0 { break; }
-            var l_anyType: i64 = jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params);
+            jown_classes = false; var l_anyType: i64 = jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params);
             if jexc != 0 { break; }
             return l_anyType;
             break;
@@ -86,12 +87,12 @@ recursive fn HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterf
         if jexc != 0 && (jr_catch(jcid_LicensingException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            var l_error: i64 = jr_concat(jr_concat(jr_concat(jr_str("Failed To Get Instance Args: HashMap="), jm_toString_0(l_hashMap)), jr_str(" HttpServletRequest=")), jr_strOf(l_httpServletRequest));
+            var l_error: i64 = jr_cbE(jr_cbO(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Failed To Get Instance Args: HashMap="), jm_toString_0(l_hashMap)), " HttpServletRequest="), l_httpServletRequest));
             if jexc != 0 { return 0; }
-            let jcond_N70059: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70063: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70059) {
-                jm_put_4__hSSSO(l_logUtil, l_error, jr_concat(l_factoryName, jr_str("->HelperFactory")), jr_str("getInstance(String, String, HashMap, PageContext)"), l_e);
+            if jt(jcond_N70063) {
+                jm_put_4__hSSSO(l_logUtil, l_error, jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_factoryName), "->HelperFactory"))), jr_str("getInstance(String, String, HashMap, PageContext)"), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);
@@ -101,10 +102,10 @@ recursive fn HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterf
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed To Get Instance");
-            let jcond_N70273: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70278: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70273) {
-                jm_put_4__hSSSO(l_logUtil, l_error, jr_concat(l_factoryName, jr_str("->HelperFactory")), jr_str("getInstance(String, String, HashMap, PageContext)"), l_e);
+            if jt(jcond_N70278) {
+                jm_put_4__hSSSO(l_logUtil, l_error, jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_factoryName), "->HelperFactory"))), jr_str("getInstance(String, String, HashMap, PageContext)"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;
@@ -123,9 +124,9 @@ recursive fn HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterf
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         loop {
-            var l_params: i64 = jr_newArray(2);
+            var l_params: i64 = jr_newArrayR(2);
             if jexc != 0 { break; }
-            var l_classes: i64 = jr_newArray(2);
+            var l_classes: i64 = jr_newArrayR(2); var jown_classes: bool = true; defer jr_freeIf(l_classes, jown_classes);
             if jexc != 0 { break; }
             var l_abeFactory: i64 = AbeFactory__s_getInstance_0();
             if jexc != 0 { break; }
@@ -137,7 +138,7 @@ recursive fn HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterf
             if jexc != 0 { break; }
             jr_aset(l_params, 1, l_pageContext);
             if jexc != 0 { break; }
-            var l_anyType: i64 = jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params);
+            jown_classes = false; var l_anyType: i64 = jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params);
             if jexc != 0 { break; }
             return l_anyType;
             break;
@@ -145,12 +146,12 @@ recursive fn HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterf
         if jexc != 0 && (jr_catch(jcid_LicensingException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71208: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71218: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71208) {
-                var l_error: i64 = jr_concat(jr_concat(jr_concat(jr_str("Failed To Get Instance Args: HashMap="), jm_toString_0(l_hashMap)), jr_str(" PageContext=")), jr_strOf(l_pageContext));
+            if jt(jcond_N71218) {
+                var l_error: i64 = jr_cbE(jr_cbO(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Failed To Get Instance Args: HashMap="), jm_toString_0(l_hashMap)), " PageContext="), l_pageContext)); defer jr_drop(l_error);
                 if jexc != 0 { return 0; }
-                jm_put_4__hSSSO(l_logUtil, l_error, jr_concat(l_factoryName, jr_str("->HelperFactory")), jr_str("getInstance(String, String, HashMap, PageContext)"), l_e);
+                jm_put_4__hSSSO(l_logUtil, l_error, jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_factoryName), "->HelperFactory"))), jr_str("getInstance(String, String, HashMap, PageContext)"), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);
@@ -159,12 +160,12 @@ recursive fn HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterf
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71480: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71492: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71480) {
+            if jt(jcond_N71492) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
-                jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_concat(l_factoryName, jr_str("->HelperFactory")), jr_str("getInstance(String, String, HashMap, PageContext)"), l_e);
+                jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_factoryName), "->HelperFactory"))), jr_str("getInstance(String, String, HashMap, PageContext)"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;
@@ -184,9 +185,9 @@ recursive fn HelperFactory__s_getInstance_6__pOSSOOO(p_abeClientInformation: i64
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         loop {
-            var l_params: i64 = jr_newArray(3);
+            var l_params: i64 = jr_newArrayR(3);
             if jexc != 0 { break; }
-            var l_classes: i64 = jr_newArray(3);
+            var l_classes: i64 = jr_newArrayR(3); var jown_classes: bool = true; defer jr_freeIf(l_classes, jown_classes);
             if jexc != 0 { break; }
             var l_abeFactory: i64 = AbeFactory__s_getInstance_0();
             if jexc != 0 { break; }
@@ -202,7 +203,7 @@ recursive fn HelperFactory__s_getInstance_6__pOSSOOO(p_abeClientInformation: i64
             if jexc != 0 { break; }
             jr_aset(l_params, 2, l_pageContext);
             if jexc != 0 { break; }
-            var l_anyType: i64 = jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params);
+            jown_classes = false; var l_anyType: i64 = jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params);
             if jexc != 0 { break; }
             return l_anyType;
             break;
@@ -210,12 +211,12 @@ recursive fn HelperFactory__s_getInstance_6__pOSSOOO(p_abeClientInformation: i64
         if jexc != 0 && (jr_catch(jcid_LicensingException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N72587: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72604: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72587) {
-                var l_error: i64 = jr_concat(jr_concat(jr_concat(jr_str("Failed To Get Instance Args: HashMap="), jm_toString_0(l_hashMap)), jr_str(" PageContext=")), jr_strOf(l_pageContext));
+            if jt(jcond_N72604) {
+                var l_error: i64 = jr_cbE(jr_cbO(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Failed To Get Instance Args: HashMap="), jm_toString_0(l_hashMap)), " PageContext="), l_pageContext)); defer jr_drop(l_error);
                 if jexc != 0 { return 0; }
-                jm_put_4__hSSSO(l_logUtil, l_error, jr_concat(l_factoryName, jr_str("->HelperFactory")), jr_str("getInstance(String, String, HashMap, PageContext)"), l_e);
+                jm_put_4__hSSSO(l_logUtil, l_error, jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_factoryName), "->HelperFactory"))), jr_str("getInstance(String, String, HashMap, PageContext)"), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);
@@ -224,12 +225,12 @@ recursive fn HelperFactory__s_getInstance_6__pOSSOOO(p_abeClientInformation: i64
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N72859: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72878: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72859) {
+            if jt(jcond_N72878) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
-                jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_concat(l_factoryName, jr_str("->HelperFactory")), jr_str("getInstance(String, String, HashMap, PageContext)"), l_e);
+                jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_factoryName), "->HelperFactory"))), jr_str("getInstance(String, String, HashMap, PageContext)"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;
@@ -254,12 +255,12 @@ recursive fn HelperFactory__s_getInstance_3__pOSS(p_abeClientInformation: i64, p
         if jexc != 0 && (jr_catch(jcid_LicensingException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73457: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73477: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73457) {
+            if jt(jcond_N73477) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
-                jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_concat(l_factoryName, jr_str("->HelperFactory")), jr_str("getInstance(String, String, HashMap, PageContext)"), l_e);
+                jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_factoryName), "->HelperFactory"))), jr_str("getInstance(String, String, HashMap, PageContext)"), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);
@@ -268,12 +269,12 @@ recursive fn HelperFactory__s_getInstance_3__pOSS(p_abeClientInformation: i64, p
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73705: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73726: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73705) {
+            if jt(jcond_N73726) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
-                jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_concat(l_factoryName, jr_str("->HelperFactory")), jr_str("getInstance(String, String, HashMap, PageContext)"), l_e);
+                jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_factoryName), "->HelperFactory"))), jr_str("getInstance(String, String, HashMap, PageContext)"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;

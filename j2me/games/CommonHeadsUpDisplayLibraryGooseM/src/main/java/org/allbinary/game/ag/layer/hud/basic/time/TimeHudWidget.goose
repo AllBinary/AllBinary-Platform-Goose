@@ -17,6 +17,7 @@
 
 // jclass TimeHudWidget extends BasicHud
 // jfield TimeHudWidget TIME_STRING TIME_CHAR_ARRAY offset string totalDigits timer
+// jrefs TimeHudWidget TIME_STRING TIME_CHAR_ARRAY string timer
 var TimeHudWidget__sinit: i64 = 0;
 recursive fn TimeHudWidget__clinit() -> i64 {
     if jexc != 0 { return 0; }

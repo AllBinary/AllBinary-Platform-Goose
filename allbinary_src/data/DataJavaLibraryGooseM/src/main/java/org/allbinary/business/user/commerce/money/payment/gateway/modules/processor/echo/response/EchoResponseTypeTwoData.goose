@@ -19,7 +19,7 @@
 var EchoResponseTypeTwoData__sinit: i64 = 0;
 var EchoResponseTypeTwoData__sv_NAME: i64 = 0;
 recursive fn EchoResponseTypeTwoData__sget_NAME() -> i64 { EchoResponseTypeTwoData__clinit(); return EchoResponseTypeTwoData__sv_NAME; }
-recursive fn EchoResponseTypeTwoData__sset_NAME(v: i64) -> i64 { EchoResponseTypeTwoData__clinit(); if jexc != 0 { return 0; } EchoResponseTypeTwoData__sv_NAME = v; return v; }
+recursive fn EchoResponseTypeTwoData__sset_NAME(v: i64) -> i64 { EchoResponseTypeTwoData__clinit(); if jexc != 0 { return 0; } EchoResponseTypeTwoData__sv_NAME = jr_rcSwap(EchoResponseTypeTwoData__sv_NAME, v); return v; }
 recursive fn EchoResponseTypeTwoData__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if EchoResponseTypeTwoData__sinit == 2 { return jr_noClassDef("EchoResponseTypeTwoData"); }
@@ -32,7 +32,7 @@ recursive fn EchoResponseTypeTwoData__clinit() -> i64 {
 recursive fn EchoResponseTypeTwoData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    EchoResponseTypeTwoData__sv_NAME = jr_str("ECHOTYPE2");
+    EchoResponseTypeTwoData__sv_NAME = jr_rcSwap(EchoResponseTypeTwoData__sv_NAME, jr_str("ECHOTYPE2"));
     return 0;
 }
 recursive fn EchoResponseTypeTwoData__initFields(this: i64) -> i64 {

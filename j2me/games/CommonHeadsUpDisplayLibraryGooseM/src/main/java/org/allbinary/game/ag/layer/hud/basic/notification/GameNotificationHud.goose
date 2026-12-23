@@ -17,10 +17,11 @@
 
 // jclass GameNotificationHud extends BasicHud implements GameNotificationListenerInterface
 // jfield GameNotificationHud METHOD_NAME lastGameNotificationEvent
+// jrefs GameNotificationHud METHOD_NAME lastGameNotificationEvent
 var GameNotificationHud__sinit: i64 = 0;
 var GameNotificationHud__sv_NULL_GAME_NOTIFICATION: i64 = 0;
 recursive fn GameNotificationHud__sget_NULL_GAME_NOTIFICATION() -> i64 { GameNotificationHud__clinit(); return GameNotificationHud__sv_NULL_GAME_NOTIFICATION; }
-recursive fn GameNotificationHud__sset_NULL_GAME_NOTIFICATION(v: i64) -> i64 { GameNotificationHud__clinit(); if jexc != 0 { return 0; } GameNotificationHud__sv_NULL_GAME_NOTIFICATION = v; return v; }
+recursive fn GameNotificationHud__sset_NULL_GAME_NOTIFICATION(v: i64) -> i64 { GameNotificationHud__clinit(); if jexc != 0 { return 0; } GameNotificationHud__sv_NULL_GAME_NOTIFICATION = jr_rcSwap(GameNotificationHud__sv_NULL_GAME_NOTIFICATION, v); return v; }
 recursive fn GameNotificationHud__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if GameNotificationHud__sinit == 2 { return jr_noClassDef("GameNotificationHud"); }
@@ -33,7 +34,7 @@ recursive fn GameNotificationHud__clinit() -> i64 {
 recursive fn GameNotificationHud__clinitBody() -> i64 {
     BasicHud__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = GameNotificationHud__new_4(jgetf_TOPCENTER(BasicHudFactory__s_getInstance_0()), jgetf_HORIZONTAL(BasicHudFactory__s_getInstance_0()), 0, jgetf_RED(BasicColorFactory__s_getInstance_0())); if jexc != 0 { return 0; } GameNotificationHud__sv_NULL_GAME_NOTIFICATION = jv; }
+    if true { let jv: i64 = GameNotificationHud__new_4(jgetf_TOPCENTER(BasicHudFactory__s_getInstance_0()), jgetf_HORIZONTAL(BasicHudFactory__s_getInstance_0()), 0, jgetf_RED(BasicColorFactory__s_getInstance_0())); if jexc != 0 { return 0; } GameNotificationHud__sv_NULL_GAME_NOTIFICATION = jr_rcSwap(GameNotificationHud__sv_NULL_GAME_NOTIFICATION, jv); }
     return 0;
 }
 recursive fn GameNotificationHud__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass UserHelper extends Table
 // jfield UserHelper logUtil hashMap pageContext request path portion
+// jrefs UserHelper logUtil hashMap pageContext request path portion
 var UserHelper__sinit: i64 = 0;
 recursive fn UserHelper__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -49,7 +50,7 @@ recursive fn UserHelper__init_2(this: i64, p_hashMap: i64, p_pageContext: i64) -
         UserHelper__uset_pageContext(this, l_pageContext);
         UserHelper__uset_request(this, jm_getRequest_0(l_pageContext));
         if jexc != 0 { return 0; }
-        UserHelper__uset_path(this, jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())));
+        UserHelper__uset_path(this, jr_cbE(jr_cbS(jr_cbS(jr_cb(), URLGLOBALS__s_getMainPath_0()), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))));
         if jexc != 0 { return 0; }
         UserHelper__uset_portion(this, Portion__new_1(l_hashMap));
         if jexc != 0 { return 0; }
@@ -72,23 +73,23 @@ recursive fn UserHelper__m_delete_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_deleteWhere_2__hSS(UserEntityFactory__s_getInstance_0(), UserData__sget_USERNAME(), jm_get_0(l_userName));
             if jexc != 0 { break; }
-            var l_stringBuffer: i64 = StringMaker__new_0();
+            var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, jr_str("Successfully Removed the user with "));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Successfully Removed the user with "));
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, UserData__sget_USERNAME());
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, UserData__sget_USERNAME());
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, jr_str("="));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("="));
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, jm_get_0(l_userName));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jm_get_0(l_userName));
             if jexc != 0 { break; }
-            jm_append_1__hS(l_stringBuffer, jr_str(" from to the user table"));
+            jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" from to the user table"));
             if jexc != 0 { break; }
-            var l_success: i64 = jm_toString_0(l_stringBuffer);
+            jown_stringBuffer = false; var l_success: i64 = jm_toString_0(l_stringBuffer);
             if jexc != 0 { break; }
-            let jcond_N90896: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N90904: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N90896) {
+            if jt(jcond_N90904) {
                 jm_putF_3__hSOS(UserHelper__uget_logUtil(this), l_success, this, jr_str("delete()"));
                 if jexc != 0 { break; }
             }
@@ -98,10 +99,10 @@ recursive fn UserHelper__m_delete_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            var l_error: i64 = jr_concat(jr_concat(jr_str("Failed to remove user with "), UserData__sget_USERNAME()), jr_str(" from User table"));
-            let jcond_N91107: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            var l_error: i64 = jr_cbE(jr_cbA(jr_cbS(jr_cbA(jr_cb(), "Failed to remove user with "), UserData__sget_USERNAME()), " from User table"));
+            let jcond_N91115: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N91107) {
+            if jt(jcond_N91115) {
                 jm_put_4__hSOSO(UserHelper__uget_logUtil(this), jgetf_EXCEPTION(UserHelper__uget_commonStrings(this)), this, jr_str("delete()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -117,9 +118,9 @@ recursive fn UserHelper__m_insert_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_enable: i64 = jm_get_1__hS(UserHelper__uget_hashMap(this), jgetf_ENABLE(EntryData__s_getInstance_0()));
             if jexc != 0 { break; }
-            let jcond_N91501: i64 = jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_enable));
+            let jcond_N91509: i64 = jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_enable));
             if jexc != 0 { break; }
-            if jt(jcond_N91501) {
+            if jt(jcond_N91509) {
                 jm_setEnable_1__hS(l_userInterface, l_enable);
                 if jexc != 0 { break; }
             }
@@ -128,9 +129,9 @@ recursive fn UserHelper__m_insert_0(this: i64) -> i64 {
             jm_insert_1__hO(UserEntityFactory__s_getInstance_0(), l_values);
             if jexc != 0 { break; }
             var l_success: i64 = jr_str("New User Successfully added to the Users Table");
-            let jcond_N91721: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N91729: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N91721) {
+            if jt(jcond_N91729) {
                 jm_putF_3__hSOS(UserHelper__uget_logUtil(this), l_success, this, jr_str("add()"));
                 if jexc != 0 { break; }
             }
@@ -141,9 +142,9 @@ recursive fn UserHelper__m_insert_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to add User");
-            let jcond_N91898: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N91906: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N91898) {
+            if jt(jcond_N91906) {
                 jm_put_4__hSOSO(UserHelper__uget_logUtil(this), jgetf_EXCEPTION(UserHelper__uget_commonStrings(this)), this, jr_str("add()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -162,9 +163,9 @@ recursive fn UserHelper__m_update_0(this: i64) -> i64 {
             jm_update_2__hSO(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(l_user), l_values);
             if jexc != 0 { break; }
             var l_success: i64 = jr_str("New User Successfully added to the Users Table");
-            let jcond_N92346: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N92354: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N92346) {
+            if jt(jcond_N92354) {
                 jm_putF_3__hSOS(UserHelper__uget_logUtil(this), l_success, this, jr_str("update()"));
                 if jexc != 0 { break; }
             }
@@ -175,9 +176,9 @@ recursive fn UserHelper__m_update_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to add User");
-            let jcond_N92523: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N92531: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N92523) {
+            if jt(jcond_N92531) {
                 jm_put_4__hSOSO(UserHelper__uget_logUtil(this), jgetf_EXCEPTION(UserHelper__uget_commonStrings(this)), this, jr_str("update()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -191,9 +192,9 @@ recursive fn UserHelper__m_drop_0(this: i64) -> i64 {
         loop {
             var l_success: i64 = jm_dropTable_0(UserEntityFactory__s_getInstance_0());
             if jexc != 0 { break; }
-            let jcond_N92798: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N92806: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N92798) {
+            if jt(jcond_N92806) {
                 jm_putF_3__hSOS(UserHelper__uget_logUtil(this), l_success, this, jgetf_DROP(UserHelper__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
@@ -204,9 +205,9 @@ recursive fn UserHelper__m_drop_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to drop user table");
-            let jcond_N92994: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N93002: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N92994) {
+            if jt(jcond_N93002) {
                 jm_put_4__hSOSO(UserHelper__uget_logUtil(this), jgetf_EXCEPTION(UserHelper__uget_commonStrings(this)), this, jgetf_DROP(UserHelper__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -220,9 +221,9 @@ recursive fn UserHelper__m_create_0(this: i64) -> i64 {
         loop {
             var l_success: i64 = jm_createTable_0(UserEntityFactory__s_getInstance_0());
             if jexc != 0 { break; }
-            let jcond_N93287: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N93295: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N93287) {
+            if jt(jcond_N93295) {
                 jm_putF_3__hSOS(UserHelper__uget_logUtil(this), l_success, this, jr_str("create()"));
                 if jexc != 0 { break; }
             }
@@ -233,9 +234,9 @@ recursive fn UserHelper__m_create_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to create user table");
-            let jcond_N93464: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N93472: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N93464) {
+            if jt(jcond_N93472) {
                 jm_put_4__hSOSO(UserHelper__uget_logUtil(this), jgetf_EXCEPTION(UserHelper__uget_commonStrings(this)), this, jr_str("create()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -250,9 +251,9 @@ recursive fn UserHelper__m_restore_0(this: i64) -> i64 {
             var l_success: i64 = jr_str("Restore Successful");
             var l_result: i64 = jm_restoreTable_2__hOO(AbSqlTableUtil__s_getInstance_0(), UserEntityFactory__s_getInstance_0(), UserHelper__uget_portion(this));
             if jexc != 0 { break; }
-            let jcond_N93821: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N93829: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N93821) {
+            if jt(jcond_N93829) {
                 jm_putF_3__hSOS(UserHelper__uget_logUtil(this), l_success, this, jr_str("restore()"));
                 if jexc != 0 { break; }
             }
@@ -263,9 +264,9 @@ recursive fn UserHelper__m_restore_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to restore backup");
-            let jcond_N93998: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N94006: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N93998) {
+            if jt(jcond_N94006) {
                 jm_put_4__hSOSO(UserHelper__uget_logUtil(this), jgetf_EXCEPTION(UserHelper__uget_commonStrings(this)), this, jr_str("restore()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -280,9 +281,9 @@ recursive fn UserHelper__m_backup_0(this: i64) -> i64 {
             var l_success: i64 = jr_str("Restore Successful");
             var l_result: i64 = jm_backupTable_1__hO(AbSqlTableUtil__s_getInstance_0(), UserEntityFactory__s_getInstance_0());
             if jexc != 0 { break; }
-            let jcond_N94342: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N94350: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N94342) {
+            if jt(jcond_N94350) {
                 jm_putF_3__hSOS(UserHelper__uget_logUtil(this), l_success, this, jr_str("backup()"));
                 if jexc != 0 { break; }
             }
@@ -293,9 +294,9 @@ recursive fn UserHelper__m_backup_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to make backup");
-            let jcond_N94519: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N94527: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N94519) {
+            if jt(jcond_N94527) {
                 jm_put_4__hSOSO(UserHelper__uget_logUtil(this), jgetf_EXCEPTION(UserHelper__uget_commonStrings(this)), this, jr_str("backup()"), l_e);
                 if jexc != 0 { return 0; }
             }

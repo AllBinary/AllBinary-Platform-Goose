@@ -17,6 +17,7 @@
 
 // jclass MotionRectangleConstraints extends Object implements MotionRectangleConstraintsInterface
 // jfield MotionRectangleConstraints minDimension maxDimension maxMotionRectangles minArea
+// jrefs MotionRectangleConstraints minDimension maxDimension
 var MotionRectangleConstraints__sinit: i64 = 0;
 recursive fn MotionRectangleConstraints__clinit() -> i64 {
     if jexc != 0 { return 0; }

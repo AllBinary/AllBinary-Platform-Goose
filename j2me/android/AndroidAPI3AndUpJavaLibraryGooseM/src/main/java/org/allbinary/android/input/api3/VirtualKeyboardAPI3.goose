@@ -17,6 +17,7 @@
 
 // jclass VirtualKeyboardAPI3 extends VirtualKeyboard implements VirtualKeyboardEventListenerInterface
 // jfield VirtualKeyboardAPI3 virtualKeyboard activity showVirtualKeyboardRunnable hideVirtualKeyboardRunnable
+// jrefs VirtualKeyboardAPI3 activity showVirtualKeyboardRunnable hideVirtualKeyboardRunnable
 var VirtualKeyboardAPI3__sinit: i64 = 0;
 var VirtualKeyboardAPI3__sv_MAX_API: i64 = 0;
 recursive fn VirtualKeyboardAPI3__sget_MAX_API() -> i64 { VirtualKeyboardAPI3__clinit(); return VirtualKeyboardAPI3__sv_MAX_API; }

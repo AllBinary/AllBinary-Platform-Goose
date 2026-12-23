@@ -17,6 +17,7 @@
 
 // jclass HtmlTable extends HtmlTag
 // jfield HtmlTable END START ENDTAG CLASS DIRECTION ID LANG UNITS BORDER CELLPADDING CELLSPACING COLS FLOAT FRAME RULES STYLE BORDERCOLLAPSE numberOfColumns before border cellpadding cellspacing style name after htmlRowsVector
+// jrefs HtmlTable END START ENDTAG CLASS DIRECTION ID LANG UNITS BORDER CELLPADDING CELLSPACING COLS FLOAT FRAME RULES STYLE BORDERCOLLAPSE before border cellpadding cellspacing style name after htmlRowsVector
 var HtmlTable__sinit: i64 = 0;
 recursive fn HtmlTable__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -100,6 +101,7 @@ recursive fn HtmlTable__m_addRow_1__pO(this: i64, p_htmlRow: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
+// jnothis HtmlTable__m_toString_0
 recursive fn HtmlTable__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
@@ -109,52 +111,52 @@ recursive fn HtmlTable__m_toString_0(this: i64) -> i64 {
         var l_attributeKeys: i64 = jm_toArray_0(jm_keySet_0(HtmlTable__uget_otherAttributes(this)));
         if jexc != 0 { return 0; }
         l_result = HtmlTable__uget_before(this);
-        l_result = jr_concat(l_result, HtmlTable__uget_START(this));
-        l_result = jr_concat(l_result, jr_str(" "));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlTable__uget_START(this)));
+        l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), " "));
         if true {
             var l_i: i64 = 0;
-            var jfirst_N69694 = true;
+            var jfirst_N69695 = true;
             loop {
-                if !jfirst_N69694 {
+                if !jfirst_N69695 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N69694 = false;
-                let jcond_N70046: i64 = jb(l_i < jr_alen(l_attributeKeys)); if jexc != 0 || !jt(jcond_N70046) { break; }
+                jfirst_N69695 = false;
+                let jcond_N70047: i64 = jb(l_i < jr_alen(l_attributeKeys)); if jexc != 0 || !jt(jcond_N70047) { break; }
             var l_key: i64 = jr_aget(l_attributeKeys, l_i);
             if jexc != 0 { break; }
             var l_value: i64 = jm_get_1__hS(HtmlTable__uget_otherAttributes(this), l_key);
             if jexc != 0 { break; }
-            let jcond_N69848: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
+            let jcond_N69849: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
             if jexc != 0 { break; }
-            if jt(jcond_N69848) {
-                l_result = jr_concat(l_result, l_key);
-                l_result = jr_concat(l_result, jr_str("=\""));
-                l_result = jr_concat(l_result, l_value);
-                l_result = jr_concat(l_result, jr_str("\" "));
+            if jt(jcond_N69849) {
+                l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), l_key));
+                l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), "=\""));
+                l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), l_value));
+                l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), "\" "));
             }
             }
         }
         if jexc != 0 { return 0; }
-        l_result = jr_concat(l_result, HtmlTable__uget_END(this));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlTable__uget_END(this)));
         var l_size: i64 = jm_size_0(HtmlTable__uget_htmlRowsVector(this));
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N70218 = true;
+            var jfirst_N70219 = true;
             loop {
-                if !jfirst_N70218 {
+                if !jfirst_N70219 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N70218 = false;
+                jfirst_N70219 = false;
                 if !jt(jb(l_i < l_size)) { break; }
-            jasg(l_result, jr_concat(l_result, jm_toString_0(jm_get_1__hI(HtmlTable__uget_htmlRowsVector(this), l_i))));
+            jasg(l_result, jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), jm_toString_0(jm_get_1__hI(HtmlTable__uget_htmlRowsVector(this), l_i)))));
             if jexc != 0 { break; }
-            l_result = jr_concat(l_result, jr_str(" "));
+            l_result = jr_cbE(jr_cbA(jr_cbS(jr_cb(), l_result), " "));
             }
         }
         if jexc != 0 { return 0; }
-        l_result = jr_concat(l_result, HtmlTable__uget_ENDTAG(this));
-        l_result = jr_concat(l_result, HtmlTable__uget_after(this));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlTable__uget_ENDTAG(this)));
+        l_result = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_result), HtmlTable__uget_after(this)));
         return l_result;
     return 0;
 }

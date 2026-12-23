@@ -17,10 +17,11 @@
 
 // jclass Features extends Object
 // jfield Features logUtil commonStrings list defaultList
+// jrefs Features logUtil commonStrings list defaultList
 var Features__sinit: i64 = 0;
 var Features__sv_SINGLETON: i64 = 0;
 recursive fn Features__sget_SINGLETON() -> i64 { Features__clinit(); return Features__sv_SINGLETON; }
-recursive fn Features__sset_SINGLETON(v: i64) -> i64 { Features__clinit(); if jexc != 0 { return 0; } Features__sv_SINGLETON = v; return v; }
+recursive fn Features__sset_SINGLETON(v: i64) -> i64 { Features__clinit(); if jexc != 0 { return 0; } Features__sv_SINGLETON = jr_rcSwap(Features__sv_SINGLETON, v); return v; }
 recursive fn Features__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if Features__sinit == 2 { return jr_noClassDef("Features"); }
@@ -33,7 +34,7 @@ recursive fn Features__clinit() -> i64 {
 recursive fn Features__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } Features__sv_SINGLETON = jv; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } Features__sv_SINGLETON = jr_rcSwap(Features__sv_SINGLETON, jv); }
     return 0;
 }
 recursive fn Features__initFields(this: i64) -> i64 {
@@ -96,11 +97,11 @@ recursive fn Features__m_add_1__pO(this: i64, p_gameFeature: i64) -> i64 {
         let jcond_N70220: i64 = jnot(jm_contains_1__hO(Features__uget_list(this), l_gameFeature));
         if jexc != 0 { return 0; }
         if jt(jcond_N70220) {
-            jm_putF_3__hSOS(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jgetf_ADD(Features__uget_commonStrings(this)));
+            jm_putF_3__hSOS(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jgetf_ADD(Features__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
             jm_add_1__hO(Features__uget_list(this), l_gameFeature);
             if jexc != 0 { return 0; }
-            jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)));
+            jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), jr_dropArg(GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature))));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -108,7 +109,7 @@ recursive fn Features__m_add_1__pO(this: i64, p_gameFeature: i64) -> i64 {
 recursive fn Features__m_removeDefault_1__pO(this: i64, p_gameFeature: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_gameFeature: i64 = p_gameFeature;
-        jm_putF_3__hSOS(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jr_str("removeDefault"));
+        jm_putF_3__hSOS(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jr_str("removeDefault"));
         if jexc != 0 { return 0; }
         jm_remove_1__hO(this, l_gameFeature);
         if jexc != 0 { return 0; }
@@ -119,14 +120,14 @@ recursive fn Features__m_removeDefault_1__pO(this: i64, p_gameFeature: i64) -> i
 recursive fn Features__m_remove_1__pO(this: i64, p_gameFeature: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_gameFeature: i64 = p_gameFeature;
-        let jcond_N70893: i64 = jm_contains_1__hO(Features__uget_list(this), l_gameFeature);
+        let jcond_N70896: i64 = jm_contains_1__hO(Features__uget_list(this), l_gameFeature);
         if jexc != 0 { return 0; }
-        if jt(jcond_N70893) {
+        if jt(jcond_N70896) {
             jm_putF_3__hSOS(Features__uget_logUtil(this), jgetf_START(Features__uget_commonStrings(this)), this, jgetf_REMOVE(Features__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
             jm_remove_1__hO(Features__uget_list(this), l_gameFeature);
             if jexc != 0 { return 0; }
-            jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)));
+            jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), jr_dropArg(GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature))));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -160,9 +161,9 @@ recursive fn Features__m_init_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_operatingSystemInterface: i64 = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0());
             if jexc != 0 { break; }
-            let jcond_N71830: i64 = jm_isOverScan_0(l_operatingSystemInterface);
+            let jcond_N71834: i64 = jm_isOverScan_0(l_operatingSystemInterface);
             if jexc != 0 { break; }
-            if jt(jcond_N71830) {
+            if jt(jcond_N71834) {
                 jm_addDefault_1__hO(this, jgetf_NO_ORIENTATION(l_sensorFeatureFactory));
                 if jexc != 0 { break; }
                 jm_addDefault_1__hO(this, jgetf_HIDE_SCREEN_BUTTONS(l_touchFeatureFactory));
@@ -205,9 +206,9 @@ recursive fn Features__m_isFeature_1__pO(this: i64, p_gameFeature: i64) -> i64 {
 recursive fn Features__m_toggle_1__pO(this: i64, p_gameFeature: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_gameFeature: i64 = p_gameFeature;
-        let jcond_N72522: i64 = jm_isFeature_1__hO(this, l_gameFeature);
+        let jcond_N72526: i64 = jm_isFeature_1__hO(this, l_gameFeature);
         if jexc != 0 { return 0; }
-        if jt(jcond_N72522) {
+        if jt(jcond_N72526) {
             jm_remove_1__hO(this, l_gameFeature);
             if jexc != 0 { return 0; }
         } else {

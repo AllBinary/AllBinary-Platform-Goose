@@ -17,6 +17,7 @@
 
 // jclass BasicOptionItemsHelperFactory extends TagHelperFactory
 // jfield BasicOptionItemsHelperFactory logUtil
+// jrefs BasicOptionItemsHelperFactory logUtil
 var BasicOptionItemsHelperFactory__sinit: i64 = 0;
 recursive fn BasicOptionItemsHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }

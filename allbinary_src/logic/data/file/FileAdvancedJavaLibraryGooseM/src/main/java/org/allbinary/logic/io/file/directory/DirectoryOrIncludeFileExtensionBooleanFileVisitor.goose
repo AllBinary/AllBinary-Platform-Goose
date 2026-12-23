@@ -17,6 +17,7 @@
 
 // jclass DirectoryOrIncludeFileExtensionBooleanFileVisitor extends IncludeFileExtensionsBooleanFileVisitor
 // jfield DirectoryOrIncludeFileExtensionBooleanFileVisitor includesString
+// jrefs DirectoryOrIncludeFileExtensionBooleanFileVisitor includesString
 var DirectoryOrIncludeFileExtensionBooleanFileVisitor__sinit: i64 = 0;
 recursive fn DirectoryOrIncludeFileExtensionBooleanFileVisitor__clinit() -> i64 {
     if jexc != 0 { return 0; }

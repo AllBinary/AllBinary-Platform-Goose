@@ -19,10 +19,10 @@
 var BasicOptionItemsRequestHelperFactory__sinit: i64 = 0;
 var BasicOptionItemsRequestHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn BasicOptionItemsRequestHelperFactory__sget_CLASSNAME() -> i64 { BasicOptionItemsRequestHelperFactory__clinit(); return BasicOptionItemsRequestHelperFactory__sv_CLASSNAME; }
-recursive fn BasicOptionItemsRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { BasicOptionItemsRequestHelperFactory__clinit(); if jexc != 0 { return 0; } BasicOptionItemsRequestHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn BasicOptionItemsRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { BasicOptionItemsRequestHelperFactory__clinit(); if jexc != 0 { return 0; } BasicOptionItemsRequestHelperFactory__sv_CLASSNAME = jr_rcSwap(BasicOptionItemsRequestHelperFactory__sv_CLASSNAME, v); return v; }
 var BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn BasicOptionItemsRequestHelperFactory__sget_FACTORYNAME() -> i64 { BasicOptionItemsRequestHelperFactory__clinit(); return BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME; }
-recursive fn BasicOptionItemsRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { BasicOptionItemsRequestHelperFactory__clinit(); if jexc != 0 { return 0; } BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn BasicOptionItemsRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { BasicOptionItemsRequestHelperFactory__clinit(); if jexc != 0 { return 0; } BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME = jr_rcSwap(BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn BasicOptionItemsRequestHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicOptionItemsRequestHelperFactory__sinit == 2 { return jr_noClassDef("BasicOptionItemsRequestHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn BasicOptionItemsRequestHelperFactory__clinit() -> i64 {
 recursive fn BasicOptionItemsRequestHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    BasicOptionItemsRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.BasicOptionItemsRequestHelper");
-    BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME = jr_str("BasicOptionItemsRequestHelperFactory");
+    BasicOptionItemsRequestHelperFactory__sv_CLASSNAME = jr_rcSwap(BasicOptionItemsRequestHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.BasicOptionItemsRequestHelper"));
+    BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME = jr_rcSwap(BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME, jr_str("BasicOptionItemsRequestHelperFactory"));
     return 0;
 }
 recursive fn BasicOptionItemsRequestHelperFactory__initFields(this: i64) -> i64 {

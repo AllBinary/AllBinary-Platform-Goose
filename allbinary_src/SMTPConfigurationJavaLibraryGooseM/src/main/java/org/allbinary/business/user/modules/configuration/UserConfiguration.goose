@@ -17,6 +17,7 @@
 
 // jclass UserConfiguration extends Object implements UserConfigurationInterface
 // jfield UserConfiguration userEmailConfigurationInterface timeCreated timeLastModified
+// jrefs UserConfiguration userEmailConfigurationInterface timeCreated timeLastModified
 var UserConfiguration__sinit: i64 = 0;
 recursive fn UserConfiguration__clinit() -> i64 {
     if jexc != 0 { return 0; }

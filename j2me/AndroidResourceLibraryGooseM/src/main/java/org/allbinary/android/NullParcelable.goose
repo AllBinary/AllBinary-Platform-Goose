@@ -19,7 +19,7 @@
 var NullParcelable__sinit: i64 = 0;
 var NullParcelable__sv_NULL_PARCELABLE: i64 = 0;
 recursive fn NullParcelable__sget_NULL_PARCELABLE() -> i64 { NullParcelable__clinit(); return NullParcelable__sv_NULL_PARCELABLE; }
-recursive fn NullParcelable__sset_NULL_PARCELABLE(v: i64) -> i64 { NullParcelable__clinit(); if jexc != 0 { return 0; } NullParcelable__sv_NULL_PARCELABLE = v; return v; }
+recursive fn NullParcelable__sset_NULL_PARCELABLE(v: i64) -> i64 { NullParcelable__clinit(); if jexc != 0 { return 0; } NullParcelable__sv_NULL_PARCELABLE = jr_rcSwap(NullParcelable__sv_NULL_PARCELABLE, v); return v; }
 recursive fn NullParcelable__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if NullParcelable__sinit == 2 { return jr_noClassDef("NullParcelable"); }
@@ -32,7 +32,7 @@ recursive fn NullParcelable__clinit() -> i64 {
 recursive fn NullParcelable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = NullParcelable__new_0(); if jexc != 0 { return 0; } NullParcelable__sv_NULL_PARCELABLE = jv; }
+    if true { let jv: i64 = NullParcelable__new_0(); if jexc != 0 { return 0; } NullParcelable__sv_NULL_PARCELABLE = jr_rcSwap(NullParcelable__sv_NULL_PARCELABLE, jv); }
     return 0;
 }
 recursive fn NullParcelable__initFields(this: i64) -> i64 {

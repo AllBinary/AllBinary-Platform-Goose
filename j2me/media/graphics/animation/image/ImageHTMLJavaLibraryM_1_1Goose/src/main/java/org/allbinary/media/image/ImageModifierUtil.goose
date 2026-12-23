@@ -17,6 +17,7 @@
 
 // jclass ImageModifierUtil extends Object
 // jfield ImageModifierUtil logUtil commonStrings resourceCallbackStrings alphaArray
+// jrefs ImageModifierUtil logUtil commonStrings resourceCallbackStrings alphaArray
 var ImageModifierUtil__sinit: i64 = 0;
 recursive fn ImageModifierUtil__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -148,7 +149,7 @@ recursive fn ImageModifierUtil__m_getImageArray_1__pA(this: i64, p_originalImage
         if jexc != 0 { return 0; }
         ImageModifierUtil__uset_alphaArray(this, jr_newArray(l_size));
         if jexc != 0 { return 0; }
-        var l_imageArray: i64 = jr_newArray(l_size);
+        var l_imageArray: i64 = jr_newArrayR(l_size);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
@@ -189,7 +190,7 @@ recursive fn ImageModifierUtil__m_handleImage_3__pAIO(this: i64, p_imageArray: i
                 if jexc != 0 { return 0; }
             }
         } else {
-            jm_putF_3__hSOS(ImageModifierUtil__uget_logUtil(this), jr_concat(jgetf_NULL(ImageModifierUtil__uget_resourceCallbackStrings(this)), jr_strOfBool(jm_isMutable_0(l_image))), this, jgetf_HANDLE_IMAGE(ImageModifierUtil__uget_resourceCallbackStrings(this)));
+            jm_putF_3__hSOS(ImageModifierUtil__uget_logUtil(this), jr_cbE(jr_cbZ(jr_cbS(jr_cb(), jgetf_NULL(ImageModifierUtil__uget_resourceCallbackStrings(this))), jm_isMutable_0(l_image))), this, jgetf_HANDLE_IMAGE(ImageModifierUtil__uget_resourceCallbackStrings(this)));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -213,8 +214,8 @@ recursive fn ImageModifierUtil__m_copy_4__pAIOO(this: i64, p_imageArray: i64, p_
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
-            jexc = 0;
-            jm_putF_3__hSOS(ImageModifierUtil__uget_logUtil(this), jr_concat(jgetf_EXCEPTION_LABEL(ImageModifierUtil__uget_commonStrings(this)), jgetf_DONE(ImageModifierUtil__uget_resourceCallbackStrings(this))), this, jgetf_HANDLE_IMAGE(ImageModifierUtil__uget_resourceCallbackStrings(this)));
+            jexc = 0; defer jr_freeCaught(l_e, true);
+            jm_putF_3__hSOS(ImageModifierUtil__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), jgetf_EXCEPTION_LABEL(ImageModifierUtil__uget_commonStrings(this))), jgetf_DONE(ImageModifierUtil__uget_resourceCallbackStrings(this)))), this, jgetf_HANDLE_IMAGE(ImageModifierUtil__uget_resourceCallbackStrings(this)));
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -226,12 +227,12 @@ recursive fn ImageModifierUtil__m_reset_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N77013 = true;
+            var jfirst_N77014 = true;
             loop {
-                if !jfirst_N77013 {
+                if !jfirst_N77014 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N77013 = false;
+                jfirst_N77014 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(ImageModifierUtil__uget_alphaArray(this), l_index, 1);
             if jexc != 0 { break; }
@@ -243,6 +244,7 @@ recursive fn ImageModifierUtil__m_reset_0(this: i64) -> i64 {
 
 // jclass ImageModifierUtil_1 extends Callback
 // jfield ImageModifierUtil_1 jouter c_image c_imageArray c_index c_image3
+// jrefs ImageModifierUtil_1 jouter
 // jouter ImageModifierUtil_1 ImageModifierUtil
 fn ImageModifierUtil_1__clinit() -> i64 { return 0; }
 recursive fn ImageModifierUtil_1__initFields(this: i64) -> i64 {
@@ -267,7 +269,7 @@ recursive fn ImageModifierUtil_1__m_onSuccess_1__pO(this: i64, p_resource: i64) 
     var l_resource: i64 = p_resource;
                         var l_logUtil: i64 = LogUtil__s_getInstance_0();
                         if jexc != 0 { return 0; }
-                        jm_putF_3__hSOS(l_logUtil, jr_concat(jgetf_DONE(ImageModifierUtil_1__uget_resourceCallbackStrings(this)), jm_getName_0(ImageModifierUtil_1__uget_c_image(this))), this, jgetf_HANDLE_IMAGE(ImageModifierUtil_1__uget_resourceCallbackStrings(this)));
+                        jm_putF_3__hSOS(l_logUtil, jr_cbE(jr_cbS(jr_cbS(jr_cb(), jgetf_DONE(ImageModifierUtil_1__uget_resourceCallbackStrings(this))), jm_getName_0(ImageModifierUtil_1__uget_c_image(this)))), this, jgetf_HANDLE_IMAGE(ImageModifierUtil_1__uget_resourceCallbackStrings(this)));
                         if jexc != 0 { return 0; }
                         ImageModifierUtil_1__u_copy_4__hAIOO(this, ImageModifierUtil_1__uget_c_imageArray(this), ImageModifierUtil_1__uget_c_index(this), ImageModifierUtil_1__uget_c_image(this), ImageModifierUtil_1__uget_c_image3(this));
                         if jexc != 0 { return 0; }

@@ -17,6 +17,7 @@
 
 // jclass ImageComparisonSearch extends Object
 // jfield ImageComparisonSearch logUtil commonStrings isSameHeight isSameWidth pixelsThatMatch pixelsIgnored imageHeight imageWidth tolerance nonMatchingPixelVector bufferedImages matchingPercent
+// jrefs ImageComparisonSearch logUtil commonStrings nonMatchingPixelVector bufferedImages
 var ImageComparisonSearch__sinit: i64 = 0;
 recursive fn ImageComparisonSearch__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -51,7 +52,7 @@ recursive fn ImageComparisonSearch__init_3(this: i64, p_bufferedImage: i64, p_bu
     if jexc != 0 { return 0; }
         ImageComparisonSearch__uset_nonMatchingPixelVector(this, BasicArrayListD__new_0());
         if jexc != 0 { return 0; }
-        jm_setBufferedImages_1__hA(this, jr_newArray(2));
+        jm_setBufferedImages_1__hA(this, jr_newArrayR(2));
         if jexc != 0 { return 0; }
         jr_aset(jm_getBufferedImages_0(this), 0, l_bufferedImage);
         if jexc != 0 { return 0; }
@@ -92,9 +93,9 @@ recursive fn ImageComparisonSearch__init_3(this: i64, p_bufferedImage: i64, p_bu
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this), jr_str("Images were not the same size? Most likely a resolution change."), this, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this), jr_concat(jr_str("1: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage)), this, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this)));
+            jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "1: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage)))), this, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this), jr_concat(jr_str("2: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage2)), this, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this)));
+            jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "2: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage2)))), this, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -127,9 +128,10 @@ recursive fn ImageComparisonSearch__m_getNonMatchingPixelVector_0(this: i64) -> 
         return ImageComparisonSearch__uget_nonMatchingPixelVector(this);
     return 0;
 }
+// jfreshret ImageComparisonSearch__m_toString_0
 recursive fn ImageComparisonSearch__m_toString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        return jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str("ImageComparisonInfo: "), jr_str(" Number Of Matching Pixels: ")), jr_strOfLong(ImageComparisonSearch__uget_pixelsThatMatch(this))), jr_str("\nNumber Of Non-Matching Pixels: ")), jr_strOfLong(jm_size_0(jm_getNonMatchingPixelVector_0(this)))), jr_str("\nNumber Of Pixels Ignored: ")), jr_strOfLong(ImageComparisonSearch__uget_pixelsIgnored(this))), jr_str("\nMatching Percentage: ")), jr_strOfFloat(jm_getMatchingPercent_0(this)));
+        return jr_cbE(jr_cbF(jr_cbA(jr_cbL(jr_cbA(jr_cbL(jr_cbA(jr_cbL(jr_cbA(jr_cbA(jr_cb(), "ImageComparisonInfo: "), " Number Of Matching Pixels: "), ImageComparisonSearch__uget_pixelsThatMatch(this)), "\nNumber Of Non-Matching Pixels: "), jm_size_0(jm_getNonMatchingPixelVector_0(this))), "\nNumber Of Pixels Ignored: "), ImageComparisonSearch__uget_pixelsIgnored(this)), "\nMatching Percentage: "), jm_getMatchingPercent_0(this)));
     return 0;
 }
 recursive fn ImageComparisonSearch__m_getBufferedImages_0(this: i64) -> i64 {

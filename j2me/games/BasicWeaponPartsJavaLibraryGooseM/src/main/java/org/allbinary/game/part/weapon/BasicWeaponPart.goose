@@ -17,10 +17,11 @@
 
 // jclass BasicWeaponPart extends Object implements PartInterface SalvoInterface
 // jfield BasicWeaponPart animationInterface ownerLayerInterface weaponProperties scoreableInterface relativeRelationship
+// jrefs BasicWeaponPart animationInterface ownerLayerInterface weaponProperties scoreableInterface relativeRelationship
 var BasicWeaponPart__sinit: i64 = 0;
 var BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART: i64 = 0;
 recursive fn BasicWeaponPart__sget_NULL_BASIC_WEAPON_PART() -> i64 { BasicWeaponPart__clinit(); return BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART; }
-recursive fn BasicWeaponPart__sset_NULL_BASIC_WEAPON_PART(v: i64) -> i64 { BasicWeaponPart__clinit(); if jexc != 0 { return 0; } BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = v; return v; }
+recursive fn BasicWeaponPart__sset_NULL_BASIC_WEAPON_PART(v: i64) -> i64 { BasicWeaponPart__clinit(); if jexc != 0 { return 0; } BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = jr_rcSwap(BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART, v); return v; }
 recursive fn BasicWeaponPart__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if BasicWeaponPart__sinit == 2 { return jr_noClassDef("BasicWeaponPart"); }
@@ -33,7 +34,7 @@ recursive fn BasicWeaponPart__clinit() -> i64 {
 recursive fn BasicWeaponPart__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = BasicWeaponPart__s_createBasicWeaponPart_1__hO(jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)); if jexc != 0 { return 0; } BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = jv; }
+    if true { let jv: i64 = BasicWeaponPart__s_createBasicWeaponPart_1__hO(jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)); if jexc != 0 { return 0; } BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = jr_rcSwap(BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART, jv); }
     return 0;
 }
 recursive fn BasicWeaponPart__initFields(this: i64) -> i64 {

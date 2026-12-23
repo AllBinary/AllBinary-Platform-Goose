@@ -19,10 +19,10 @@
 var InitHelperFactory__sinit: i64 = 0;
 var InitHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn InitHelperFactory__sget_CLASSNAME() -> i64 { InitHelperFactory__clinit(); return InitHelperFactory__sv_CLASSNAME; }
-recursive fn InitHelperFactory__sset_CLASSNAME(v: i64) -> i64 { InitHelperFactory__clinit(); if jexc != 0 { return 0; } InitHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn InitHelperFactory__sset_CLASSNAME(v: i64) -> i64 { InitHelperFactory__clinit(); if jexc != 0 { return 0; } InitHelperFactory__sv_CLASSNAME = jr_rcSwap(InitHelperFactory__sv_CLASSNAME, v); return v; }
 var InitHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn InitHelperFactory__sget_FACTORYNAME() -> i64 { InitHelperFactory__clinit(); return InitHelperFactory__sv_FACTORYNAME; }
-recursive fn InitHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { InitHelperFactory__clinit(); if jexc != 0 { return 0; } InitHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn InitHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { InitHelperFactory__clinit(); if jexc != 0 { return 0; } InitHelperFactory__sv_FACTORYNAME = jr_rcSwap(InitHelperFactory__sv_FACTORYNAME, v); return v; }
 recursive fn InitHelperFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if InitHelperFactory__sinit == 2 { return jr_noClassDef("InitHelperFactory"); }
@@ -35,8 +35,8 @@ recursive fn InitHelperFactory__clinit() -> i64 {
 recursive fn InitHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    InitHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.InitHelper");
-    InitHelperFactory__sv_FACTORYNAME = jr_str("InitHelperFactory");
+    InitHelperFactory__sv_CLASSNAME = jr_rcSwap(InitHelperFactory__sv_CLASSNAME, jr_str("admin.taghelpers.InitHelper"));
+    InitHelperFactory__sv_FACTORYNAME = jr_rcSwap(InitHelperFactory__sv_FACTORYNAME, jr_str("InitHelperFactory"));
     return 0;
 }
 recursive fn InitHelperFactory__initFields(this: i64) -> i64 {

@@ -17,6 +17,7 @@
 
 // jclass PacePatrolAI extends BasePatrolAI implements TrackingEventListenerInterface
 // jfield PacePatrolAI trackingList firingDistance isFollowLimitedByTerrain
+// jrefs PacePatrolAI trackingList
 var PacePatrolAI__sinit: i64 = 0;
 recursive fn PacePatrolAI__clinit() -> i64 {
     if jexc != 0 { return 0; }

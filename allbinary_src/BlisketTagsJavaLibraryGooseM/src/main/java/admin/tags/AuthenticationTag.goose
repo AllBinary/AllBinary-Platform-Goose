@@ -17,6 +17,7 @@
 
 // jclass AuthenticationTag extends CustomTagSupport
 // jfield AuthenticationTag logUtil command userName password newPassword roles propertiesHashMap
+// jrefs AuthenticationTag logUtil command userName password newPassword roles propertiesHashMap
 var AuthenticationTag__sinit: i64 = 0;
 recursive fn AuthenticationTag__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -232,12 +233,12 @@ recursive fn AuthenticationTag__m_isRoleValid_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_addressHelperClass: i64 = jr_classNameOf(l_anyType);
             if jexc != 0 { break; }
-            var l_methodParams: i64 = jr_arrayOf([jr_classNameOf(AuthenticationTag__uget_userName(this)), jr_classNameOf(AuthenticationTag__uget_password(this)), jr_classNameOf(AuthenticationTag__uget_roles(this))]);
+            var l_methodParams: i64 = jr_arrayOfR([jr_classNameOf(AuthenticationTag__uget_userName(this)), jr_classNameOf(AuthenticationTag__uget_password(this)), jr_classNameOf(AuthenticationTag__uget_roles(this))]); var jown_methodParams: bool = true; defer jr_freeIf(l_methodParams, jown_methodParams);
             if jexc != 0 { break; }
-            var l_method: i64 = jm_getMethod_2__hSA(l_addressHelperClass, jr_str("isRoleValid"), l_methodParams);
+            jown_methodParams = false; var l_method: i64 = jm_getMethod_2__hSA(l_addressHelperClass, jr_str("isRoleValid"), l_methodParams);
             if jexc != 0 { break; }
-            var l_methodArgs: i64 = jr_arrayOf([AuthenticationTag__uget_userName(this), AuthenticationTag__uget_password(this), AuthenticationTag__uget_roles(this)]);
-            var l_resultBoolean: i64 = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs);
+            var l_methodArgs: i64 = jr_arrayOfR([AuthenticationTag__uget_userName(this), AuthenticationTag__uget_password(this), AuthenticationTag__uget_roles(this)]); var jown_methodArgs: bool = true; defer jr_freeIf(l_methodArgs, jown_methodArgs);
+            jown_methodArgs = false; var l_resultBoolean: i64 = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs);
             if jexc != 0 { break; }
             if true { let jrv: i64 = jm_booleanValue_0(l_resultBoolean); if jexc != 0 { break; } return jrv; }
             break;
@@ -251,9 +252,9 @@ recursive fn AuthenticationTag__m_isRoleValid_0(this: i64) -> i64 {
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N75176: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75184: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75176) {
+            if jt(jcond_N75184) {
                 jm_put_4__hSOSO(AuthenticationTag__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationTag__uget_commonStrings(this)), this, jr_str("isRoleValid()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -286,9 +287,9 @@ recursive fn AuthenticationTag__m_validRole_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to set valid role");
-            let jcond_N75770: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75778: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75770) {
+            if jt(jcond_N75778) {
                 jm_put_4__hSOSO(AuthenticationTag__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationTag__uget_commonStrings(this)), this, jr_str("validRole()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -321,9 +322,9 @@ recursive fn AuthenticationTag__m_invalidRole_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to set role invalid");
-            let jcond_N76372: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76380: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76372) {
+            if jt(jcond_N76380) {
                 jm_put_4__hSOSO(AuthenticationTag__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationTag__uget_commonStrings(this)), this, jr_str("invalidRole()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -339,12 +340,12 @@ recursive fn AuthenticationTag__m_isAuthenticationSessionValid_0(this: i64) -> i
             if jexc != 0 { break; }
             var l_addressHelperClass: i64 = jr_classNameOf(l_anyType);
             if jexc != 0 { break; }
-            var l_methodParams: i64 = jr_arrayOf([jr_classNameOf(AuthenticationTag__uget_roles(this))]);
+            var l_methodParams: i64 = jr_arrayOfR([jr_classNameOf(AuthenticationTag__uget_roles(this))]); var jown_methodParams: bool = true; defer jr_freeIf(l_methodParams, jown_methodParams);
             if jexc != 0 { break; }
-            var l_method: i64 = jm_getMethod_2__hSA(l_addressHelperClass, jr_str("isAuthenticationSessionValid"), l_methodParams);
+            jown_methodParams = false; var l_method: i64 = jm_getMethod_2__hSA(l_addressHelperClass, jr_str("isAuthenticationSessionValid"), l_methodParams);
             if jexc != 0 { break; }
-            var l_methodArgs: i64 = jr_arrayOf([AuthenticationTag__uget_roles(this)]);
-            var l_resultBoolean: i64 = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs);
+            var l_methodArgs: i64 = jr_arrayOfR([AuthenticationTag__uget_roles(this)]); var jown_methodArgs: bool = true; defer jr_freeIf(l_methodArgs, jown_methodArgs);
+            jown_methodArgs = false; var l_resultBoolean: i64 = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs);
             if jexc != 0 { break; }
             if true { let jrv: i64 = jm_booleanValue_0(l_resultBoolean); if jexc != 0 { break; } return jrv; }
             break;
@@ -358,9 +359,9 @@ recursive fn AuthenticationTag__m_isAuthenticationSessionValid_0(this: i64) -> i
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77088: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77104: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77088) {
+            if jt(jcond_N77104) {
                 jm_put_4__hSOSO(AuthenticationTag__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationTag__uget_commonStrings(this)), this, jr_str("isAuthenticationSessionValid()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -376,12 +377,12 @@ recursive fn AuthenticationTag__m_processIfNewLogin_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_helperClass: i64 = jr_classNameOf(l_anyType);
             if jexc != 0 { break; }
-            var l_methodParams: i64 = jr_arrayOf([jr_classNameOf(AuthenticationTag__uget_userName(this)), jr_classNameOf(AuthenticationTag__uget_password(this))]);
+            var l_methodParams: i64 = jr_arrayOfR([jr_classNameOf(AuthenticationTag__uget_userName(this)), jr_classNameOf(AuthenticationTag__uget_password(this))]); var jown_methodParams: bool = true; defer jr_freeIf(l_methodParams, jown_methodParams);
             if jexc != 0 { break; }
-            var l_method: i64 = jm_getMethod_2__hSA(l_helperClass, jr_str("processIfNewLogin"), l_methodParams);
+            jown_methodParams = false; var l_method: i64 = jm_getMethod_2__hSA(l_helperClass, jr_str("processIfNewLogin"), l_methodParams);
             if jexc != 0 { break; }
-            var l_methodArgs: i64 = jr_arrayOf([AuthenticationTag__uget_userName(this), AuthenticationTag__uget_password(this)]);
-            var l_resultBoolean: i64 = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs);
+            var l_methodArgs: i64 = jr_arrayOfR([AuthenticationTag__uget_userName(this), AuthenticationTag__uget_password(this)]); var jown_methodArgs: bool = true; defer jr_freeIf(l_methodArgs, jown_methodArgs);
+            jown_methodArgs = false; var l_resultBoolean: i64 = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs);
             if jexc != 0 { break; }
             if true { let jrv: i64 = jm_booleanValue_0(l_resultBoolean); if jexc != 0 { break; } return jrv; }
             break;
@@ -395,9 +396,9 @@ recursive fn AuthenticationTag__m_processIfNewLogin_0(this: i64) -> i64 {
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77832: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77856: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77832) {
+            if jt(jcond_N77856) {
                 jm_put_4__hSOSO(AuthenticationTag__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationTag__uget_commonStrings(this)), this, jr_str("processIfNewLogin()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -429,9 +430,9 @@ recursive fn AuthenticationTag__m_processInvalidation_0(this: i64) -> i64 {
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N78403: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78427: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N78403) {
+            if jt(jcond_N78427) {
                 jm_put_4__hSOSO(AuthenticationTag__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationTag__uget_commonStrings(this)), this, jr_str("isSetToInvalidate()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -445,35 +446,35 @@ recursive fn AuthenticationTag__m_doStartTag_0(this: i64) -> i64 {
         loop {
             var l_stringUtil: i64 = StringUtil__s_getInstance_0();
             if jexc != 0 { break; }
-            let jcond_N78678: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78702: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N78678) {
+            if jt(jcond_N78702) {
                 var l_request: i64 = jm_getRequest_0(AuthenticationTag__uget_pageContext(this));
                 if jexc != 0 { break; }
-                var l_stringBuffer: i64 = StringMaker__new_0();
+                var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jr_str(" Request URI: "));
+                jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str(" Request URI: "));
                 if jexc != 0 { break; }
-                jm_append_1__hU(l_stringBuffer, jm_getRequestURI_0(l_request));
+                jown_stringBuffer = false; jm_append_1__hU(l_stringBuffer, jm_getRequestURI_0(l_request));
                 if jexc != 0 { break; }
-                jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
+                jown_stringBuffer = false; jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
                 if jexc != 0 { break; }
             }
             if jt(jb(AuthenticationTag__uget_command(this) != 0)) {
                 AuthenticationTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
                 if jexc != 0 { break; }
-                let jcond_N79099: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), GLOBALS2__sget_NEWPASSWORD()) == 0);
+                let jcond_N79128: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), GLOBALS2__sget_NEWPASSWORD()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N79099) {
-                    let jcond_N82427: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+                if jt(jcond_N79128) {
+                    let jcond_N82457: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N82427) {
+                    if jt(jcond_N82457) {
                         jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("New Password"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
                         if jexc != 0 { break; }
                     }
-                    let jcond_N82557: i64 = jnot(jm_newPassword_0(this));
+                    let jcond_N82587: i64 = jnot(jm_newPassword_0(this));
                     if jexc != 0 { break; }
-                    if jt(jcond_N82557) {
+                    if jt(jcond_N82587) {
                         jm_print_1__hS(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), jr_str("New Password Request Failed.<p/>"));
                         if jexc != 0 { break; }
                         return /* junknown CONVERT */ AuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
@@ -483,18 +484,18 @@ recursive fn AuthenticationTag__m_doStartTag_0(this: i64) -> i64 {
                         return /* junknown CONVERT */ AuthenticationTag__uget_SKIP_BODY(this);
                     }
                 } else {
-                let jcond_N79158: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), GLOBALS2__sget_CHANGEPASSWORD()) == 0);
+                let jcond_N79187: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), GLOBALS2__sget_CHANGEPASSWORD()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N79158) {
-                    let jcond_N82142: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+                if jt(jcond_N79187) {
+                    let jcond_N82172: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N82142) {
+                    if jt(jcond_N82172) {
                         jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Change Password"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
                         if jexc != 0 { break; }
                     }
-                    let jcond_N82272: i64 = jnot(jm_changePassword_0(this));
+                    let jcond_N82302: i64 = jnot(jm_changePassword_0(this));
                     if jexc != 0 { break; }
-                    if jt(jcond_N82272) {
+                    if jt(jcond_N82302) {
                         jm_print_1__hS(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), jr_str("Password Change Attempt Failed.<p/>"));
                         if jexc != 0 { break; }
                         return /* junknown CONVERT */ AuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
@@ -504,138 +505,138 @@ recursive fn AuthenticationTag__m_doStartTag_0(this: i64) -> i64 {
                         return /* junknown CONVERT */ AuthenticationTag__uget_SKIP_BODY(this);
                     }
                 } else {
-                let jcond_N79217: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), WeblisketSessionData__sget_INVALIDATESESSION()) == 0);
+                let jcond_N79246: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), WeblisketSessionData__sget_INVALIDATESESSION()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N79217) {
-                    let jcond_N81986: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+                if jt(jcond_N79246) {
+                    let jcond_N82016: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N81986) {
+                    if jt(jcond_N82016) {
                         jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("INVALIDATESESSION"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
                         if jexc != 0 { break; }
                     }
                     if true { let jrv: i64 = jm_invalidateSession_0(this); if jexc != 0 { break; } return jrv; }
                 } else {
-                    let jcond_N79281: i64 = jm_isSessionOld_0(this);
+                    let jcond_N79310: i64 = jm_isSessionOld_0(this);
                     if jexc != 0 { break; }
-                    if jt(jcond_N79281) {
-                        let jcond_N79303: i64 = jm_processInvalidation_0(this);
+                    if jt(jcond_N79310) {
+                        let jcond_N79332: i64 = jm_processInvalidation_0(this);
                         if jexc != 0 { break; }
-                        if jt(jcond_N79303) {
-                            let jcond_N79584: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+                        if jt(jcond_N79332) {
+                            let jcond_N79613: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
                             if jexc != 0 { break; }
-                            if jt(jcond_N79584) {
+                            if jt(jcond_N79613) {
                                 jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Processing Invalidation"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
                                 if jexc != 0 { break; }
                             }
                             jm_print_1__hS(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), jr_str("Please login again.<p>"));
                             if jexc != 0 { break; }
-                            let jcond_N79758: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0);
+                            let jcond_N79787: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0);
                             if jexc != 0 { break; }
-                            if jt(jcond_N79758) {
+                            if jt(jcond_N79787) {
                                 return /* junknown CONVERT */ TagSupport__sget_SKIP_BODY();
                             } else {
                                 return /* junknown CONVERT */ TagSupport__sget_EVAL_BODY_INCLUDE();
                             }
                         } else {
-                            let jcond_N79325: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+                            let jcond_N79354: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
                             if jexc != 0 { break; }
-                            if jt(jcond_N79325) {
+                            if jt(jcond_N79354) {
                                 jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Preparing session for invalidation"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
                                 if jexc != 0 { break; }
                             }
-                            let jcond_N79455: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0);
+                            let jcond_N79484: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0);
                             if jexc != 0 { break; }
-                            if jt(jcond_N79455) {
+                            if jt(jcond_N79484) {
                                 return /* junknown CONVERT */ TagSupport__sget_SKIP_BODY();
                             } else {
                                 return /* junknown CONVERT */ TagSupport__sget_EVAL_BODY_INCLUDE();
                             }
                         }
                     }
-                    let jcond_N79890: i64 = jb((((jt(jb(AuthenticationTag__uget_userName(this) == 0)) || jt(jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_userName(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0))) && (jt(jb(AuthenticationTag__uget_password(this) == 0)) || jt(jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_password(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)))) && jt(jb(AuthenticationTag__uget_roles(this) != 0))) && jt(jm_isAuthenticationSessionValid_0(this)));
+                    let jcond_N79919: i64 = jb((((jt(jb(AuthenticationTag__uget_userName(this) == 0)) || jt(jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_userName(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0))) && (jt(jb(AuthenticationTag__uget_password(this) == 0)) || jt(jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_password(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)))) && jt(jb(AuthenticationTag__uget_roles(this) != 0))) && jt(jm_isAuthenticationSessionValid_0(this)));
                     if jexc != 0 { break; }
-                    if jt(jcond_N79890) {
-                        let jcond_N80146: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+                    if jt(jcond_N79919) {
+                        let jcond_N80175: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jcond_N80146) {
+                        if jt(jcond_N80175) {
                             jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Authenticated session is valid"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
                             if jexc != 0 { break; }
                         }
-                        let jcond_N80276: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0);
+                        let jcond_N80305: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0);
                         if jexc != 0 { break; }
-                        if jt(jcond_N80276) {
+                        if jt(jcond_N80305) {
                             return /* junknown CONVERT */ TagSupport__sget_EVAL_BODY_INCLUDE();
                         } else {
                             return /* junknown CONVERT */ TagSupport__sget_SKIP_BODY();
                         }
                     }
-                    let jcond_N80401: i64 = jb((jt(jb(AuthenticationTag__uget_userName(this) != 0)) && jt(jb(AuthenticationTag__uget_password(this) != 0))) && jt(jm_processIfNewLogin_0(this)));
+                    let jcond_N80430: i64 = jb((jt(jb(AuthenticationTag__uget_userName(this) != 0)) && jt(jb(AuthenticationTag__uget_password(this) != 0))) && jt(jm_processIfNewLogin_0(this)));
                     if jexc != 0 { break; }
-                    if jt(jcond_N80401) {
-                        let jcond_N80855: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+                    if jt(jcond_N80430) {
+                        let jcond_N80884: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jcond_N80855) {
+                        if jt(jcond_N80884) {
                             jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Processing new login."), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
                             if jexc != 0 { break; }
                         }
-                        let jcond_N80985: i64 = jm_isRoleValid_0(this);
+                        let jcond_N81014: i64 = jm_isRoleValid_0(this);
                         if jexc != 0 { break; }
-                        if jt(jcond_N80985) {
-                            let jcond_N81292: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+                        if jt(jcond_N81014) {
+                            let jcond_N81321: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
                             if jexc != 0 { break; }
-                            if jt(jcond_N81292) {
+                            if jt(jcond_N81321) {
                                 jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Role is valid - Processing new login"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
                                 if jexc != 0 { break; }
                             }
                             jm_print_1__hS(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), AuthenticationTag__u_validRole_0(this));
                             if jexc != 0 { break; }
-                            let jcond_N81468: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0);
+                            let jcond_N81497: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0);
                             if jexc != 0 { break; }
-                            if jt(jcond_N81468) {
+                            if jt(jcond_N81497) {
                                 return /* junknown CONVERT */ AuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
                             } else {
                                 return /* junknown CONVERT */ AuthenticationTag__uget_SKIP_BODY(this);
                             }
                         } else {
-                            let jcond_N81007: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+                            let jcond_N81036: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
                             if jexc != 0 { break; }
-                            if jt(jcond_N81007) {
+                            if jt(jcond_N81036) {
                                 jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Role is not valid - Processing new login"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
                                 if jexc != 0 { break; }
                             }
                             jm_print_1__hS(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), AuthenticationTag__u_invalidRole_0(this));
                             if jexc != 0 { break; }
-                            let jcond_N81183: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0);
+                            let jcond_N81212: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0);
                             if jexc != 0 { break; }
-                            if jt(jcond_N81183) {
+                            if jt(jcond_N81212) {
                                 return /* junknown CONVERT */ AuthenticationTag__uget_SKIP_BODY(this);
                             } else {
                                 return /* junknown CONVERT */ AuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
                             }
                         }
                     } else {
-                        let jcond_N80482: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+                        let jcond_N80511: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jcond_N80482) {
+                        if jt(jcond_N80511) {
                             jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Invalid Login"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
                             if jexc != 0 { break; }
                         }
-                        let jcond_N80612: i64 = jb(((jt(jb(AuthenticationTag__uget_userName(this) != 0)) && jt(jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_userName(this), jgetf_EMPTY_STRING(l_stringUtil)) != 0))) && jt(jb(AuthenticationTag__uget_password(this) != 0))) && jt(jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_password(this), jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
+                        let jcond_N80641: i64 = jb(((jt(jb(AuthenticationTag__uget_userName(this) != 0)) && jt(jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_userName(this), jgetf_EMPTY_STRING(l_stringUtil)) != 0))) && jt(jb(AuthenticationTag__uget_password(this) != 0))) && jt(jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_password(this), jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
                         if jexc != 0 { break; }
-                        if jt(jcond_N80612) {
+                        if jt(jcond_N80641) {
                             jm_print_1__hS(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), jr_str("Sorry your username and/or password is invalid.<p/>"));
                             if jexc != 0 { break; }
                         }
                     }
-                    let jcond_N81576: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+                    let jcond_N81605: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N81576) {
-                        jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Major authentication error - userName: ")), AuthenticationTag__uget_userName(this)), jr_str(" Password: ")), AuthenticationTag__uget_password(this)), jr_str(" Command: ")), AuthenticationTag__uget_command(this))), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
+                    if jt(jcond_N81605) {
+                        jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Major authentication error - userName: ")), AuthenticationTag__uget_userName(this)), jr_str(" Password: ")), AuthenticationTag__uget_password(this)), jr_str(" Command: ")), AuthenticationTag__uget_command(this))), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
                         if jexc != 0 { break; }
                     }
-                    let jcond_N81857: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0);
+                    let jcond_N81887: i64 = jb(jm_compareTo_1__hS__xString(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N81857) {
+                    if jt(jcond_N81887) {
                         return /* junknown CONVERT */ TagSupport__sget_SKIP_BODY();
                     } else {
                         return /* junknown CONVERT */ TagSupport__sget_EVAL_BODY_INCLUDE();

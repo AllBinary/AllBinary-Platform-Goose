@@ -17,6 +17,7 @@
 
 // jclass FtpConfigurationView extends Object implements DomNodeInterface
 // jfield FtpConfigurationView ftpConfigurationInterface
+// jrefs FtpConfigurationView ftpConfigurationInterface
 var FtpConfigurationView__sinit: i64 = 0;
 recursive fn FtpConfigurationView__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -94,9 +95,9 @@ recursive fn FtpConfigurationView__new_b_1(p_ftpConfigurationInterface: i64) -> 
 recursive fn FtpConfigurationView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
-        var l_ftpConfigurationMapping: i64 = FtpConfigurationMapping__new_1(jm_getFtpConfigurationInterface_0(this));
+        var l_ftpConfigurationMapping: i64 = FtpConfigurationMapping__new_1(jm_getFtpConfigurationInterface_0(this)); var jown_ftpConfigurationMapping: bool = true; defer jr_freeIf(l_ftpConfigurationMapping, jown_ftpConfigurationMapping);
         if jexc != 0 { return 0; }
-        var l_hashMap: i64 = jm_toHashMap_0(l_ftpConfigurationMapping);
+        jown_ftpConfigurationMapping = false; var l_hashMap: i64 = jm_toHashMap_0(l_ftpConfigurationMapping);
         if jexc != 0 { return 0; }
         var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, FtpConfigurationData__sget_NAME(), l_hashMap);
         if jexc != 0 { return 0; }

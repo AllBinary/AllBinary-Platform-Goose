@@ -19,7 +19,7 @@
 var AccelerometerSensorFactory__sinit: i64 = 0;
 var AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor: i64 = 0;
 recursive fn AccelerometerSensorFactory__sget_allBinaryAccelerometerSensor() -> i64 { AccelerometerSensorFactory__clinit(); return AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor; }
-recursive fn AccelerometerSensorFactory__sset_allBinaryAccelerometerSensor(v: i64) -> i64 { AccelerometerSensorFactory__clinit(); if jexc != 0 { return 0; } AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor = v; return v; }
+recursive fn AccelerometerSensorFactory__sset_allBinaryAccelerometerSensor(v: i64) -> i64 { AccelerometerSensorFactory__clinit(); if jexc != 0 { return 0; } AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor = jr_rcSwap(AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor, v); return v; }
 recursive fn AccelerometerSensorFactory__clinit() -> i64 {
     if jexc != 0 { return 0; }
     if AccelerometerSensorFactory__sinit == 2 { return jr_noClassDef("AccelerometerSensorFactory"); }
@@ -32,7 +32,7 @@ recursive fn AccelerometerSensorFactory__clinit() -> i64 {
 recursive fn AccelerometerSensorFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
-    if true { let jv: i64 = AllBinaryOrientationSensor__sget_NULL_ALLBINARY_ORIENTATION_SENSOR(); if jexc != 0 { return 0; } AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor = jv; }
+    if true { let jv: i64 = AllBinaryOrientationSensor__sget_NULL_ALLBINARY_ORIENTATION_SENSOR(); if jexc != 0 { return 0; } AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor = jr_rcSwap(AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor, jv); }
     return 0;
 }
 recursive fn AccelerometerSensorFactory__initFields(this: i64) -> i64 {

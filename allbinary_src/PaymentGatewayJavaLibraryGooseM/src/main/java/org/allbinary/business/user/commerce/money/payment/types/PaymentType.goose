@@ -17,6 +17,7 @@
 
 // jclass PaymentType extends Object
 // jfield PaymentType basicPaymentType paymentTransactionInterfaceFactoryInterface paymentProcessorInterfaceFactoryInterface
+// jrefs PaymentType basicPaymentType paymentTransactionInterfaceFactoryInterface paymentProcessorInterfaceFactoryInterface
 var PaymentType__sinit: i64 = 0;
 recursive fn PaymentType__clinit() -> i64 {
     if jexc != 0 { return 0; }

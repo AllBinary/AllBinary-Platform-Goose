@@ -17,6 +17,7 @@
 
 // jclass TableSearchRequest extends Object
 // jfield TableSearchRequest xslFile pageName contentType keywords searchParams
+// jrefs TableSearchRequest xslFile pageName contentType keywords searchParams
 var TableSearchRequest__sinit: i64 = 0;
 recursive fn TableSearchRequest__clinit() -> i64 {
     if jexc != 0 { return 0; }
@@ -102,7 +103,7 @@ recursive fn TableSearchRequest__m_getParams_0(this: i64) -> i64 {
 }
 recursive fn TableSearchRequest__m_getXslFile_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        var l_path: i64 = jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), TableSearchRequest__uget_xslFile(this));
+        var l_path: i64 = jr_cbE(jr_cbS(jr_cbS(jr_cbS(jr_cb(), URLGLOBALS__s_getMainPath_0()), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), TableSearchRequest__uget_xslFile(this)));
         if jexc != 0 { return 0; }
         return l_path;
     return 0;
