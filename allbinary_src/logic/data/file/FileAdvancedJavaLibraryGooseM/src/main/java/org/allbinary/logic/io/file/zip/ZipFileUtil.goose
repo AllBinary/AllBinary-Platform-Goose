@@ -100,15 +100,15 @@ recursive fn ZipFileUtil__m_create_2__pSO(this: i64, p_outFilename: i64, p_fileB
                     }
                     jfirst_N72543 = false;
                     if !jt(jb(l_i < l_size)) { break; }
-                var l_file: i64 = jm_get_1__hI(l_fileBasicArrayList, l_i);
+                var l_file: i64 = jr_checkCast(jm_get_1__hI(l_fileBasicArrayList, l_i), jcast_AbFile);
                 if jexc != 0 { break; }
-                let jcond_N72627: i64 = jm_isDirectory_0(l_file);
+                let jcond_N72628: i64 = jm_isDirectory_0(l_file);
                 if jexc != 0 { break; }
-                if jt(jcond_N72627) {
+                if jt(jcond_N72628) {
                 } else {
-                let jcond_N72649: i64 = jm_isFile_0(l_file);
+                let jcond_N72650: i64 = jm_isFile_0(l_file);
                 if jexc != 0 { break; }
-                if jt(jcond_N72649) {
+                if jt(jcond_N72650) {
                     jown_stringBuffer = false; jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                     if jexc != 0 { break; }
                     jown_stringBuffer = false; jm_appendint_1__hI(l_stringBuffer, l_current);
@@ -175,12 +175,12 @@ recursive fn ZipFileUtil__m_unzip_3__pSOS(this: i64, p_path: i64, p_zipFile: i64
             var l_fileUtil: i64 = FileUtil__s_getInstance_0();
             if jexc != 0 { break; }
             loop {
-                let jcond_N74637: i64 = jb((jasg(l_zipEntry, jm_getNextEntry_0(l_inputStream))) != 0); if jexc != 0 || !jt(jcond_N74637) { break; }
+                let jcond_N74638: i64 = jb((jasg(l_zipEntry, jm_getNextEntry_0(l_inputStream))) != 0); if jexc != 0 || !jt(jcond_N74638) { break; }
                 var l_entryName: i64 = jm_getName_0(l_zipEntry);
                 if jexc != 0 { break; }
-                let jcond_N73960: i64 = jm_isDirectory_0(l_zipEntry);
+                let jcond_N73961: i64 = jm_isDirectory_0(l_zipEntry);
                 if jexc != 0 { break; }
-                if jt(jcond_N73960) {
+                if jt(jcond_N73961) {
                 } else {
                     var l_entryFile: i64 = AbFile__s_createAbFile_1__hS(jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_path), l_entryName)));
                     if jexc != 0 { break; }
@@ -216,11 +216,11 @@ recursive fn ZipFileUtil__m_unzip_3__pSOS(this: i64, p_path: i64, p_zipFile: i64
             break;
         }
         if true {
-            let jsave_N73637 = jexc;
+            let jsave_N73638 = jexc;
             jexc = 0;
             jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream);
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N73637; }
+            if jexc == 0 { jexc = jsave_N73638; }
         }
         if jexc != 0 { return 0; }
     return 0;

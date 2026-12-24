@@ -154,7 +154,7 @@ recursive fn InputAutomationModuleConfiguration__m_init_1__pO(this: i64, p_abeCl
             if jexc != 0 { break; }
             jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "ClassName: "), InputAutomationModuleConfiguration__uget_className(this)))), this, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this)));
             if jexc != 0 { break; }
-            jm_setInputAutomationModuleInterface_1__hO(this, jm_getInstance_2__hOS(jm_getInstance_0(AbeFactory__s_getInstance_0()), l_abeClientInformation, InputAutomationModuleConfiguration__u_getClassName_0(this)));
+            jm_setInputAutomationModuleInterface_1__hO(this, jr_checkCast(jm_getInstance_2__hOS(jm_getInstance_0(AbeFactory__s_getInstance_0()), l_abeClientInformation, InputAutomationModuleConfiguration__u_getClassName_0(this)), jcast_InputAutomationModuleFactoryInterface));
             if jexc != 0 { break; }
             break;
         }

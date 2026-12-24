@@ -59,7 +59,8 @@ recursive fn TitleProgressBarPortionSetProgressRunnable__new_2(p_midletActivity:
 recursive fn TitleProgressBarPortionSetProgressRunnable__m_run_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            var l_progressCanvas: i64 = TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this);
+            var l_progressCanvas: i64 = jr_checkCast(TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this), jcast_AndroidBasicTitleProgressBar);
+            if jexc != 0 { break; }
             jm_onSetProgress_2__hIS(TitleProgressBarPortionSetProgressRunnable__uget_midletActivity(this), jr_d2i((jd2f(jd(jf(jm_getValue_0(TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this))) + jf(jd2f(jd(jf(jm_getMaxValue_0(TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this))) / jf(jd2f(jl2d(jm_getPortion_0(l_progressCanvas))))))))))), jm_getText_0(TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this)));
             if jexc != 0 { break; }
             break;

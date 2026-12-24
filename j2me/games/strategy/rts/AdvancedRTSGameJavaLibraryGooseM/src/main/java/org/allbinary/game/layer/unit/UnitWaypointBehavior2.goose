@@ -755,17 +755,17 @@ recursive fn UnitWaypointBehavior2__m_addBuildingChase_2__pOO(this: i64, p_allbi
     if jexc != 0 { return 0; }
     var l_allbinaryLayer: i64 = p_allbinaryLayer;
     var l_cellPosition: i64 = p_cellPosition;
-        let jcond_N95795: i64 = jnot(jm_contains_1__hO(jm_getList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(this)), l_allbinaryLayer));
+        let jcond_N95797: i64 = jnot(jm_contains_1__hO(jm_getList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(this)), l_allbinaryLayer));
         if jexc != 0 { return 0; }
-        if jt(jcond_N95795) {
+        if jt(jcond_N95797) {
             jm_add_1__hO(jm_getList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(this)), l_allbinaryLayer);
             if jexc != 0 { return 0; }
             jm_add_1__hO(jm_getPositionList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(this)), l_cellPosition);
             if jexc != 0 { return 0; }
         }
-        let jcond_N95960: i64 = jnot(jm_contains_1__hO(jm_getSteeringVisitorList_0(this), UnitWaypointBehavior2__uget_buildingSteeringVisitor(this)));
+        let jcond_N95962: i64 = jnot(jm_contains_1__hO(jm_getSteeringVisitorList_0(this), UnitWaypointBehavior2__uget_buildingSteeringVisitor(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N95960) {
+        if jt(jcond_N95962) {
             jm_add_1__hO(jm_getSteeringVisitorList_0(this), UnitWaypointBehavior2__uget_buildingSteeringVisitor(this));
             if jexc != 0 { return 0; }
         }
@@ -827,9 +827,9 @@ recursive fn BuildingSteeringVisitor__m_visit_1__pO(this: i64, p_anyType: i64) -
                 let jcond_N94978: i64 = jb(jm_size_0(jm_getList_0(this)) > 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N94978) {
-                    var l_allbinaryLayer: i64 = jm_get_1__hI(jm_getList_0(this), 0);
+                    var l_allbinaryLayer: i64 = jr_checkCast(jm_get_1__hI(jm_getList_0(this), 0), jcast_AllBinaryLayer);
                     if jexc != 0 { break; }
-                    var l_cellPosition: i64 = jm_get_1__hI(jm_getPositionList_0(this), 0);
+                    var l_cellPosition: i64 = jr_checkCast(jm_get_1__hI(jm_getPositionList_0(this), 0), jcast_GeographicMapCellPosition);
                     if jexc != 0 { break; }
                     var l_clear: i64 = jm_buildingChase_2__hOO(BuildingSteeringVisitor__uget_jouter(this), l_allbinaryLayer, l_cellPosition);
                     if jexc != 0 { break; }

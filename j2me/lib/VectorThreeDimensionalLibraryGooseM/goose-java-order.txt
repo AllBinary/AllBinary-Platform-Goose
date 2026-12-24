@@ -1,0 +1,8 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/j2me/lib/VectorThreeDimensionalLibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+BasicMathLibraryGoose
+TrigBaseLibraryGoose
+J2MEUtilJavaLibraryGoose
+LogGoose
+CommonJavaLibraryGoose
+BaseMathLibraryGoose

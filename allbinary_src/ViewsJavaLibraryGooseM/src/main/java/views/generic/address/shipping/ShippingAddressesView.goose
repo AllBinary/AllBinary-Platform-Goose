@@ -81,7 +81,7 @@ recursive fn ShippingAddressesView__m_toXmlNode_1__pO(this: i64, p_document: i64
                     }
                     jfirst_N72533 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_streetAddress: i64 = jm_get_1__hI(ShippingAddressesView__uget_streetAddressList(this), l_index);
+                var l_streetAddress: i64 = jr_checkCast(jm_get_1__hI(ShippingAddressesView__uget_streetAddressList(this), l_index), jcast_StreetAddress);
                 if jexc != 0 { break; }
                 jm_appendChild_1__hO(l_billingAddressesNode, jm_toXmlNode_1__hO(l_streetAddress, l_document));
                 if jexc != 0 { break; }
@@ -96,9 +96,9 @@ recursive fn ShippingAddressesView__m_toXmlNode_1__pO(this: i64, p_document: i64
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N72900: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72901: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72900) {
+            if jt(jcond_N72901) {
                 jm_put_4__hSOSO(ShippingAddressesView__uget_logUtil(this), jgetf_FAILURE(ShippingAddressesView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -125,9 +125,9 @@ recursive fn ShippingAddressesView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73258: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73259: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73258) {
+            if jt(jcond_N73259) {
                 jm_put_4__hSOSO(ShippingAddressesView__uget_logUtil(this), jgetf_EXCEPTION(ShippingAddressesView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

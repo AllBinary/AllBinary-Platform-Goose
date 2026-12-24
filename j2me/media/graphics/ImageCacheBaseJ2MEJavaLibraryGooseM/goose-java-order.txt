@@ -1,0 +1,13 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/j2me/media/graphics/ImageCacheBaseJ2MEJavaLibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+LogJ2MEJavaLibraryGoose
+CommonJavaLibraryGoose
+J2MEExceptionLibraryGoose
+J2MEUtilJavaLibraryGoose
+BaseMathLibraryGoose
+J2MEOnlyJavaLibraryGoose
+NullJ2MELibraryGoose
+microemu-midp-for-polyglotGoose
+microemu-cldc-for-polyglotGoose

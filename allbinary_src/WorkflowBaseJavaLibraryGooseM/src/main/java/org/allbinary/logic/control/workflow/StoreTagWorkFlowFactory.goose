@@ -70,11 +70,11 @@ recursive fn StoreTagWorkFlowFactory__m_getInstance_3__pOOO(this: i64, p_abeClie
     var l_propertiesHashMap: i64 = p_propertiesHashMap;
     var l_pageContext: i64 = p_pageContext;
         loop {
-            var l_workFlowClassName: i64 = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME());
+            var l_workFlowClassName: i64 = jr_checkCast(jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME()), jcast_String);
             if jexc != 0 { break; }
-            let jcond_N69790: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N69791: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N69790) {
+            if jt(jcond_N69791) {
                 var l_stringBuffer: i64 = StringMaker__new_0();
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, jr_str("Creating WorkFlow: "));
@@ -102,15 +102,15 @@ recursive fn StoreTagWorkFlowFactory__m_getInstance_3__pOOO(this: i64, p_abeClie
             if jexc != 0 { break; }
             jr_aset(l_params, 1, l_pageContext);
             if jexc != 0 { break; }
-            if true { let jrv: i64 = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params); if jexc != 0 { break; } return jrv; }
+            if true { let jrv: i64 = jr_checkCast(jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params), jcast_StoreWorkFlowInterface); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_LicensingException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N70666: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70668: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70666) {
+            if jt(jcond_N70668) {
                 var l_workFlowClassName: i64 = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME());
                 if jexc != 0 { return 0; }
                 var l_stringBuffer: i64 = StringMaker__new_0();
@@ -134,9 +134,9 @@ recursive fn StoreTagWorkFlowFactory__m_getInstance_3__pOOO(this: i64, p_abeClie
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71207: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71209: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71207) {
+            if jt(jcond_N71209) {
                 var l_workFlowClassName: i64 = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME());
                 if jexc != 0 { return 0; }
                 var l_stringBuffer: i64 = StringMaker__new_0();

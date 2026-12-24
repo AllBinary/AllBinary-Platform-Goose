@@ -61,7 +61,8 @@ recursive fn ShowVirtualKeyboardRunnable__m_run_0(this: i64) -> i64 {
         loop {
             var l_inputMethodManager: i64 = jm_getSystemService_1__hU(ShowVirtualKeyboardRunnable__uget_activity(this), Context__sget_INPUT_METHOD_SERVICE());
             if jexc != 0 { break; }
-            var l_viewCompositeInterface: i64 = ShowVirtualKeyboardRunnable__uget_activity(this);
+            var l_viewCompositeInterface: i64 = jr_checkCast(ShowVirtualKeyboardRunnable__uget_activity(this), jcast_ViewCompositeInterface);
+            if jexc != 0 { break; }
             if jt(jb(l_viewCompositeInterface == 0)) {
                 ForcedLogUtil__s_log_2__hSO(jr_str("Activity Null"), this);
                 if jexc != 0 { break; }

@@ -1,0 +1,33 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/j2me/media/graphics/geography/map/LayerPlacementLibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+LogJ2MEJavaLibraryGoose
+CommonJavaLibraryGoose
+J2MEExceptionLibraryGoose
+BasicMathLibraryGoose
+J2MEUtilJavaLibraryGoose
+BaseMathLibraryGoose
+TrigJ2MELibraryGoose
+TrigBaseLibraryGoose
+VectorThreeDimensionalLibraryGoose
+AllBinaryJ2MELibraryGoose
+NullJ2MELibraryGoose
+ClientInfoBaseJavaLibraryGoose
+BaseHardwareJavaLibraryGoose
+BaseSystemJavaLibraryGoose
+BaseOperatingSystemJavaLibraryGoose
+ThreadLibraryGoose
+SoundJ2MELibraryGoose
+NoPlayerJavaLibraryGoose
+BasicPlayerJavaLibraryGoose
+allbinary_src_designpatterns_srcGoose
+BasePreloaderJ2MEJavaLibraryGoose
+TimeJavaLibraryGoose
+ApplicationStatisticsJavaLibraryGoose
+J2MEColorJavaLibraryGoose
+EventJ2MELibraryGoose
+BaseCacheJavaLibraryGoose
+GraphBaseJavaLibraryGoose
+AllBinaryLayerJavaLibraryGoose
+GroupLibraryGoose

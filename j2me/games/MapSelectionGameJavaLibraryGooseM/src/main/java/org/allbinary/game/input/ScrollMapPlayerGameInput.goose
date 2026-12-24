@@ -228,7 +228,7 @@ recursive fn ScrollMapPlayerGameInput__m_processInput_1__pO(this: i64, p_layerMa
                     }
                     jfirst_N82455 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_gameKeyEvent: i64 = jm_get_1__hI(ScrollMapPlayerGameInput__uget_inputList(this), l_index);
+                var l_gameKeyEvent: i64 = jr_checkCast(jm_get_1__hI(ScrollMapPlayerGameInput__uget_inputList(this), l_index), jcast_GameKeyEvent);
                 if jexc != 0 { break; }
                 jasg(l_key, jm_getKey_0(l_gameKeyEvent));
                 if jexc != 0 { break; }
@@ -261,9 +261,9 @@ recursive fn ScrollMapPlayerGameInput__m_getSpecialHeight_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N83035: i64 = jb(jm_getHeight_0(l_terrainTiledLayer) > jm_getLastHeight_0(l_displayInfo));
+        let jcond_N83036: i64 = jb(jm_getHeight_0(l_terrainTiledLayer) > jm_getLastHeight_0(l_displayInfo));
         if jexc != 0 { return 0; }
-        if jt(jcond_N83035) {
+        if jt(jcond_N83036) {
             return ji(jm_getHeight_0(l_terrainTiledLayer) - jm_getLastHeight_0(l_displayInfo));
         } else {
             return ji(ji(jm_getLastHeight_0(l_displayInfo) - jm_getHeight_0(l_terrainTiledLayer)) + jm_getCellHeight_0(l_terrainTiledLayer));
@@ -276,9 +276,9 @@ recursive fn ScrollMapPlayerGameInput__m_getSpecialWidth_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N83351: i64 = jb(jm_getWidth_0(l_terrainTiledLayer) > jm_getLastWidth_0(l_displayInfo));
+        let jcond_N83352: i64 = jb(jm_getWidth_0(l_terrainTiledLayer) > jm_getLastWidth_0(l_displayInfo));
         if jexc != 0 { return 0; }
-        if jt(jcond_N83351) {
+        if jt(jcond_N83352) {
             return ji(jm_getWidth_0(l_terrainTiledLayer) - jm_getLastWidth_0(l_displayInfo));
         } else {
             return ji(ji(jm_getLastWidth_0(l_displayInfo) - jm_getWidth_0(l_terrainTiledLayer)) + jm_getCellWidth_0(l_terrainTiledLayer));

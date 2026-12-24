@@ -103,9 +103,9 @@ recursive fn ViewPositionEventHandler__m_fireEvent_1__pO(this: i64, p_eventObjec
                 jfirst_N69745 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
-                var l_layerInterface: i64 = jr_aget(jgetf_objectArray(ViewPositionEventHandler__uget_list(this)), l_index);
+                var l_layerInterface: i64 = jr_checkCast(jr_aget(jgetf_objectArray(ViewPositionEventHandler__uget_list(this)), l_index), jcast_AllBinaryLayer);
                 if jexc != 0 { break; }
-                jm_onChangeEvent_1__hO(l_layerInterface, l_eventObject);
+                jm_onChangeEvent_1__hO(l_layerInterface, jr_checkCast(l_eventObject, jcast_ViewPositionEvent));
                 if jexc != 0 { break; }
                 break;
             }

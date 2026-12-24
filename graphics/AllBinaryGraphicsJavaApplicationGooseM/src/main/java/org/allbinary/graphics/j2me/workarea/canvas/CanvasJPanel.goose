@@ -867,34 +867,34 @@ recursive fn CanvasJPanel__m_keyPressed_1__pO(this: i64, p_keyEvent: i64) -> i64
                     }
                     jfirst_N94077 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_graphicItemInterface: i64 = jm_get_1__hO(CanvasJPanel__uget_graphicItemHashMap(this), jr_aget(l_graphicItemArray, l_index));
+                var l_graphicItemInterface: i64 = jr_checkCast(jm_get_1__hO(CanvasJPanel__uget_graphicItemHashMap(this), jr_aget(l_graphicItemArray, l_index)), jcast_GraphicItemInterface);
                 if jexc != 0 { break; }
                 var l_keyCode: i64 = jm_getKeyCode_0(l_keyEvent);
                 if jexc != 0 { break; }
-                let jcond_N94228: i64 = jm_isActive_0(l_graphicItemInterface);
+                let jcond_N94229: i64 = jm_isActive_0(l_graphicItemInterface);
                 if jexc != 0 { break; }
-                if jt(jcond_N94228) {
-                    let jcond_N94255: i64 = jb(l_keyCode == jgetf_VK_UP(l_keyEvent));
+                if jt(jcond_N94229) {
+                    let jcond_N94256: i64 = jb(l_keyCode == jgetf_VK_UP(l_keyEvent));
                     if jexc != 0 { break; }
-                    if jt(jcond_N94255) {
+                    if jt(jcond_N94256) {
                         jm_translate_2__hII(l_graphicItemInterface, 0, (-1));
                         if jexc != 0 { break; }
                     } else {
-                    let jcond_N94293: i64 = jb(l_keyCode == jgetf_VK_DOWN(l_keyEvent));
+                    let jcond_N94294: i64 = jb(l_keyCode == jgetf_VK_DOWN(l_keyEvent));
                     if jexc != 0 { break; }
-                    if jt(jcond_N94293) {
+                    if jt(jcond_N94294) {
                         jm_translate_2__hII(l_graphicItemInterface, 0, 1);
                         if jexc != 0 { break; }
                     } else {
-                    let jcond_N94331: i64 = jb(l_keyCode == jgetf_VK_LEFT(l_keyEvent));
+                    let jcond_N94332: i64 = jb(l_keyCode == jgetf_VK_LEFT(l_keyEvent));
                     if jexc != 0 { break; }
-                    if jt(jcond_N94331) {
+                    if jt(jcond_N94332) {
                         jm_translate_2__hII(l_graphicItemInterface, (-1), 0);
                         if jexc != 0 { break; }
                     } else {
-                    let jcond_N94369: i64 = jb(l_keyCode == jgetf_VK_RIGHT(l_keyEvent));
+                    let jcond_N94370: i64 = jb(l_keyCode == jgetf_VK_RIGHT(l_keyEvent));
                     if jexc != 0 { break; }
-                    if jt(jcond_N94369) {
+                    if jt(jcond_N94370) {
                         jm_translate_2__hII(l_graphicItemInterface, 1, 0);
                         if jexc != 0 { break; }
                     }
@@ -916,9 +916,9 @@ recursive fn CanvasJPanel__m_keyPressed_1__pO(this: i64, p_keyEvent: i64) -> i64
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
-        let jcond_N94847: i64 = jb(jt(jb(jm_getSelectedTool_0(this) != 0)) && jt(jm_isActive_0(jm_getSelectedTool_0(this))));
+        let jcond_N94848: i64 = jb(jt(jb(jm_getSelectedTool_0(this) != 0)) && jt(jm_isActive_0(jm_getSelectedTool_0(this))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N94847) {
+        if jt(jcond_N94848) {
             jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str("Key Pressed for Tool"));
             if jexc != 0 { return 0; }
             var l_graphicItem: i64 = jm_getSelectedTool_0(this);

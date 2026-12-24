@@ -156,9 +156,9 @@ recursive fn BasicEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64)
         var l_eventListenerInterface: i64 = 0;
         var l_index: i64 = 0;
         loop {
-            let jcond_N69994: i64 = jb(l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))); if jexc != 0 || !jt(jcond_N69994) { break; }
+            let jcond_N69995: i64 = jb(l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))); if jexc != 0 || !jt(jcond_N69995) { break; }
             loop {
-                jasg(l_eventListenerInterface, jm_get_1__hI(BasicEventHandler__uget_eventListenerInterfaceList(this), l_index));
+                jasg(l_eventListenerInterface, jr_checkCast(jm_get_1__hI(BasicEventHandler__uget_eventListenerInterfaceList(this), l_index), jcast_EventListenerInterface));
                 if jexc != 0 { break; }
                 jm_process_2__hOO(this, l_eventObject, l_eventListenerInterface);
                 if jexc != 0 { break; }
@@ -200,9 +200,9 @@ recursive fn BasicEventHandler__m_toString_0(this: i64) -> i64 {
         var l_eventListenerInterface: i64 = 0;
         var l_index: i64 = 0;
         loop {
-            let jcond_N70846: i64 = jb(l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))); if jexc != 0 || !jt(jcond_N70846) { break; }
+            let jcond_N70848: i64 = jb(l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))); if jexc != 0 || !jt(jcond_N70848) { break; }
             loop {
-                jasg(l_eventListenerInterface, jm_get_1__hI(BasicEventHandler__uget_eventListenerInterfaceList(this), l_index));
+                jasg(l_eventListenerInterface, jr_checkCast(jm_get_1__hI(BasicEventHandler__uget_eventListenerInterfaceList(this), l_index), jcast_EventListenerInterface));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, jgetf_LISTENER_LABEL(BasicEventHandler__uget_eventStrings(this)));
                 if jexc != 0 { break; }

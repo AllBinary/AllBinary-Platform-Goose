@@ -116,7 +116,7 @@ recursive fn RotateJDialog__m_jButton1ActionPerformed_1__pO(this: i64, p_evt: i6
             if jexc != 0 { break; }
             jm_put_2__hOO(RotateJDialog__uget_hashMap(this), Integer__s_valueOf_1__hI__xint(1), Integer__s_valueOfString_1(jm_getText_0(RotateJDialog__uget_totalRotationJTextField(this))));
             if jexc != 0 { break; }
-            jm_onHashMap_1__hO((jm_getParent_0(this)), RotateJDialog__uget_hashMap(this));
+            jm_onHashMap_1__hO((jr_checkCast(jm_getParent_0(this), jcast_HashMapJDialogListenerInterface)), RotateJDialog__uget_hashMap(this));
             if jexc != 0 { break; }
             jm_setVisible_1__hZ(this, 0);
             if jexc != 0 { break; }

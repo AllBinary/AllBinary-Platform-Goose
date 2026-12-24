@@ -76,7 +76,7 @@ recursive fn PaymentView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
                     }
                     jfirst_N72975 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_payment: i64 = jm_get_1__hI(l_paymentVector, l_index);
+                var l_payment: i64 = jr_checkCast(jm_get_1__hI(l_paymentVector, l_index), jcast_Payment);
                 if jexc != 0 { break; }
                 jm_appendChild_1__hO(l_paymentNode, jm_toXmlNode_1__hO(l_payment, l_document));
                 if jexc != 0 { break; }
@@ -89,9 +89,9 @@ recursive fn PaymentView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73215: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73216: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73215) {
+            if jt(jcond_N73216) {
                 jm_put_4__hSOSO(PaymentView__uget_logUtil(this), jgetf_FAILURE(PaymentView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -119,9 +119,9 @@ recursive fn PaymentView__m_view_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to view Payment");
-            let jcond_N73606: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73607: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73606) {
+            if jt(jcond_N73607) {
                 jm_put_4__hSOSO(PaymentView__uget_logUtil(this), jgetf_EXCEPTION(PaymentView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

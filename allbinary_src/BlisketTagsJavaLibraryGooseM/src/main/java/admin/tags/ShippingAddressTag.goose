@@ -73,7 +73,7 @@ recursive fn ShippingAddressTag__m_set_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_addressHelperClass, jr_str("set"), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, l_anyType, 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, l_anyType, 0), jcast_String);
             if jexc != 0 { break; }
             return l_result;
             break;
@@ -88,9 +88,9 @@ recursive fn ShippingAddressTag__m_set_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to set Shipping Address");
-            let jcond_N70444: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70445: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70444) {
+            if jt(jcond_N70445) {
                 jm_put_4__hSOSO(ShippingAddressTag__uget_logUtil(this), jgetf_EXCEPTION(ShippingAddressTag__uget_commonStrings(this)), this, jr_str("set()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -108,7 +108,7 @@ recursive fn ShippingAddressTag__m_setToBillingAddress_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_addressHelperClass, jr_str("setToBillingAddress"), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, l_anyType, 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, l_anyType, 0), jcast_String);
             if jexc != 0 { break; }
             return l_result;
             break;
@@ -123,9 +123,9 @@ recursive fn ShippingAddressTag__m_setToBillingAddress_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed Setting Shipping address to Billing Address");
-            let jcond_N71048: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71050: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71048) {
+            if jt(jcond_N71050) {
                 jm_put_4__hSOSO(ShippingAddressTag__uget_logUtil(this), jgetf_EXCEPTION(ShippingAddressTag__uget_commonStrings(this)), this, jr_str("setShippingAddressToBillingAddress()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -137,22 +137,22 @@ recursive fn ShippingAddressTag__m_setToBillingAddress_0(this: i64) -> i64 {
 recursive fn ShippingAddressTag__m_doStartTag_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N71275: i64 = jm_isEnabled_0(this);
+            let jcond_N71277: i64 = jm_isEnabled_0(this);
             if jexc != 0 { break; }
-            if jt(jcond_N71275) {
-                let jcond_N71297: i64 = jb(jm_getCommand_0(this) != 0);
+            if jt(jcond_N71277) {
+                let jcond_N71299: i64 = jb(jm_getCommand_0(this) != 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N71297) {
-                    let jcond_N71330: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), ShippingAddressData__sget_SELECT()) == 0);
+                if jt(jcond_N71299) {
+                    let jcond_N71332: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), ShippingAddressData__sget_SELECT()) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N71330) {
+                    if jt(jcond_N71332) {
                         jm_set_0(this);
                         if jexc != 0 { break; }
                         return /* junknown CONVERT */ ShippingAddressTag__uget_EVAL_BODY_INCLUDE(this);
                     } else {
-                    let jcond_N71390: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), ShippingAddressData__sget_SETTOBILLINGADDRESS()) == 0);
+                    let jcond_N71392: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), ShippingAddressData__sget_SETTOBILLINGADDRESS()) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N71390) {
+                    if jt(jcond_N71392) {
                         jm_setToBillingAddress_0(this);
                         if jexc != 0 { break; }
                     } else {

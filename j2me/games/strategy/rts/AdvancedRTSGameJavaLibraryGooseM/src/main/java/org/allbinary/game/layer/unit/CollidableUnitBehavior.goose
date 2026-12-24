@@ -100,21 +100,21 @@ recursive fn CollidableUnitBehavior__m_chase_2__pOO(this: i64, p_ownerLayer: i64
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
         var l_rtsLayer: i64 = l_collidableInterfaceCompositeInterface;
-        let jcond_N88529: i64 = jb(jm_getType_0(l_rtsLayer) == UnitLayer__s_getStaticType_0());
+        let jcond_N88535: i64 = jb(jm_getType_0(l_rtsLayer) == UnitLayer__s_getStaticType_0());
         if jexc != 0 { return 0; }
-        if jt(jcond_N88529) {
-            let jcond_N88581: i64 = jnot(jm_contains_1__hO(jm_getList_0(CollidableUnitBehavior__uget_simpleSteeringVisitor(this)), l_collidableInterfaceCompositeInterface));
+        if jt(jcond_N88535) {
+            let jcond_N88587: i64 = jnot(jm_contains_1__hO(jm_getList_0(CollidableUnitBehavior__uget_simpleSteeringVisitor(this)), l_collidableInterfaceCompositeInterface));
             if jexc != 0 { return 0; }
-            if jt(jcond_N88581) {
+            if jt(jcond_N88587) {
                 jm_add_1__hO(jm_getList_0(CollidableUnitBehavior__uget_simpleSteeringVisitor(this)), l_collidableInterfaceCompositeInterface);
                 if jexc != 0 { return 0; }
             }
             var l_ownerUnitLayer: i64 = l_ownerLayer;
             var l_list: i64 = jm_getSteeringVisitorList_0(jm_getUnitWaypointBehavior_0(l_ownerUnitLayer));
             if jexc != 0 { return 0; }
-            let jcond_N88817: i64 = jnot(jm_contains_1__hO(l_list, CollidableUnitBehavior__uget_simpleSteeringVisitor(this)));
+            let jcond_N88823: i64 = jnot(jm_contains_1__hO(l_list, CollidableUnitBehavior__uget_simpleSteeringVisitor(this)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N88817) {
+            if jt(jcond_N88823) {
                 jm_add_1__hO(l_list, CollidableUnitBehavior__uget_simpleSteeringVisitor(this));
                 if jexc != 0 { return 0; }
             }
@@ -139,16 +139,16 @@ recursive fn CollidableUnitBehavior__m_collideUnit_2__pOO(this: i64, p_ownerLaye
         if jexc != 0 { return 0; }
         var l_tiledLayer: i64 = jm_getAllBinaryTiledLayer_0(l_basicGeographicMap);
         if jexc != 0 { return 0; }
-        let jcond_N89473: i64 = jb(jt(jb(jm_getXP_0(l_ownerLayer) < jm_getXP_0(l_unitLayer))) && jt(jb(jm_getX2_0(l_ownerLayer) > jm_getXP_0(l_unitLayer))));
+        let jcond_N89479: i64 = jb(jt(jb(jm_getXP_0(l_ownerLayer) < jm_getXP_0(l_unitLayer))) && jt(jb(jm_getX2_0(l_ownerLayer) > jm_getXP_0(l_unitLayer))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N89473) {
+        if jt(jcond_N89479) {
             var l_diff: i64 = ji(jm_getWidth_0(l_ownerLayer) + 1);
             if jexc != 0 { return 0; }
             jm_getAllDXY_5__hOOIIO(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this), l_basicGeographicMap, l_ownerLayer, ji(0 - l_diff), 0, l_partialPositionList);
             if jexc != 0 { return 0; }
-            let jcond_N89720: i64 = jnot(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_partialPositionList));
+            let jcond_N89726: i64 = jnot(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_partialPositionList));
             if jexc != 0 { return 0; }
-            if jt(jcond_N89720) {
+            if jt(jcond_N89726) {
                 var l_x: i64 = ji(jm_getXP_0(l_unitLayer) - l_diff);
                 if jexc != 0 { return 0; }
                 var l_y: i64 = jm_getYP_0(l_ownerLayer);
@@ -162,9 +162,9 @@ recursive fn CollidableUnitBehavior__m_collideUnit_2__pOO(this: i64, p_ownerLaye
             }
             jm_getAllDXY_5__hOOIIO(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this), l_basicGeographicMap, l_unitLayer, l_diff, 0, l_partialPositionList);
             if jexc != 0 { return 0; }
-            let jcond_N90172: i64 = jnot(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_partialPositionList));
+            let jcond_N90178: i64 = jnot(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_partialPositionList));
             if jexc != 0 { return 0; }
-            if jt(jcond_N90172) {
+            if jt(jcond_N90178) {
                 var l_x: i64 = ji(jm_getXP_0(l_unitLayer) + l_diff);
                 if jexc != 0 { return 0; }
                 var l_y: i64 = jm_getYP_0(l_unitLayer);
@@ -177,16 +177,16 @@ recursive fn CollidableUnitBehavior__m_collideUnit_2__pOO(this: i64, p_ownerLaye
                 if jexc != 0 { return 0; }
             }
         }
-        let jcond_N90556: i64 = jb(jt(jb(jm_getYP_0(l_ownerLayer) < jm_getYP_0(l_unitLayer))) && jt(jb(jm_getY2_0(l_ownerLayer) > jm_getYP_0(l_unitLayer))));
+        let jcond_N90562: i64 = jb(jt(jb(jm_getYP_0(l_ownerLayer) < jm_getYP_0(l_unitLayer))) && jt(jb(jm_getY2_0(l_ownerLayer) > jm_getYP_0(l_unitLayer))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N90556) {
+        if jt(jcond_N90562) {
             var l_diff: i64 = ji(jm_getHeight_0(l_ownerLayer) + 1);
             if jexc != 0 { return 0; }
             jm_getAllDXY_5__hOOIIO(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this), l_basicGeographicMap, l_ownerLayer, 0, ji(0 - l_diff), l_partialPositionList);
             if jexc != 0 { return 0; }
-            let jcond_N90796: i64 = jnot(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_partialPositionList));
+            let jcond_N90802: i64 = jnot(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_partialPositionList));
             if jexc != 0 { return 0; }
-            if jt(jcond_N90796) {
+            if jt(jcond_N90802) {
                 var l_x: i64 = jm_getXP_0(l_ownerLayer);
                 if jexc != 0 { return 0; }
                 var l_y: i64 = ji(jm_getYP_0(l_unitLayer) - l_diff);
@@ -200,9 +200,9 @@ recursive fn CollidableUnitBehavior__m_collideUnit_2__pOO(this: i64, p_ownerLaye
             }
             jm_getAllDXY_5__hOOIIO(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this), l_basicGeographicMap, l_unitLayer, 0, l_diff, l_partialPositionList);
             if jexc != 0 { return 0; }
-            let jcond_N91248: i64 = jnot(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_partialPositionList));
+            let jcond_N91254: i64 = jnot(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_partialPositionList));
             if jexc != 0 { return 0; }
-            if jt(jcond_N91248) {
+            if jt(jcond_N91254) {
                 var l_x: i64 = jm_getXP_0(l_unitLayer);
                 if jexc != 0 { return 0; }
                 var l_y: i64 = ji(jm_getYP_0(l_unitLayer) + l_diff);
@@ -261,11 +261,12 @@ recursive fn SimpleSteeringVisitor__m_visit_1__pO(this: i64, p_anyType: i64) -> 
             var l_logUtil: i64 = LogUtil__s_getInstance_0();
             if jexc != 0 { return 0; }
             loop {
-                var l_ownerLayer: i64 = l_anyType;
-                let jcond_N87130: i64 = jb(jm_size_0(jm_getList_0(this)) > 0);
+                var l_ownerLayer: i64 = jr_checkCast(l_anyType, jcast_CollidableCompositeLayer);
                 if jexc != 0 { break; }
-                if jt(jcond_N87130) {
-                    var l_allbinaryLayer: i64 = jm_get_1__hI(jm_getList_0(this), 0);
+                let jcond_N87135: i64 = jb(jm_size_0(jm_getList_0(this)) > 0);
+                if jexc != 0 { break; }
+                if jt(jcond_N87135) {
+                    var l_allbinaryLayer: i64 = jr_checkCast(jm_get_1__hI(jm_getList_0(this), 0), jcast_CollidableCompositeLayer);
                     if jexc != 0 { break; }
                     var l_clear: i64 = jm_steer_2__hOO(SimpleSteeringVisitor__uget_jouter(this), l_ownerLayer, l_allbinaryLayer);
                     if jexc != 0 { break; }

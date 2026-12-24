@@ -113,7 +113,7 @@ recursive fn LicenseClientAndServerTest__m_test_0(this: i64) -> i64 {
                     if !jt(jb(l_index < l_size)) { break; }
                 jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_TESTING);
                 if jexc != 0 { break; }
-                var l_serverName: i64 = jm_get_1__hI(LicenseClientAndServerTest__uget_vector(this), l_index);
+                var l_serverName: i64 = jr_checkCast(jm_get_1__hI(LicenseClientAndServerTest__uget_vector(this), l_index), jcast_String);
                 if jexc != 0 { break; }
                 loop {
                     var l_licenseInitInfo: i64 = LicenseInitInfo__new_0(); var jown_licenseInitInfo: bool = true; defer jr_freeIf(l_licenseInitInfo, jown_licenseInitInfo);
@@ -126,7 +126,7 @@ recursive fn LicenseClientAndServerTest__m_test_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     var l_xmlRpcAbeLicenseClient: i64 = XmlRpcAbeLicenseRetrievalClient__new_1(l_abeClientInformation);
                     if jexc != 0 { break; }
-                    var l_abeLicenseInterface: i64 = jm_get_1__hN(l_xmlRpcAbeLicenseClient, 0);
+                    var l_abeLicenseInterface: i64 = jr_checkCast(jm_get_1__hN(l_xmlRpcAbeLicenseClient, 0), jcast_AbeLicenseInterface);
                     if jexc != 0 { break; }
                     if jt(jb(l_abeLicenseInterface != 0)) {
                         jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, l_PROCESSING);

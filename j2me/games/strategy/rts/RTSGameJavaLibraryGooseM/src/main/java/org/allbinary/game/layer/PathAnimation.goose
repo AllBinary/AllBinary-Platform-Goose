@@ -92,7 +92,8 @@ recursive fn PathAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i
                 var l_size: i64 = jm_size_0(l_list);
                 if jexc != 0 { break; }
                 if jt(jb(l_size > 0)) {
-                    var l_geographicMapCompositeInterface: i64 = PathAnimation__uget_allBinaryGameLayerManagerP(this);
+                    var l_geographicMapCompositeInterface: i64 = jr_checkCast(PathAnimation__uget_allBinaryGameLayerManagerP(this), jcast_GeographicMapCompositeInterface);
+                    if jexc != 0 { break; }
                     var l_geographicMapInterface: i64 = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0);
                     if jexc != 0 { break; }
                     var l_tiledLayer: i64 = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface);
@@ -104,12 +105,12 @@ recursive fn PathAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i
                     var l_start: i64 = ji(l_size - 2);
                     if true {
                         var l_index: i64 = 0;
-                        var jfirst_N77051 = true;
+                        var jfirst_N77056 = true;
                         loop {
-                            if !jfirst_N77051 {
+                            if !jfirst_N77056 {
                                 l_index = ji(l_index + 1);
                             }
-                            jfirst_N77051 = false;
+                            jfirst_N77056 = false;
                             if !jt(jb(l_index < ji(l_size - 1))) { break; }
                         if jt(jb(l_index == l_start)) {
                             jm_setBasicColorP_1__hO(this, PathAnimation__uget_startColor(this));
@@ -117,9 +118,9 @@ recursive fn PathAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i
                             jm_setBasicColorP3_3__hOOI(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this));
                             if jexc != 0 { break; }
                         } else {
-                        let jcond_N77086: i64 = jm_isVisited_1__hO(l_geographicMapCellHistory, l_geographicMapCellPosition);
+                        let jcond_N77091: i64 = jm_isVisited_1__hO(l_geographicMapCellHistory, l_geographicMapCellPosition);
                         if jexc != 0 { break; }
-                        if jt(jcond_N77086) {
+                        if jt(jcond_N77091) {
                             jm_setBasicColorP_1__hO(this, PathAnimation__uget_endColor(this));
                             if jexc != 0 { break; }
                             jm_setBasicColorP3_3__hOOI(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this));
@@ -131,11 +132,11 @@ recursive fn PathAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i
                             if jexc != 0 { break; }
                         }
                         }
-                        jasg(l_geographicMapCellPosition, jm_get_1__hI(l_list, l_index));
+                        jasg(l_geographicMapCellPosition, jr_checkCast(jm_get_1__hI(l_list, l_index), jcast_GeographicMapCellPosition));
                         if jexc != 0 { break; }
                         jasg(l_point, jm_getMidPoint_0(l_geographicMapCellPosition));
                         if jexc != 0 { break; }
-                        jasg(l_geographicMapCellPosition, jm_get_1__hI(l_list, ji(l_index + 1)));
+                        jasg(l_geographicMapCellPosition, jr_checkCast(jm_get_1__hI(l_list, ji(l_index + 1)), jcast_GeographicMapCellPosition));
                         if jexc != 0 { break; }
                         jasg(l_nextPoint, jm_getMidPoint_0(l_geographicMapCellPosition));
                         if jexc != 0 { break; }

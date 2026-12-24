@@ -101,7 +101,7 @@ recursive fn SaveMotionRectanglesResultsWorker__m_run_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_setStartTimeTNT_0(l_timeHelper);
             if jexc != 0 { break; }
-            var l_motionRectanglesResultsEvent: i64 = jm_get_1__hI(jm_getMotionRectanglesVector_0(this), 0);
+            var l_motionRectanglesResultsEvent: i64 = jr_checkCast(jm_get_1__hI(jm_getMotionRectanglesVector_0(this), 0), jcast_MotionRectanglesResultsEvent);
             if jexc != 0 { break; }
             var l_motionRectangles: i64 = jm_getMotionRectangles_0(l_motionRectanglesResultsEvent);
             if jexc != 0 { break; }

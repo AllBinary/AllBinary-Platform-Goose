@@ -73,7 +73,8 @@ recursive fn XmlRpcRemoteLogClient__m_get_1__pO(this: i64, p_anyType: i64) -> i6
             if jexc != 0 { break; }
             jm_setBasicAuthentication_2__hSS(l_xmlRpcClient, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
             if jexc != 0 { break; }
-            var l_hashtable: i64 = l_anyType;
+            var l_hashtable: i64 = jr_checkCast(l_anyType, jcast_ABHashtable);
+            if jexc != 0 { break; }
             jown_param = false; jm_add_1__hO(l_param, l_hashtable);
             if jexc != 0 { break; }
             jown_param = false; var l_result: i64 = jm_executeWithCrypt_3__hSOO(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, XmlRpcRemoteLogClient__uget_noCrypt(this));
@@ -88,9 +89,9 @@ recursive fn XmlRpcRemoteLogClient__m_get_1__pO(this: i64, p_anyType: i64) -> i6
             jexc = 0;
             jr_println(jr_str("IOException Trying Other Servers"));
             if jexc != 0 { return 0; }
-            let jcond_N71136: i64 = jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED(this)));
+            let jcond_N71141: i64 = jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED(this)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71136) {
+            if jt(jcond_N71141) {
                 return jm_tryAnother_1__hO(this, l_anyType);
             } else {
                 jthrow(Exception__new_1(XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED_MSG(this)));

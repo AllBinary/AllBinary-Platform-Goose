@@ -204,7 +204,7 @@ recursive fn GenericProfileActionsJPanel__m_genericProfileActionsJListValueChang
     if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         loop {
-            var l_profileActionNameString: i64 = jm_getSelectedValue_0(GenericProfileActionsJPanel__uget_genericProfileActionsJList(this));
+            var l_profileActionNameString: i64 = jr_checkCast(jm_getSelectedValue_0(GenericProfileActionsJPanel__uget_genericProfileActionsJList(this)), jcast_String);
             if jexc != 0 { break; }
             jm_updateProfileActionUI_1__hS(this, l_profileActionNameString);
             if jexc != 0 { break; }
@@ -254,14 +254,14 @@ recursive fn GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N76521 = true;
+                var jfirst_N76522 = true;
                 loop {
-                    if !jfirst_N76521 {
+                    if !jfirst_N76522 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N76521 = false;
-                    let jcond_N76641: i64 = jb(l_index < jr_alen(l_anyType)); if jexc != 0 || !jt(jcond_N76641) { break; }
-                var l_nextSelectedValueString: i64 = jr_aget(l_anyType, l_index);
+                    jfirst_N76522 = false;
+                    let jcond_N76643: i64 = jb(l_index < jr_alen(l_anyType)); if jexc != 0 || !jt(jcond_N76643) { break; }
+                var l_nextSelectedValueString: i64 = jr_checkCast(jr_aget(l_anyType, l_index), jcast_String);
                 if jexc != 0 { break; }
                 jm_remove_1__hS(jm_getGenericProfileActions_0(this), l_nextSelectedValueString);
                 if jexc != 0 { break; }
@@ -285,9 +285,9 @@ recursive fn GenericProfileActionsJPanel__m_selectFirstElement_0(this: i64) -> i
     if jexc != 0 { return 0; }
         jm_setModel_0(this);
         if jexc != 0 { return 0; }
-        let jcond_N76933: i64 = jb(jm_getSize_0(jm_getModel_0(GenericProfileActionsJPanel__uget_genericProfileActionsJList(this))) > 0);
+        let jcond_N76935: i64 = jb(jm_getSize_0(jm_getModel_0(GenericProfileActionsJPanel__uget_genericProfileActionsJList(this))) > 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N76933) {
+        if jt(jcond_N76935) {
             jm_setSelectedValue_2__hOZ(GenericProfileActionsJPanel__uget_genericProfileActionsJList(this), jm_getElementAt_1__hI(jm_getModel_0(GenericProfileActionsJPanel__uget_genericProfileActionsJList(this)), 0), 1);
             if jexc != 0 { return 0; }
             jm_updateProfileActionUI_1__hS(this, jm_getElementAt_1__hI(jm_getModel_0(GenericProfileActionsJPanel__uget_genericProfileActionsJList(this)), 0));

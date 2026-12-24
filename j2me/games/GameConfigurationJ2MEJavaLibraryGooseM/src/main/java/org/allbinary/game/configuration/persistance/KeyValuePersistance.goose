@@ -184,13 +184,13 @@ recursive fn KeyValuePersistance__m_save_2__pOO(this: i64, p_abeClientInformatio
                     }
                     jfirst_N74305 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                jm_writeUTF_1__hS(l_outputStream, jr_aget(l_objectArray, l_index));
+                jm_writeUTF_1__hS(l_outputStream, jr_checkCast(jr_aget(l_objectArray, l_index), jcast_String));
                 if jexc != 0 { break; }
                 jm_writeUTF_1__hS(l_outputStream, jgetf_EQUALS(l_commonSeps));
                 if jexc != 0 { break; }
                 jasg(l_anyType, jr_aget(l_objectArray, l_index));
                 if jexc != 0 { break; }
-                jasg(l_value, jm_get_1__hO(l_hashtable, l_anyType));
+                jasg(l_value, jr_checkCast(jm_get_1__hO(l_hashtable, l_anyType), jcast_String));
                 if jexc != 0 { break; }
                 jm_writeUTF_1__hS(l_outputStream, l_value);
                 if jexc != 0 { break; }

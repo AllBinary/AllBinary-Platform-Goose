@@ -169,29 +169,29 @@ recursive fn VectorCenterGenerator__m_getInstance_1__pO(this: i64, p_pointVector
                     }
                     jfirst_N72316 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_point: i64 = jm_get_1__hI(l_pointVector, l_index);
+                var l_point: i64 = jr_checkCast(jm_get_1__hI(l_pointVector, l_index), jcast_GPoint);
                 if jexc != 0 { break; }
-                let jcond_N72400: i64 = jb(jm_getX_0(l_point) < VectorCenterGenerator__uget_minX(this));
+                let jcond_N72401: i64 = jb(jm_getX_0(l_point) < VectorCenterGenerator__uget_minX(this));
                 if jexc != 0 { break; }
-                if jt(jcond_N72400) {
+                if jt(jcond_N72401) {
                     VectorCenterGenerator__uset_minX(this, jm_getX_0(l_point));
                     if jexc != 0 { break; }
                 }
-                let jcond_N72493: i64 = jb(jm_getX_0(l_point) > VectorCenterGenerator__uget_maxX(this));
+                let jcond_N72494: i64 = jb(jm_getX_0(l_point) > VectorCenterGenerator__uget_maxX(this));
                 if jexc != 0 { break; }
-                if jt(jcond_N72493) {
+                if jt(jcond_N72494) {
                     VectorCenterGenerator__uset_maxX(this, jm_getX_0(l_point));
                     if jexc != 0 { break; }
                 }
-                let jcond_N72586: i64 = jb(jm_getY_0(l_point) < VectorCenterGenerator__uget_minY(this));
+                let jcond_N72587: i64 = jb(jm_getY_0(l_point) < VectorCenterGenerator__uget_minY(this));
                 if jexc != 0 { break; }
-                if jt(jcond_N72586) {
+                if jt(jcond_N72587) {
                     VectorCenterGenerator__uset_minY(this, jm_getY_0(l_point));
                     if jexc != 0 { break; }
                 }
-                let jcond_N72679: i64 = jb(jm_getY_0(l_point) > VectorCenterGenerator__uget_maxY(this));
+                let jcond_N72680: i64 = jb(jm_getY_0(l_point) > VectorCenterGenerator__uget_maxY(this));
                 if jexc != 0 { break; }
-                if jt(jcond_N72679) {
+                if jt(jcond_N72680) {
                     VectorCenterGenerator__uset_maxY(this, jm_getY_0(l_point));
                     if jexc != 0 { break; }
                 }

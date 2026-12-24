@@ -1,0 +1,14 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/j2me/media/graphics/geography/map/TerrainEventJavaLibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+LogJ2MEJavaLibraryGoose
+CommonJavaLibraryGoose
+J2MEExceptionLibraryGoose
+EventJ2MELibraryGoose
+J2MEUtilJavaLibraryGoose
+BaseMathLibraryGoose
+BaseCacheJavaLibraryGoose
+TrigJ2MELibraryGoose
+TrigBaseLibraryGoose
+BasicMathLibraryGoose

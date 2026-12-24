@@ -148,9 +148,9 @@ recursive fn RawKeyEventHandler__m_fireEvent_3__pIIZ(this: i64, p_keyCode: i64, 
         var l_eventListenerInterface: i64 = 0;
         var l_index: i64 = 0;
         loop {
-            let jcond_N69364: i64 = jb(l_index < jm_size_0(RawKeyEventHandler__uget_eventListenerInterfaceList(this))); if jexc != 0 || !jt(jcond_N69364) { break; }
+            let jcond_N69365: i64 = jb(l_index < jm_size_0(RawKeyEventHandler__uget_eventListenerInterfaceList(this))); if jexc != 0 || !jt(jcond_N69365) { break; }
             loop {
-                jasg(l_eventListenerInterface, jm_get_1__hI(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_index));
+                jasg(l_eventListenerInterface, jr_checkCast(jm_get_1__hI(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_index), jcast_RawKeyEventListener));
                 if jexc != 0 { break; }
                 jm_process_4__hIIZO(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface);
                 if jexc != 0 { break; }
@@ -196,9 +196,9 @@ recursive fn RawKeyEventHandler__m_toString_0(this: i64) -> i64 {
         var l_eventListenerInterface: i64 = 0;
         var l_index: i64 = 0;
         loop {
-            let jcond_N70381: i64 = jb(l_index < jm_size_0(RawKeyEventHandler__uget_eventListenerInterfaceList(this))); if jexc != 0 || !jt(jcond_N70381) { break; }
+            let jcond_N70383: i64 = jb(l_index < jm_size_0(RawKeyEventHandler__uget_eventListenerInterfaceList(this))); if jexc != 0 || !jt(jcond_N70383) { break; }
             loop {
-                jasg(l_eventListenerInterface, jm_get_1__hI(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_index));
+                jasg(l_eventListenerInterface, jr_checkCast(jm_get_1__hI(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_index), jcast_RawKeyEventListener));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, RawKeyEventHandler__sget_LISTENER_LABEL());
                 if jexc != 0 { break; }

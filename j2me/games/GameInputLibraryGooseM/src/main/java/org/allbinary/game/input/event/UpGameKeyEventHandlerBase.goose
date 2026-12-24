@@ -110,9 +110,9 @@ recursive fn UpGameKeyEventHandlerBase__m_fireEvent_1__pO(this: i64, p_eventObje
                 jfirst_N68305 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
-                var l_playerGameInput: i64 = jr_aget(jgetf_objectArray(UpGameKeyEventHandlerBase__uget_list(this)), l_index);
+                var l_playerGameInput: i64 = jr_checkCast(jr_aget(jgetf_objectArray(UpGameKeyEventHandlerBase__uget_list(this)), l_index), jcast_PlayerGameInput);
                 if jexc != 0 { break; }
-                jm_onUpGameKeyEvent_1__hO(l_playerGameInput, l_eventObject);
+                jm_onUpGameKeyEvent_1__hO(l_playerGameInput, jr_checkCast(l_eventObject, jcast_GameKeyEvent));
                 if jexc != 0 { break; }
                 break;
             }
@@ -153,15 +153,15 @@ recursive fn UpGameKeyEventHandlerBase__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69286 = true;
+            var jfirst_N69290 = true;
             loop {
-                if !jfirst_N69286 {
+                if !jfirst_N69290 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69286 = false;
+                jfirst_N69290 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             loop {
-                var l_eventListenerInterface: i64 = jm_get_1__hI(UpGameKeyEventHandlerBase__uget_list(this), l_index);
+                var l_eventListenerInterface: i64 = jr_checkCast(jm_get_1__hI(UpGameKeyEventHandlerBase__uget_list(this), l_index), jcast_EventListenerInterface);
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, UpGameKeyEventHandlerBase__sget_LISTENER_LABEL());
                 if jexc != 0 { break; }

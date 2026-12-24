@@ -80,13 +80,13 @@ recursive fn TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationIn
             if jexc != 0 { break; }
             var l_result: i64 = jm_view_0(l_componentInterface);
             if jexc != 0 { break; }
-            var l_httpTransformInfoInterface: i64 = jm_getTransformInfoInterface_0(l_componentInterface);
+            var l_httpTransformInfoInterface: i64 = jr_checkCast(jm_getTransformInfoInterface_0(l_componentInterface), jcast_TransformInfoHttpInterface);
             if jexc != 0 { break; }
             var l_inputOutputTypeData: i64 = InputOutputTypeData__s_getInstance_0();
             if jexc != 0 { break; }
-            let jcond_N71395: i64 = jb(jm_indexOf_1__hS__xString(l_result, jr_str("<HTML>")) >= 0);
+            let jcond_N71396: i64 = jb(jm_indexOf_1__hS__xString(l_result, jr_str("<HTML>")) >= 0);
             if jexc != 0 { break; }
-            if jt(jcond_N71395) {
+            if jt(jcond_N71396) {
                 jm_put_2__hSS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_NAME(l_inputOutputTypeData), jgetf_DEFAULT(l_inputOutputTypeData));
                 if jexc != 0 { break; }
             } else {
@@ -100,9 +100,9 @@ recursive fn TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationIn
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71678: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71679: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71678) {
+            if jt(jcond_N71679) {
                 jm_put_4__hSOSO(TransformGeneratorUtil__uget_logUtil(this), jr_str("Failed to generate a view"), this, jr_str("generate()"), l_e);
                 if jexc != 0 { return 0; }
             }

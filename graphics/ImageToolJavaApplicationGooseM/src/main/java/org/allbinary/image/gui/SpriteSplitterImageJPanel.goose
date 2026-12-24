@@ -99,12 +99,12 @@ recursive fn SpriteSplitterImageJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 1;
-            var jfirst_N73509 = true;
+            var jfirst_N73512 = true;
             loop {
-                if !jfirst_N73509 {
+                if !jfirst_N73512 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73509 = false;
+                jfirst_N73512 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_animationStringArray2, ji(l_index - 1), jr_strOfLong(l_index));
             if jexc != 0 { break; }
@@ -121,12 +121,12 @@ recursive fn SpriteSplitterImageJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 1;
-            var jfirst_N73894 = true;
+            var jfirst_N73897 = true;
             loop {
-                if !jfirst_N73894 {
+                if !jfirst_N73897 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73894 = false;
+                jfirst_N73897 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_animationStringArray, ji(l_index - 1), jr_strOfLong(l_index));
             if jexc != 0 { break; }
@@ -287,9 +287,9 @@ recursive fn SpriteSplitterImageJPanel__m_visit_3__pOSI(this: i64, p_generatedBu
         if jexc != 0 { return 0; }
         var l_file: i64 = jr_aget(jm_getFiles_0(SpriteSplitterImageJPanel__uget_imageProcessorInput(this)), l_index);
         if jexc != 0 { return 0; }
-        let jcond_N81597: i64 = jnot(jm_isSelected_0(SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox(this)));
+        let jcond_N81600: i64 = jnot(jm_isSelected_0(SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N81597) {
+        if jt(jcond_N81600) {
             var l_filePath: i64 = jm_getAbsolutePath_0(l_file);
             if jexc != 0 { return 0; }
             var l_extensionIndex: i64 = jm_indexOf_1__hS__xString(l_filePath, jgetf_PNG_EXTENSION(SpriteSplitterImageJPanel__uget_imageStrings(this)));
@@ -331,11 +331,11 @@ recursive fn SpriteSplitterImageJPanel_1__m_run_0(this: i64) -> i64 {
                 loop {
                     var l_spriteSplitterUtil: i64 = SpriteSplitterUtil__s_getInstance_0();
                     if jexc != 0 { break; }
-                    var l_spriteType: i64 = jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_spriteTypeJComboBox(this));
+                    var l_spriteType: i64 = jr_checkCast(jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_spriteTypeJComboBox(this)), jcast_String);
                     if jexc != 0 { break; }
-                    var l_totalFrames: i64 = Integer__s_valueOfString_1(jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_totalFramesJComboBox(this)));
+                    var l_totalFrames: i64 = Integer__s_valueOfString_1(jr_checkCast(jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_totalFramesJComboBox(this)), jcast_String));
                     if jexc != 0 { break; }
-                    var l_totalAnimations: i64 = Integer__s_valueOfString_1(jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_totalAnimationsJComboBox(this)));
+                    var l_totalAnimations: i64 = Integer__s_valueOfString_1(jr_checkCast(jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_totalAnimationsJComboBox(this)), jcast_String));
                     if jexc != 0 { break; }
                     var l_widthReduction: i64 = jm_intValue_0(Integer__s_valueOfString_1(jm_getText_0(SpriteSplitterImageJPanel_1__uget_widthReductionTextField(this))));
                     if jexc != 0 { break; }

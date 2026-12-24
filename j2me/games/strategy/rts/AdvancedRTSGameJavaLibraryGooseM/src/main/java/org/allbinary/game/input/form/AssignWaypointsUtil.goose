@@ -71,19 +71,19 @@ recursive fn AssignWaypointsUtil__m_set_2__pOO(this: i64, p_unitLayer: i64, p_ow
         loop {
             var l_list: i64 = jm_getOwnedWaypointList_0(jm_getWaypointBehavior_0(l_ownerAdvancedRTSGameLayer));
             if jexc != 0 { break; }
-            var l_unitWaypointBehavior: i64 = jm_getWaypointBehavior_0(l_unitLayer);
+            var l_unitWaypointBehavior: i64 = jr_checkCast(jm_getWaypointBehavior_0(l_unitLayer), jcast_UnitWaypointBehavior);
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = ji(jm_size_0(l_list) - 1);
                 if jexc != 0 { break; }
-                var jfirst_N79199 = true;
+                var jfirst_N79200 = true;
                 loop {
-                    if !jfirst_N79199 {
+                    if !jfirst_N79200 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N79199 = false;
+                    jfirst_N79200 = false;
                     if !jt(jb(l_index >= 0)) { break; }
-                var l_ownedWaypointLayer: i64 = jm_get_1__hI(l_list, l_index);
+                var l_ownedWaypointLayer: i64 = jr_checkCast(jm_get_1__hI(l_list, l_index), jcast_RTSLayer);
                 if jexc != 0 { break; }
                 jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer);
                 if jexc != 0 { break; }
@@ -94,9 +94,9 @@ recursive fn AssignWaypointsUtil__m_set_2__pOO(this: i64, p_unitLayer: i64, p_ow
             if jexc != 0 { break; }
             var l_waypointLayer: i64 = jm_getWaypointLayer_0(PrimaryWaypointHelper__s_getInstance_0());
             if jexc != 0 { break; }
-            let jcond_N79526: i64 = jb(l_waypointLayer != NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER());
+            let jcond_N79528: i64 = jb(l_waypointLayer != NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER());
             if jexc != 0 { break; }
-            if jt(jcond_N79526) {
+            if jt(jcond_N79528) {
                 jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer);
                 if jexc != 0 { break; }
                 jm_onWaypointEvent_1__hO(l_unitWaypointBehavior, AssignWaypointsUtil__uget_WAYPOINT_EVENT(this));

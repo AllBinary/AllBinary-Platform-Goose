@@ -75,16 +75,16 @@ recursive fn TransformTemplateFactory__m_getInstance_4__pOSOO(this: i64, p_abeCl
             if jexc != 0 { break; }
             var l_transformInfoInterface: i64 = jm_get_3__hSOO(l_transformInfoEntity, l_templateName, l_propertiesHashMap, l_pageContext);
             if jexc != 0 { break; }
-            if true { let jrv: i64 = jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface); if jexc != 0 { break; } return jrv; }
+            if true { let jrv: i64 = jr_checkCast(jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface), jcast_TransformTemplateInterface); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed To Get Instance"); defer jr_free(l_error);
-            let jcond_N73068: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73069: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73068) {
+            if jt(jcond_N73069) {
                 jm_put_4__hSOSO(TransformTemplateFactory__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbA(jr_cbS(jr_cbS(jr_cb(), l_error), l_templateName), "->TemplateFactory"))), this, jr_str("getInstance(viewName, HashMap, PageContext)"), l_e);
                 if jexc != 0 { return 0; }
             }

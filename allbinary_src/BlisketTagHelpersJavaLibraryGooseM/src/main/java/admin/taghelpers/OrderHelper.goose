@@ -76,11 +76,11 @@ recursive fn OrderHelper__m_setPaymentGateway_0(this: i64) -> i64 {
             var l_paymentGatewayBoolean: i64 = Boolean__s_valueOf_1(0);
             var l_orderInterface: i64 = jm_getOrder_0(OrderHelper__uget_weblisketSession(this));
             if jexc != 0 { break; }
-            var l_requestPaymentGateway: i64 = jm_getParameter_1__hS(OrderHelper__uget_request(this), jm_toString_0(PaymentGatewayData__sget_NAME()));
+            var l_requestPaymentGateway: i64 = jr_checkCast(jm_getParameter_1__hS(OrderHelper__uget_request(this), jm_toString_0(PaymentGatewayData__sget_NAME())), jcast_String);
             if jexc != 0 { break; }
-            let jcond_N76283: i64 = jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_requestPaymentGateway));
+            let jcond_N76284: i64 = jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_requestPaymentGateway));
             if jexc != 0 { break; }
-            if jt(jcond_N76283) {
+            if jt(jcond_N76284) {
                 jm_setPaymentMethod_1__hS(OrderHelper__uget_weblisketSession(this), l_requestPaymentGateway);
                 if jexc != 0 { break; }
                 jm_setPaymentMethod_1__hS(l_orderInterface, l_requestPaymentGateway);
@@ -91,10 +91,10 @@ recursive fn OrderHelper__m_setPaymentGateway_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_paymentTypeVector: i64 = jm_findPaymentTypeVectorByStore_1__hS(l_paymentGatewayEntityInterface, jm_getStoreName_0(OrderHelper__uget_weblisketSession(this)));
             if jexc != 0 { break; }
-            let jcond_N76597: i64 = jb(jm_size_0(l_paymentTypeVector) == 1);
+            let jcond_N76598: i64 = jb(jm_size_0(l_paymentTypeVector) == 1);
             if jexc != 0 { break; }
-            if jt(jcond_N76597) {
-                var l_paymentType: i64 = jm_get_1__hI(l_paymentTypeVector, 0);
+            if jt(jcond_N76598) {
+                var l_paymentType: i64 = jr_checkCast(jm_get_1__hI(l_paymentTypeVector, 0), jcast_BasicPaymentType);
                 if jexc != 0 { break; }
                 var l_paymentGatewayInterface: i64 = jm_getPaymentGatewayInterface_2__hSO(l_paymentGatewayEntityInterface, jm_getStoreName_0(OrderHelper__uget_weblisketSession(this)), l_paymentType);
                 if jexc != 0 { break; }
@@ -106,9 +106,9 @@ recursive fn OrderHelper__m_setPaymentGateway_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 l_paymentGatewayBoolean = Boolean__s_valueOf_1(1);
             }
-            let jcond_N76973: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76975: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N76973) {
+            if jt(jcond_N76975) {
                 var l_stringBuffer: i64 = StringMaker__new_0();
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, jr_str("Successfully set PaymentGateway Order: "));
@@ -128,9 +128,9 @@ recursive fn OrderHelper__m_setPaymentGateway_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77327: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77329: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77327) {
+            if jt(jcond_N77329) {
                 var l_stringBuffer: i64 = StringMaker__new_0();
                 if jexc != 0 { return 0; }
                 jm_append_1__hS(l_stringBuffer, jr_str("Failed to set PaymentGateway for Order: "));
@@ -170,11 +170,11 @@ recursive fn OrderHelper__m_process_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_setStoreName_1__hS(l_order, jm_getName_0(OrderHelper__uget_storeFrontInterface(this)));
             if jexc != 0 { break; }
-            var l_result: i64 = jm_process_2__hSO(OrderProcessorUtil__s_getInstance_0(), jm_getUserName_0(OrderHelper__uget_weblisketSession(this)), l_order);
+            var l_result: i64 = jm_process_2__hSO(OrderProcessorUtil__s_getInstance_0(), jm_getUserName_0(OrderHelper__uget_weblisketSession(this)), jr_checkCast(l_order, jcast_Order));
             if jexc != 0 { break; }
-            let jcond_N78118: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78122: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N78118) {
+            if jt(jcond_N78122) {
                 jm_putF_3__hSOS(OrderHelper__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Successfully Processed Order: "), l_result))), this, jr_str("processOrder()"));
                 if jexc != 0 { break; }
             }
@@ -202,9 +202,9 @@ recursive fn OrderHelper__m_process_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             jown_stringBuffer = false; var l_error: i64 = jm_toString_0(l_stringBuffer);
             if jexc != 0 { return 0; }
-            let jcond_N78558: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78562: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N78558) {
+            if jt(jcond_N78562) {
                 jm_put_4__hSOSO(OrderHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderHelper__uget_commonStrings(this)), this, jgetf_PROCESS(OrderHelper__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }

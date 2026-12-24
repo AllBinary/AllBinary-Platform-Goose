@@ -63,7 +63,7 @@ recursive fn InventoryTag__m_search_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_addressHelperClass, jr_str("search"), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, l_anyType, 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, l_anyType, 0), jcast_String);
             if jexc != 0 { break; }
             jm_print_1__hS(jm_getOut_0(InventoryTag__uget_pageContext(this)), l_result);
             if jexc != 0 { break; }
@@ -79,9 +79,9 @@ recursive fn InventoryTag__m_search_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to search Inventory by keyword"); defer jr_free(l_error);
-            let jcond_N70912: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70913: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70912) {
+            if jt(jcond_N70913) {
                 jm_put_4__hSOSO(InventoryTag__uget_logUtil(this), jgetf_EXCEPTION(InventoryTag__uget_commonStrings(this)), this, jr_str("search()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -95,9 +95,9 @@ recursive fn InventoryTag__m_search_0(this: i64) -> i64 {
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e2: i64 = jexc;
                 jexc = 0; defer jr_freeCaught(l_e2, true);
-                let jcond_N71202: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N71203: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N71202) {
+                if jt(jcond_N71203) {
                     jm_put_4__hSOSO(InventoryTag__uget_logUtil(this), jr_str("Exception in Exception Handling"), this, jr_str("search()"), l_e);
                     if jexc != 0 { return 0; }
                 }
@@ -116,7 +116,7 @@ recursive fn InventoryTag__m_viewSummary_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_helperClass, jr_str("viewSummary"), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, l_anyType, 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, l_anyType, 0), jcast_String);
             if jexc != 0 { break; }
             jm_print_1__hS(jm_getOut_0(InventoryTag__uget_pageContext(this)), l_result);
             if jexc != 0 { break; }
@@ -132,9 +132,9 @@ recursive fn InventoryTag__m_viewSummary_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to View Summary"); defer jr_free(l_error);
-            let jcond_N71824: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71826: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71824) {
+            if jt(jcond_N71826) {
                 jm_put_4__hSOSO(InventoryTag__uget_logUtil(this), jgetf_EXCEPTION(InventoryTag__uget_commonStrings(this)), this, jr_str("viewSummary()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -148,9 +148,9 @@ recursive fn InventoryTag__m_viewSummary_0(this: i64) -> i64 {
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e2: i64 = jexc;
                 jexc = 0; defer jr_freeCaught(l_e2, true);
-                let jcond_N72114: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N72116: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N72114) {
+                if jt(jcond_N72116) {
                     jm_put_4__hSOSO(InventoryTag__uget_logUtil(this), jr_str("Exception in Exception Handling"), this, jr_str("viewSummary())"), l_e);
                     if jexc != 0 { return 0; }
                 }
@@ -163,12 +163,12 @@ recursive fn InventoryTag__m_viewSummary_0(this: i64) -> i64 {
 recursive fn InventoryTag__m_doStartTag_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N72327: i64 = jb(jm_getCommand_0(this) != 0);
+            let jcond_N72329: i64 = jb(jm_getCommand_0(this) != 0);
             if jexc != 0 { break; }
-            if jt(jcond_N72327) {
-                let jcond_N72360: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_SEARCH()) == 0);
+            if jt(jcond_N72329) {
+                let jcond_N72362: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_SEARCH()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N72360) {
+                if jt(jcond_N72362) {
                     jm_setName_1__hS(this, jr_str("Basic Search Inventory View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.inventory.AutoSearchValidationInventoryView"));
@@ -177,9 +177,9 @@ recursive fn InventoryTag__m_doStartTag_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     return /* junknown CONVERT */ InventoryTag__uget_EVAL_BODY_INCLUDE(this);
                 } else {
-                let jcond_N72420: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEWSUMMARY()) == 0);
+                let jcond_N72422: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEWSUMMARY()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N72420) {
+                if jt(jcond_N72422) {
                     jm_setName_1__hS(this, jr_str("Basic Inventory View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.inventory.AutoValidationInventoryView"));
@@ -188,9 +188,9 @@ recursive fn InventoryTag__m_doStartTag_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     return /* junknown CONVERT */ InventoryTag__uget_EVAL_BODY_INCLUDE(this);
                 } else {
-                let jcond_N72480: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
+                let jcond_N72482: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N72480) {
+                if jt(jcond_N72482) {
                     jm_setName_1__hS(this, jr_str("Basic Inventory View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.inventory.AutoValidationInventoryView"));

@@ -1,0 +1,14 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/j2me/games/strategy/rts/RTSGameSoundsJavaLibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+CommonJavaLibraryGoose
+GameSoundsJavaLibraryGoose
+SoundJ2MELibraryGoose
+BasicMathLibraryGoose
+NoPlayerJavaLibraryGoose
+BasicPlayerJavaLibraryGoose
+TimeJavaLibraryGoose
+allbinary_src_designpatterns_srcGoose
+J2MEUtilJavaLibraryGoose
+BaseMathLibraryGoose

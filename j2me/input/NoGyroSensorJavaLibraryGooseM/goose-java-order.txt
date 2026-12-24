@@ -1,0 +1,36 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/j2me/input/NoGyroSensorJavaLibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+LogJ2MEJavaLibraryGoose
+CommonJavaLibraryGoose
+J2MEExceptionLibraryGoose
+J2MEOnlyJavaLibraryGoose
+AllBinarySensorJavaLibraryGoose
+BasePreloaderJ2MEJavaLibraryGoose
+allbinary_src_designpatterns_srcGoose
+EventJ2MELibraryGoose
+BaseCacheJavaLibraryGoose
+J2MEUtilJavaLibraryGoose
+BaseMathLibraryGoose
+GameInputLibraryGoose
+AllBinaryLayerJavaLibraryGoose
+J2MEColorJavaLibraryGoose
+BasicMathLibraryGoose
+GroupLibraryGoose
+GameConfigurationJavaLibraryGoose
+ClientInfoBaseJavaLibraryGoose
+BaseHardwareJavaLibraryGoose
+BaseSystemJavaLibraryGoose
+BaseOperatingSystemJavaLibraryGoose
+ApplicationStatisticsJavaLibraryGoose
+AllBinaryJ2MELibraryGoose
+NullJ2MELibraryGoose
+ThreadLibraryGoose
+SoundJ2MELibraryGoose
+NoPlayerJavaLibraryGoose
+BasicPlayerJavaLibraryGoose
+TimeJavaLibraryGoose
+GraphBaseJavaLibraryGoose
+VectorThreeDimensionalLibraryGoose
+TrigBaseLibraryGoose

@@ -1,0 +1,35 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/j2me/media/graphics/NullCustomUIJavaLibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+CommonJavaLibraryGoose
+ProgressJ2MEJavaLibraryGoose
+PreGameJ2MEJavaLibraryGoose
+ScreenCaptureJavaLibraryGoose
+BasePreloaderJ2MEJavaLibraryGoose
+TimeJavaLibraryGoose
+J2MEColorJavaLibraryGoose
+J2SEForJ2MEJavaLibraryGoose
+ThreadLibraryGoose
+AllBinaryJ2MELibraryGoose
+NullJ2MELibraryGoose
+SoundJ2MELibraryGoose
+NoPlayerJavaLibraryGoose
+BasicPlayerJavaLibraryGoose
+allbinary_src_designpatterns_srcGoose
+TrigBaseLibraryGoose
+GraphBaseJavaLibraryGoose
+NullCustomUIPreJavaLibraryGoose
+GameConfigurationJavaLibraryGoose
+ClientInfoBaseJavaLibraryGoose
+BaseHardwareJavaLibraryGoose
+BaseSystemJavaLibraryGoose
+BaseOperatingSystemJavaLibraryGoose
+EventJ2MELibraryGoose
+BaseCacheJavaLibraryGoose
+J2MEUtilJavaLibraryGoose
+BaseMathLibraryGoose
+BasicMathLibraryGoose
+ApplicationStatisticsJavaLibraryGoose
+microemu-midp-for-polyglotGoose
+microemu-cldc-for-polyglotGoose

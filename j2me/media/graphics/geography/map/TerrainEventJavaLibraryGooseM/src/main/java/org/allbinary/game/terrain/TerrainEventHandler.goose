@@ -119,9 +119,9 @@ recursive fn TerrainEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i6
                 jfirst_N69556 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
-                var l_terrainEventListener: i64 = jm_get_1__hI(TerrainEventHandler__uget_list(this), l_index);
+                var l_terrainEventListener: i64 = jr_checkCast(jm_get_1__hI(TerrainEventHandler__uget_list(this), l_index), jcast_TerrainEventListener);
                 if jexc != 0 { break; }
-                jm_onTerrainEvent_1__hO(l_terrainEventListener, l_eventObject);
+                jm_onTerrainEvent_1__hO(l_terrainEventListener, jr_checkCast(l_eventObject, jcast_TerrainEvent));
                 if jexc != 0 { break; }
                 break;
             }

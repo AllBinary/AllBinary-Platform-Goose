@@ -92,14 +92,14 @@ recursive fn PlayerQueue__m_process_0(this: i64) -> i64 {
             let jcond_N68126: i64 = jb(jm_size_0(PlayerQueue__uget_list(this)) > 0);
             if jexc != 0 { break; }
             if jt(jcond_N68126) {
-                jasg(l_sound, jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0));
+                jasg(l_sound, jr_checkCast(jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0), jcast_Sound));
                 if jexc != 0 { break; }
                 if jt(jb(l_sound != 0)) {
                     jm_start_0(jm_getPlayerP_0(l_sound));
                     if jexc != 0 { break; }
                 }
                 loop {
-                    let jcond_N68350: i64 = jb(jm_size_0(PlayerQueue__uget_list(this)) > PlayerQueue__uget_max(this)); if jexc != 0 || !jt(jcond_N68350) { break; }
+                    let jcond_N68351: i64 = jb(jm_size_0(PlayerQueue__uget_list(this)) > PlayerQueue__uget_max(this)); if jexc != 0 || !jt(jcond_N68351) { break; }
                     jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0);
                     if jexc != 0 { break; }
                 }

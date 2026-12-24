@@ -220,9 +220,9 @@ recursive fn WorkFlowEntity__m_update_1__pO(this: i64, p_updatedValues: i64) -> 
         loop {
             var l_wherekeysAndValues: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
             if jexc != 0 { break; }
-            jm_put_2__hSS(l_wherekeysAndValues, jgetf_NAME(WorkFlowData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(WorkFlowData__s_getInstance_0())));
+            jm_put_2__hSS(l_wherekeysAndValues, jgetf_NAME(WorkFlowData__s_getInstance_0()), jr_checkCast(jm_get_1__hS(l_updatedValues, jgetf_NAME(WorkFlowData__s_getInstance_0())), jcast_String));
             if jexc != 0 { break; }
-            jm_put_2__hSS(l_wherekeysAndValues, jgetf_NAME(StoreFrontData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(StoreFrontData__s_getInstance_0())));
+            jm_put_2__hSS(l_wherekeysAndValues, jgetf_NAME(StoreFrontData__s_getInstance_0()), jr_checkCast(jm_get_1__hS(l_updatedValues, jgetf_NAME(StoreFrontData__s_getInstance_0())), jcast_String));
             if jexc != 0 { break; }
             AbSqlBean__m_updateWhere_2__hOO(this, l_wherekeysAndValues, l_updatedValues);
             if jexc != 0 { break; }
@@ -231,9 +231,9 @@ recursive fn WorkFlowEntity__m_update_1__pO(this: i64, p_updatedValues: i64) -> 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77047: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77049: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77047) {
+            if jt(jcond_N77049) {
                 jm_put_4__hSOSO(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_METHOD_UPDATE(this), l_e);
                 if jexc != 0 { return 0; }
             }

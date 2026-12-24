@@ -1,0 +1,15 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/allbinary_src/licensing/ClientInfoBaseJavaLibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+LogJ2MEJavaLibraryGoose
+CommonJavaLibraryGoose
+J2MEExceptionLibraryGoose
+J2MEOnlyJavaLibraryGoose
+BaseHardwareJavaLibraryGoose
+BasePreloaderJ2MEJavaLibraryGoose
+allbinary_src_designpatterns_srcGoose
+BaseSystemJavaLibraryGoose
+BaseOperatingSystemJavaLibraryGoose
+J2MEUtilJavaLibraryGoose
+BaseMathLibraryGoose

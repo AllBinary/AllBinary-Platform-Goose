@@ -85,22 +85,23 @@ recursive fn TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent
             if jexc != 0 { break; }
             var l_touchMotionGestureFactory: i64 = TouchMotionGestureFactory__s_getInstance_0();
             if jexc != 0 { break; }
-            var l_gameKeyCompleteMotionGestureInputEvent: i64 = l_completeMotionGestureInputEvent;
+            var l_gameKeyCompleteMotionGestureInputEvent: i64 = jr_checkCast(l_completeMotionGestureInputEvent, jcast_GameKeyCompleteMotionGestureInputEvent);
+            if jexc != 0 { break; }
             var l_gameKey: i64 = jm_getGameKey_0(l_gameKeyCompleteMotionGestureInputEvent);
             if jexc != 0 { break; }
             var l_motionGestureInput: i64 = jm_getMotionGestureInput_0(l_completeMotionGestureInputEvent);
             if jexc != 0 { break; }
-            let jcond_N70513: i64 = jb(l_motionGestureInput == jgetf_RELEASED(l_touchMotionGestureFactory));
+            let jcond_N70518: i64 = jb(l_motionGestureInput == jgetf_RELEASED(l_touchMotionGestureFactory));
             if jexc != 0 { break; }
-            if jt(jcond_N70513) {
+            if jt(jcond_N70518) {
                 jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(this), TouchButtonsPaintableComposite__uget_RELEASE(this), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this));
                 if jexc != 0 { break; }
                 TouchButtonsPaintableComposite__uset_released(this, 1);
                 return 0;
             }
-            let jcond_N70654: i64 = jb(jt(jb(l_motionGestureInput == jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()))) && jt(jnot(jm_isTimeTNT_0(TouchButtonsPaintableComposite__uget_timeHelper(this)))));
+            let jcond_N70659: i64 = jb(jt(jb(l_motionGestureInput == jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()))) && jt(jnot(jm_isTimeTNT_0(TouchButtonsPaintableComposite__uget_timeHelper(this)))));
             if jexc != 0 { break; }
-            if jt(jcond_N70654) {
+            if jt(jcond_N70659) {
                 jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(this), TouchButtonsPaintableComposite__uget_FAST_REPEAT(this), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this));
                 if jexc != 0 { break; }
                 return 0;

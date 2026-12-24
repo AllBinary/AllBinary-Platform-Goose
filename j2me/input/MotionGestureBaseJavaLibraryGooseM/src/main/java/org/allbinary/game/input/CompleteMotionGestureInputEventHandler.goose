@@ -103,9 +103,9 @@ recursive fn CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(this: i64
                 jfirst_N67839 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
-                var l_completeMotionGestureInputEventListener: i64 = jr_aget(jgetf_objectArray(CompleteMotionGestureInputEventHandler__uget_list(this)), l_index);
+                var l_completeMotionGestureInputEventListener: i64 = jr_checkCast(jr_aget(jgetf_objectArray(CompleteMotionGestureInputEventHandler__uget_list(this)), l_index), jcast_CompleteMotionGestureInputEventListener);
                 if jexc != 0 { break; }
-                jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListener, l_eventObject);
+                jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListener, jr_checkCast(l_eventObject, jcast_CompleteMotionGestureInputEvent));
                 if jexc != 0 { break; }
                 break;
             }

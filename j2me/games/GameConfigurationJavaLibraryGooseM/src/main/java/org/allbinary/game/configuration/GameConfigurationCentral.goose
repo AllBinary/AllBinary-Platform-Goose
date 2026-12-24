@@ -126,7 +126,7 @@ recursive fn GameConfigurationCentral__m_load_1__pO(this: i64, p_abeClientInform
                 if jexc != 0 { break; }
                 var l_anyType: i64 = jm_getName_0(GameConfigurationCentral__uget_SCALE(this));
                 if jexc != 0 { break; }
-                var l_value: i64 = jm_get_1__hO(l_hashtable, l_anyType);
+                var l_value: i64 = jr_checkCast(jm_get_1__hO(l_hashtable, l_anyType), jcast_String);
                 if jexc != 0 { break; }
                 jm_setValue_1__hO(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value))));
                 if jexc != 0 { break; }

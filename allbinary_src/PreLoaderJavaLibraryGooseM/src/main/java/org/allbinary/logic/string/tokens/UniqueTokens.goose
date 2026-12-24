@@ -112,8 +112,8 @@ recursive fn UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(this
             var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
             if jexc != 0 { break; }
             loop {
-                let jcond_N71067: i64 = jb(l_index < jm_size_0(l_stringVector)); if jexc != 0 || !jt(jcond_N71067) { break; }
-                var l_keywords: i64 = jm_get_1__hI(l_stringVector, l_index);
+                let jcond_N71070: i64 = jb(l_index < jm_size_0(l_stringVector)); if jexc != 0 || !jt(jcond_N71070) { break; }
+                var l_keywords: i64 = jr_checkCast(jm_get_1__hI(l_stringVector, l_index), jcast_String);
                 if jexc != 0 { break; }
                 var l_tokenizer: i64 = Tokenizer__new_1(jgetf_COMMA(l_commonSeps)); var jown_tokenizer: bool = true; defer jr_freeIf(l_tokenizer, jown_tokenizer);
                 if jexc != 0 { break; }
@@ -121,46 +121,46 @@ recursive fn UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(this
                 if jexc != 0 { break; }
                 if true {
                     var l_forIndex: i64 = 0;
-                    var jfirst_N70186 = true;
+                    var jfirst_N70187 = true;
                     loop {
-                        if !jfirst_N70186 {
+                        if !jfirst_N70187 {
                             l_forIndex = ji(l_forIndex + 1);
                         }
-                        jfirst_N70186 = false;
-                        let jcond_N70964: i64 = jb(l_forIndex < jm_size_0(l_keywordVector)); if jexc != 0 || !jt(jcond_N70964) { break; }
-                    var l_cleanString: i64 = jm_get_1__hI(l_keywordVector, l_forIndex);
+                        jfirst_N70187 = false;
+                        let jcond_N70967: i64 = jb(l_forIndex < jm_size_0(l_keywordVector)); if jexc != 0 || !jt(jcond_N70967) { break; }
+                    var l_cleanString: i64 = jr_checkCast(jm_get_1__hI(l_keywordVector, l_forIndex), jcast_String);
                     if jexc != 0 { break; }
                     jasg(l_cleanString, jm_trim_0(l_cleanString));
                     if jexc != 0 { break; }
-                    let jcond_N70309: i64 = jb(String__m_indexOfChar_1(l_cleanString, 45) != (-1));
+                    let jcond_N70311: i64 = jb(String__m_indexOfChar_1(l_cleanString, 45) != (-1));
                     if jexc != 0 { break; }
-                    if jt(jcond_N70309) {
+                    if jt(jcond_N70311) {
                         jasg(l_cleanString, jm_all_1__hS(Replace__new_2(jr_str("-"), jgetf_SPACE(l_commonSeps)), l_cleanString));
                     if jexc != 0 { break; }
                     }
                     jm_add_1__hS(l_hashSet, l_cleanString);
                     if jexc != 0 { break; }
-                    let jcond_N70478: i64 = jb(String__m_indexOfChar_1(l_cleanString, 32) != (-1));
+                    let jcond_N70480: i64 = jb(String__m_indexOfChar_1(l_cleanString, 32) != (-1));
                     if jexc != 0 { break; }
-                    if jt(jcond_N70478) {
+                    if jt(jcond_N70480) {
                         var l_spaceTokenizer: i64 = Tokenizer__new_1(jgetf_SPACE(l_commonSeps)); var jown_spaceTokenizer: bool = true; defer jr_freeIf(l_spaceTokenizer, jown_spaceTokenizer);
                         if jexc != 0 { break; }
                         jown_spaceTokenizer = false; var l_subKeywordVector: i64 = jm_getTokensFromString_2__hSO(l_spaceTokenizer, l_cleanString, BasicArrayListD__new_0());
                         if jexc != 0 { break; }
                         if true {
                             var l_spaceIndex: i64 = 0;
-                            var jfirst_N70680 = true;
+                            var jfirst_N70682 = true;
                             loop {
-                                if !jfirst_N70680 {
+                                if !jfirst_N70682 {
                                     l_spaceIndex = ji(l_spaceIndex + 1);
                                 }
-                                jfirst_N70680 = false;
-                                let jcond_N70877: i64 = jb(l_spaceIndex < jm_size_0(l_subKeywordVector)); if jexc != 0 || !jt(jcond_N70877) { break; }
-                            var l_subCleanString: i64 = jm_get_1__hI(l_subKeywordVector, l_spaceIndex);
+                                jfirst_N70682 = false;
+                                let jcond_N70880: i64 = jb(l_spaceIndex < jm_size_0(l_subKeywordVector)); if jexc != 0 || !jt(jcond_N70880) { break; }
+                            var l_subCleanString: i64 = jr_checkCast(jm_get_1__hI(l_subKeywordVector, l_spaceIndex), jcast_String);
                             if jexc != 0 { break; }
-                            let jcond_N70764: i64 = jb(jt(jnot(UniqueTokens__u_isSpecialCharacter_1__hS(this, l_subCleanString))) && jt(jnot(UniqueTokens__u_numberOnly_1__hS(this, l_subCleanString))));
+                            let jcond_N70767: i64 = jb(jt(jnot(UniqueTokens__u_isSpecialCharacter_1__hS(this, l_subCleanString))) && jt(jnot(UniqueTokens__u_numberOnly_1__hS(this, l_subCleanString))));
                             if jexc != 0 { break; }
-                            if jt(jcond_N70764) {
+                            if jt(jcond_N70767) {
                                 jm_add_1__hS(l_hashSet, l_subCleanString);
                                 if jexc != 0 { break; }
                             }
@@ -208,16 +208,16 @@ recursive fn UniqueTokens__m_isSpecialCharacter_1__pS(this: i64, p_subCleaningSt
     var l_subCleaningString: i64 = p_subCleaningString;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71372 = true;
+            var jfirst_N71375 = true;
             loop {
-                if !jfirst_N71372 {
+                if !jfirst_N71375 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71372 = false;
-                let jcond_N71480: i64 = jb(l_index < jm_size_0(UniqueTokens__uget_specialCharacters(this))); if jexc != 0 || !jt(jcond_N71480) { break; }
-            let jcond_N71380: i64 = jb(jm_compareTo_1__hS__xString(l_subCleaningString, jm_get_1__hI(UniqueTokens__uget_specialCharacters(this), l_index)) == 0);
+                jfirst_N71375 = false;
+                let jcond_N71483: i64 = jb(l_index < jm_size_0(UniqueTokens__uget_specialCharacters(this))); if jexc != 0 || !jt(jcond_N71483) { break; }
+            let jcond_N71383: i64 = jb(jm_compareTo_1__hS__xString(l_subCleaningString, jm_get_1__hI(UniqueTokens__uget_specialCharacters(this), l_index)) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N71380) {
+            if jt(jcond_N71383) {
                 return 1;
             }
             }

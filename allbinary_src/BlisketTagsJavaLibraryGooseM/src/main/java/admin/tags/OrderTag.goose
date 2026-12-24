@@ -75,7 +75,7 @@ recursive fn OrderTag__m_process_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_helperClass, jgetf_PROCESS(OrderTag__uget_commonStrings(this)), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, l_anyType, 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, l_anyType, 0), jcast_String);
             if jexc != 0 { break; }
             return l_result;
             break;
@@ -90,9 +90,9 @@ recursive fn OrderTag__m_process_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to Process Order: ");
-            let jcond_N71967: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71968: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71967) {
+            if jt(jcond_N71968) {
                 jm_put_4__hSOSO(OrderTag__uget_logUtil(this), jgetf_EXCEPTION(OrderTag__uget_commonStrings(this)), this, jgetf_PROCESS(OrderTag__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -110,7 +110,7 @@ recursive fn OrderTag__m_setPaymentGateway_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_addressHelperClass, jr_str("setPaymentGateway"), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, l_anyType, 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, l_anyType, 0), jcast_Boolean);
             if jexc != 0 { break; }
             return l_result;
             break;
@@ -125,9 +125,9 @@ recursive fn OrderTag__m_setPaymentGateway_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to setPaymentGateway for Order"); defer jr_free(l_error);
-            let jcond_N72588: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72590: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72588) {
+            if jt(jcond_N72590) {
                 jm_put_4__hSOSO(OrderTag__uget_logUtil(this), jgetf_EXCEPTION(OrderTag__uget_commonStrings(this)), this, jr_str("setPaymentGateway()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -144,18 +144,18 @@ recursive fn OrderTag__m_doStartTag_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 jm_put_2__hSS(OrderTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this));
                 if jexc != 0 { break; }
-                let jcond_N72980: i64 = jb(jm_compareTo_1__hS__xString(OrderTag__uget_command(this), GLOBALS2__sget_PROCESS()) == 0);
+                let jcond_N72982: i64 = jb(jm_compareTo_1__hS__xString(OrderTag__uget_command(this), GLOBALS2__sget_PROCESS()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N72980) {
+                if jt(jcond_N72982) {
                     jm_process_0(this);
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N73039: i64 = jb(jm_compareTo_1__hS__xString(OrderTag__uget_command(this), jm_toString_0(PaymentGatewayData__sget_NAME())) == 0);
+                let jcond_N73041: i64 = jb(jm_compareTo_1__hS__xString(OrderTag__uget_command(this), jm_toString_0(PaymentGatewayData__sget_NAME())) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N73039) {
-                    let jcond_N73115: i64 = jb(jm_booleanValue_0(jm_setPaymentGateway_0(this)) == 1);
+                if jt(jcond_N73041) {
+                    let jcond_N73117: i64 = jb(jm_booleanValue_0(jm_setPaymentGateway_0(this)) == 1);
                     if jexc != 0 { break; }
-                    if jt(jcond_N73115) {
+                    if jt(jcond_N73117) {
                         return /* junknown CONVERT */ TagSupport__sget_EVAL_BODY_INCLUDE();
                     }
                 }

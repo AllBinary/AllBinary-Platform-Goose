@@ -135,7 +135,7 @@ recursive fn StaticPathGenerator__m_createList_4__pOOOI(this: i64, p_geographicM
                         }
                         jfirst_N72711 = false;
                         if !jt(jb(l_index < l_size)) { break; }
-                    jasg(l_pathList, jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO(this, l_geographicMapCellPositionFactory, jm_get_1__hI(l_basicList, l_index)));
+                    jasg(l_pathList, jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO(this, l_geographicMapCellPositionFactory, jr_checkCast(jm_get_1__hI(l_basicList, l_index), jcast_BasicArrayList)));
                     if jexc != 0 { break; }
                     jm_add_1__hO(l_list, l_pathList);
                     if jexc != 0 { break; }

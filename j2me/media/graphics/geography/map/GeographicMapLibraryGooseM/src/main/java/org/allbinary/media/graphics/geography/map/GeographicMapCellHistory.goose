@@ -395,13 +395,13 @@ recursive fn GeographicMapCellHistory__m_paintNotVisited_2__pOO(this: i64, p_gra
                 loop {
                     jfirst_N78878 = false;
                     if !jt(jb(jr_predec(l_index) >= 0)) { break; }
-                jasg(l_geographicMapCellPosition, jm_get_1__hI(GeographicMapCellHistory__uget_list(this), l_index));
+                jasg(l_geographicMapCellPosition, jr_checkCast(jm_get_1__hI(GeographicMapCellHistory__uget_list(this), l_index), jcast_GeographicMapCellPosition));
                 if jexc != 0 { break; }
-                jasg(l_isCellVisitedBoolean, jm_get_1__hI(l_localVisitedList, l_index));
+                jasg(l_isCellVisitedBoolean, jr_checkCast(jm_get_1__hI(l_localVisitedList, l_index), jcast_Boolean));
                 if jexc != 0 { break; }
-                let jcond_N79020: i64 = jnot(jm_booleanValue_0(l_isCellVisitedBoolean));
+                let jcond_N79022: i64 = jnot(jm_booleanValue_0(l_isCellVisitedBoolean));
                 if jexc != 0 { break; }
-                if jt(jcond_N79020) {
+                if jt(jcond_N79022) {
                     jm_paintNotVisitedRelativeToPoint_3__hOOO(this, l_graphics, jm_getAllBinaryTiledLayer_0(l_geographicMapInterface), jm_getPoint_0(l_geographicMapCellPosition));
                     if jexc != 0 { break; }
                 }

@@ -169,9 +169,9 @@ recursive fn RotationImageJPanel__m_visit_3__pOSI(this: i64, p_generatedBuffered
         if jexc != 0 { return 0; }
         var l_file: i64 = jr_aget(jm_getFiles_0(RotationImageJPanel__uget_imageProcessorInput(this)), l_index);
         if jexc != 0 { return 0; }
-        let jcond_N75800: i64 = jnot(jm_isSelected_0(RotationImageJPanel__uget_writeOverOriginalJCheckBox(this)));
+        let jcond_N75801: i64 = jnot(jm_isSelected_0(RotationImageJPanel__uget_writeOverOriginalJCheckBox(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75800) {
+        if jt(jcond_N75801) {
             var l_filePath: i64 = jm_getAbsolutePath_0(l_file);
             if jexc != 0 { return 0; }
             var l_extensionIndex: i64 = jm_indexOf_1__hS__xString(l_filePath, jgetf_PNG_EXTENSION(RotationImageJPanel__uget_imageStrings(this)));
@@ -211,7 +211,7 @@ recursive fn RotationImageJPanel_1__m_run_0(this: i64) -> i64 {
                 var l_logUtil: i64 = LogUtil__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 loop {
-                    var l_angleAsString: i64 = jm_getSelectedItem_0(jgetf_totalAngleJComboBox(RotationImageJPanel_1__uget_jouter(this)));
+                    var l_angleAsString: i64 = jr_checkCast(jm_getSelectedItem_0(jgetf_totalAngleJComboBox(RotationImageJPanel_1__uget_jouter(this))), jcast_String);
                     if jexc != 0 { break; }
                     jm_process_3__hOSO(ImageArrayRotationUtil__s_getInstance_0(), jm_getImageProcessorInput_0(RotationImageJPanel_1__uget_jouter(this)), l_angleAsString, RotationImageJPanel_1__uget_jouter(this));
                     if jexc != 0 { break; }

@@ -144,7 +144,8 @@ recursive fn AbFileSystem__m_close_1__pO(this: i64, p_closeable: i64) -> i64 {
     var l_closeable: i64 = p_closeable;
         loop {
             if jt(jb(l_closeable != 0)) {
-                var l_inputStream: i64 = (l_closeable);
+                var l_inputStream: i64 = (jr_checkCast(l_closeable, jcast_InputStream));
+                if jexc != 0 { break; }
                 jm_close_0(l_inputStream);
                 if jexc != 0 { break; }
             }

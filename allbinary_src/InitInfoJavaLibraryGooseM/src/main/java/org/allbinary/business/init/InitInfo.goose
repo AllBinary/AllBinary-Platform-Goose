@@ -121,20 +121,20 @@ recursive fn InitInfo__m_set_1__pO(this: i64, p_hashMap: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
         loop {
-            InitInfo__uset_testing(this, jm_get_1__hS(l_hashMap, InitInfo__uget_TESTING(this)));
+            InitInfo__uset_testing(this, jr_checkCast(jm_get_1__hS(l_hashMap, InitInfo__uget_TESTING(this)), jcast_String));
             if jexc != 0 { break; }
-            InitInfo__uset_mainPath(this, AbPath__new_2(jm_get_1__hS(l_hashMap, InitInfo__uget_MAINPATH(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+            InitInfo__uset_mainPath(this, AbPath__new_2(jr_checkCast(jm_get_1__hS(l_hashMap, InitInfo__uget_MAINPATH(this)), jcast_String), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
             if jexc != 0 { break; }
-            InitInfo__uset_testHtmlPath(this, AbPath__new_2(jm_get_1__hS(l_hashMap, InitInfo__uget_TESTHTMLPATH(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+            InitInfo__uset_testHtmlPath(this, AbPath__new_2(jr_checkCast(jm_get_1__hS(l_hashMap, InitInfo__uget_TESTHTMLPATH(this)), jcast_String), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N72908: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72911: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72908) {
+            if jt(jcond_N72911) {
                 PreLogUtil__s_putOE_4__hSSSO(jr_str("error"), jr_str("InitInfo"), jr_str("set()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -157,9 +157,9 @@ recursive fn InitInfo__m_get_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73268: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73271: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73268) {
+            if jt(jcond_N73271) {
                 PreLogUtil__s_putOE_4__hSSSO(jr_str("error"), jr_str("InitInfo"), jr_str("set()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -187,9 +187,9 @@ recursive fn InitInfo__m_updateIfNeeded_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73615: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73618: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73615) {
+            if jt(jcond_N73618) {
                 PreLogUtil__s_putOE_4__hSSSO(jr_str("error"), jr_str("InitInfo"), jr_str("updateIfNeeded()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -209,9 +209,9 @@ recursive fn InitInfo__m_isTesting_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73875: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73878: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73875) {
+            if jt(jcond_N73878) {
                 PreLogUtil__s_putOE_4__hSSSO(jr_str("error"), jr_str("InitInfo"), jr_str("updateIfNeeded()"), l_e);
                 if jexc != 0 { return 0; }
             }

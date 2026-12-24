@@ -95,14 +95,14 @@ recursive fn DownloadFileServlet__m_processRequest_2__pOO(this: i64, p_request: 
             }
             var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
             if jexc != 0 { break; }
-            var l_authenticationHelper: i64 = jm_getInstance_2__hOO__xHashMap_HttpServletRequest(AuthenticationHelperFactory__new_0(), l_hashMap, l_request);
+            var l_authenticationHelper: i64 = jr_checkCast(jm_getInstance_2__hOO__xHashMap_HttpServletRequest(AuthenticationHelperFactory__new_0(), l_hashMap, l_request), jcast_AuthenticationHelper);
             if jexc != 0 { break; }
-            let jcond_N73746: i64 = jm_isAuthenticated_0(l_authenticationHelper);
+            let jcond_N73747: i64 = jm_isAuthenticated_0(l_authenticationHelper);
             if jexc != 0 { break; }
-            if jt(jcond_N73746) {
-                let jcond_N73828: i64 = jm_isAuthorized_2__hOS(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath);
+            if jt(jcond_N73747) {
+                let jcond_N73829: i64 = jm_isAuthorized_2__hOS(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath);
                 if jexc != 0 { break; }
-                if jt(jcond_N73828) {
+                if jt(jcond_N73829) {
                     jasg(l_inputStream, jm_getFile_1__hO(CloudStreamUtil__s_getInstance_0(), l_file));
                     if jexc != 0 { break; }
                     var l_contentType: i64 = jm_getMimeType_1__hS(DownloadFileServlet__u_getServletContext_0(this), jm_getName_0(l_file));
@@ -144,9 +144,9 @@ recursive fn DownloadFileServlet__m_processRequest_2__pOO(this: i64, p_request: 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74646: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74647: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N74646) {
+            if jt(jcond_N74647) {
                 jm_put_4__hSOSO(DownloadFileServlet__uget_logUtil(this), jgetf_EXCEPTION(DownloadFileServlet__uget_commonStrings(this)), this, jr_str("processRequest()"), l_e);
                 if jexc != 0 { break; }
             }

@@ -102,7 +102,7 @@ recursive fn GeographicMapEventHandler__m_fireEvent_0(this: i64) -> i64 {
                 jfirst_N70020 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
-                var l_gameLayer: i64 = jm_get_1__hI(GeographicMapEventHandler__uget_list(this), l_index);
+                var l_gameLayer: i64 = jr_checkCast(jm_get_1__hI(GeographicMapEventHandler__uget_list(this), l_index), jcast_AllBinaryGameLayer);
                 if jexc != 0 { break; }
                 jm_move_0(l_gameLayer);
                 if jexc != 0 { break; }

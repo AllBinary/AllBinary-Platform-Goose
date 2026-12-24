@@ -70,7 +70,7 @@ recursive fn WorkFlowWrapper__m_getName_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_helperClass, jr_str("getName"), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, WorkFlowWrapper__uget_anyType(this), 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, WorkFlowWrapper__uget_anyType(this), 0), jcast_String);
             if jexc != 0 { break; }
             return l_result;
             break;
@@ -79,9 +79,9 @@ recursive fn WorkFlowWrapper__m_getName_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Reflection Exception");
-            let jcond_N69772: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N69773: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N69772) {
+            if jt(jcond_N69773) {
                 jm_put_4__hSOSO(WorkFlowWrapper__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowWrapper__uget_commonStrings(this)), this, jr_str("getName()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -98,7 +98,7 @@ recursive fn WorkFlowWrapper__m_getStoreName_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_helperClass, jr_str("getStoreName"), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, WorkFlowWrapper__uget_anyType(this), 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, WorkFlowWrapper__uget_anyType(this), 0), jcast_String);
             if jexc != 0 { break; }
             return l_result;
             break;
@@ -107,9 +107,9 @@ recursive fn WorkFlowWrapper__m_getStoreName_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Reflection Exception");
-            let jcond_N70274: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70276: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70274) {
+            if jt(jcond_N70276) {
                 jm_put_4__hSOSO(WorkFlowWrapper__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowWrapper__uget_commonStrings(this)), this, jr_str("getStoreName()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -126,7 +126,7 @@ recursive fn WorkFlowWrapper__m_process_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_helperClass, jgetf_PROCESS(WorkFlowWrapper__uget_commonStrings(this)), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, WorkFlowWrapper__uget_anyType(this), 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, WorkFlowWrapper__uget_anyType(this), 0), jcast_Integer);
             if jexc != 0 { break; }
             return l_result;
             break;
@@ -135,9 +135,9 @@ recursive fn WorkFlowWrapper__m_process_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Reflection Exception");
-            let jcond_N70795: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70798: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70795) {
+            if jt(jcond_N70798) {
                 jm_put_4__hSOSO(WorkFlowWrapper__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowWrapper__uget_commonStrings(this)), this, jgetf_PROCESS(WorkFlowWrapper__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }

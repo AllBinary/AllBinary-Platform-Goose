@@ -147,6 +147,20 @@
                             <overWriteSnapshots>true</overWriteSnapshots>
                         </configuration>
                     </execution>
+                    <!-- Goose: the Java class path order of the dependencies (build-cygwin.sh takes a file several dependencies have from the first one, as Java loads a class) -->
+                    <execution>
+                        <id>goose-classpath</id>
+                        <phase>generate-resources</phase>
+                        <goals>
+                            <goal>build-classpath</goal>
+                        </goals>
+                        <configuration>
+                            <includeScope>compile</includeScope>
+                            <includeTypes>jar</includeTypes>
+                            <excludeClassifiers>sources</excludeClassifiers>
+                            <outputFile>${project.build.directory}/goose-classpath.txt</outputFile>
+                        </configuration>
+                    </execution>
                 </executions>
             </plugin>
             <plugin>

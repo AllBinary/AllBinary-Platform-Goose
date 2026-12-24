@@ -1,0 +1,35 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/j2me/input/platform/me/TouchJ2MEJavaLibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+CommonJavaLibraryGoose
+MotionGestureJavaLibraryGoose
+MotionGestureBaseJavaLibraryGoose
+GameInputLibraryGoose
+EventJ2MELibraryGoose
+BaseCacheJavaLibraryGoose
+AllBinaryLayerJavaLibraryGoose
+J2MEColorJavaLibraryGoose
+BasicMathLibraryGoose
+J2MEUtilJavaLibraryGoose
+BaseMathLibraryGoose
+GroupLibraryGoose
+GameConfigurationJavaLibraryGoose
+ClientInfoBaseJavaLibraryGoose
+BaseHardwareJavaLibraryGoose
+BaseSystemJavaLibraryGoose
+BaseOperatingSystemJavaLibraryGoose
+ApplicationStatisticsJavaLibraryGoose
+BasePreloaderJ2MEJavaLibraryGoose
+allbinary_src_designpatterns_srcGoose
+AllBinaryJ2MELibraryGoose
+NullJ2MELibraryGoose
+ThreadLibraryGoose
+SoundJ2MELibraryGoose
+NoPlayerJavaLibraryGoose
+BasicPlayerJavaLibraryGoose
+TrigBaseLibraryGoose
+TimeJavaLibraryGoose
+GraphBaseJavaLibraryGoose
+microemu-midp-for-polyglotGoose
+microemu-cldc-for-polyglotGoose

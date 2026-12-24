@@ -109,13 +109,13 @@ recursive fn ImageComparisonWorker__m_run_0(this: i64) -> i64 {
             if jt(jcond_N70761) {
                 var l_capturedImageWorkerResultsEvent: i64 = jr_newArrayR(2); defer jr_free(l_capturedImageWorkerResultsEvent);
                 if jexc != 0 { break; }
-                jr_aset(l_capturedImageWorkerResultsEvent, 0, jm_get_1__hI(ImageComparisonWorker__uget_bufferedImageVector(this), 0));
+                jr_aset(l_capturedImageWorkerResultsEvent, 0, jr_checkCast(jm_get_1__hI(ImageComparisonWorker__uget_bufferedImageVector(this), 0), jcast_CapturedImageWorkerResultsEvent));
                 if jexc != 0 { break; }
-                jr_aset(l_capturedImageWorkerResultsEvent, 1, jm_get_1__hI(ImageComparisonWorker__uget_bufferedImageVector(this), 1));
+                jr_aset(l_capturedImageWorkerResultsEvent, 1, jr_checkCast(jm_get_1__hI(ImageComparisonWorker__uget_bufferedImageVector(this), 1), jcast_CapturedImageWorkerResultsEvent));
                 if jexc != 0 { break; }
-                let jcond_N71034: i64 = jb(jt(jm_isImageValid_1__hO(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)))) && jt(jm_isImageValid_1__hO(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)))));
+                let jcond_N71036: i64 = jb(jt(jm_isImageValid_1__hO(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)))) && jt(jm_isImageValid_1__hO(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)))));
                 if jexc != 0 { break; }
-                if jt(jcond_N71034) {
+                if jt(jcond_N71036) {
                     var l_imageComparisonResult: i64 = jm_compare_5__hOOOOI(ImageComparisonWorker__uget_imageComparator(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), 0);
                     if jexc != 0 { break; }
                     var l_frame: i64 = jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1));

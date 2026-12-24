@@ -69,11 +69,11 @@ recursive fn InventorySearch__m_searchSingleStaticPage_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_columnValueHashMap: i64 = jm_get_0(l_searchParams);
             if jexc != 0 { break; }
-            var l_file: i64 = jm_getFile_2__hSS(StaticPagesEntity__new_0(), jm_getName_0(l_storeFront), jm_all_1__hS(Replace__new_2(jr_str("-"), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_1__hS(l_columnValueHashMap, jgetf_KEYWORDS(InventorySearch__uget_basicItemData(this)))));
+            var l_file: i64 = jm_getFile_2__hSS(StaticPagesEntity__new_0(), jm_getName_0(l_storeFront), jm_all_1__hS(Replace__new_2(jr_str("-"), jgetf_SPACE(CommonSeps__s_getInstance_0())), jr_checkCast(jm_get_1__hS(l_columnValueHashMap, jgetf_KEYWORDS(InventorySearch__uget_basicItemData(this))), jcast_String)));
             if jexc != 0 { break; }
-            let jcond_N75276: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_file);
+            let jcond_N75277: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_file);
             if jexc != 0 { break; }
-            if jt(jcond_N75276) {
+            if jt(jcond_N75277) {
                 return 0;
             } else {
                 var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
@@ -101,9 +101,9 @@ recursive fn InventorySearch__m_searchSingleStaticPage_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N75880: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75881: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75880) {
+            if jt(jcond_N75881) {
                 jm_put_4__hSOSO(InventorySearch__uget_logUtil(this), jgetf_FAILURE(InventorySearch__uget_commonStrings(this)), this, jr_str("searchSingleStaticPage"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -124,9 +124,9 @@ recursive fn InventorySearch__m_searchSingleDynamicPage_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N76250: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76251: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76250) {
+            if jt(jcond_N76251) {
                 jm_put_4__hSOSO(InventorySearch__uget_logUtil(this), jgetf_FAILURE(InventorySearch__uget_commonStrings(this)), this, jr_str("searchSingleDynamicPage"), l_e);
                 if jexc != 0 { return 0; }
             }

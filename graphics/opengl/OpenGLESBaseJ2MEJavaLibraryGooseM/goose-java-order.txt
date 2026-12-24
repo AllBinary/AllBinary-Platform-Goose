@@ -1,0 +1,11 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/graphics/opengl/OpenGLESBaseJ2MEJavaLibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+LogJ2MEJavaLibraryGoose
+CommonJavaLibraryGoose
+J2MEExceptionLibraryGoose
+OpenGLNoneJavaLibraryGoose
+NullJ2MELibraryGoose
+microemu-midp-for-polyglotGoose
+microemu-cldc-for-polyglotGoose

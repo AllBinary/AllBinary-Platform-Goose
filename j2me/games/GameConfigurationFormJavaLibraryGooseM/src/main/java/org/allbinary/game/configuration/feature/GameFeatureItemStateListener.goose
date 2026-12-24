@@ -99,7 +99,7 @@ recursive fn GameFeatureItemStateListener__m_itemStateChanged_1__pO(this: i64, p
             jm_putF_3__hSOS(GameFeatureItemStateListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jr_str("itemStateChanged"));
             if jexc != 0 { break; }
             if jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) {
-                jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemStateListener__uget_gameOptionsForm(this), l_item);
+                jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemStateListener__uget_gameOptionsForm(this), jr_checkCast(l_item, jcast_GameConfigurationGauge));
                 if jexc != 0 { break; }
             } else if jt(jb(jisa(jclass(l_item), jcid_ChoiceGroup))) {
                 var l_gameFeatureUtil: i64 = GameFeatureUtil__s_getInstance_0();
@@ -107,10 +107,10 @@ recursive fn GameFeatureItemStateListener__m_itemStateChanged_1__pO(this: i64, p
                 let jcond_N81088: i64 = jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel);
                 if jexc != 0 { break; }
                 if jt(jcond_N81088) {
-                    jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, l_item);
+                    jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, jr_checkCast(l_item, jcast_ChoiceGroup));
                     if jexc != 0 { break; }
                 } else {
-                    jm_updateMultiple_1__hO(l_gameFeatureUtil, l_item);
+                    jm_updateMultiple_1__hO(l_gameFeatureUtil, jr_checkCast(l_item, jcast_ChoiceGroup));
                     if jexc != 0 { break; }
                 }
             }

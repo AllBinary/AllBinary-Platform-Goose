@@ -324,11 +324,11 @@ recursive fn ProductListing__m_generateAll_0(this: i64) -> i64 {
                     }
                     jfirst_N84440 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_keywordData: i64 = jr_aget(l_keywordArray, l_index);
+                var l_keywordData: i64 = jr_checkCast(jr_aget(l_keywordArray, l_index), jcast_String);
                 if jexc != 0 { break; }
-                let jcond_N84518: i64 = jb(jm_length_0(l_keywordData) > 1);
+                let jcond_N84519: i64 = jb(jm_length_0(l_keywordData) > 1);
                 if jexc != 0 { break; }
-                if jt(jcond_N84518) {
+                if jt(jcond_N84519) {
                     jm_create_4__hSOOO(this, l_keywordData, l_keywordFilenameHashMap, l_vector, l_staticPath);
                     if jexc != 0 { break; }
                 }
@@ -368,9 +368,9 @@ recursive fn ProductListing__m_generateAll_1__pS(this: i64, p_storeName: i64) ->
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { break; }
             if jt(jb(l_storeName != 0)) {
-                let jcond_N85180: i64 = jb(jm_compareTo_1__hS__xString(l_storeName, GLOBALS2__sget_GENERATEALLSTORES()) != 0);
+                let jcond_N85181: i64 = jb(jm_compareTo_1__hS__xString(l_storeName, GLOBALS2__sget_GENERATEALLSTORES()) != 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N85180) {
+                if jt(jcond_N85181) {
                     jm_setStoreFront_1__hO(ProductListing__uget_searchRequest(this), jm_getStoreFrontInterface_1__hS(ProductListing__uget_storeFronts(this), l_storeName));
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, jm_generateAll_0(this));
@@ -384,14 +384,14 @@ recursive fn ProductListing__m_generateAll_1__pS(this: i64, p_storeName: i64) ->
                     if jexc != 0 { break; }
                     if true {
                         var l_index: i64 = 0;
-                        var jfirst_N85347 = true;
+                        var jfirst_N85348 = true;
                         loop {
-                            if !jfirst_N85347 {
+                            if !jfirst_N85348 {
                                 l_index = ji(l_index + 1);
                             }
-                            jfirst_N85347 = false;
+                            jfirst_N85348 = false;
                             if !jt(jb(l_index < l_size)) { break; }
-                        jasg(l_storeName, jm_get_1__hI(l_storeFrontVector, l_index));
+                        jasg(l_storeName, jr_checkCast(jm_get_1__hI(l_storeFrontVector, l_index), jcast_String));
                         if jexc != 0 { break; }
                         jm_setStoreFront_1__hO(ProductListing__uget_searchRequest(this), jm_getStoreFrontInterface_1__hS(ProductListing__uget_storeFronts(this), l_storeName));
                         if jexc != 0 { break; }

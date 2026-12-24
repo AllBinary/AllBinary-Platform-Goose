@@ -91,7 +91,7 @@ recursive fn RemoteHighScoresSubmissionProcessor__m_process_3__pOOO(this: i64, p
             let jcond_N71956: i64 = XmlRpcAbeClient__sget_isOnline();
             if jexc != 0 { break; }
             if jt(jcond_N71956) {
-                var l_resultHashtable: i64 = jm_get_2__hOO(XmlRpcRemoteHighScoresClient__new_3(l_abeClientInformation, jr_str("highscoresubmissionservicessl.php"), jr_str("HighScoreSubmissionService.process")), l_hashtable, RemoteHighScoresSubmissionProcessor__uget_noCrypt(this));
+                var l_resultHashtable: i64 = jr_checkCast(jm_get_2__hOO(XmlRpcRemoteHighScoresClient__new_3(l_abeClientInformation, jr_str("highscoresubmissionservicessl.php"), jr_str("HighScoreSubmissionService.process")), l_hashtable, RemoteHighScoresSubmissionProcessor__uget_noCrypt(this)), jcast_ABHashtable);
                 if jexc != 0 { break; }
                 jm_update_1__hO(l_remoteHighScores, l_resultHashtable);
                 if jexc != 0 { break; }

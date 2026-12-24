@@ -93,7 +93,7 @@ recursive fn InitDb__m_getHostName_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_GET_HOST_NAME(this), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0), jcast_String);
             if jexc != 0 { break; }
             return l_result;
             break;
@@ -113,7 +113,7 @@ recursive fn InitDb__m_addUsers_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_ADD_USERS(this), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0), jcast_Boolean);
             if jexc != 0 { break; }
             if true { let jrv: i64 = jm_booleanValue_0(l_result); if jexc != 0 { break; } return jrv; }
             break;
@@ -133,7 +133,7 @@ recursive fn InitDb__m_addDatabases_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_ADD_DATABASES(this), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0), jcast_Boolean);
             if jexc != 0 { break; }
             if true { let jrv: i64 = jm_booleanValue_0(l_result); if jexc != 0 { break; } return jrv; }
             break;
@@ -153,7 +153,7 @@ recursive fn InitDb__m_addTables_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_ADD_TABLES(this), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0), jcast_Boolean);
             if jexc != 0 { break; }
             if true { let jrv: i64 = jm_booleanValue_0(l_result); if jexc != 0 { break; } return jrv; }
             break;
@@ -173,7 +173,7 @@ recursive fn InitDb__m_useTemporaryMainPath_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_TEMP_MAIN_PATH(this), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0), jcast_Boolean);
             if jexc != 0 { break; }
             if true { let jrv: i64 = jm_booleanValue_0(l_result); if jexc != 0 { break; } return jrv; }
             break;
@@ -193,7 +193,7 @@ recursive fn InitDb__m_useNormalMainPath_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_MAIN_PATH(this), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0), jcast_Boolean);
             if jexc != 0 { break; }
             if true { let jrv: i64 = jm_booleanValue_0(l_result); if jexc != 0 { break; } return jrv; }
             break;

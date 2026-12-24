@@ -85,7 +85,7 @@ recursive fn BasketView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
                     }
                     jfirst_N76522 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_product: i64 = jr_newString1(jr_aget(l_productArray, l_index));
+                var l_product: i64 = jr_newString1(jr_checkCast(jr_aget(l_productArray, l_index), jcast_String));
                 if jexc != 0 { break; }
                 var l_itemInterface: i64 = jm_getItem_1__hS(l_inventoryEntity, l_product);
                 if jexc != 0 { break; }
@@ -146,9 +146,9 @@ recursive fn BasketView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N78171: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78172: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N78171) {
+            if jt(jcond_N78172) {
                 jm_put_4__hSOSO(BasketView__uget_logUtil(this), jgetf_FAILURE(BasketView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -175,9 +175,9 @@ recursive fn BasketView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N78529: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78530: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N78529) {
+            if jt(jcond_N78530) {
                 jm_put_4__hSOSO(BasketView__uget_logUtil(this), jgetf_EXCEPTION(BasketView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

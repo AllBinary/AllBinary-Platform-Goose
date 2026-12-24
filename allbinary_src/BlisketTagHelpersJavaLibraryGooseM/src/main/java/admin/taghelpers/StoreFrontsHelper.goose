@@ -208,7 +208,7 @@ recursive fn StoreFrontsHelper__m_generateSelect_0(this: i64) -> i64 {
                     }
                     jfirst_N73343 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_storeName: i64 = jm_get_1__hI(l_storeNamesVector, l_index);
+                var l_storeName: i64 = jr_checkCast(jm_get_1__hI(l_storeNamesVector, l_index), jcast_String);
                 if jexc != 0 { break; }
                 jown_storeSelect = false; jm_addOption_1__hS(l_storeSelect, l_storeName);
                 if jexc != 0 { break; }
@@ -217,9 +217,9 @@ recursive fn StoreFrontsHelper__m_generateSelect_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jown_storeSelect = false; jasg(l_success, jr_cbE(jr_cbO(jr_cbS(jr_cb(), l_success), l_storeSelect)));
             if jexc != 0 { break; }
-            let jcond_N73567: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73568: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N73567) {
+            if jt(jcond_N73568) {
                 jm_putF_3__hSOS(StoreFrontsHelper__uget_logUtil(this), l_success, this, jr_str("generateSelect()"));
                 if jexc != 0 { break; }
             }
@@ -230,9 +230,9 @@ recursive fn StoreFrontsHelper__m_generateSelect_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to generate storefronts select");
-            let jcond_N73744: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73745: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73744) {
+            if jt(jcond_N73745) {
                 jm_put_4__hSOSO(StoreFrontsHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsHelper__uget_commonStrings(this)), this, jr_str("generateSelect()"), l_e);
                 if jexc != 0 { return 0; }
             }

@@ -1,0 +1,10 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/replace_these_stub_projects/communication/YourXmlRpcJavaLibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+LogJ2MEJavaLibraryGoose
+CommonJavaLibraryGoose
+J2MEExceptionLibraryGoose
+J2MEUtilJavaLibraryGoose
+BaseMathLibraryGoose
+SimpleCryptLibraryGoose

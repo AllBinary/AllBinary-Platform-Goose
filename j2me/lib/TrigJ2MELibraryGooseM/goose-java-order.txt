@@ -1,0 +1,9 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/j2me/lib/TrigJ2MELibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+CommonJavaLibraryGoose
+TrigBaseLibraryGoose
+BasicMathLibraryGoose
+J2MEUtilJavaLibraryGoose
+BaseMathLibraryGoose

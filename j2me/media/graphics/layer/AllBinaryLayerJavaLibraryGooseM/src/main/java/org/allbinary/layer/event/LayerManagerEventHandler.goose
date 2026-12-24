@@ -105,9 +105,9 @@ recursive fn LayerManagerEventHandler__m_fireEvent_1__pO(this: i64, p_eventObjec
                 jfirst_N68422 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
-                var l_layerManagerEventListener: i64 = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index);
+                var l_layerManagerEventListener: i64 = jr_checkCast(jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index), jcast_LayerManagerEventListener);
                 if jexc != 0 { break; }
-                jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject);
+                jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener, jr_checkCast(l_eventObject, jcast_LayerManagerEvent));
                 if jexc != 0 { break; }
                 break;
             }
@@ -131,14 +131,14 @@ recursive fn LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this: i64, p_even
         if true {
             var l_index: i64 = jm_size_0(LayerManagerEventHandler__uget_list(this));
             if jexc != 0 { return 0; }
-            var jfirst_N68967 = true;
+            var jfirst_N68971 = true;
             loop {
-                jfirst_N68967 = false;
+                jfirst_N68971 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
-                var l_layerManagerEventListener: i64 = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index);
+                var l_layerManagerEventListener: i64 = jr_checkCast(jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index), jcast_LayerManagerEventListener);
                 if jexc != 0 { break; }
-                jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject);
+                jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener, jr_checkCast(l_eventObject, jcast_LayerManagerEvent));
                 if jexc != 0 { break; }
                 break;
             }
@@ -157,12 +157,13 @@ recursive fn LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this: i64, p_even
         var l_layerManagerEventListenerInterface: i64 = 0;
         var l_listenerIndex: i64 = 0;
         loop {
-            let jcond_N69792: i64 = jb(l_listenerIndex < jm_size_0(l_eventListenerInterfaceList)); if jexc != 0 || !jt(jcond_N69792) { break; }
+            let jcond_N69808: i64 = jb(l_listenerIndex < jm_size_0(l_eventListenerInterfaceList)); if jexc != 0 || !jt(jcond_N69808) { break; }
             loop {
-                jasg(l_eventListenerInterface, jr_aget(jgetf_objectArray(l_eventListenerInterfaceList), l_listenerIndex));
+                jasg(l_eventListenerInterface, jr_checkCast(jr_aget(jgetf_objectArray(l_eventListenerInterfaceList), l_listenerIndex), jcast_EventListenerInterface));
                 if jexc != 0 { break; }
-                l_layerManagerEventListenerInterface = (l_eventListenerInterface);
-                jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject);
+                jasg(l_layerManagerEventListenerInterface, (jr_checkCast(l_eventListenerInterface, jcast_LayerManagerEventListenerInterface)));
+                if jexc != 0 { break; }
+                jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, jr_checkCast(l_eventObject, jcast_LayerManagerEvent));
                 if jexc != 0 { break; }
                 break;
             }

@@ -1,0 +1,30 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/allbinary_src/logic/BasePreloaderFileJavaLibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+LogJ2SEJavaLibraryGoose
+CommonJavaLibraryGoose
+J2SEExceptionLibraryGoose
+J2SEForJ2MEJavaLibraryGoose
+ThreadLibraryGoose
+J2MEUtilJavaLibraryGoose
+BaseMathLibraryGoose
+BasicMathLibraryGoose
+AllBinaryJ2MELibraryGoose
+NullJ2MELibraryGoose
+ClientInfoBaseJavaLibraryGoose
+BaseHardwareJavaLibraryGoose
+BaseSystemJavaLibraryGoose
+BaseOperatingSystemJavaLibraryGoose
+SoundJ2MELibraryGoose
+NoPlayerJavaLibraryGoose
+BasicPlayerJavaLibraryGoose
+TrigBaseLibraryGoose
+TimeJavaLibraryGoose
+ApplicationStatisticsJavaLibraryGoose
+J2MEColorJavaLibraryGoose
+EventJ2MELibraryGoose
+BaseCacheJavaLibraryGoose
+GraphBaseJavaLibraryGoose
+allbinary_src_designpatterns_srcGoose
+BasePreloaderJ2MEJavaLibraryGoose

@@ -403,7 +403,7 @@ recursive fn InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__
     if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         loop {
-            var l_gameAutomationRobotModuleNameString: i64 = jm_getSelectedValue_0(InputAutomationJFrame__uget_inputAutomationModuleJList(this));
+            var l_gameAutomationRobotModuleNameString: i64 = jr_checkCast(jm_getSelectedValue_0(InputAutomationJFrame__uget_inputAutomationModuleJList(this)), jcast_String);
             if jexc != 0 { break; }
             if jt(jb(l_gameAutomationRobotModuleNameString != 0)) {
                 InputAutomationJFrame__uset_inputAutomationModuleInterface(this, jm_getInstance_1__hS(InputAutomationJFrame__uget_inputAutomationModuleFactory(this), l_gameAutomationRobotModuleNameString));

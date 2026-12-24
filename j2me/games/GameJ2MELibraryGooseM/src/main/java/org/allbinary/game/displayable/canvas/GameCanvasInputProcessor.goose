@@ -126,7 +126,8 @@ recursive fn GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ(this: i64, 
             var l_gameKey: i64 = jm_getInstanceForCanvas_2__hOI(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this), l_canvas, l_keyCode);
             if jexc != 0 { break; }
             if jt(jb(l_gameKey != GameCanvasInputProcessor__uget_NONE(this))) {
-                var l_gameKeyEventSourceInterface: i64 = l_canvas;
+                var l_gameKeyEventSourceInterface: i64 = jr_checkCast(l_canvas, jcast_GameKeyEventSourceInterface);
+                if jexc != 0 { break; }
                 var l_gameKeyEvent: i64 = jm_getInstanceForInput_2__hOO(GameCanvasInputProcessor__uget_gameKeyEventFactory(this), l_gameKeyEventSourceInterface, l_gameKey);
                 if jexc != 0 { break; }
                 jm_fireEvent_1__hO(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_gameKeyEvent);

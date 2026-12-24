@@ -65,20 +65,21 @@ recursive fn GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInp
     if jexc != 0 { return 0; }
     var l_completeMotionGestureInputEvent: i64 = p_completeMotionGestureInputEvent;
         loop {
-            var l_gameKeyCompleteMotionGestureInputEvent: i64 = l_completeMotionGestureInputEvent;
+            var l_gameKeyCompleteMotionGestureInputEvent: i64 = jr_checkCast(l_completeMotionGestureInputEvent, jcast_GameKeyCompleteMotionGestureInputEvent);
+            if jexc != 0 { break; }
             var l_gameKeyEvent: i64 = jm_getGameKeyEvent_0(l_gameKeyCompleteMotionGestureInputEvent);
             if jexc != 0 { break; }
             if jt(jb(l_gameKeyEvent != GameKeyFromMotionGestureEventListener__uget_previousGameKeyEvent(this))) {
-                let jcond_N69392: i64 = jb(GameKeyFromMotionGestureEventListener__uget_previousGameKeyEvent(this) != GameKeyEvent__sget_NONE());
+                let jcond_N69397: i64 = jb(GameKeyFromMotionGestureEventListener__uget_previousGameKeyEvent(this) != GameKeyEvent__sget_NONE());
                 if jexc != 0 { break; }
-                if jt(jcond_N69392) {
+                if jt(jcond_N69397) {
                     jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__uget_previousGameKeyEvent(this));
                     if jexc != 0 { break; }
                 }
                 GameKeyFromMotionGestureEventListener__uset_previousGameKeyEvent(this, l_gameKeyEvent);
-                let jcond_N69533: i64 = jb(jt(jb(l_gameKeyEvent != 0)) && jt(jb(l_gameKeyEvent != GameKeyEvent__sget_NONE())));
+                let jcond_N69538: i64 = jb(jt(jb(l_gameKeyEvent != 0)) && jt(jb(l_gameKeyEvent != GameKeyEvent__sget_NONE())));
                 if jexc != 0 { break; }
-                if jt(jcond_N69533) {
+                if jt(jcond_N69538) {
                     jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
                     if jexc != 0 { break; }
                 }

@@ -103,9 +103,9 @@ recursive fn PressGameKeyEventHandler__m_fireEvent_1__pO(this: i64, p_eventObjec
                 jfirst_N68983 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
-                var l_playerGameInput: i64 = jr_aget(jgetf_objectArray(PressGameKeyEventHandler__uget_list(this)), l_index);
+                var l_playerGameInput: i64 = jr_checkCast(jr_aget(jgetf_objectArray(PressGameKeyEventHandler__uget_list(this)), l_index), jcast_PlayerGameInput);
                 if jexc != 0 { break; }
-                jm_onPressGameKeyEvent_1__hO(l_playerGameInput, l_eventObject);
+                jm_onPressGameKeyEvent_1__hO(l_playerGameInput, jr_checkCast(l_eventObject, jcast_GameKeyEvent));
                 if jexc != 0 { break; }
                 break;
             }

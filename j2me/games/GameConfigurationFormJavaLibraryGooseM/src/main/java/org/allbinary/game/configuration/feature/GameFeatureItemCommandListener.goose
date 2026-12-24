@@ -66,7 +66,7 @@ recursive fn GameFeatureItemCommandListener__m_commandAction_2__pOO(this: i64, p
             jm_putF_3__hSOS(GameFeatureItemCommandListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()));
             if jexc != 0 { break; }
             if jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) {
-                jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemCommandListener__uget_gameOptionsForm(this), l_item);
+                jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemCommandListener__uget_gameOptionsForm(this), jr_checkCast(l_item, jcast_GameConfigurationGauge));
                 if jexc != 0 { break; }
             }
             break;

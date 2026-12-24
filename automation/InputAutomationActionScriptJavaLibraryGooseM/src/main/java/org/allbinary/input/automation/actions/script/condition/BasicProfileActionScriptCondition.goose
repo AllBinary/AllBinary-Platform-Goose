@@ -343,7 +343,7 @@ recursive fn BasicProfileActionScriptCondition__m_actionPerformed_1__pO(this: i6
                 let jcond_N78546: i64 = jb(jisa(jclass(jm_getParent_0(this)), jcid_ProfileActionScriptNodeInterface));
                 if jexc != 0 { break; }
                 if jt(jcond_N78546) {
-                    var l_profileActionScriptNodeInterface: i64 = jm_getParent_0(this);
+                    var l_profileActionScriptNodeInterface: i64 = jr_checkCast(jm_getParent_0(this), jcast_ProfileActionScriptNodeInterface);
                     if jexc != 0 { break; }
                     jm_removeCondition_1__hO(l_profileActionScriptNodeInterface, this);
                     if jexc != 0 { break; }
@@ -446,18 +446,18 @@ recursive fn BasicProfileActionScriptCondition__m_shouldProcess_1__pO(this: i64,
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N79263 = true;
+            var jfirst_N79264 = true;
             loop {
-                if !jfirst_N79263 {
+                if !jfirst_N79264 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N79263 = false;
+                jfirst_N79264 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_profileActionScriptConditionInterface: i64 = jm_get_1__hI(l_profileActionConditionInterfaceVector, l_index);
             if jexc != 0 { break; }
-            let jcond_N79347: i64 = jnot(jm_shouldProcess_1__hO(l_profileActionScriptConditionInterface, l_frame));
+            let jcond_N79348: i64 = jnot(jm_shouldProcess_1__hO(l_profileActionScriptConditionInterface, l_frame));
             if jexc != 0 { break; }
-            if jt(jcond_N79347) {
+            if jt(jcond_N79348) {
                 return 0;
             }
             }
@@ -477,12 +477,12 @@ recursive fn BasicProfileActionScriptCondition__m_process_1__pO(this: i64, p_fra
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N79806 = true;
+            var jfirst_N79807 = true;
             loop {
-                if !jfirst_N79806 {
+                if !jfirst_N79807 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N79806 = false;
+                jfirst_N79807 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_profileActionScriptProcessorInterface: i64 = jm_get_1__hI(l_profileActionProcessorInterfaceVector, l_index);
             if jexc != 0 { break; }

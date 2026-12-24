@@ -60,7 +60,8 @@ recursive fn ThrustAIVisitor__m_visit_1__pO(this: i64, p_anyType: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
         loop {
-            var l_basicAI: i64 = l_anyType;
+            var l_basicAI: i64 = jr_checkCast(l_anyType, jcast_BasicAI);
+            if jexc != 0 { break; }
             jm_processKeyAI_1__hI(l_basicAI, Canvas__sget_UP());
             if jexc != 0 { break; }
             break;

@@ -101,13 +101,13 @@ recursive fn TestInputForMotionRectanglesResultsWorker__m_run_0(this: i64) -> i6
             if jexc != 0 { break; }
             jm_setStartTimeTNT_0(l_timeHelper);
             if jexc != 0 { break; }
-            var l_motionRectangles: i64 = jm_get_1__hI(jm_getMotionRectanglesVector_0(this), 0);
+            var l_motionRectangles: i64 = jr_checkCast(jm_get_1__hI(jm_getMotionRectanglesVector_0(this), 0), jcast_MotionRectangles);
             if jexc != 0 { break; }
             var l_motionRectangleVector: i64 = jm_getVector_0(l_motionRectangles);
             if jexc != 0 { break; }
-            let jcond_N72657: i64 = jb(jm_size_0(l_motionRectangleVector) > 0);
+            let jcond_N72658: i64 = jb(jm_size_0(l_motionRectangleVector) > 0);
             if jexc != 0 { break; }
-            if jt(jcond_N72657) {
+            if jt(jcond_N72658) {
                 var l_rectangle: i64 = jm_get_1__hI(l_motionRectangleVector, 0);
                 if jexc != 0 { break; }
                 var l_robotHashtable: i64 = jm_get_0(InputRobotFactory__s_getInstance_0());
@@ -118,22 +118,22 @@ recursive fn TestInputForMotionRectanglesResultsWorker__m_run_0(this: i64) -> i6
                 if jexc != 0 { break; }
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N72987 = true;
+                    var jfirst_N72988 = true;
                     loop {
-                        if !jfirst_N72987 {
+                        if !jfirst_N72988 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N72987 = false;
+                        jfirst_N72988 = false;
                         if !jt(jb(l_index < l_size)) { break; }
-                    var l_inputTypeNameString: i64 = jr_aget(l_inputTypeNameArray, l_index);
+                    var l_inputTypeNameString: i64 = jr_checkCast(jr_aget(l_inputTypeNameArray, l_index), jcast_String);
                     if jexc != 0 { break; }
-                    var l_inputRobotInterface: i64 = jm_get_1__hS(l_robotHashtable, l_inputTypeNameString);
+                    var l_inputRobotInterface: i64 = jr_checkCast(jm_get_1__hS(l_robotHashtable, l_inputTypeNameString), jcast_InputRobotInterface);
                     if jexc != 0 { break; }
                     jm_mouseMoveToTarget_1__hO(l_inputRobotInterface, l_rectangle);
                     if jexc != 0 { break; }
-                    let jcond_N73176: i64 = jb(jm_compareTo_1__hS__xString(jm_getName_0(l_inputRobotInterface), TempInputRobotNames__sget_DX_NAME()) == 0);
+                    let jcond_N73179: i64 = jb(jm_compareTo_1__hS__xString(jm_getName_0(l_inputRobotInterface), TempInputRobotNames__sget_DX_NAME()) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N73176) {
+                    if jt(jcond_N73179) {
                         jm_mousePress_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(InputEvent__sget_BUTTON1_MASK()));
                         if jexc != 0 { break; }
                         Thread__s_sleep_1__hI__xlong(300);

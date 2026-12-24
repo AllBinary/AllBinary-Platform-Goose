@@ -510,7 +510,7 @@ recursive fn GenericModuleConfigurationJPanel__m_genericProfilesJListValueChange
     if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         loop {
-            var l_profileNameString: i64 = jm_getSelectedValue_0(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this));
+            var l_profileNameString: i64 = jr_checkCast(jm_getSelectedValue_0(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this)), jcast_String);
             if jexc != 0 { break; }
             jm_updateProfileUI_1__hS(this, l_profileNameString);
             if jexc != 0 { break; }
@@ -533,14 +533,14 @@ recursive fn GenericModuleConfigurationJPanel__m_deleteProfileJButtonActionPerfo
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N83624 = true;
+                var jfirst_N83625 = true;
                 loop {
-                    if !jfirst_N83624 {
+                    if !jfirst_N83625 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N83624 = false;
-                    let jcond_N83744: i64 = jb(l_index < jr_alen(l_anyType)); if jexc != 0 || !jt(jcond_N83744) { break; }
-                var l_nextSelectedValueString: i64 = jr_aget(l_anyType, l_index);
+                    jfirst_N83625 = false;
+                    let jcond_N83746: i64 = jb(l_index < jr_alen(l_anyType)); if jexc != 0 || !jt(jcond_N83746) { break; }
+                var l_nextSelectedValueString: i64 = jr_checkCast(jr_aget(l_anyType, l_index), jcast_String);
                 if jexc != 0 { break; }
                 jm_remove_1__hS(jm_getGenericProfiles_0(this), l_nextSelectedValueString);
                 if jexc != 0 { break; }

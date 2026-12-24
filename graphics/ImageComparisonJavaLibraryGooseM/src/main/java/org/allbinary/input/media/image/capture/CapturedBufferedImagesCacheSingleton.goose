@@ -44,7 +44,7 @@ recursive fn CapturedBufferedImagesCacheSingleton__clinitBody() -> i64 {
         loop {
             jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), l_instance, l_STATIC_BLOCK);
             if jexc != 0 { break; }
-            CapturedBufferedImagesCacheSingleton__sset_cacheInterface(CacheInterfaceFactory__s_getInstance_2__hOO((jgetf_SET(CacheTypeFactory__s_getInstance_0())), (jgetf_ONE_MINUTE_FIVE_MAX(CachePolicyFactory__s_getInstance_0()))));
+            CapturedBufferedImagesCacheSingleton__sset_cacheInterface(jr_checkCast(CacheInterfaceFactory__s_getInstance_2__hOO((jgetf_SET(CacheTypeFactory__s_getInstance_0())), (jgetf_ONE_MINUTE_FIVE_MAX(CachePolicyFactory__s_getInstance_0()))), jcast_AutomaticCacheInterface));
             if jexc != 0 { break; }
             jm_putF_3__hSSS(l_logUtil, jgetf_END(l_commonStrings), l_instance, l_STATIC_BLOCK);
             if jexc != 0 { break; }

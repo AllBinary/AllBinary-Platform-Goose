@@ -91,7 +91,8 @@ recursive fn XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO(this: i64, p_an
             if jexc != 0 { break; }
             jm_setBasicAuthentication_2__hSS(l_xmlRpcClient, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
             if jexc != 0 { break; }
-            var l_hashtable: i64 = l_anyType;
+            var l_hashtable: i64 = jr_checkCast(l_anyType, jcast_ABHashtable);
+            if jexc != 0 { break; }
             jm_putF_3__hSOS(XmlRpcRemoteLicenseRegistrationClient__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), XmlRpcRemoteLicenseRegistrationClient__uget_CLIENT_INFO(this)), jm_toString_0(l_hashtable))), this, jgetf_GET(XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings(this)));
             if jexc != 0 { break; }
             jown_param = false; jm_add_1__hO(l_param, l_hashtable);
@@ -110,9 +111,9 @@ recursive fn XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO(this: i64, p_an
             jexc = 0;
             jm_putF_3__hSOS(XmlRpcRemoteLicenseRegistrationClient__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), XmlRpcRemoteLicenseRegistrationClient__uget_TRYING_OTHER_SERVERS(this)), jm_getStackTrace_1__hO(ExceptionUtil__s_getInstance_0(), l_e))), this, jgetf_GET(XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
-            let jcond_N72120: i64 = jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcRemoteLicenseRegistrationClient__uget_HOST_NOT_RESOLVED(this)));
+            let jcond_N72125: i64 = jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcRemoteLicenseRegistrationClient__uget_HOST_NOT_RESOLVED(this)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72120) {
+            if jt(jcond_N72125) {
                 return jm_tryAnother_1__hO(this, l_anyType);
             } else {
                 jthrow(Exception__new_1(XmlRpcRemoteLicenseRegistrationClient__uget_HOST_NOT_RESOLVED_MSG(this)));

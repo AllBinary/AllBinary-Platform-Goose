@@ -126,11 +126,11 @@ recursive fn TransformInfoRequestHelper__m_delete_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
             var l_success: i64 = jr_str("Delete Successfully");
-            jm_delete_1__hS(TransformInfoEntityBuilder__s_getInstance_0(), jm_getKey_0(TransformInfoRequestHelper__uget_transformInfoInterface(this)));
+            jm_delete_1__hS(TransformInfoEntityBuilder__s_getInstance_0(), jr_checkCast(jm_getKey_0(TransformInfoRequestHelper__uget_transformInfoInterface(this)), jcast_String));
             if jexc != 0 { break; }
-            let jcond_N72033: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72034: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N72033) {
+            if jt(jcond_N72034) {
                 jm_putF_3__hSOS(TransformInfoRequestHelper__uget_logUtil(this), l_success, this, jr_str("delete()"));
                 if jexc != 0 { break; }
             }
@@ -141,9 +141,9 @@ recursive fn TransformInfoRequestHelper__m_delete_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to delete storefronts table");
-            let jcond_N72210: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72211: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72210) {
+            if jt(jcond_N72211) {
                 jm_put_4__hSOSO(TransformInfoRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(TransformInfoRequestHelper__uget_commonStrings(this)), this, jr_str("delete()"), l_e);
                 if jexc != 0 { return 0; }
             }

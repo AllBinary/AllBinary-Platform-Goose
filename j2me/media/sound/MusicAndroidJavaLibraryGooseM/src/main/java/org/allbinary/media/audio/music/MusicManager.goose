@@ -149,7 +149,7 @@ recursive fn MusicManager__m_startNewSong_0(this: i64) -> i64 {
             let jcond_N73480: i64 = jb(MusicManager__uget_nextSongSound(this) == NoSound__s_getInstance_0());
             if jexc != 0 { break; }
             if jt(jcond_N73480) {
-                MusicManager__uset_currentSongSound(this, jm_getRandom_1__hO(MusicManager__uget_basicArrayListUtil(this), MusicManager__uget_songList(this)));
+                MusicManager__uset_currentSongSound(this, jr_checkCast(jm_getRandom_1__hO(MusicManager__uget_basicArrayListUtil(this), MusicManager__uget_songList(this)), jcast_Sound));
                 if jexc != 0 { break; }
             } else {
                 MusicManager__uset_currentSongSound(this, MusicManager__uget_nextSongSound(this));
@@ -213,9 +213,9 @@ recursive fn MusicManager__s_resume_2__pOO(p_activity: i64, p_musicServiceClass:
     if jexc != 0 { return 0; }
     var l_activity: i64 = p_activity;
     var l_musicServiceClass: i64 = p_musicServiceClass;
-        let jcond_N74998: i64 = jm_isServiceRunning_1__hS(AndroidServicesUtil__s_getInstance_0(), jm_getName_0(l_musicServiceClass));
+        let jcond_N74999: i64 = jm_isServiceRunning_1__hS(AndroidServicesUtil__s_getInstance_0(), jm_getName_0(l_musicServiceClass));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74998) {
+        if jt(jcond_N74999) {
             var l_commonStateStrings: i64 = CommonStateStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
             var l_musicResumeIntent: i64 = Intent__new_2(l_activity, l_musicServiceClass);

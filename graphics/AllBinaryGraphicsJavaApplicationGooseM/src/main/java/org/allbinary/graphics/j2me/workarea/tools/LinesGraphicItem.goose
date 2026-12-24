@@ -388,26 +388,26 @@ recursive fn LinesGraphicItem__m_paint_5__pOOOII(this: i64, p_g: i64, p_canvasAn
             let jcond_N84050: i64 = jb(jt(jm_isActive_0(this)) && jt(jb(LinesGraphicItem__uget_currentMousePoint(this) != 0)));
             if jexc != 0 { break; }
             if jt(jcond_N84050) {
-                LinesGraphicItem__uset_currentMousePoint(this, jm_removeAt_1__hI(jm_getPoints_0(LinesGraphicItem__uget_points(this)), ji(jm_getSize_0(LinesGraphicItem__uget_points(this)) - 1)));
+                LinesGraphicItem__uset_currentMousePoint(this, jr_checkCast(jm_removeAt_1__hI(jm_getPoints_0(LinesGraphicItem__uget_points(this)), ji(jm_getSize_0(LinesGraphicItem__uget_points(this)) - 1)), jcast_GPoint));
                 if jexc != 0 { break; }
             }
             var l_size: i64 = jm_size_0(l_tempPointVector);
             if jexc != 0 { break; }
             var l_firstPoint: i64 = 0;
             if jt(jb(l_size > 0)) {
-                jasg(l_firstPoint, jm_get_1__hI(l_tempPointVector, 0));
+                jasg(l_firstPoint, jr_checkCast(jm_get_1__hI(l_tempPointVector, 0), jcast_GPoint));
                 if jexc != 0 { break; }
             }
             if true {
                 var l_index: i64 = 1;
-                var jfirst_N84385 = true;
+                var jfirst_N84387 = true;
                 loop {
-                    if !jfirst_N84385 {
+                    if !jfirst_N84387 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N84385 = false;
+                    jfirst_N84387 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_secondPoint: i64 = jm_get_1__hI(l_tempPointVector, l_index);
+                var l_secondPoint: i64 = jr_checkCast(jm_get_1__hI(l_tempPointVector, l_index), jcast_GPoint);
                 if jexc != 0 { break; }
                 jm_drawLine_4__hIIII(l_graphics, ji((ji(jm_getX_0(l_firstPoint) * l_x)) - (jidiv(l_x, 4))), ji((ji(jm_getY_0(l_firstPoint) * l_y)) - (jidiv(l_y, 4))), ji((ji(jm_getX_0(l_secondPoint) * l_x)) - (jidiv(l_x, 4))), ji((ji(jm_getY_0(l_secondPoint) * l_y)) - (jidiv(l_y, 4))));
                 if jexc != 0 { break; }
@@ -467,9 +467,9 @@ recursive fn LinesGraphicItem__m_mouseClicked_3__pOII(this: i64, p_mouseEvent: i
         loop {
             var l_mousePoint: i64 = jm_createXY_2__hII(PointFactory__s_getInstance_0(), jgetf_x(jm_getPoint_0(l_mouseEvent)), jgetf_y(jm_getPoint_0(l_mouseEvent)));
             if jexc != 0 { break; }
-            let jcond_N85667: i64 = jb(((jm_getModifiers_0(l_mouseEvent) & jgetf_BUTTON1_MASK(l_mouseEvent))) == jgetf_BUTTON1_MASK(l_mouseEvent));
+            let jcond_N85670: i64 = jb(((jm_getModifiers_0(l_mouseEvent) & jgetf_BUTTON1_MASK(l_mouseEvent))) == jgetf_BUTTON1_MASK(l_mouseEvent));
             if jexc != 0 { break; }
-            if jt(jcond_N85667) {
+            if jt(jcond_N85670) {
                 var l_point: i64 = jm_createXY_2__hII(PointFactory__s_getInstance_0(), jidiv(jm_getX_0(l_mousePoint), l_x), jidiv(jm_getY_0(l_mousePoint), l_y));
                 if jexc != 0 { break; }
                 jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Line Point Added: "), jm_toString_0(l_point)))));
@@ -477,9 +477,9 @@ recursive fn LinesGraphicItem__m_mouseClicked_3__pOII(this: i64, p_mouseEvent: i
                 jm_addPoint_1__hO__xGPoint(this, l_point);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N85747: i64 = jb(((jm_getModifiers_0(l_mouseEvent) & jgetf_BUTTON3_MASK(l_mouseEvent))) == jgetf_BUTTON3_MASK(l_mouseEvent));
+            let jcond_N85750: i64 = jb(((jm_getModifiers_0(l_mouseEvent) & jgetf_BUTTON3_MASK(l_mouseEvent))) == jgetf_BUTTON3_MASK(l_mouseEvent));
             if jexc != 0 { break; }
-            if jt(jcond_N85747) {
+            if jt(jcond_N85750) {
                 jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str("Line Point Removed"));
                 if jexc != 0 { break; }
                 jm_removePoint_0(this);
@@ -557,35 +557,35 @@ recursive fn LinesGraphicItem__m_keyPressed_1__pO(this: i64, p_keyEvent: i64) ->
         loop {
             var l_keyCode: i64 = jm_getKeyCode_0(l_keyEvent);
             if jexc != 0 { break; }
-            let jcond_N87154: i64 = jb(l_keyCode == jgetf_VK_ESCAPE(l_keyEvent));
+            let jcond_N87157: i64 = jb(l_keyCode == jgetf_VK_ESCAPE(l_keyEvent));
             if jexc != 0 { break; }
-            if jt(jcond_N87154) {
+            if jt(jcond_N87157) {
                 jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str("Deactivated"));
                 if jexc != 0 { break; }
                 jm_deactivate_0(this);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N87192: i64 = jb(l_keyCode == jgetf_VK_UP(l_keyEvent));
+            let jcond_N87195: i64 = jb(l_keyCode == jgetf_VK_UP(l_keyEvent));
             if jexc != 0 { break; }
-            if jt(jcond_N87192) {
+            if jt(jcond_N87195) {
                 jm_translate_2__hII(this, 0, (-1));
                 if jexc != 0 { break; }
             } else {
-            let jcond_N87230: i64 = jb(l_keyCode == jgetf_VK_DOWN(l_keyEvent));
+            let jcond_N87233: i64 = jb(l_keyCode == jgetf_VK_DOWN(l_keyEvent));
             if jexc != 0 { break; }
-            if jt(jcond_N87230) {
+            if jt(jcond_N87233) {
                 jm_translate_2__hII(this, 0, 1);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N87268: i64 = jb(l_keyCode == jgetf_VK_LEFT(l_keyEvent));
+            let jcond_N87271: i64 = jb(l_keyCode == jgetf_VK_LEFT(l_keyEvent));
             if jexc != 0 { break; }
-            if jt(jcond_N87268) {
+            if jt(jcond_N87271) {
                 jm_translate_2__hII(this, (-1), 0);
                 if jexc != 0 { break; }
             } else {
-            let jcond_N87306: i64 = jb(l_keyCode == jgetf_VK_RIGHT(l_keyEvent));
+            let jcond_N87309: i64 = jb(l_keyCode == jgetf_VK_RIGHT(l_keyEvent));
             if jexc != 0 { break; }
-            if jt(jcond_N87306) {
+            if jt(jcond_N87309) {
                 jm_translate_2__hII(this, 1, 0);
                 if jexc != 0 { break; }
             }

@@ -63,16 +63,17 @@ recursive fn HideVirtualKeyboardRunnable__m_run_0(this: i64) -> i64 {
         loop {
             var l_inputMethodManager: i64 = jm_getSystemService_1__hU(HideVirtualKeyboardRunnable__uget_activity(this), Context__sget_INPUT_METHOD_SERVICE());
             if jexc != 0 { break; }
-            var l_viewCompositeInterface: i64 = HideVirtualKeyboardRunnable__uget_activity(this);
+            var l_viewCompositeInterface: i64 = jr_checkCast(HideVirtualKeyboardRunnable__uget_activity(this), jcast_ViewCompositeInterface);
+            if jexc != 0 { break; }
             if jt(jb(l_viewCompositeInterface == 0)) {
                 ForcedLogUtil__s_log_2__hSO(jr_str("Activity Null"), this);
                 if jexc != 0 { break; }
             }
             var l_view: i64 = jm_getView_0(l_viewCompositeInterface);
             if jexc != 0 { break; }
-            let jcond_N69499: i64 = jb(jm_getWindowToken_0(l_view) == 0);
+            let jcond_N69504: i64 = jb(jm_getWindowToken_0(l_view) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N69499) {
+            if jt(jcond_N69504) {
                 jm_putF_3__hSOS(HideVirtualKeyboardRunnable__uget_logUtil(this), jr_str("Unable to hide virtual keyboard as window token is null - This usually happens during loading when the view is not attached to a window"), this, jgetf_RUN(l_commonStrings));
                 if jexc != 0 { break; }
                 return 0;

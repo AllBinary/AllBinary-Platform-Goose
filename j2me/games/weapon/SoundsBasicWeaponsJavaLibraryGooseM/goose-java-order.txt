@@ -1,0 +1,29 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/j2me/games/weapon/SoundsBasicWeaponsJavaLibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+CommonJavaLibraryGoose
+NotDeviceSpecificNoMediaMIDP1LibraryGoose
+NoPlayerJavaLibraryGoose
+SoundJ2MELibraryGoose
+BasicMathLibraryGoose
+BasicPlayerJavaLibraryGoose
+GameSoundsJavaLibraryGoose
+J2MEUtilJavaLibraryGoose
+BaseMathLibraryGoose
+AllBinaryJ2MELibraryGoose
+NullJ2MELibraryGoose
+ClientInfoBaseJavaLibraryGoose
+BaseHardwareJavaLibraryGoose
+BaseSystemJavaLibraryGoose
+BaseOperatingSystemJavaLibraryGoose
+ThreadLibraryGoose
+allbinary_src_designpatterns_srcGoose
+BasePreloaderJ2MEJavaLibraryGoose
+TrigBaseLibraryGoose
+TimeJavaLibraryGoose
+ApplicationStatisticsJavaLibraryGoose
+J2MEColorJavaLibraryGoose
+EventJ2MELibraryGoose
+BaseCacheJavaLibraryGoose
+GraphBaseJavaLibraryGoose

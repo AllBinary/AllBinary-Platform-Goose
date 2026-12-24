@@ -67,7 +67,7 @@ recursive fn UploadFileServlet__m_processRequest_2__pOO(this: i64, p_request: i6
             if jexc != 0 { break; }
             UploadFileServlet__uset_requestHashMap(this, jm_toHashMap_0(MultipartRequestParams__new_1(l_request)));
             if jexc != 0 { break; }
-            var l_filePath: i64 = jm_get_1__hS(UploadFileServlet__uget_requestHashMap(this), jgetf_UPLOAD_TO_FILE_PATH(FileUploadData__s_getInstance_0()));
+            var l_filePath: i64 = jr_checkCast(jm_get_1__hS(UploadFileServlet__uget_requestHashMap(this), jgetf_UPLOAD_TO_FILE_PATH(FileUploadData__s_getInstance_0())), jcast_String);
             if jexc != 0 { break; }
             if jt(jb(l_filePath == 0)) {
                 l_isError = 1;
@@ -77,14 +77,14 @@ recursive fn UploadFileServlet__m_processRequest_2__pOO(this: i64, p_request: i6
             }
             var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
             if jexc != 0 { break; }
-            var l_authenticationHelper: i64 = jm_getInstance_2__hOO__xHashMap_HttpServletRequest(AuthenticationHelperFactory__new_0(), l_hashMap, l_request);
+            var l_authenticationHelper: i64 = jr_checkCast(jm_getInstance_2__hOO__xHashMap_HttpServletRequest(AuthenticationHelperFactory__new_0(), l_hashMap, l_request), jcast_AuthenticationHelper);
             if jexc != 0 { break; }
-            let jcond_N74149: i64 = jm_isAuthenticated_0(l_authenticationHelper);
+            let jcond_N74151: i64 = jm_isAuthenticated_0(l_authenticationHelper);
             if jexc != 0 { break; }
-            if jt(jcond_N74149) {
-                let jcond_N74255: i64 = jm_isAuthorized_2__hOS(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath);
+            if jt(jcond_N74151) {
+                let jcond_N74257: i64 = jm_isAuthorized_2__hOS(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath);
                 if jexc != 0 { break; }
-                if jt(jcond_N74255) {
+                if jt(jcond_N74257) {
                     jm_saveFile_1__hS(this, l_filePath);
                     if jexc != 0 { break; }
                     jm_setContentType_1__hS(l_response, jr_str("text/plain"));
@@ -107,9 +107,9 @@ recursive fn UploadFileServlet__m_processRequest_2__pOO(this: i64, p_request: i6
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74531: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74533: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N74531) {
+            if jt(jcond_N74533) {
                 jm_put_4__hSOSO(UploadFileServlet__uget_logUtil(this), jgetf_EXCEPTION(UploadFileServlet__uget_commonStrings(this)), this, jr_str("processRequest()"), l_e);
                 if jexc != 0 { break; }
             }
@@ -142,21 +142,21 @@ recursive fn UploadFileServlet__m_saveFile_1__pS(this: i64, p_filePath: i64) -> 
         loop {
             var l_fileItem: i64 = jm_get_1__hS(UploadFileServlet__uget_requestHashMap(this), jgetf_FILE_DATA(FileUploadData__s_getInstance_0()));
             if jexc != 0 { break; }
-            let jcond_N75044: i64 = jb(jt(jb(l_fileItem != 0)) && jt(/* junknown GREATER */ jb(jm_getSize_0(l_fileItem) > 1)));
+            let jcond_N75046: i64 = jb(jt(jb(l_fileItem != 0)) && jt(/* junknown GREATER */ jb(jm_getSize_0(l_fileItem) > 1)));
             if jexc != 0 { break; }
-            if jt(jcond_N75044) {
+            if jt(jcond_N75046) {
                 UploadFileServlet__uset_fileName(this, jm_generateFileName_1__hU(HttpRequestUtil__s_getInstance_0(), jm_getName_0(l_fileItem)));
                 if jexc != 0 { break; }
-                let jcond_N75185: i64 = jb(jt(jm_endsWith_1__hS(l_filePath, jr_str("/"))) || jt(jm_endsWith_1__hS(l_filePath, jr_str("\\"))));
+                let jcond_N75187: i64 = jb(jt(jm_endsWith_1__hS(l_filePath, jr_str("/"))) || jt(jm_endsWith_1__hS(l_filePath, jr_str("\\"))));
                 if jexc != 0 { break; }
-                if jt(jcond_N75185) {
+                if jt(jcond_N75187) {
                     l_filePath = jr_cbE(jr_cbS(jr_cbS(jr_cb(), l_filePath), UploadFileServlet__uget_fileName(this)));
                 }
                 var l_file: i64 = AbFile__s_createAbFile_1__hS(jr_cbE(jr_cbS(jr_cbS(jr_cb(), URLGLOBALS__s_getWebappPath_0()), l_filePath)));
                 if jexc != 0 { break; }
-                let jcond_N75398: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N75400: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N75398) {
+                if jt(jcond_N75400) {
                     var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
                     if jexc != 0 { break; }
                     jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Uploaded File: "));
@@ -174,9 +174,9 @@ recursive fn UploadFileServlet__m_saveFile_1__pS(this: i64, p_filePath: i64) -> 
                 if jexc != 0 { break; }
                 var l_byteArray: i64 = jm_get_0(l_fileItem);
                 if jexc != 0 { break; }
-                let jcond_N75831: i64 = jm_isFile_0(l_file);
+                let jcond_N75833: i64 = jm_isFile_0(l_file);
                 if jexc != 0 { break; }
-                if jt(jcond_N75831) {
+                if jt(jcond_N75833) {
                     jm_delete_0(l_file);
                     if jexc != 0 { break; }
                     jm_createNewFile_0(l_file);
@@ -190,13 +190,13 @@ recursive fn UploadFileServlet__m_saveFile_1__pS(this: i64, p_filePath: i64) -> 
             break;
         }
         if true {
-            let jsave_N74876 = jexc;
+            let jsave_N74878 = jexc;
             jexc = 0;
             if jt(jb(l_fileOutputStream != 0)) {
                 jm_close_0(l_fileOutputStream);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N74876; }
+            if jexc == 0 { jexc = jsave_N74878; }
         }
         if jexc != 0 { return 0; }
     return 0;

@@ -184,9 +184,9 @@ recursive fn CreateIconImagesJPanel_1__m_run_0(this: i64) -> i64 {
                             }
                             jfirst_N74115 = false;
                             if !jt(jb(l_index2 < l_size)) { break; }
-                        jasg(l_width, jm_intValue_0((jm_get_1__hI(l_iconWidthList, l_index2))));
+                        jasg(l_width, jm_intValue_0((jr_checkCast(jm_get_1__hI(l_iconWidthList, l_index2), jcast_Integer))));
                         if jexc != 0 { break; }
-                        jasg(l_height, jm_intValue_0((jm_get_1__hI(l_iconHeightList, l_index2))));
+                        jasg(l_height, jm_intValue_0((jr_checkCast(jm_get_1__hI(l_iconHeightList, l_index2), jcast_Integer))));
                         if jexc != 0 { break; }
                         var l_generatedBufferedImageArray: i64 = jm_createBufferedImage3_4__hAIIZ__xBufferedImageA_int_int_boolean(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_width, l_height, 1);
                         if jexc != 0 { break; }
@@ -194,13 +194,13 @@ recursive fn CreateIconImagesJPanel_1__m_run_0(this: i64) -> i64 {
                         if jexc != 0 { break; }
                         if true {
                             var l_index: i64 = 0;
-                            var jfirst_N74445 = true;
+                            var jfirst_N74447 = true;
                             loop {
-                                if !jfirst_N74445 {
+                                if !jfirst_N74447 {
                                     l_index = ji(l_index + 1);
                                 }
-                                jfirst_N74445 = false;
-                                let jcond_N75272: i64 = jb(l_index < jr_alen(l_generatedBufferedImageArray)); if jexc != 0 || !jt(jcond_N75272) { break; }
+                                jfirst_N74447 = false;
+                                let jcond_N75274: i64 = jb(l_index < jr_alen(l_generatedBufferedImageArray)); if jexc != 0 || !jt(jcond_N75274) { break; }
                             var l_filePath: i64 = jm_getAbsolutePath_0(jr_aget(l_files, l_index));
                             if jexc != 0 { break; }
                             var l_endIndex: i64 = String__m_lastIndexOfChar_1(l_filePath, 92);

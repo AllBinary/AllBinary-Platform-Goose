@@ -114,12 +114,12 @@ recursive fn DeleteCloud__m_delete_3__pSII(this: i64, p_prePath: i64, p_current:
                         }
                         jfirst_N70443 = false;
                         if !jt(jb(l_index < l_end)) { break; }
-                    jasg(l_nextFile, jm_get_1__hI(l_fileBasicArrayList, l_index));
+                    jasg(l_nextFile, jr_checkCast(jm_get_1__hI(l_fileBasicArrayList, l_index), jcast_AbFile));
                     if jexc != 0 { break; }
                     loop {
-                        let jcond_N70524: i64 = jb(jm_indexOf_1__hS__xString(jm_getPath_0(l_nextFile), jgetf_FILE(FileUploadData__s_getInstance_0())) < 0);
+                        let jcond_N70525: i64 = jb(jm_indexOf_1__hS__xString(jm_getPath_0(l_nextFile), jgetf_FILE(FileUploadData__s_getInstance_0())) < 0);
                         if jexc != 0 { break; }
-                        if jt(jcond_N70524) {
+                        if jt(jcond_N70525) {
                             jm_delete_0(l_nextFile);
                             if jexc != 0 { break; }
                         }

@@ -706,7 +706,7 @@ recursive fn MyFrame__m_openGraphics_0(this: i64) -> i64 {
 recursive fn MyFrame__m_export_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            var l_workAreaJPanel: i64 = jm_getSelectedComponent_0(MyFrame__uget_jTabbedPane(this));
+            var l_workAreaJPanel: i64 = jr_checkCast(jm_getSelectedComponent_0(MyFrame__uget_jTabbedPane(this)), jcast_WorkAreaJPanelInterface);
             if jexc != 0 { break; }
             var l_file: i64 = File__new_1(jr_cbE(jr_cbS(jr_cbS(jr_cbA(jr_cbS(jr_cb(), MyFrame__uget_SAVE_PATH(this)), "/"), jm_getName_0(l_workAreaJPanel)), MyFrame__uget_JAVAEXTENSION(this))));
             if jexc != 0 { break; }
@@ -721,9 +721,9 @@ recursive fn MyFrame__m_export_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N92353: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
+            let jcond_N92354: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
             if jexc != 0 { return 0; }
-            if jt(jcond_N92353) {
+            if jt(jcond_N92354) {
                 jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str("export"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -734,7 +734,7 @@ recursive fn MyFrame__m_export_0(this: i64) -> i64 {
 recursive fn MyFrame__m_save_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            var l_workAreaJPanel: i64 = jm_getSelectedComponent_0(MyFrame__uget_jTabbedPane(this));
+            var l_workAreaJPanel: i64 = jr_checkCast(jm_getSelectedComponent_0(MyFrame__uget_jTabbedPane(this)), jcast_WorkAreaJPanelInterface);
             if jexc != 0 { break; }
             jm_save_2__hOO(DomHelper__s_getInstance_0(), File__new_1(jr_cbE(jr_cbS(jr_cbS(jr_cbA(jr_cbS(jr_cb(), MyFrame__uget_SAVE_PATH(this)), "/"), jm_getName_0(l_workAreaJPanel)), MyFrame__uget_SAVEEXTENSION(this)))), jm_toDocument_0(l_workAreaJPanel));
             if jexc != 0 { break; }
@@ -743,9 +743,9 @@ recursive fn MyFrame__m_save_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N92755: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
+            let jcond_N92757: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
             if jexc != 0 { return 0; }
-            if jt(jcond_N92755) {
+            if jt(jcond_N92757) {
                 jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jgetf_SAVE(MyFrame__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -775,12 +775,12 @@ recursive fn MyFrame__m_updateSelectedWorkArea_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N93381 = true;
+            var jfirst_N93383 = true;
             loop {
-                if !jfirst_N93381 {
+                if !jfirst_N93383 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N93381 = false;
+                jfirst_N93383 = false;
                 if !jt(jb(l_index < l_numberOfTabs)) { break; }
             var l_workAreaJPanel: i64 = jm_getComponentAt_1__hI__xint(MyFrame__uget_jTabbedPane(this), l_index);
             if jexc != 0 { break; }
@@ -803,9 +803,9 @@ recursive fn MyFrame__m_add_1__pO(this: i64, p_newCanvasInterface: i64) -> i64 {
         loop {
             MyFrame__uset_numberOfWorkAreas(this, ji(MyFrame__uget_numberOfWorkAreas(this) + 1));
             if jexc != 0 { break; }
-            let jcond_N93745: i64 = jb(MyFrame__uget_numberOfWorkAreas(this) == MyFrame__sget_MAXWORKAREAS());
+            let jcond_N93747: i64 = jb(MyFrame__uget_numberOfWorkAreas(this) == MyFrame__sget_MAXWORKAREAS());
             if jexc != 0 { break; }
-            if jt(jcond_N93745) {
+            if jt(jcond_N93747) {
                 jthrow(Exception__new_0());
                 if jexc != 0 { break; }
             }
@@ -813,7 +813,7 @@ recursive fn MyFrame__m_add_1__pO(this: i64, p_newCanvasInterface: i64) -> i64 {
             if jexc != 0 { break; }
             jm_setSelectedComponent_1__hO(MyFrame__uget_jTabbedPane(this), l_newCanvasInterface);
             if jexc != 0 { break; }
-            var l_animationThread: i64 = Thread__new_1(l_newCanvasInterface);
+            var l_animationThread: i64 = Thread__new_1(jr_checkCast(l_newCanvasInterface, jcast_Runnable));
             if jexc != 0 { break; }
             jm_start_0(l_animationThread);
             if jexc != 0 { break; }
@@ -824,9 +824,9 @@ recursive fn MyFrame__m_add_1__pO(this: i64, p_newCanvasInterface: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N94063: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_GRAPHICSCREATION());
+            let jcond_N94068: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_GRAPHICSCREATION());
             if jexc != 0 { return 0; }
-            if jt(jcond_N94063) {
+            if jt(jcond_N94068) {
                 jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str("addNewCanvas"), l_e);
                 if jexc != 0 { return 0; }
             }

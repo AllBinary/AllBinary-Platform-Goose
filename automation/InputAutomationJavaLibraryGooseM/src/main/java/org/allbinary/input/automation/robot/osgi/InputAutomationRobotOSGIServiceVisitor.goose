@@ -68,18 +68,19 @@ recursive fn InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xOSGIService
         loop {
             jm_putF_3__hSOS(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jgetf_START(InputAutomationRobotOSGIServiceVisitor__uget_commonStrings(this)), this, jr_str("visit"));
             if jexc != 0 { break; }
-            var l_inputAutomationRobotServiceInterface: i64 = l_osgiServiceInterface;
+            var l_inputAutomationRobotServiceInterface: i64 = jr_checkCast(l_osgiServiceInterface, jcast_InputAutomationRobotServiceInterface);
+            if jexc != 0 { break; }
             var l_inputRobotInterfaceArray: i64 = jm_getInputRobotInterfaceArray_0(l_inputAutomationRobotServiceInterface);
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N68991 = true;
+                var jfirst_N68996 = true;
                 loop {
-                    if !jfirst_N68991 {
+                    if !jfirst_N68996 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68991 = false;
-                    let jcond_N69150: i64 = jb(l_index < jr_alen(l_inputRobotInterfaceArray)); if jexc != 0 || !jt(jcond_N69150) { break; }
+                    jfirst_N68996 = false;
+                    let jcond_N69155: i64 = jb(l_index < jr_alen(l_inputRobotInterfaceArray)); if jexc != 0 || !jt(jcond_N69155) { break; }
                 jm_putF_3__hSOS(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Adding: "), jm_getName_0(jr_aget(l_inputRobotInterfaceArray, l_index))))), this, jr_str("visit"));
                 if jexc != 0 { break; }
                 jm_add_1__hO(InputRobotFactory__s_getInstance_0(), jr_aget(l_inputRobotInterfaceArray, l_index));

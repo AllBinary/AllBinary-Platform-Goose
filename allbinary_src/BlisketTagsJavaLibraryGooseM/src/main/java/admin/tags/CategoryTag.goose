@@ -73,7 +73,7 @@ recursive fn CategoryTag__m_viewCategory_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_helperClass, jr_str("viewCategory"), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, l_anyType, 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, l_anyType, 0), jcast_String);
             if jexc != 0 { break; }
             return l_result;
             break;
@@ -88,9 +88,9 @@ recursive fn CategoryTag__m_viewCategory_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to view a Category");
-            let jcond_N70619: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70620: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70619) {
+            if jt(jcond_N70620) {
                 jm_put_4__hSOSO(CategoryTag__uget_logUtil(this), jgetf_EXCEPTION(CategoryTag__uget_commonStrings(this)), this, jr_str("viewCategory()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -108,7 +108,7 @@ recursive fn CategoryTag__m_viewCategories_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_helperClass, jr_str("viewCategories"), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hON(l_method, l_anyType, 0);
+            var l_result: i64 = jr_checkCast(jm_invoke_2__hON(l_method, l_anyType, 0), jcast_String);
             if jexc != 0 { break; }
             return l_result;
             break;
@@ -123,9 +123,9 @@ recursive fn CategoryTag__m_viewCategories_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to view a Categories");
-            let jcond_N71223: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71225: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71223) {
+            if jt(jcond_N71225) {
                 jm_put_4__hSOSO(CategoryTag__uget_logUtil(this), jgetf_EXCEPTION(CategoryTag__uget_commonStrings(this)), this, jr_str("viewCategories()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -137,34 +137,34 @@ recursive fn CategoryTag__m_viewCategories_0(this: i64) -> i64 {
 recursive fn CategoryTag__m_doStartTag_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N71450: i64 = jm_isEnabled_0(this);
+            let jcond_N71452: i64 = jm_isEnabled_0(this);
             if jexc != 0 { break; }
-            if jt(jcond_N71450) {
-                let jcond_N71472: i64 = jb(jm_getCommand_0(this) != 0);
+            if jt(jcond_N71452) {
+                let jcond_N71474: i64 = jb(jm_getCommand_0(this) != 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N71472) {
+                if jt(jcond_N71474) {
                     jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_TEMPLATEFILENAME(TransformInfoData__s_getInstance_0()), CategoryTag__uget_xsl(this));
                     if jexc != 0 { break; }
-                    let jcond_N71578: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0);
+                    let jcond_N71580: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N71578) {
+                    if jt(jcond_N71580) {
                         var l_output: i64 = jm_viewCategory_0(this);
                         if jexc != 0 { break; }
-                        let jcond_N71965: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
+                        let jcond_N71967: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jcond_N71965) {
+                        if jt(jcond_N71967) {
                             jm_print_1__hS(jm_getOut_0(CategoryTag__uget_pageContext(this)), l_output);
                             if jexc != 0 { break; }
                         }
                     } else {
-                    let jcond_N71650: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0);
+                    let jcond_N71652: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N71650) {
+                    if jt(jcond_N71652) {
                         var l_output: i64 = jm_viewCategories_0(this);
                         if jexc != 0 { break; }
-                        let jcond_N71797: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
+                        let jcond_N71799: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jcond_N71797) {
+                        if jt(jcond_N71799) {
                             jm_print_1__hS(jm_getOut_0(CategoryTag__uget_pageContext(this)), l_output);
                             if jexc != 0 { break; }
                         }

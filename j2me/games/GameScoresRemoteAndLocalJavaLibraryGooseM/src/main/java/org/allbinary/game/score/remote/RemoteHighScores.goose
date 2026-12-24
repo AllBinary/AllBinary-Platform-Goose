@@ -101,7 +101,7 @@ recursive fn RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ(p_abeClientInfor
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         loop {
-            var l_highScores: i64 = jm_get_1__hO(RemoteHighScores__sget_hashTable(), l_gameInfo);
+            var l_highScores: i64 = jr_checkCast(jm_get_1__hO(RemoteHighScores__sget_hashTable(), l_gameInfo), jcast_HighScores);
             if jexc != 0 { break; }
             if jt(jb(l_highScores == 0)) {
                 jasg(l_highScores, RemoteHighScores__new_7(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, l_preload));
@@ -143,12 +143,12 @@ recursive fn RemoteHighScores__m_update_1__pO(this: i64, p_hashtable: i64) -> i6
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N73091 = true;
+                var jfirst_N73092 = true;
                 loop {
-                    if !jfirst_N73091 {
+                    if !jfirst_N73092 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N73091 = false;
+                    jfirst_N73092 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_highScoreVector: i64 = jm_get_1__hI(l_vector, l_index);
                 if jexc != 0 { break; }
@@ -174,7 +174,7 @@ recursive fn RemoteHighScores__m_update_1__pO(this: i64, p_hashtable: i64) -> i6
             if jexc != 0 { return 0; }
             var l_nextElement: i64 = 0;
             loop {
-                let jcond_N72995: i64 = jm_hasMoreElements_1__hO(RemoteHighScores__uget_enumerationUtil(this), l_enumeration); if jexc != 0 || !jt(jcond_N72995) { break; }
+                let jcond_N72996: i64 = jm_hasMoreElements_1__hO(RemoteHighScores__uget_enumerationUtil(this), l_enumeration); if jexc != 0 || !jt(jcond_N72996) { break; }
                 jasg(l_nextElement, jm_nextElement_1__hO(RemoteHighScores__uget_enumerationUtil(this), l_enumeration));
                 if jexc != 0 { break; }
                 jm_putF_3__hSOS(RemoteHighScores__uget_logUtil(this), jr_cbE(jr_cbO(jr_cbS(jr_cb(), l_NEXT_ELEMENT), l_nextElement)), this, jgetf_PROCESS(l_commonStrings));

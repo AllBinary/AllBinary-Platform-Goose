@@ -1,0 +1,37 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/j2me/media/graphics/animation/image/ImageJ2MEJavaLibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+CommonJavaLibraryGoose
+OpenGLNoneOtherJavaLibraryGoose
+J2MEColorJavaLibraryGoose
+PreGameJ2MEJavaLibraryGoose
+ScreenCaptureJavaLibraryGoose
+BasePreloaderJ2MEJavaLibraryGoose
+allbinary_src_designpatterns_srcGoose
+TimeJavaLibraryGoose
+AllBinaryJ2MELibraryGoose
+SoundJ2MELibraryGoose
+NoPlayerJavaLibraryGoose
+BasicPlayerJavaLibraryGoose
+TrigBaseLibraryGoose
+GraphBaseJavaLibraryGoose
+ThreadLibraryGoose
+ImageCacheJ2MEJavaLibraryGoose
+DebugJavaLibraryGoose
+J2MEUtilJavaLibraryGoose
+BaseMathLibraryGoose
+ImageCacheBaseJ2MEJavaLibraryGoose
+NullJ2MELibraryGoose
+ApplicationStatisticsJavaLibraryGoose
+GameConfigurationJavaLibraryGoose
+ClientInfoBaseJavaLibraryGoose
+BaseHardwareJavaLibraryGoose
+BaseSystemJavaLibraryGoose
+BaseOperatingSystemJavaLibraryGoose
+EventJ2MELibraryGoose
+BaseCacheJavaLibraryGoose
+BasicMathLibraryGoose
+microemu-midp-for-polyglotGoose
+microemu-cldc-for-polyglotGoose
+microemu-jsr-135Goose

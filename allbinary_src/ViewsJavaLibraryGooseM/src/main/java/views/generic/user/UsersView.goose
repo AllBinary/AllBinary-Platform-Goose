@@ -72,7 +72,7 @@ recursive fn UsersView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
                     }
                     jfirst_N73489 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_userInterface: i64 = jm_get_1__hI(UsersView__uget_userVector(this), l_index);
+                var l_userInterface: i64 = jr_checkCast(jm_get_1__hI(UsersView__uget_userVector(this), l_index), jcast_User);
                 if jexc != 0 { break; }
                 if jt(jb(l_userInterface != 0)) {
                     var l_node: i64 = jm_toXmlNode_1__hO(UserDomNode__new_1(l_userInterface), l_document);
@@ -92,9 +92,9 @@ recursive fn UsersView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73874: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73875: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73874) {
+            if jt(jcond_N73875) {
                 jm_put_4__hSOSO(UsersView__uget_logUtil(this), jgetf_FAILURE(UsersView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -120,9 +120,9 @@ recursive fn UsersView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74216: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74217: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74216) {
+            if jt(jcond_N74217) {
                 jm_put_4__hSOSO(UsersView__uget_logUtil(this), jgetf_EXCEPTION(UsersView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

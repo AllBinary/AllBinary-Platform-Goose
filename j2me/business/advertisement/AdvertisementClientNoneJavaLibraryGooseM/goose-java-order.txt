@@ -1,0 +1,36 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/j2me/business/advertisement/AdvertisementClientNoneJavaLibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+CommonJavaLibraryGoose
+AllBinaryAdvertisementClientJavaLibraryGoose
+GameIntermissionLibraryGoose
+TrigJ2MELibraryGoose
+TrigBaseLibraryGoose
+GameInputLibraryGoose
+EventJ2MELibraryGoose
+BaseCacheJavaLibraryGoose
+AllBinaryLayerJavaLibraryGoose
+BasicMathLibraryGoose
+J2MEUtilJavaLibraryGoose
+BaseMathLibraryGoose
+GroupLibraryGoose
+GameConfigurationJavaLibraryGoose
+ClientInfoBaseJavaLibraryGoose
+BaseHardwareJavaLibraryGoose
+BaseSystemJavaLibraryGoose
+BaseOperatingSystemJavaLibraryGoose
+ApplicationStatisticsJavaLibraryGoose
+BasePreloaderJ2MEJavaLibraryGoose
+allbinary_src_designpatterns_srcGoose
+AllBinaryJ2MELibraryGoose
+NullJ2MELibraryGoose
+SoundJ2MELibraryGoose
+NoPlayerJavaLibraryGoose
+BasicPlayerJavaLibraryGoose
+GraphBaseJavaLibraryGoose
+PreGameJ2MEJavaLibraryGoose
+ScreenCaptureJavaLibraryGoose
+TimeJavaLibraryGoose
+J2MEColorJavaLibraryGoose
+ThreadLibraryGoose

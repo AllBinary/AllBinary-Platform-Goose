@@ -84,7 +84,7 @@ recursive fn LazyImageRotationAnimation__m_setRealAnimation_0(this: i64) -> i64 
             var l_animation: i64 = LazyImageRotationAnimation__uget_animation(this);
             jm_setInitialScale_1__hO(LazyImageRotationAnimation__uget_animationInterfaceFactoryInterface(this), LazyImageRotationAnimation__uget_scaleProperties(this));
             if jexc != 0 { break; }
-            LazyImageRotationAnimation__uset_animation(this, jm_getInstance_1__hI(LazyImageRotationAnimation__uget_animationInterfaceFactoryInterface(this), LazyImageRotationAnimation__uget_instanceId(this)));
+            LazyImageRotationAnimation__uset_animation(this, jr_checkCast(jm_getInstance_1__hI(LazyImageRotationAnimation__uget_animationInterfaceFactoryInterface(this), LazyImageRotationAnimation__uget_instanceId(this)), jcast_IndexedAnimation));
             if jexc != 0 { break; }
             jm_setState_1__hO(LazyImageRotationAnimation__uget_animation(this), l_animation);
             if jexc != 0 { break; }

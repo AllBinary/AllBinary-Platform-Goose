@@ -65,7 +65,7 @@ recursive fn KeylessBasicArrayListCache__m_get_0(this: i64) -> i64 {
                 jm_addDefault_0(this);
                 if jexc != 0 { break; }
             }
-            var l_list: i64 = jm_getAt_1__hI(this, ji(KeylessBasicArrayListCache__uset_index(this, ji(KeylessBasicArrayListCache__uget_index(this) + 1)) - 1));
+            var l_list: i64 = jr_checkCast(jm_getAt_1__hI(this, ji(KeylessBasicArrayListCache__uset_index(this, ji(KeylessBasicArrayListCache__uget_index(this) + 1)) - 1)), jcast_BasicArrayList);
             if jexc != 0 { break; }
             return l_list;
             break;
@@ -88,12 +88,12 @@ recursive fn KeylessBasicArrayListCache__m_clear_0(this: i64) -> i64 {
         if true {
             var l_index: i64 = ji(jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N68477 = true;
+            var jfirst_N68478 = true;
             loop {
-                if !jfirst_N68477 {
+                if !jfirst_N68478 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68477 = false;
+                jfirst_N68478 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jasg(l_basicArrayList, (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this)), l_index)));
             if jexc != 0 { break; }
@@ -117,12 +117,12 @@ recursive fn KeylessBasicArrayListCache__m_log_0(this: i64) -> i64 {
         if true {
             var l_index: i64 = ji(jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N68927 = true;
+            var jfirst_N68928 = true;
             loop {
-                if !jfirst_N68927 {
+                if !jfirst_N68928 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68927 = false;
+                jfirst_N68928 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_append_1__hS(l_stringBuffer, l_S_LABEL);
             if jexc != 0 { break; }

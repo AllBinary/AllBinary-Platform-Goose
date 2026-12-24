@@ -65,7 +65,7 @@ recursive fn AbeLicenseClient__m_get_1__pO(this: i64, p_abeClientInformation: i6
             if jexc != 0 { break; }
             var l_xmlRpcAbeLicenseClient: i64 = XmlRpcAbeLicenseRetrievalClient__new_1(l_abeClientInformation);
             if jexc != 0 { break; }
-            var l_abeLicenseInterface: i64 = jm_get_1__hN(l_xmlRpcAbeLicenseClient, 0);
+            var l_abeLicenseInterface: i64 = jr_checkCast(jm_get_1__hN(l_xmlRpcAbeLicenseClient, 0), jcast_AbeLicenseInterface);
             if jexc != 0 { break; }
             var l_licenseId: i64 = jm_getLicenseId_0(l_abeLicenseInterface);
             if jexc != 0 { break; }
@@ -75,14 +75,14 @@ recursive fn AbeLicenseClient__m_get_1__pO(this: i64, p_abeClientInformation: i6
             var l_isBetterServerList: i64 = 0;
             var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
             if jexc != 0 { break; }
-            let jcond_N69831: i64 = jb(jt(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getLicenseId_0(l_abeClientInformation))) && jt(jnot(jm_isSameId_1__hS(l_abeClientInformation, l_licenseId))));
+            let jcond_N69832: i64 = jb(jt(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getLicenseId_0(l_abeClientInformation))) && jt(jnot(jm_isSameId_1__hS(l_abeClientInformation, l_licenseId))));
             if jexc != 0 { break; }
-            if jt(jcond_N69831) {
+            if jt(jcond_N69832) {
                 l_isNewLicenseId = 1;
             }
-            let jcond_N69953: i64 = jb(jt(jb(jm_size_0(l_servers) >= AbeLicenseClient__uget_MINSERVERS(this))) && jt(jm_isLargerOrDifferentServerList_1__hO(l_abeClientInformation, l_servers)));
+            let jcond_N69954: i64 = jb(jt(jb(jm_size_0(l_servers) >= AbeLicenseClient__uget_MINSERVERS(this))) && jt(jm_isLargerOrDifferentServerList_1__hO(l_abeClientInformation, l_servers)));
             if jexc != 0 { break; }
-            if jt(jcond_N69953) {
+            if jt(jcond_N69954) {
                 l_isBetterServerList = 1;
             }
             if jt(jb(jt(l_isBetterServerList) || jt(l_isNewLicenseId))) {

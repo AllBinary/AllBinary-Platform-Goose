@@ -153,12 +153,13 @@ recursive fn MultipassWaypointPathRunnable__m_processFirstRunnable_0(this: i64) 
             }
             MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jm_getPathFindingInfo_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition));
             if jexc != 0 { break; }
-            var l_localPathFindingInfo: i64 = MultipassWaypointPathRunnable__uget_pathFindingInfo(this);
+            var l_localPathFindingInfo: i64 = jr_checkCast(MultipassWaypointPathRunnable__uget_pathFindingInfo(this), jcast_PathFindingInfo);
+            if jexc != 0 { break; }
             MultipassWaypointPathRunnable__uset_list(this, jm_getPathsList_3__hOOO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition, l_localPathFindingInfo, MultipassWaypointPathRunnable__uget_multipassState(this)));
             if jexc != 0 { break; }
-            let jcond_N73599: i64 = jb(MultipassWaypointPathRunnable__uget_list(this) != jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this)));
+            let jcond_N73604: i64 = jb(MultipassWaypointPathRunnable__uget_list(this) != jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N73599) {
+            if jt(jcond_N73604) {
                 jm_run_0(MultipassWaypointPathRunnable__uget_END_RUNNABLE(this));
                 if jexc != 0 { break; }
             } else {
@@ -186,12 +187,13 @@ recursive fn MultipassWaypointPathRunnable__m_processSecondRunnable_0(this: i64)
         loop {
             var l_geographicMapCellPosition: i64 = jm_getCurrentGeographicMapCellPosition_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this));
             if jexc != 0 { break; }
-            var l_localPathFindingInfo: i64 = MultipassWaypointPathRunnable__uget_pathFindingInfo(this);
+            var l_localPathFindingInfo: i64 = jr_checkCast(MultipassWaypointPathRunnable__uget_pathFindingInfo(this), jcast_PathFindingInfo);
+            if jexc != 0 { break; }
             MultipassWaypointPathRunnable__uset_list(this, jm_getPathsList_3__hOOO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition, l_localPathFindingInfo, MultipassWaypointPathRunnable__uget_multipassState(this)));
             if jexc != 0 { break; }
-            let jcond_N74203: i64 = jb(MultipassWaypointPathRunnable__uget_list(this) != jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this)));
+            let jcond_N74213: i64 = jb(MultipassWaypointPathRunnable__uget_list(this) != jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N74203) {
+            if jt(jcond_N74213) {
                 jm_run_0(MultipassWaypointPathRunnable__uget_END_RUNNABLE(this));
                 if jexc != 0 { break; }
             }

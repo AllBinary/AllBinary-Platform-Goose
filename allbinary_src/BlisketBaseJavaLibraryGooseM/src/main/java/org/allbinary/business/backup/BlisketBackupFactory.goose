@@ -142,7 +142,7 @@ recursive fn BlisketBackupFactory__m_backupViews_0(this: i64) -> i64 {
                     }
                     jfirst_N75666 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                jasg(l_nextStore, jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index));
+                jasg(l_nextStore, jr_checkCast(jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index), jcast_String));
                 if jexc != 0 { break; }
                 jown_stringBuffer = false; jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { break; }
@@ -212,14 +212,14 @@ recursive fn BlisketBackupFactory__m_backupResources_0(this: i64) -> i64 {
             var l_resourcesPath: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N77229 = true;
+                var jfirst_N77230 = true;
                 loop {
-                    if !jfirst_N77229 {
+                    if !jfirst_N77230 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N77229 = false;
+                    jfirst_N77230 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                jasg(l_nextStore, jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index));
+                jasg(l_nextStore, jr_checkCast(jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index), jcast_String));
                 if jexc != 0 { break; }
                 jasg(l_storeFrontInterface, jm_getStoreFrontInterface_1__hS(l_storeFrontsEntity, l_nextStore));
                 if jexc != 0 { break; }
@@ -289,14 +289,14 @@ recursive fn BlisketBackupFactory__m_backupJsps_0(this: i64) -> i64 {
             var l_nextStore: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N78787 = true;
+                var jfirst_N78789 = true;
                 loop {
-                    if !jfirst_N78787 {
+                    if !jfirst_N78789 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N78787 = false;
+                    jfirst_N78789 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                jasg(l_nextStore, jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index));
+                jasg(l_nextStore, jr_checkCast(jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index), jcast_String));
                 if jexc != 0 { break; }
                 PreLogUtil__s_put_3__hSOS(jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Backup Store Jsps: "), l_nextStore))), this, jr_str("backupJsps()"));
                 if jexc != 0 { break; }

@@ -193,9 +193,9 @@ recursive fn BasicWorkFlow__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
                     }
                     jfirst_N76433 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_name: i64 = jr_aget(l_nameArray, l_index);
+                var l_name: i64 = jr_checkCast(jr_aget(l_nameArray, l_index), jcast_String);
                 if jexc != 0 { break; }
-                var l_value: i64 = jm_get_1__hS(l_hashMap, l_name);
+                var l_value: i64 = jr_checkCast(jm_get_1__hS(l_hashMap, l_name), jcast_String);
                 if jexc != 0 { break; }
                 jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
                 if jexc != 0 { break; }
@@ -208,9 +208,9 @@ recursive fn BasicWorkFlow__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N76761: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76763: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76761) {
+            if jt(jcond_N76763) {
                 jm_put_4__hSOSO(BasicWorkFlow__uget_logUtil(this), jgetf_EXCEPTION(BasicWorkFlow__uget_commonStrings(this)), this, jr_str("toXmlNode()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -228,9 +228,9 @@ recursive fn BasicWorkFlow__m_toXmlDoc_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77038: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77040: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77038) {
+            if jt(jcond_N77040) {
                 jm_put_4__hSOSO(BasicWorkFlow__uget_logUtil(this), jgetf_EXCEPTION(BasicWorkFlow__uget_commonStrings(this)), this, jr_str("toXmlDoc()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -252,9 +252,9 @@ recursive fn BasicWorkFlow__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77393: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77395: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77393) {
+            if jt(jcond_N77395) {
                 jm_put_4__hSOSO(BasicWorkFlow__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(BasicWorkFlow__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -278,9 +278,9 @@ recursive fn BasicWorkFlow__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77761: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77763: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77761) {
+            if jt(jcond_N77763) {
                 jm_put_4__hSOSO(BasicWorkFlow__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }

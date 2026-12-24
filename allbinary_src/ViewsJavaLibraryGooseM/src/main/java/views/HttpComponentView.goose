@@ -105,7 +105,7 @@ recursive fn HttpComponentView__m_toXmlDoc_0(this: i64) -> i64 {
                     }
                     jfirst_N73645 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_domNodeInterface: i64 = jm_get_1__hI(HttpComponentView__uget_domNodeInterfaceVector(this), l_index);
+                var l_domNodeInterface: i64 = jr_checkCast(jm_get_1__hI(HttpComponentView__uget_domNodeInterfaceVector(this), l_index), jcast_DomNodeInterface);
                 if jexc != 0 { break; }
                 jm_appendChild_1__hO(jm_getBaseNode_0(HttpComponentView__uget_transformDocumentInterface(this)), jm_toXmlNode_1__hO(l_domNodeInterface, jm_getDoc_0(HttpComponentView__uget_transformDocumentInterface(this))));
                 if jexc != 0 { break; }
@@ -118,9 +118,9 @@ recursive fn HttpComponentView__m_toXmlDoc_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73933: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73934: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73933) {
+            if jt(jcond_N73934) {
                 jm_put_4__hSOSO(HttpComponentView__uget_logUtil(this), jgetf_EXCEPTION(HttpComponentView__uget_commonStrings(this)), this, jr_str("toXmlDoc()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -162,9 +162,9 @@ recursive fn HttpComponentView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74745: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74746: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74745) {
+            if jt(jcond_N74746) {
                 jm_put_4__hSOSO(HttpComponentView__uget_logUtil(this), jgetf_EXCEPTION(HttpComponentView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

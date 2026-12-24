@@ -103,9 +103,9 @@ recursive fn AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO(this: 
                 jfirst_N67706 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
-                var l_playerGameInput: i64 = jr_aget(jgetf_objectArray(AnalogControllerConfigurationEventHandler__uget_list(this)), l_index);
+                var l_playerGameInput: i64 = jr_checkCast(jr_aget(jgetf_objectArray(AnalogControllerConfigurationEventHandler__uget_list(this)), l_index), jcast_AnalogControllerConfigurationEventListenerInterface);
                 if jexc != 0 { break; }
-                jm_onAnalogControllerConfigurationEvent_1__hO(l_playerGameInput, l_eventObject);
+                jm_onAnalogControllerConfigurationEvent_1__hO(l_playerGameInput, jr_checkCast(l_eventObject, jcast_AnalogControllerConfigurationEvent));
                 if jexc != 0 { break; }
                 break;
             }

@@ -107,7 +107,8 @@ recursive fn FormInputProcessor__m_keyReleasedByDevice_3__pOII(this: i64, p_canv
                 if jexc != 0 { break; }
                 var l_gameKey: i64 = jgetf_KEY_NUM0(GameKeyFactory__s_getInstance_0());
                 if jexc != 0 { break; }
-                var l_gameKeyEventSourceInterface: i64 = l_canvas;
+                var l_gameKeyEventSourceInterface: i64 = jr_checkCast(l_canvas, jcast_GameKeyEventSourceInterface);
+                if jexc != 0 { break; }
                 var l_gameKeyEvent: i64 = jm_getInstanceForInput_2__hOO(FormInputProcessor__uget_gameKeyEventFactory(this), l_gameKeyEventSourceInterface, l_gameKey);
                 if jexc != 0 { break; }
                 jm_fireEvent_1__hO(FormInputProcessor__uget_upGameKeyEventHandler(this), l_gameKeyEvent);

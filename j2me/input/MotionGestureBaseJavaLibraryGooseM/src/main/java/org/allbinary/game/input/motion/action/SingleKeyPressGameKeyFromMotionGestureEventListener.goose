@@ -63,7 +63,8 @@ recursive fn SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMo
     if jexc != 0 { return 0; }
     var l_completeMotionGestureInputEvent: i64 = p_completeMotionGestureInputEvent;
         loop {
-            var l_gameKeyCompleteMotionGestureInputEvent: i64 = l_completeMotionGestureInputEvent;
+            var l_gameKeyCompleteMotionGestureInputEvent: i64 = jr_checkCast(l_completeMotionGestureInputEvent, jcast_GameKeyCompleteMotionGestureInputEvent);
+            if jexc != 0 { break; }
             var l_gameKeyEvent: i64 = jm_getGameKeyEvent_0(l_gameKeyCompleteMotionGestureInputEvent);
             if jexc != 0 { break; }
             jm_fireEvent_1__hO(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);

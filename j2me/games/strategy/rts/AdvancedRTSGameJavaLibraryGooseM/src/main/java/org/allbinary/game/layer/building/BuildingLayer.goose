@@ -136,11 +136,11 @@ recursive fn BuildingLayer__m_onMovement_1__pO(this: i64, p_trackingEvent: i64) 
     if jexc != 0 { return 0; }
     var l_trackingEvent: i64 = p_trackingEvent;
         loop {
-            var l_layerInterface: i64 = jm_getLayerInterface_0(l_trackingEvent);
+            var l_layerInterface: i64 = jr_checkCast(jm_getLayerInterface_0(l_trackingEvent), jcast_AdvancedRTSGameLayer);
             if jexc != 0 { break; }
-            let jcond_N89033: i64 = jb(jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) != jr_aget(jm_getGroupInterface_0(this), 0));
+            let jcond_N89034: i64 = jb(jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) != jr_aget(jm_getGroupInterface_0(this), 0));
             if jexc != 0 { break; }
-            if jt(jcond_N89033) {
+            if jt(jcond_N89034) {
                 jm_onMovementFound_1__hO(l_layerInterface, BuildingLayer__uget_trackingEvent(this));
                 if jexc != 0 { break; }
             }
@@ -158,28 +158,28 @@ recursive fn BuildingLayer__m_onMovement_1__pO(this: i64, p_trackingEvent: i64) 
 recursive fn BuildingLayer__m_processBuiltTick_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
-        let jcond_N89382: i64 = jm_isDamaged_0(jm_getHealthInterface_0(this));
+        let jcond_N89383: i64 = jm_isDamaged_0(jm_getHealthInterface_0(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N89382) {
+        if jt(jcond_N89383) {
             jm_setAnimationInterface_1__hO(this, BuildingLayer__uget_destroyAnimationInterface(this));
             if jexc != 0 { return 0; }
         }
-        let jcond_N89451: i64 = jnot(jm_isAlive_0(jm_getHealthInterface_0(this)));
+        let jcond_N89452: i64 = jnot(jm_isAlive_0(jm_getHealthInterface_0(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N89451) {
-            let jcond_N89527: i64 = jm_isReadyForExplosion_0(this);
+        if jt(jcond_N89452) {
+            let jcond_N89528: i64 = jm_isReadyForExplosion_0(this);
             if jexc != 0 { return 0; }
-            if jt(jcond_N89527) {
+            if jt(jcond_N89528) {
                 var l_currentFrame: i64 = jm_getFrame_0(BuildingLayer__uget_destroyAnimationInterface(this));
                 if jexc != 0 { return 0; }
                 var l_size: i64 = ji(jm_getSize_0(BuildingLayer__uget_destroyAnimationInterface(this)) - 1);
                 if jexc != 0 { return 0; }
-                let jcond_N89911: i64 = jb(jt(jb(l_currentFrame == l_size)) && jt(jnot(jm_isTimeTNT_0(BuildingLayer__uget_timeDelayHelper(this)))));
+                let jcond_N89912: i64 = jb(jt(jb(l_currentFrame == l_size)) && jt(jnot(jm_isTimeTNT_0(BuildingLayer__uget_timeDelayHelper(this)))));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N89911) {
-                    let jcond_N90018: i64 = jnot(jm_isAlive_0(jm_getHealthInterface_0(this)));
+                if jt(jcond_N89912) {
+                    let jcond_N90019: i64 = jnot(jm_isAlive_0(jm_getHealthInterface_0(this)));
                     if jexc != 0 { return 0; }
-                    if jt(jcond_N90018) {
+                    if jt(jcond_N90019) {
                         jm_setDestroyed_1__hZ(this, 1);
                         if jexc != 0 { return 0; }
                     }
@@ -311,12 +311,12 @@ recursive fn BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this: i64) -> i6
         if true {
             var l_index2: i64 = ji(jm_size_0(l_occupyList) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N92157 = true;
+            var jfirst_N92158 = true;
             loop {
-                if !jfirst_N92157 {
+                if !jfirst_N92158 {
                     l_index2 = ji(l_index2 - 1);
                 }
-                jfirst_N92157 = false;
+                jfirst_N92158 = false;
                 if !jt(jb(l_index2 >= 0)) { break; }
             jasg(l_pathsList, BasicArrayListD__new_0());
             if jexc != 0 { break; }
@@ -325,18 +325,18 @@ recursive fn BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this: i64) -> i6
             if true {
                 var l_index: i64 = ji(jm_size_0(l_surroundList) - 1);
                 if jexc != 0 { break; }
-                var jfirst_N92264 = true;
+                var jfirst_N92265 = true;
                 loop {
-                    if !jfirst_N92264 {
+                    if !jfirst_N92265 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N92264 = false;
+                    jfirst_N92265 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 jasg(l_surroundGeographicMapCellPosition, jm_get_1__hI(l_surroundList, l_index));
                 if jexc != 0 { break; }
-                let jcond_N92337: i64 = jb(jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) != l_NO_DIRECTION);
+                let jcond_N92338: i64 = jb(jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) != l_NO_DIRECTION);
                 if jexc != 0 { break; }
-                if jt(jcond_N92337) {
+                if jt(jcond_N92338) {
                     jasg(l_list, BasicArrayListS__new_1(1));
                     if jexc != 0 { break; }
                     jm_add_1__hO(l_list, l_surroundGeographicMapCellPosition);
@@ -375,9 +375,9 @@ recursive fn BuildingLayer__m_shouldHandleStartSameAsEnd_0(this: i64) -> i64 {
 recursive fn BuildingLayer__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
-        let jcond_N93088: i64 = jm_isVisible_0(this);
+        let jcond_N93089: i64 = jm_isVisible_0(this);
         if jexc != 0 { return 0; }
-        if jt(jcond_N93088) {
+        if jt(jcond_N93089) {
             AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics);
             if jexc != 0 { return 0; }
             jm_paint_1__hO(BuildingLayer__uget_damageFloatersPaintableInterface(this), l_graphics);
@@ -437,9 +437,9 @@ recursive fn BuildingLayer__m_setDestroyed_1__pZ(this: i64, p_destroyed: i64) ->
     var l_destroyed: i64 = p_destroyed;
         AdvancedRTSGameLayer__m_setDestroyed_1__hZ(this, l_destroyed);
         if jexc != 0 { return 0; }
-        let jcond_N94133: i64 = jm_isDestroyed_0(this);
+        let jcond_N94134: i64 = jm_isDestroyed_0(this);
         if jexc != 0 { return 0; }
-        if jt(jcond_N94133) {
+        if jt(jcond_N94134) {
             jm_removeAll_1__hO(DropCellPositionHistory__s_getInstance_0(), this);
             if jexc != 0 { return 0; }
             jm_removeListener_1__hO(TrackingEventHandler__s_getInstance_0(), this);
@@ -448,9 +448,9 @@ recursive fn BuildingLayer__m_setDestroyed_1__pZ(this: i64, p_destroyed: i64) ->
                 jm_removeVisibility_0(this);
                 if jexc != 0 { return 0; }
             }
-            let jcond_N94275: i64 = jnot(jm_isAlive_0(jm_getHealthInterface_0(this)));
+            let jcond_N94276: i64 = jnot(jm_isAlive_0(jm_getHealthInterface_0(this)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N94275) {
+            if jt(jcond_N94276) {
                 var l_damage: i64 = jm_getMaxHealth_0(jm_getHealthInterface_0(this));
                 if jexc != 0 { return 0; }
                 if jt(jb(l_damage > 10)) {

@@ -92,10 +92,11 @@ recursive fn XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO(this: i64, p_anyType:
             if jexc != 0 { break; }
             jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), XmlRpcAbeLicenseRetrievalClient__uget_RESULT(this)), jm_toString_0(l_result))), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
             if jexc != 0 { break; }
-            var l_resultHashtable: i64 = l_result;
-            let jcond_N72038: i64 = jnot(AbeClientLicense__s_hasRequiredKeys_1__hO(l_resultHashtable));
+            var l_resultHashtable: i64 = jr_checkCast(l_result, jcast_ABHashtable);
             if jexc != 0 { break; }
-            if jt(jcond_N72038) {
+            let jcond_N72043: i64 = jnot(AbeClientLicense__s_hasRequiredKeys_1__hO(l_resultHashtable));
+            if jexc != 0 { break; }
+            if jt(jcond_N72043) {
                 jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), XmlRpcAbeLicenseRetrievalClient__uget_INVALID(this), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
                 if jexc != 0 { break; }
                 if true { let jrv: i64 = jm_tryAnother_1__hO(this, l_anyType); if jexc != 0 { break; } return jrv; }
@@ -116,9 +117,9 @@ recursive fn XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO(this: i64, p_anyType:
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), jr_cbE(jr_cbS(jr_cbS(jr_cb(), XmlRpcAbeLicenseRetrievalClient__uget_TRYING_OTHER_SERVERS(this)), jm_getStackTrace_1__hO(ExceptionUtil__s_getInstance_0(), l_e))), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
-            let jcond_N72620: i64 = jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcAbeLicenseRetrievalClient__uget_HOST_NOT_RESOLVED(this)));
+            let jcond_N72625: i64 = jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcAbeLicenseRetrievalClient__uget_HOST_NOT_RESOLVED(this)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72620) {
+            if jt(jcond_N72625) {
                 return jm_tryAnother_1__hO(this, l_anyType);
             } else {
                 XmlRpcAbeLicenseRetrievalClient__uset_isOnline(this, 0);

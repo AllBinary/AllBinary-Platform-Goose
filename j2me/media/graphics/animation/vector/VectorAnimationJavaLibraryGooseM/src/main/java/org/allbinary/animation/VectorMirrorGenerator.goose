@@ -122,8 +122,8 @@ recursive fn VectorMirrorGenerator__m_getInstance_2__pAI(this: i64, p_points: i6
                         l_index = ji(l_index + 1);
                     }
                     jfirst_N69206 = false;
-                    let jcond_N69321: i64 = jb(l_index < jr_alen(l_points)); if jexc != 0 || !jt(jcond_N69321) { break; }
-                jown_pointsBasicArrayList = false; jm_add_1__hO(l_pointsBasicArrayList, jm_getInstance_2__hOI__xBasicArrayList_int(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width));
+                    let jcond_N69322: i64 = jb(l_index < jr_alen(l_points)); if jexc != 0 || !jt(jcond_N69322) { break; }
+                jown_pointsBasicArrayList = false; jm_add_1__hO(l_pointsBasicArrayList, jm_getInstance_2__hOI__xBasicArrayList_int(this, jr_checkCast(jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), jcast_BasicArrayList), l_width));
                 if jexc != 0 { break; }
                 }
             }

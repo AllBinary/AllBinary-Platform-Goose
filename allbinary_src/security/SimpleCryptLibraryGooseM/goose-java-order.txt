@@ -1,0 +1,6 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/allbinary_src/security/SimpleCryptLibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+CommonJavaLibraryGoose
+J2MEOnlyJavaLibraryGoose

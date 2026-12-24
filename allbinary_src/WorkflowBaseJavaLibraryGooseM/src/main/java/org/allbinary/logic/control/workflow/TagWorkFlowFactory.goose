@@ -70,7 +70,7 @@ recursive fn TagWorkFlowFactory__m_getInstance_3__pOOO(this: i64, p_abeClientInf
     var l_propertiesHashMap: i64 = p_propertiesHashMap;
     var l_pageContext: i64 = p_pageContext;
         loop {
-            var l_workFlowClassName: i64 = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME());
+            var l_workFlowClassName: i64 = jr_checkCast(jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME()), jcast_String);
             if jexc != 0 { break; }
             var l_params: i64 = jr_newArrayR(2);
             if jexc != 0 { break; }
@@ -84,15 +84,15 @@ recursive fn TagWorkFlowFactory__m_getInstance_3__pOOO(this: i64, p_abeClientInf
             if jexc != 0 { break; }
             jr_aset(l_params, 1, l_pageContext);
             if jexc != 0 { break; }
-            if true { let jrv: i64 = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params); if jexc != 0 { break; } return jrv; }
+            if true { let jrv: i64 = jr_checkCast(jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params), jcast_WorkFlowInterface); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_LicensingException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N70266: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70268: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70266) {
+            if jt(jcond_N70268) {
                 var l_workFlowClassName: i64 = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME());
                 if jexc != 0 { return 0; }
                 var l_stringBuffer: i64 = StringMaker__new_0();
@@ -116,9 +116,9 @@ recursive fn TagWorkFlowFactory__m_getInstance_3__pOOO(this: i64, p_abeClientInf
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N70821: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70823: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70821) {
+            if jt(jcond_N70823) {
                 var l_workFlowClassName: i64 = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME());
                 if jexc != 0 { return 0; }
                 var l_stringBuffer: i64 = StringMaker__new_0();

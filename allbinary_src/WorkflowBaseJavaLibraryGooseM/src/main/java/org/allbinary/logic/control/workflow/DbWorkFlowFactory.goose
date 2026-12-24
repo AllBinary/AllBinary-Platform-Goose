@@ -69,7 +69,7 @@ recursive fn DbWorkFlowFactory__m_getInstance_2__pOO(this: i64, p_abeClientInfor
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_hashMap: i64 = p_hashMap;
         loop {
-            var l_className: i64 = jm_get_1__hS(l_hashMap, DynamicObjectData__sget_NAME());
+            var l_className: i64 = jr_checkCast(jm_get_1__hS(l_hashMap, DynamicObjectData__sget_NAME()), jcast_String);
             if jexc != 0 { break; }
             var l_params: i64 = jr_newArrayR(1);
             if jexc != 0 { break; }
@@ -87,9 +87,9 @@ recursive fn DbWorkFlowFactory__m_getInstance_2__pOO(this: i64, p_abeClientInfor
         if jexc != 0 && (jr_catch(jcid_LicensingException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N70202: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70203: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70202) {
+            if jt(jcond_N70203) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 jm_put_4__hSOSO(DbWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("getInstance(HashMap)"), l_e);
@@ -101,9 +101,9 @@ recursive fn DbWorkFlowFactory__m_getInstance_2__pOO(this: i64, p_abeClientInfor
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N70442: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70443: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70442) {
+            if jt(jcond_N70443) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 jm_put_4__hSOSO(DbWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("getInstance(HashMap)"), l_e);

@@ -58,7 +58,7 @@ recursive fn PreviewGeneratorStoreFrontContextView__new_1(p_transformInfoInterfa
 recursive fn PreviewGeneratorStoreFrontContextView__m_view_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            var l_httpTransformInfoInterface: i64 = jm_getTransformInfoInterface_0(this);
+            var l_httpTransformInfoInterface: i64 = jr_checkCast(jm_getTransformInfoInterface_0(this), jcast_TransformInfoHttpInterface);
             if jexc != 0 { break; }
             jm_put_2__hSS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0()), jr_cbE(jr_cbS(jr_cbS(jr_cb(), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_PREVIEW(TransformInfosData__s_getInstance_0()))));
             if jexc != 0 { break; }
@@ -68,9 +68,9 @@ recursive fn PreviewGeneratorStoreFrontContextView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N70165: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70166: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70165) {
+            if jt(jcond_N70166) {
                 jm_put_4__hSOSO(PreviewGeneratorStoreFrontContextView__uget_logUtil(this), jgetf_EXCEPTION(PreviewGeneratorStoreFrontContextView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

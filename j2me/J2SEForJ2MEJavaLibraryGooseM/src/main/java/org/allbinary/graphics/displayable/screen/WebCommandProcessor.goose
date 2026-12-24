@@ -75,7 +75,7 @@ recursive fn WebCommandProcessor__m_process_3__pOOO(this: i64, p_midletCommandLi
             let jcond_N76597: i64 = jb(jt(Desktop__s_isDesktopSupported_0()) && jt(jm_isSupported_1__hO(Desktop__s_getDesktop_0(), jgetf_BROWSE(Desktop__sget_Action()))));
             if jexc != 0 { break; }
             if jt(jcond_N76597) {
-                jm_browse_1__hO(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)));
+                jm_browse_1__hO(Desktop__s_getDesktop_0(), URI__new_1(jr_checkCast(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0), jcast_String)));
                 if jexc != 0 { break; }
             }
             break;

@@ -1,0 +1,34 @@
+# Goose s12: Java class path order of /g/mnt/bc/mydev/working/j2me/media/sound/NotDeviceSpecificNoMediaMIDP1LibraryM (mvn dependency:build-classpath, GooseJavaClasspathOrder); Goose module names, first wins
+# unmapped junit:3.8.1
+LoggingJ2MEAllGoose
+LogGoose
+CommonJavaLibraryGoose
+J2MEOnlyJavaLibraryGoose
+BasicPlayerJavaLibraryGoose
+J2MEUtilJavaLibraryGoose
+BaseMathLibraryGoose
+TimeJavaLibraryGoose
+allbinary_src_designpatterns_srcGoose
+ProgressJ2MEJavaLibraryGoose
+PreGameJ2MEJavaLibraryGoose
+ScreenCaptureJavaLibraryGoose
+BasePreloaderJ2MEJavaLibraryGoose
+J2MEColorJavaLibraryGoose
+EventJ2MELibraryGoose
+BaseCacheJavaLibraryGoose
+AllBinaryJ2MELibraryGoose
+NullJ2MELibraryGoose
+ClientInfoBaseJavaLibraryGoose
+BaseHardwareJavaLibraryGoose
+BaseSystemJavaLibraryGoose
+BaseOperatingSystemJavaLibraryGoose
+TrigBaseLibraryGoose
+ApplicationStatisticsJavaLibraryGoose
+GraphBaseJavaLibraryGoose
+ThreadLibraryGoose
+SoundJ2MELibraryGoose
+BasicMathLibraryGoose
+NoPlayerJavaLibraryGoose
+microemu-midp-for-polyglotGoose
+microemu-cldc-for-polyglotGoose
+microemu-jsr-135Goose

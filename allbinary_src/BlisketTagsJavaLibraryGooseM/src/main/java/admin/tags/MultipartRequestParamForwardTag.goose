@@ -71,7 +71,7 @@ recursive fn MultipartRequestParamForwardTag__m_setParamVector_1__pO(this: i64, 
 recursive fn MultipartRequestParamForwardTag__m_doStartTag_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            var l_parentTag: i64 = jm_getParent_0(this);
+            var l_parentTag: i64 = jr_checkCast(jm_getParent_0(this), jcast_HelperTag);
             if jexc != 0 { break; }
             jm_isValid_2__hOO(ParentInventoryTagHelper__s_getInstance_0(), this, l_parentTag);
             if jexc != 0 { break; }

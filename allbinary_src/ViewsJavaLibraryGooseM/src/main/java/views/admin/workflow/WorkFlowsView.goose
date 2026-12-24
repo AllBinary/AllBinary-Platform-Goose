@@ -103,7 +103,7 @@ recursive fn WorkFlowsView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
                     }
                     jfirst_N72953 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_workFlowInterface: i64 = jm_get_1__hI(WorkFlowsView__uget_workFlowsVector(this), l_index);
+                var l_workFlowInterface: i64 = jr_checkCast(jm_get_1__hI(WorkFlowsView__uget_workFlowsVector(this), l_index), jcast_WorkFlowInterface);
                 if jexc != 0 { break; }
                 }
             }
@@ -114,9 +114,9 @@ recursive fn WorkFlowsView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73139: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73140: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73139) {
+            if jt(jcond_N73140) {
                 jm_put_4__hSOSO(WorkFlowsView__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowsView__uget_commonStrings(this)), this, jr_str("toXmlNode()"), l_e);
                 if jexc != 0 { return 0; }
             }

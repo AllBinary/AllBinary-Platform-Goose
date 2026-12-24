@@ -229,26 +229,26 @@ recursive fn InputPersistance__m_save_2__pOO(this: i64, p_abeClientInformation: 
                     }
                     jfirst_N76706 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                jasg(l_gameActionInput, jr_aget(l_inputObjectArray, l_index));
+                jasg(l_gameActionInput, jr_checkCast(jr_aget(l_inputObjectArray, l_index), jcast_Input));
                 if jexc != 0 { break; }
-                jasg(l_list, jm_get_1__hO(l_hashtable, jr_aget(l_inputObjectArray, l_index)));
+                jasg(l_list, jr_checkCast(jm_get_1__hO(l_hashtable, jr_aget(l_inputObjectArray, l_index)), jcast_BasicArrayList));
                 if jexc != 0 { break; }
                 if true {
                     var l_index2: i64 = 0;
-                    var jfirst_N76869 = true;
+                    var jfirst_N76871 = true;
                     loop {
-                        if !jfirst_N76869 {
+                        if !jfirst_N76871 {
                             l_index2 = ji(l_index2 + 1);
                         }
-                        jfirst_N76869 = false;
-                        let jcond_N77256: i64 = jb(l_index2 < jm_size_0(l_list)); if jexc != 0 || !jt(jcond_N77256) { break; }
+                        jfirst_N76871 = false;
+                        let jcond_N77259: i64 = jb(l_index2 < jm_size_0(l_list)); if jexc != 0 || !jt(jcond_N77259) { break; }
                     var l_gameActionInputIdAsString: i64 = jm_toString_0(jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_getId_0(l_gameActionInput)));
                     if jexc != 0 { break; }
                     jm_writeUTF_1__hS(l_outputStream, l_gameActionInputIdAsString);
                     if jexc != 0 { break; }
                     jm_writeUTF_1__hS(l_outputStream, jgetf_EQUALS(l_commonSeps));
                     if jexc != 0 { break; }
-                    jasg(l_input, jr_aget(jgetf_objectArray(l_list), l_index2));
+                    jasg(l_input, jr_checkCast(jr_aget(jgetf_objectArray(l_list), l_index2), jcast_Input));
                     if jexc != 0 { break; }
                     var l_inputIdAsString: i64 = jm_toString_0(jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_getId_0(l_input)));
                     if jexc != 0 { break; }

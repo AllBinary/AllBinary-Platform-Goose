@@ -67,14 +67,15 @@ recursive fn StoreUriResolver__m_resolve_2__pSS(this: i64, p_href: i64, p_base: 
         loop {
             var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
             if jexc != 0 { break; }
-            var l_transformInfoHttpStoreInterface: i64 = StoreUriResolver__uget_parentTransformInfoInterface(this);
+            var l_transformInfoHttpStoreInterface: i64 = jr_checkCast(StoreUriResolver__uget_parentTransformInfoInterface(this), jcast_TransformInfoHttpStoreInterface);
+            if jexc != 0 { break; }
             jown_stringBuffer = false; jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0()), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jm_getStoreName_0(l_transformInfoHttpStoreInterface)), jgetf_SEPARATOR(AbPathData__s_getInstance_0())), l_href);
             if jexc != 0 { break; }
             jown_stringBuffer = false; var l_fileAbPath: i64 = AbFilePath__new_1(jm_toString_0(l_stringBuffer));
             if jexc != 0 { break; }
-            let jcond_N71141: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71146: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N71141) {
+            if jt(jcond_N71146) {
                 jown_stringBuffer = false; jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { break; }
                 jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jgetf_ATTEMPT(StoreUriResolver__uget_uriResolverStrings(this)));

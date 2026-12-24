@@ -132,11 +132,11 @@ recursive fn InitializeCloud__m_initialize_5__pSZZII(this: i64, p_cloud: i64, p_
                         }
                         jfirst_N71750 = false;
                         if !jt(jb(l_index < l_end)) { break; }
-                    jasg(l_nextFile, jm_get_1__hI(l_fileBasicArrayList, l_index));
+                    jasg(l_nextFile, jr_checkCast(jm_get_1__hI(l_fileBasicArrayList, l_index), jcast_AbFile));
                     if jexc != 0 { break; }
-                    let jcond_N71823: i64 = jm_isDirectory_0(l_nextFile);
+                    let jcond_N71824: i64 = jm_isDirectory_0(l_nextFile);
                     if jexc != 0 { break; }
-                    if jt(jcond_N71823) {
+                    if jt(jcond_N71824) {
                     } else {
                         jm_copyToCloud_6__hOOOSZZ(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll);
                         if jexc != 0 { break; }

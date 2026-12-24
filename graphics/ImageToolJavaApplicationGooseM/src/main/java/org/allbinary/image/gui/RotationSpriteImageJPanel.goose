@@ -202,10 +202,10 @@ recursive fn RotationSpriteImageJPanel_1__m_run_0(this: i64) -> i64 {
                                 l_index = ji(l_index + 1);
                             }
                             jfirst_N71863 = false;
-                            let jcond_N73021: i64 = jb(l_index < jr_alen(l_bufferedImageArray)); if jexc != 0 || !jt(jcond_N73021) { break; }
-                        var l_totalFrames: i64 = Integer__s_valueOfString_1(jm_getSelectedItem_0(jgetf_totalFramesJComboBox(RotationSpriteImageJPanel_1__uget_jouter(this))));
+                            let jcond_N73023: i64 = jb(l_index < jr_alen(l_bufferedImageArray)); if jexc != 0 || !jt(jcond_N73023) { break; }
+                        var l_totalFrames: i64 = Integer__s_valueOfString_1(jr_checkCast(jm_getSelectedItem_0(jgetf_totalFramesJComboBox(RotationSpriteImageJPanel_1__uget_jouter(this))), jcast_String));
                         if jexc != 0 { break; }
-                        var l_totalAngle: i64 = Integer__s_valueOfString_1(jm_getSelectedItem_0(jgetf_totalAngleJComboBox(RotationSpriteImageJPanel_1__uget_jouter(this))));
+                        var l_totalAngle: i64 = Integer__s_valueOfString_1(jr_checkCast(jm_getSelectedItem_0(jgetf_totalAngleJComboBox(RotationSpriteImageJPanel_1__uget_jouter(this))), jcast_String));
                         if jexc != 0 { break; }
                         jasg(l_generatedBufferedImageArray, jm_getRotatedImages_3__hOII(ImageJ2SERotationUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_intValue_0(l_totalFrames), jm_intValue_0(l_totalAngle)));
                         if jexc != 0 { break; }
@@ -215,9 +215,9 @@ recursive fn RotationSpriteImageJPanel_1__m_run_0(this: i64) -> i64 {
                         if jexc != 0 { break; }
                         var l_file: i64 = jr_aget(jm_getFiles_0(l_imageProcessorInput), l_index);
                         if jexc != 0 { break; }
-                        let jcond_N72334: i64 = jnot(jm_isSelected_0(jgetf_writeOverOriginalJCheckBox(RotationSpriteImageJPanel_1__uget_jouter(this))));
+                        let jcond_N72336: i64 = jnot(jm_isSelected_0(jgetf_writeOverOriginalJCheckBox(RotationSpriteImageJPanel_1__uget_jouter(this))));
                         if jexc != 0 { break; }
-                        if jt(jcond_N72334) {
+                        if jt(jcond_N72336) {
                             var l_filePath: i64 = jm_getAbsolutePath_0(l_file);
                             if jexc != 0 { break; }
                             var l_extensionIndex: i64 = jm_indexOf_1__hS__xString(l_filePath, jgetf_PNG_EXTENSION(RotationSpriteImageJPanel_1__uget_imageStrings(this)));

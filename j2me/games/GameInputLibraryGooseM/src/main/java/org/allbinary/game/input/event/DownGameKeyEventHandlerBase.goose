@@ -110,9 +110,9 @@ recursive fn DownGameKeyEventHandlerBase__m_fireEvent_1__pO(this: i64, p_eventOb
                 jfirst_N68295 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
-                var l_playerGameInput: i64 = jr_aget(jgetf_objectArray(DownGameKeyEventHandlerBase__uget_list(this)), l_index);
+                var l_playerGameInput: i64 = jr_checkCast(jr_aget(jgetf_objectArray(DownGameKeyEventHandlerBase__uget_list(this)), l_index), jcast_PlayerGameInput);
                 if jexc != 0 { break; }
-                jm_onDownGameKeyEvent_1__hO(l_playerGameInput, l_eventObject);
+                jm_onDownGameKeyEvent_1__hO(l_playerGameInput, jr_checkCast(l_eventObject, jcast_GameKeyEvent));
                 if jexc != 0 { break; }
                 break;
             }
@@ -155,7 +155,7 @@ recursive fn DownGameKeyEventHandlerBase__m_toString_0(this: i64) -> i64 {
         var l_index: i64 = 0;
         while jt(jb(l_index < l_size)) {
             loop {
-                jasg(l_eventListenerInterface, jm_get_1__hI(DownGameKeyEventHandlerBase__uget_list(this), l_index));
+                jasg(l_eventListenerInterface, jr_checkCast(jm_get_1__hI(DownGameKeyEventHandlerBase__uget_list(this), l_index), jcast_EventListenerInterface));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, DownGameKeyEventHandlerBase__sget_LISTENER_LABEL());
                 if jexc != 0 { break; }

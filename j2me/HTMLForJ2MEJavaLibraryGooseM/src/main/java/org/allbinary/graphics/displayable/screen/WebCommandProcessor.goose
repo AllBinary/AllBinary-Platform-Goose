@@ -72,7 +72,7 @@ recursive fn WebCommandProcessor__m_process_3__pOOO(this: i64, p_midletCommandLi
     var l_command: i64 = p_command;
     var l_canvas: i64 = p_canvas;
         loop {
-            PlayN__s_openURL_1__hS(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0));
+            PlayN__s_openURL_1__hS(jr_checkCast(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0), jcast_String));
             if jexc != 0 { break; }
             break;
         }

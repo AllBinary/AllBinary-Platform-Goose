@@ -290,11 +290,11 @@ recursive fn AuthenticationRequestHelper__m_isRoleValid_3__pSSO(this: i64, p_use
                     }
                     jfirst_N77050 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_nextRole: i64 = jr_aget(l_basicUserRoleArray, l_index);
+                var l_nextRole: i64 = jr_checkCast(jr_aget(l_basicUserRoleArray, l_index), jcast_BasicUserRole);
                 if jexc != 0 { break; }
-                let jcond_N77128: i64 = jm_equals_1__hO(jm_getBasicUserRole_0(jm_getRole_0(l_userInterface)), l_nextRole);
+                let jcond_N77129: i64 = jm_equals_1__hO(jm_getBasicUserRole_0(jm_getRole_0(l_userInterface)), l_nextRole);
                 if jexc != 0 { break; }
-                if jt(jcond_N77128) {
+                if jt(jcond_N77129) {
                     jm_validateSession_1__hO(l_userInterface, AuthenticationRequestHelper__uget_weblisketSession(this));
                     if jexc != 0 { break; }
                     jm_removeAttribute_1__hS(AuthenticationRequestHelper__uget_request(this), WeblisketSessionData__sget_REMOVABLEUSERNAME());
@@ -306,9 +306,9 @@ recursive fn AuthenticationRequestHelper__m_isRoleValid_3__pSSO(this: i64, p_use
                 }
             }
             if jexc != 0 { break; }
-            let jcond_N77436: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77437: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N77436) {
+            if jt(jcond_N77437) {
                 var l_stringBuffer: i64 = StringMaker__new_0(); var jown_stringBuffer: bool = true; defer jr_freeIf(l_stringBuffer, jown_stringBuffer);
                 if jexc != 0 { break; }
                 jown_stringBuffer = false; jm_append_1__hS(l_stringBuffer, jr_str("Role is not valid: "));
@@ -328,9 +328,9 @@ recursive fn AuthenticationRequestHelper__m_isRoleValid_3__pSSO(this: i64, p_use
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77821: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77822: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77821) {
+            if jt(jcond_N77822) {
                 jm_put_4__hSOSO(AuthenticationRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationRequestHelper__uget_commonStrings(this)), this, jr_str("isRoleValid()"), l_e);
                 if jexc != 0 { return 0; }
             }

@@ -115,19 +115,19 @@ recursive fn CssStyleValidation__m_isValid_0(this: i64) -> i64 {
                     }
                     jfirst_N72282 = false;
                     if !jt(jb(l_i < l_size)) { break; }
-                var l_styleValidationInterface: i64 = jm_get_1__hI(CssStyleValidation__uget_cssStyleElementVector(this), l_i);
+                var l_styleValidationInterface: i64 = jr_checkCast(jm_get_1__hI(CssStyleValidation__uget_cssStyleElementVector(this), l_i), jcast_ValidationInterface);
                 if jexc != 0 { break; }
-                let jcond_N72370: i64 = jnot(jm_booleanValue_0(jm_isValid_0(l_styleValidationInterface)));
+                let jcond_N72371: i64 = jnot(jm_booleanValue_0(jm_isValid_0(l_styleValidationInterface)));
                 if jexc != 0 { break; }
-                if jt(jcond_N72370) {
+                if jt(jcond_N72371) {
                     l_isValid = Boolean__s_valueOf_1(0);
                 }
                 }
             }
             if jexc != 0 { break; }
-            let jcond_N72528: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72529: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N72528) {
+            if jt(jcond_N72529) {
                 jm_putF_3__hSOS(CssStyleValidation__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbO(jr_cbA(jr_cb(), "End: "), l_isValid))), this, jgetf_IS_VALID(CssStyleValidation__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
@@ -137,9 +137,9 @@ recursive fn CssStyleValidation__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N72705: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72706: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72705) {
+            if jt(jcond_N72706) {
                 jm_put_4__hSOSO(CssStyleValidation__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(CssStyleValidation__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -159,9 +159,9 @@ recursive fn CssStyleValidation__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73011: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73012: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73011) {
+            if jt(jcond_N73012) {
                 jm_put_4__hSOSO(CssStyleValidation__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -194,12 +194,12 @@ recursive fn CssStyleValidation__m_toXmlNode_1__pO(this: i64, p_document: i64) -
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N73541 = true;
+            var jfirst_N73542 = true;
             loop {
-                if !jfirst_N73541 {
+                if !jfirst_N73542 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N73541 = false;
+                jfirst_N73542 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_styleDomNodeInterface: i64 = jm_get_1__hI(CssStyleValidation__uget_cssStyleElementVector(this), l_i);
             if jexc != 0 { break; }

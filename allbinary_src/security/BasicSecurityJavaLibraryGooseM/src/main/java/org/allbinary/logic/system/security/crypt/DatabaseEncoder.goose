@@ -116,7 +116,7 @@ recursive fn DatabaseEncoder__s_decode_1__pS(p_value: i64) -> i64 {
                     }
                     jfirst_N70023 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                jasg(l_byteOfData, jr_aget(jgetf_objectArray(l_vector), l_index));
+                jasg(l_byteOfData, jr_checkCast(jr_aget(jgetf_objectArray(l_vector), l_index), jcast_String));
                 if jexc != 0 { break; }
                 jr_aset(l_decode, l_index, Byte__s_parseByte_1__hS(l_byteOfData));
                 if jexc != 0 { break; }

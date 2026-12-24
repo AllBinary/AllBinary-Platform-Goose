@@ -184,14 +184,15 @@ recursive fn RecordStoreHighScores__m_removeLowestHighScore_0(this: i64) -> i64 
             if jexc != 0 { break; }
             var l_recordEnum: i64 = jm_enumerateRecords_3__hOOZ(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1);
             if jexc != 0 { break; }
-            var l_scoreComparator: i64 = (RecordStoreHighScores__uget_recordComparatorInterface(this));
+            var l_scoreComparator: i64 = (jr_checkCast(RecordStoreHighScores__uget_recordComparatorInterface(this), jcast_ScoreComparator));
+            if jexc != 0 { break; }
             var l_bestHighScore: i64 = HighScore__new_4((-1), jr_str("none"), GameInfo__sget_NONE(), jm_getBestScore_0(l_scoreComparator));
             if jexc != 0 { break; }
             var l_recordAsBytes: i64 = 0;
             var l_byteArrayInputStream: i64 = 0;
             var l_inputStream: i64 = 0;
             loop {
-                let jcond_N76873: i64 = jm_hasNextElement_0(l_recordEnum); if jexc != 0 || !jt(jcond_N76873) { break; }
+                let jcond_N76879: i64 = jm_hasNextElement_0(l_recordEnum); if jexc != 0 || !jt(jcond_N76879) { break; }
                 var l_id: i64 = jm_nextRecordId_0(l_recordEnum);
                 if jexc != 0 { break; }
                 jasg(l_recordAsBytes, jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id));
@@ -207,17 +208,17 @@ recursive fn RecordStoreHighScores__m_removeLowestHighScore_0(this: i64) -> i64 
                     if jexc != 0 { break; }
                     var l_nextCurrentHighScore: i64 = HighScore__new_4(l_id, l_name, GameInfo__sget_NONE(), l_nextScore);
                     if jexc != 0 { break; }
-                    let jcond_N76738: i64 = jb(jm_compare_2__hAA(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_nextCurrentHighScore), jm_getAsBytes_0(l_bestHighScore)) == RecordComparator__sget_FOLLOWS());
+                    let jcond_N76744: i64 = jb(jm_compare_2__hAA(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_nextCurrentHighScore), jm_getAsBytes_0(l_bestHighScore)) == RecordComparator__sget_FOLLOWS());
                     if jexc != 0 { break; }
-                    if jt(jcond_N76738) {
+                    if jt(jcond_N76744) {
                         l_bestHighScore = l_nextCurrentHighScore;
                     }
                 }
             }
             if jexc != 0 { break; }
-            let jcond_N76893: i64 = jb(jm_getId_0(l_bestHighScore) != (-1));
+            let jcond_N76899: i64 = jb(jm_getId_0(l_bestHighScore) != (-1));
             if jexc != 0 { break; }
-            if jt(jcond_N76893) {
+            if jt(jcond_N76899) {
                 jm_putF_3__hSOS(RecordStoreHighScores__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("Removing Lowest HighScore: ")), jm_getScore_0(l_bestHighScore))), this, jgetf_LOAD(RecordStoreHighScores__uget_commonStrings(this)));
                 if jexc != 0 { break; }
                 jm_deleteRecord_1__hI(l_recordStore, jm_getId_0(l_bestHighScore));
@@ -279,7 +280,7 @@ recursive fn RecordStoreHighScores__m_load_0(this: i64) -> i64 {
             var l_byteArrayInputStream: i64 = 0;
             var l_inputStream: i64 = 0;
             loop {
-                let jcond_N79067: i64 = jm_hasNextElement_0(l_recordEnum); if jexc != 0 || !jt(jcond_N79067) { break; }
+                let jcond_N79074: i64 = jm_hasNextElement_0(l_recordEnum); if jexc != 0 || !jt(jcond_N79074) { break; }
                 var l_id: i64 = jm_nextRecordId_0(l_recordEnum);
                 if jexc != 0 { break; }
                 jasg(l_recordAsBytes, jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id));
@@ -303,18 +304,18 @@ recursive fn RecordStoreHighScores__m_load_0(this: i64) -> i64 {
                         var l_lastIndex: i64 = l_size;
                         if true {
                             var l_index: i64 = 0;
-                            var jfirst_N78586 = true;
+                            var jfirst_N78592 = true;
                             loop {
-                                if !jfirst_N78586 {
+                                if !jfirst_N78592 {
                                     l_index = ji(l_index + 1);
                                 }
-                                jfirst_N78586 = false;
+                                jfirst_N78592 = false;
                                 if !jt(jb(l_index < l_size)) { break; }
-                            var l_highScore: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
+                            var l_highScore: i64 = jr_checkCast(jr_aget(jgetf_objectArray(l_list), l_index), jcast_HighScore);
                             if jexc != 0 { break; }
-                            let jcond_N78681: i64 = jb(jm_compare_2__hAA(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_newHighScore), jm_getAsBytes_0(l_highScore)) == RecordComparator__sget_PRECEDES());
+                            let jcond_N78688: i64 = jb(jm_compare_2__hAA(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_newHighScore), jm_getAsBytes_0(l_highScore)) == RecordComparator__sget_PRECEDES());
                             if jexc != 0 { break; }
-                            if jt(jcond_N78681) {
+                            if jt(jcond_N78688) {
                                 l_lastIndex = l_index;
                                 break;
                             }
@@ -367,7 +368,7 @@ recursive fn RecordStoreHighScores__m_load_0(this: i64) -> i64 {
         break;
         }
         if true {
-            let jsave_N77411 = jexc;
+            let jsave_N77417 = jexc;
             jexc = 0;
             loop {
                 if jt(jb(l_recordStore != 0)) {
@@ -385,16 +386,16 @@ recursive fn RecordStoreHighScores__m_load_0(this: i64) -> i64 {
                 if jexc != 0 { return 0; }
             }
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N77411; }
+            if jexc == 0 { jexc = jsave_N77417; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RecordStoreHighScores__m_isTooManyHighScores_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N79586: i64 = jb(jt(jb(jm_getList_0(this) != 0)) && jt(jb(jm_size_0(jm_getList_0(this)) < RecordStoreHighScores__uget_MAXHIGHSCORES(this))));
+        let jcond_N79593: i64 = jb(jt(jb(jm_getList_0(this) != 0)) && jt(jb(jm_size_0(jm_getList_0(this)) < RecordStoreHighScores__uget_MAXHIGHSCORES(this))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N79586) {
+        if jt(jcond_N79593) {
             return 0;
         } else {
             jm_putF_3__hSOS(RecordStoreHighScores__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jr_dropArg(StringMaker__new_0()), jr_str("HighScores RecordStore Max Reached: ")), RecordStoreHighScores__uget_MAXHIGHSCORES(this))), this, jr_str("isTooManyHighScores"));
@@ -407,9 +408,9 @@ recursive fn RecordStoreHighScores__m_isBestScore_1__pO(this: i64, p_newHighScor
     if jexc != 0 { return 0; }
     var l_newHighScore: i64 = p_newHighScore;
         loop {
-            let jcond_N79845: i64 = jnot(jm_isTooManyHighScores_0(this));
+            let jcond_N79852: i64 = jnot(jm_isTooManyHighScores_0(this));
             if jexc != 0 { break; }
-            if jt(jcond_N79845) {
+            if jt(jcond_N79852) {
                 jm_putF_3__hSOS(RecordStoreHighScores__uget_logUtil(this), jr_str("Slot Available for a High Score"), this, jr_str("isBestScore"));
                 if jexc != 0 { break; }
                 return 1;
@@ -420,18 +421,18 @@ recursive fn RecordStoreHighScores__m_isBestScore_1__pO(this: i64, p_newHighScor
                 if jexc != 0 { break; }
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N79983 = true;
+                    var jfirst_N79990 = true;
                     loop {
-                        if !jfirst_N79983 {
+                        if !jfirst_N79990 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N79983 = false;
+                        jfirst_N79990 = false;
                         if !jt(jb(l_index < l_size)) { break; }
-                    var l_highScore: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
+                    var l_highScore: i64 = jr_checkCast(jr_aget(jgetf_objectArray(l_list), l_index), jcast_HighScore);
                     if jexc != 0 { break; }
-                    let jcond_N80078: i64 = jb(jm_compare_2__hAA(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_newHighScore), jm_getAsBytes_0(l_highScore)) == RecordComparator__sget_FOLLOWS());
+                    let jcond_N80086: i64 = jb(jm_compare_2__hAA(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_newHighScore), jm_getAsBytes_0(l_highScore)) == RecordComparator__sget_FOLLOWS());
                     if jexc != 0 { break; }
-                    if jt(jcond_N80078) {
+                    if jt(jcond_N80086) {
                         jm_putF_3__hSOS(RecordStoreHighScores__uget_logUtil(this), jr_str("Obtained a High Score"), this, jr_str("isBestScore"));
                         if jexc != 0 { break; }
                         return 1;
@@ -468,12 +469,12 @@ recursive fn RecordStoreHighScores__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N80837 = true;
+            var jfirst_N80845 = true;
             loop {
-                if !jfirst_N80837 {
+                if !jfirst_N80845 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N80837 = false;
+                jfirst_N80845 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_highScore: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

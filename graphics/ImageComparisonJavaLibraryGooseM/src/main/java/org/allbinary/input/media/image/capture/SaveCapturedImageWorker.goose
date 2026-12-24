@@ -96,7 +96,7 @@ recursive fn SaveCapturedImageWorker__m_run_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_setStartTimeTNT_0(l_timeHelper);
             if jexc != 0 { break; }
-            var l_capturedImageWorkerResultsEvent: i64 = (jm_get_1__hI(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), 0));
+            var l_capturedImageWorkerResultsEvent: i64 = (jr_checkCast(jm_get_1__hI(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), 0), jcast_CapturedImageWorkerResultsEvent));
             if jexc != 0 { break; }
             var l_screenBufferedImage: i64 = jm_getBufferedImage_0(l_capturedImageWorkerResultsEvent);
             if jexc != 0 { break; }

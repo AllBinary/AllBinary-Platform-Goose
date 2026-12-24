@@ -173,27 +173,27 @@ recursive fn PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO(this: i64
             jasg(l_paymentGatewayHashMap, AbSqlBean__m_getRow_1__hO(this, l_whereKeyAndValue));
             if jexc != 0 { break; }
             if jt(jb(l_paymentGatewayHashMap != 0)) {
-                var l_userName: i64 = jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_USERNAME()));
+                var l_userName: i64 = jr_checkCast(jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_USERNAME())), jcast_String);
                 if jexc != 0 { break; }
-                var l_password: i64 = jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_PASSWORD()));
+                var l_password: i64 = jr_checkCast(jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_PASSWORD())), jcast_String);
                 if jexc != 0 { break; }
-                var l_special1: i64 = jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL1()));
+                var l_special1: i64 = jr_checkCast(jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL1())), jcast_String);
                 if jexc != 0 { break; }
-                var l_special2: i64 = jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL2()));
+                var l_special2: i64 = jr_checkCast(jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL2())), jcast_String);
                 if jexc != 0 { break; }
-                var l_special3: i64 = jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL3()));
+                var l_special3: i64 = jr_checkCast(jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL3())), jcast_String);
                 if jexc != 0 { break; }
-                var l_special4: i64 = jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL4()));
+                var l_special4: i64 = jr_checkCast(jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL4())), jcast_String);
                 if jexc != 0 { break; }
-                var l_special5: i64 = jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL5()));
+                var l_special5: i64 = jr_checkCast(jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL5())), jcast_String);
                 if jexc != 0 { break; }
-                var l_special6: i64 = jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL6()));
+                var l_special6: i64 = jr_checkCast(jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL6())), jcast_String);
                 if jexc != 0 { break; }
-                var l_special7: i64 = jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL7()));
+                var l_special7: i64 = jr_checkCast(jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL7())), jcast_String);
                 if jexc != 0 { break; }
-                var l_special8: i64 = jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL8()));
+                var l_special8: i64 = jr_checkCast(jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL8())), jcast_String);
                 if jexc != 0 { break; }
-                var l_special9: i64 = jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL9()));
+                var l_special9: i64 = jr_checkCast(jm_get_1__hS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL9())), jcast_String);
                 if jexc != 0 { break; }
                 var l_superCrypt: i64 = SuperCrypt__new_1(PaymentGatewayData__sget_CRYPTNUM());
                 if jexc != 0 { break; }
@@ -221,9 +221,9 @@ recursive fn PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO(this: i64
                 if jexc != 0 { break; }
                 var l_paymentGatewayInterface: i64 = jm_getInstance_1__hO__xHashMap(PaymentGatewayInterfaceFactory__new_0(), l_paymentGatewayHashMap);
                 if jexc != 0 { break; }
-                let jcond_N80644: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N80655: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N80644) {
+                if jt(jcond_N80655) {
                     jm_putF_3__hSOS(PaymentGatewayEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str("getPaymentGatewayInterface()"));
                     if jexc != 0 { break; }
                 }
@@ -236,9 +236,9 @@ recursive fn PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO(this: i64
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N80806: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N80817: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N80806) {
+            if jt(jcond_N80817) {
                 jm_put_4__hSOSO(PaymentGatewayEntity__uget_logUtil(this), jr_dropArg(jr_cbE(jr_cbS(jr_cbA(jr_cb(), "Command Failed for paymentType: "), jm_getName_0(l_paymentType)))), this, jr_str("getPaymentGatewayInterface"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -262,14 +262,14 @@ recursive fn PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS(this: i6
                 if jexc != 0 { break; }
                 if true {
                     var l_i: i64 = 0;
-                    var jfirst_N81368 = true;
+                    var jfirst_N81379 = true;
                     loop {
-                        if !jfirst_N81368 {
+                        if !jfirst_N81379 {
                             l_i = ji(l_i + 1);
                         }
-                        jfirst_N81368 = false;
+                        jfirst_N81379 = false;
                         if !jt(jb(l_i < l_size)) { break; }
-                    var l_paymentTypeString: i64 = jm_get_1__hI(l_paymentGatewayNameVector, l_i);
+                    var l_paymentTypeString: i64 = jr_checkCast(jm_get_1__hI(l_paymentGatewayNameVector, l_i), jcast_String);
                     if jexc != 0 { break; }
                     var l_paymentType: i64 = jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), l_paymentTypeString);
                     if jexc != 0 { break; }
@@ -278,9 +278,9 @@ recursive fn PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS(this: i6
                     }
                 }
                 if jexc != 0 { break; }
-                let jcond_N81631: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N81643: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N81631) {
+                if jt(jcond_N81643) {
                     jm_putF_3__hSOS(PaymentGatewayEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str("findPaymentTypeVectorByStore()"));
                     if jexc != 0 { break; }
                 }
@@ -293,9 +293,9 @@ recursive fn PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS(this: i6
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N81793: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N81805: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N81793) {
+            if jt(jcond_N81805) {
                 jm_put_4__hSOSO(PaymentGatewayEntity__uget_logUtil(this), jgetf_FAILURE(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str("findPaymentTypeVectorByStore"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -317,9 +317,9 @@ recursive fn PaymentGatewayEntity__m_remove_2__pSO(this: i64, p_storeName: i64, 
             if jexc != 0 { break; }
             AbSqlBean__m_deleteWhere_1__hO(this, l_whereHashMap);
             if jexc != 0 { break; }
-            let jcond_N82261: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N82273: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N82261) {
+            if jt(jcond_N82273) {
                 jm_putF_3__hSOS(PaymentGatewayEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str("remove"));
                 if jexc != 0 { break; }
             }
@@ -328,9 +328,9 @@ recursive fn PaymentGatewayEntity__m_remove_2__pSO(this: i64, p_storeName: i64, 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N82407: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N82419: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N82407) {
+            if jt(jcond_N82419) {
                 jm_put_4__hSOSO(PaymentGatewayEntity__uget_logUtil(this), jgetf_FAILURE(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str("remove"), l_e);
                 if jexc != 0 { return 0; }
             }

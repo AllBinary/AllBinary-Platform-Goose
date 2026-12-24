@@ -182,7 +182,7 @@ recursive fn RTSPlayerGameInput__m_processInput_1__pO(this: i64, p_layerManager:
                     }
                     jfirst_N98207 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_gameKeyEvent: i64 = jm_get_1__hI(RTSPlayerGameInput__uget_inputList(this), l_index);
+                var l_gameKeyEvent: i64 = jr_checkCast(jm_get_1__hI(RTSPlayerGameInput__uget_inputList(this), l_index), jcast_GameKeyEvent);
                 if jexc != 0 { break; }
                 jasg(l_key, jm_getKey_0(l_gameKeyEvent));
                 if jexc != 0 { break; }
@@ -197,9 +197,9 @@ recursive fn RTSPlayerGameInput__m_processInput_1__pO(this: i64, p_layerManager:
                 }
             }
             if jexc != 0 { break; }
-            let jcond_N98619: i64 = jm_isIsSingleKeyProcessing_0(this);
+            let jcond_N98620: i64 = jm_isIsSingleKeyProcessing_0(this);
             if jexc != 0 { break; }
-            if jt(jcond_N98619) {
+            if jt(jcond_N98620) {
                 jm_clear_0(this);
                 if jexc != 0 { break; }
             } else {
@@ -239,16 +239,16 @@ recursive fn RTSPlayerGameInput__m_select_1__pO(this: i64, p_motionGestureEvent:
         if jexc != 0 { return 0; }
         var l_geographicMapCellPosition: i64 = jm_getCellPositionAtXYNoThrow_2__hII(l_geographicMapInterface, l_x, l_y);
         if jexc != 0 { return 0; }
-        let jcond_N99417: i64 = jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
+        let jcond_N99418: i64 = jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
         if jexc != 0 { return 0; }
-        if jt(jcond_N99417) {
+        if jt(jcond_N99418) {
             jm_add_1__hO(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
             if jexc != 0 { return 0; }
             var l_layer: i64 = jm_getLayerInterface_1__hO(RTSPlayerGameInput__uget_layerPositionFinderInterface(this), l_geographicMapCellPosition);
             if jexc != 0 { return 0; }
-            let jcond_N99857: i64 = jb(l_layer == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER());
+            let jcond_N99858: i64 = jb(l_layer == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER());
             if jexc != 0 { return 0; }
-            if jt(jcond_N99857) {
+            if jt(jcond_N99858) {
                 jasg(l_layer, CollidableDestroyableDamageableLayer__s_getNullInstance_0());
                 if jexc != 0 { return 0; }
             } else {
@@ -291,18 +291,18 @@ recursive fn RTSPlayerGameInput__m_paint_1__pO(this: i64, p_graphics: i64) -> i6
         if jexc != 0 { return 0; }
         var l_width: i64 = 0;
         var l_height: i64 = 0;
-        let jcond_N100752: i64 = jb(jm_size_0(l_list) > 0);
+        let jcond_N100753: i64 = jb(jm_size_0(l_list) > 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N100752) {
+        if jt(jcond_N100753) {
             if true {
                 var l_index: i64 = ji(jm_size_0(l_list) - 1);
                 if jexc != 0 { return 0; }
-                var jfirst_N101099 = true;
+                var jfirst_N101100 = true;
                 loop {
-                    if !jfirst_N101099 {
+                    if !jfirst_N101100 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N101099 = false;
+                    jfirst_N101100 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 var l_rtsLayer: i64 = jm_get_1__hI(l_list, l_index);
                 if jexc != 0 { break; }
@@ -316,9 +316,9 @@ recursive fn RTSPlayerGameInput__m_paint_1__pO(this: i64, p_graphics: i64) -> i6
             }
             if jexc != 0 { return 0; }
         } else {
-        let jcond_N100786: i64 = jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
+        let jcond_N100787: i64 = jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
         if jexc != 0 { return 0; }
-        if jt(jcond_N100786) {
+        if jt(jcond_N100787) {
             var l_point: i64 = jm_getPoint_0(l_geographicMapCellPosition);
             if jexc != 0 { return 0; }
             jasg(l_width, jm_getCellWidth_0(l_allBinaryTiledLayer));

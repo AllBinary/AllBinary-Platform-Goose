@@ -96,7 +96,7 @@ recursive fn SaveImageComparisonWorker__m_run_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_setStartTimeTNT_0(l_timeHelper);
             if jexc != 0 { break; }
-            var l_imageComparisonResultsEvent: i64 = jm_get_1__hI(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), 0);
+            var l_imageComparisonResultsEvent: i64 = jr_checkCast(jm_get_1__hI(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), 0), jcast_ImageComparisonResultsEvent);
             if jexc != 0 { break; }
             var l_imageComparisonInfo: i64 = jm_getImageComparisonResult_0(l_imageComparisonResultsEvent);
             if jexc != 0 { break; }
