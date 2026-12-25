@@ -64,31 +64,55 @@ cp -R "$runtime_dir/." "$tree/"
 if [ -d "$dependency_dir/src" ]; then
     cp -R "$dependency_dir/src/." "$tree/"
 fi
-# A file more dependency modules have (Goose integration s12, 2026-12-23, coordinator decisions after Umka's J2MEUtil and
-# Jule's ExceptionUtil findings): the copy Java loads, i.e. of the module FIRST ON THE JAVA MODULE'S CLASS PATH. The Goose poms
-# are not exact mirrors of the Java poms, so the order is the Java module's: goose-java-order.txt next to the pom (Goose
-# module names of mvn dependency:build-classpath of the Java module in working/, written by LLMToolsJavaLibraryM
-# org.allbinary.llmtools.goose.GooseJavaClasspathOrder). Copies of Goose-only modules (not on the Java class path) come after,
-# in the Goose Maven order (target/goose-classpath.txt, dependency:build-classpath with the unpack's filter, added to the
-# poms by org.allbinary.llmtools.goose.GoosePomClasspathExecutionAdder; a jar entry names the module whose artifactId +
-# "-<digit>" starts its file name, longest name first; a classes folder its META-INF/goose/modules/<name>). Every choice
-# is printed with the order (#J<n> Java, #G<n> Goose-only) and the old rule's choice (non No*/Null*/None* stub, else more
-# functions, else first by name). A missing order file or a copy in neither order prints a "Goose duplicate fallback:" line
-# and fails the module (coordinator 12-23: 0 fallbacks; a silent fallback hides the wrong-copy bug).
-java_order_file="$(cd "$(dirname "$0")" && pwd)/goose-java-order.txt"
-# The functions of dropped duplicate copies (GooseProgramGenerator NoSuchMethodError stubs, GOOSE_DROPPED)
+# A file more dependency modules have (Goose integration s12 2026-12-23 and s13 2026-12-24, coordinator decisions after
+# Umka's J2MEUtil, Jule's ExceptionUtil and the f7/f14 TouchButton findings, same design as Umka/Jule/Zsh):
+# 1) The copy Java loads: the copy of the module FIRST ON THE JAVA MODULE'S CLASS PATH. The Goose poms are not exact mirrors of
+#    the Java poms, so the order is the Java module's: goose-java-order.txt in the MODULE folder (found from the object folder
+#    <basedir>/target/goose-objects, never by walking up from the source folder: some poms compile sources of a sibling
+#    folder), Goose module names of mvn dependency:build-classpath of the Java module in working/ (LLMToolsJavaLibraryM
+#    org.allbinary.llmtools.goose.GooseJavaClasspathOrder), matched case-insensitively. A candidate with a Java rank always wins.
+# 2) A language-only duplicate (the Java class path holds none of the copies) and a module with no Java counterpart (its
+#    order file has the line "# goose-java-order: no Java counterpart"): the superset copy (not a No/Null/None stub module,
+#    else more functions, else the larger file, else first by name), logged "language-only: superset rule". In Java the
+#    module that needs the class depends on the full copy (FullTouchButton needs TouchButton of TouchButtonJavaLibrary).
+#    Class level: a "# not-in-java <module> <relative>" line (written by the tool when that module's Java jar lacks the class,
+#    such as microemu-midp-for-polyglot ChoiceGroupImageFactory) takes the Java rank away for that file.
+# 3) No fallback: a duplicate with no order file, an order file with no entries and no marker, or no Goose class path file
+#    prints "Goose duplicate fallback:" and fails the module. The Goose Maven order (target/goose-classpath.txt,
+#    dependency:build-classpath with the unpack's filter) is logged only (#G<n>); a copy on neither class path also fails.
+# 4) Members only the dropped copies have (functions, and fields of // jfield lines as "field <Class> <name>") go to
+#    goose-objects/goose-dropped-functions.txt -> GOOSE_DROPPED: GooseProgramGenerator makes a call of one a NoSuchMethodError
+#    / NoSuchFieldError stub ONLY when the chosen class and its superclass chain do not have the member (constructors apart).
+# Every choice is printed with the order and the old rule's choice; a count line ends the report.
+object_parent="$(dirname "$object_dir")"
+if [ "$(basename "$object_parent")" = "target" ]; then
+    module_dir="$(dirname "$object_parent")"
+else
+    module_dir="$object_parent"
+fi
+java_order_file="$module_dir/goose-java-order.txt"
+script_order_file="$(cd "$(dirname "$0")" && pwd)/goose-java-order.txt"
+if [ -f "$java_order_file" ]; then order_state=present; else order_state=missing; fi
+echo "Goose java order file: $order_state $java_order_file [$artifact]"
+order_mismatch=0
+if [ "$(basename "$object_parent")" = "target" ] && [ "$(cd "$module_dir" && pwd)/goose-java-order.txt" != "$script_order_file" ]; then
+    echo "Goose duplicate fallback: the module folder $module_dir is not the template's folder $(dirname "$script_order_file")"
+    order_mismatch=1
+fi
+# The functions and fields of dropped duplicate copies (GooseProgramGenerator stubs, GOOSE_DROPPED)
 dropped_file="$object_dir/goose-dropped-functions.txt"
 : > "$dropped_file"
-classpath_file="$(dirname "$object_dir")/goose-classpath.txt"
+classpath_file="$object_parent/goose-classpath.txt"
 duplicate_status=0
 if [ -d "$dependency_dir/modules" ]; then
     perl -e '
         use strict;
-        my ($modules, $target, $classpath, $javaorder, $droppedfile) = @ARGV;
+        my ($modules, $target, $classpath, $javaorder, $droppedfile, $artifact) = @ARGV;
         my %candidates;
         opendir(my $dir, $modules) or exit 0;
         my @names = sort grep { !/^\./ && -d "$modules/$_" } readdir($dir);
         closedir($dir);
+        my %known = map { lc($_) => $_ } @names;
         for my $module (@names) {
             my @stack = ("");
             while (@stack) {
@@ -103,7 +127,8 @@ if [ -d "$dependency_dir/modules" ]; then
                 }
             }
         }
-        sub stub { return $_[0] =~ /^(No|Null|None)[A-Z]/ ? 1 : 0; }
+        # s13 (Zsh s13 v2): a No/Null/None word anywhere in the module name (GameLicensingNull, GameInputNoPersistance...)
+        sub stub { return $_[0] =~ /(?:No|Null|None)[A-Z]/ ? 1 : 0; }
         sub members {
             my ($file) = @_;
             open(my $in, "<", $file) or return 0;
@@ -112,20 +137,32 @@ if [ -d "$dependency_dir/modules" ]; then
             close($in);
             return $count;
         }
-        # The class path: entries separated by ; (Windows Maven) or : after a drive letter is joined back
-        my %rank;
+        # The superset copy (the old rule: not a stub module, else more functions; s13: else the larger file, else by name)
+        sub superset {
+            my ($relative, @list) = @_;
+            my $best = $list[0];
+            for my $module (@list[1..$#list]) {
+                my ($a, $b) = (stub($best), stub($module));
+                if ($a != $b) {
+                    $best = $module if $a;
+                    next;
+                }
+                my ($m, $n) = (members("$modules/$module/$relative"), members("$modules/$best/$relative"));
+                $best = $module if $m > $n || ($m == $n && (-s "$modules/$module/$relative") > (-s "$modules/$best/$relative"));
+            }
+            return $best;
+        }
+        # The Goose Maven class path (logged, and every copy must be on it)
         my %grank;
-        my %jrank;
         my $have_classpath = 0;
-        my $have_javaorder = 0;
         my $longest_first = [sort { length($b) <=> length($a) || $a cmp $b } @names];
+        my $centries = 0;
         if (open(my $cp, "<", $classpath)) {
             local $/;
             my $text = <$cp>;
             close($cp);
             $have_classpath = 1;
             $text =~ s/[\r\n]//g;
-            my $position = 0;
             for my $entry (split(/;/, $text)) {
                 next if $entry eq "";
                 $entry =~ s/\\/\//g;
@@ -134,7 +171,7 @@ if [ -d "$dependency_dir/modules" ]; then
                     my $base = $entry;
                     $base =~ s/^.*\///;
                     for my $name (@$longest_first) {
-                        if (index($base, "$name-") == 0 && substr($base, length($name) + 1, 1) =~ /^[0-9]$/) {
+                        if (index(lc($base), lc("$name-")) == 0 && substr($base, length($name) + 1, 1) =~ /^[0-9]$/) {
                             push @found, $name;
                             last;
                         }
@@ -147,90 +184,108 @@ if [ -d "$dependency_dir/modules" ]; then
                         closedir($md);
                     }
                 }
-                for my $name (@found) { $grank{$name} = $position unless exists $grank{$name}; }
-                $position++;
+                for my $name (@found) { $grank{$name} = $centries unless exists $grank{$name}; }
+                $centries++;
             }
-            print "Goose Maven class path order: " . scalar(keys %grank) . " modules ranked of $position entries\n";
+            print "Goose Maven class path order: " . scalar(keys %grank) . " modules ranked of $centries entries\n";
         }
+        # The Java class path order (case-insensitive names; "# goose-java-order: no Java counterpart" marks a module with
+        # no Java module)
+        my %jrank;
+        my $have_javaorder = 0;
+        my $nojava = 0;
+        my ($jlines, $jmapped, $notin) = (0, 0, 0);
+        # "# not-in-java <module> <relative>": the Java jar of that module does not hold the class (polyglot fork additions):
+        # for that file the module has no Java rank (Java has none of the copies -> superset rule)
+        my %notinjava;
         if (open(my $jo, "<", $javaorder)) {
             $have_javaorder = 1;
-            my $position = 0;
             while (my $line = <$jo>) {
                 $line =~ s/[\r\n]//g;
-                next if $line eq "" || $line =~ /^#/;
-                $jrank{$line} = $position++ unless exists $jrank{$line};
+                if ($line =~ /^# goose-java-order: no Java counterpart/) { $nojava = 1; next; }
+                if ($line =~ /^# not-in-java (\S+) (\S+)$/) { $notinjava{lc($1) . " " . $2} = 1; $notin++; next; }
+                next if $line =~ /^\s*$/ || $line =~ /^#/;
+                $line =~ s/\s.*//;
+                $jlines++;
+                next if !exists $known{lc($line)};
+                $jmapped++;
+                my $name = $known{lc($line)};
+                $jrank{$name} = scalar(keys %jrank) unless exists $jrank{$name};
             }
             close($jo);
-            print "Goose Java class path order: $position modules ($javaorder)\n";
+            print "Goose Java class path order: $jlines modules, $jmapped are dependency modules of this program, $notin not-in-java files" . ($nojava ? ", NO JAVA COUNTERPART (superset rule)" : "") . " ($javaorder)\n";
         }
-        for my $name (keys %grank) { $rank{$name} = 100000 + $grank{$name}; }
-        for my $name (keys %jrank) { $rank{$name} = $jrank{$name}; }
-        sub label { my ($r) = @_; return $r >= 100000 ? "G" . ($r - 100000) : "J$r"; }
         sub functions {
             my ($file) = @_;
             my @result;
             open(my $in, "<", $file) or return @result;
-            while (my $line = <$in>) { push @result, $1 if $line =~ /^(?:recursive )?fn ([A-Za-z_][A-Za-z0-9_]*)\(/; }
+            while (my $line = <$in>) {
+                if ($line =~ /^(?:recursive )?fn ([A-Za-z_][A-Za-z0-9_]*)\(/) { push @result, $1; }
+                elsif ($line =~ /^\/\/ jfield (\S+)((?: \S+)*)/) {
+                    my $class = $1;
+                    push @result, "field $class $_" for grep { $_ ne "" } split(/ /, $2);
+                }
+            }
             close($in);
             return @result;
         }
         open(my $drop, ">", $droppedfile) or die "cannot write $droppedfile";
-        my $dropped = 0;
-        my $fallbacks = 0;
-        my $needs = 0;
-        my $differ = 0;
-        my $total = 0;
+        my ($dropped, $fallbacks, $total, $byjava, $bysuperset, $differ) = (0, 0, 0, 0, 0, 0);
+        my %droppedseen;
         for my $relative (sort keys %candidates) {
             my @list = @{$candidates{$relative}};
             next if @list < 2;
             $total++;
-            my $old = $list[0];
-            for my $module (@list[1..$#list]) {
-                my ($a, $b) = (stub($old), stub($module));
-                if ($a != $b) {
-                    $old = $module if $a;
-                } elsif (members("$modules/$module/$relative") > members("$modules/$old/$relative")) {
-                    $old = $module;
-                }
-            }
-            $needs++;
-            my @ranked = sort { $rank{$a} <=> $rank{$b} } grep { exists $rank{$_} } @list;
-            my @unranked = grep { !exists $rank{$_} } @list;
-            if (@unranked) {
-                print "Goose duplicate fallback: $relative: in neither class path order: @unranked (of @list)\n";
+            my $old = superset($relative, @list);
+            my @off = grep { !exists $grank{$_} } @list;
+            if ($have_classpath && @off) {
+                print "Goose duplicate fallback: $relative: not on the Goose class path: @off (of @list)\n";
                 $fallbacks++;
             }
-            my $best = @ranked ? $ranked[0] : $old;
-            my $order = join(" ", map { exists $rank{$_} ? "$_#" . label($rank{$_}) : "$_#none" } @ranked, @unranked);
+            my @ranked = sort { $jrank{$a} <=> $jrank{$b} } grep { exists $jrank{$_} && !exists $notinjava{lc($_) . " " . $relative} } @list;
+            my @notheld = grep { exists $jrank{$_} && exists $notinjava{lc($_) . " " . $relative} } @list;
+            my ($best, $by);
+            if (@ranked && !$nojava) {
+                $best = $ranked[0];
+                $by = "java class path";
+                $byjava++;
+            } else {
+                $best = $old;
+                $by = $nojava ? "language-only: superset rule (no Java counterpart)" : "language-only: superset rule";
+                $bysuperset++;
+            }
+            my %held = map { $_ => 1 } @notheld;
+            my $order = join(" ", map { "$_#" . (exists $jrank{$_} ? ($held{$_} ? "J$jrank{$_}-notinjar" : "J$jrank{$_}") : "") . (exists $grank{$_} ? "G$grank{$_}" : "") . (exists $jrank{$_} || exists $grank{$_} ? "" : "none") } @list);
             if ($best ne $old) {
                 $differ++;
-                print "Goose duplicate file $relative: using $best (class path order: $order) [old rule would use $old]\n";
+                print "Goose duplicate file $relative: using $best by $by (order: $order) [old rule would use $old]\n";
             } else {
-                print "Goose duplicate file $relative: using $best (class path order: $order) [old rule same]\n";
+                print "Goose duplicate file $relative: using $best by $by (order: $order) [old rule same]\n";
             }
-            system("cp", "$modules/$best/$relative", "$target/$relative");
-            # The functions the other copies have and the chosen one lacks: GooseProgramGenerator writes a call of one as a
-            # stub that throws NoSuchMethodError (coordinator 12-23 rule: no merging, Java fails only at the call)
+            system("cp", "$modules/$best/$relative", "$target/$relative") == 0 or exit 4;
+            # The members the other copies have and the chosen one lacks: GooseProgramGenerator writes a use of one as a stub
+            # that throws NoSuchMethodError / NoSuchFieldError when nothing in the chosen class chain has it (Java fails only at the use)
             my %have = map { $_ => 1 } functions("$modules/$best/$relative");
             for my $module (@list) {
                 next if $module eq $best;
-                for my $function (functions("$modules/$module/$relative")) {
-                    next if $have{$function}++;
-                    print $drop "$function\n";
+                for my $member (functions("$modules/$module/$relative")) {
+                    next if $have{$member} || $droppedseen{$member}++;
+                    print $drop "$member\n";
                     $dropped++;
                 }
             }
         }
-        if ($needs > 0 && !$have_javaorder) { print "Goose duplicate fallback: no Java class path order file $javaorder\n"; $fallbacks++; }
-        if ($needs > 0 && !$have_classpath) { print "Goose duplicate fallback: no Goose class path file $classpath\n"; $fallbacks++; }
+        if ($total > 0 && !$have_javaorder) { print "Goose duplicate fallback: no Java class path order file $javaorder\n"; $fallbacks++; }
+        if ($total > 0 && $have_javaorder && $jlines == 0 && !$nojava) { print "Goose duplicate fallback: the order file has no entries and no no-Java-counterpart marker: $javaorder\n"; $fallbacks++; }
+        if ($total > 0 && !$have_classpath) { print "Goose duplicate fallback: no Goose class path file $classpath\n"; $fallbacks++; }
         close($drop);
-        print "Goose duplicate files: $total, old rule differs: $differ, fallbacks: $fallbacks, functions only other copies have: $dropped\n";
+        print "Goose duplicate files: $total (by java order: $byjava, language-only by superset rule: $bysuperset, old rule differs: $differ, fallbacks: $fallbacks, members only other copies have: $dropped) [$artifact]\n";
         exit($fallbacks > 0 ? 3 : 0);
-    ' "$dependency_dir/modules" "$tree" "$classpath_file" "$java_order_file" "$dropped_file"
+    ' "$dependency_dir/modules" "$tree" "$classpath_file" "$java_order_file" "$dropped_file" "$artifact"
     duplicate_status=$?
 fi
-if [ "$duplicate_status" != "0" ]; then
-    failed "duplicate dependency files chosen without the class path order (perl exit $duplicate_status)"
+if [ "$duplicate_status" != "0" ] || [ "$order_mismatch" != "0" ]; then
+    failed "duplicate dependency files chosen without the class path order (perl exit $duplicate_status, folder mismatch $order_mismatch)"
 fi
 cp -R "$source_dir/." "$tree/"
 echo "Goose files: $(find "$source_dir" -type f -name '*.goose' | wc -l)"
@@ -257,6 +312,7 @@ if [ "$findings" != "0" ] || [ "$findings_line" != "1" ] || [ "$(echo "$to_run" 
 fi
 to_run="${to_run##* }"
 echo "Goose NoSuchMethodError stubs: $(grep -c -E '^Goose NoSuchMethodError stub: ' "$object_dir/generator.out") [$artifact]"
+echo "Goose NoSuchFieldError stubs: $(grep -c -E '^Goose NoSuchFieldError stub: ' "$object_dir/generator.out") [$artifact]"
 echo "Goose static initializers to run: $to_run"
 cp jprogram.goose "$object_dir/"
 # The classes the program has, so GoosePomOptionalDependencyAdder adds only classes no file defines

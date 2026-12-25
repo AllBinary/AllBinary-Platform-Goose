@@ -76,4 +76,50 @@ AdvertisementClientNoneJavaLibraryGoose
 AllBinaryAdvertisementClientJavaLibraryGoose
 BasePreloaderJavaLibraryGoose
 microemu-midp-for-polyglotGoose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/AlertTimeout.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/BaseDisplay.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/ChoiceGroupImageFactory.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/ChoiceItem.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/DisplayAccessor.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/DisplayHideNotifyRunnable.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/DisplayKeyEvent.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/DisplayPointerRunnable.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/DisplayShowNotifyRunnable.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/Event.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/GaugePaintTask.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/ImplicitListener.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/NullCanvas.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/NullCommandListener.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/NullCommandUI.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/NullEvent.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/NullImage.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/NullItem.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/NullItemCommandListener.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/NullItemStateListener.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/NullScreen.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/RunnableWrapper.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/lcdui/TickerPaintTask.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/media/NullPlayer.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/midlet/MIDletAccessor.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/midlet/NullMIDlet.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/rms/NullRecordEnumeration.goose
+# not-in-java microemu-midp-for-polyglotGoose javax/microedition/rms/NullRecordListener.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/NullDisplayAccess.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/NullMIDletAccess.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/NullMicroEmulator.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/device/NullDevice.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/device/NullInputMethod.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/device/NullInputMethodListener.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/device/ui/HideNotifyEvent.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/device/ui/NullUI.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/device/ui/PaintEvent.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/device/ui/PointerEvent.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/device/ui/RunnableEvent.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/device/ui/ShowNotifyEvent.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/microedition/io/NullPushRegistryDelegate.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/midp/media/MediaNullControl.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/midp/media/NullTimeBase.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/util/BaseExtendedRecordListener.goose
+# not-in-java microemu-midp-for-polyglotGoose org/microemu/util/EnumerationRecord.goose
 microemu-cldc-for-polyglotGoose
+# not-in-java microemu-cldc-for-polyglotGoose org/microemu/microedition/io/PrivilegedExceptionActionImpl.goose
