@@ -71,7 +71,7 @@ recursive fn StraightMultiProjectileWeaponPart__new_7(p_animationInterface: i64,
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this: i64, p_allbinaryLayerManager: i64, p_angle: i64, p_otherAngle: i64, p_weaponProperties: i64, p_scoreableInterface: i64) -> i64 {
+recursive fn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this: i64, p_allbinaryLayerManager: i64, p_angle: i64, p_otherAngle: i64, p_weaponProperties: i64, p_scoreableInterface: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_angle: i64 = p_angle;
@@ -97,12 +97,12 @@ recursive fn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this: i
         var l_next: i64 = ji(0 - l_halfWidth);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74469 = true;
+            var jfirst_N75960 = true;
             loop {
-                if !jfirst_N74469 {
+                if !jfirst_N75960 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74469 = false;
+                jfirst_N75960 = false;
                 if !jt(jb(l_index < StraightMultiProjectileWeaponPart__uget_total(this))) { break; }
             jasg(l_sine, (jlmul(l_next, jm_sin_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle))));
             if jexc != 0 { break; }
@@ -112,9 +112,9 @@ recursive fn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this: i
             if jexc != 0 { break; }
             jasg(l_beamY, ji(0 - ji((jldiv(l_cosine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this)))))));
             if jexc != 0 { break; }
-            jasg(l_weaponLayer, jm_getInstanceWeaponLayer_8__hOIIIIIOO(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji(l_x + l_beamX), ji(l_y + l_beamY), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface));
+            jasg(l_weaponLayer, jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji(l_x + l_beamX), ji(l_y + l_beamY), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface));
             if jexc != 0 { break; }
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+            jm_append_1__hO__xAllBinaryLayer(l_allbinaryLayerManager, l_weaponLayer);
             if jexc != 0 { break; }
             l_next = ji(l_next + l_increment);
             }
@@ -122,4 +122,3 @@ recursive fn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this: i
         if jexc != 0 { return 0; }
     return 0;
 }
-

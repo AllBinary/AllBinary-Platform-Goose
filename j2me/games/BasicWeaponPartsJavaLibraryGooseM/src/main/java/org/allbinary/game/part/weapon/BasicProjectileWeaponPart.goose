@@ -67,17 +67,16 @@ recursive fn BasicProjectileWeaponPart__new_6(p_animationInterface: i64, p_sourc
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BasicProjectileWeaponPart__m_processScore_5__pOIIOO(this: i64, p_allbinaryLayerManager: i64, p_angle: i64, p_otherAngle: i64, p_weaponProperties: i64, p_scoreableInterface: i64) -> i64 {
+recursive fn BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this: i64, p_allbinaryLayerManager: i64, p_angle: i64, p_otherAngle: i64, p_weaponProperties: i64, p_scoreableInterface: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
     var l_weaponProperties: i64 = p_weaponProperties;
     var l_scoreableInterface: i64 = p_scoreableInterface;
-        var l_weaponLayer: i64 = jm_getInstanceWeaponLayer_8__hOIIIIIOO(BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getY_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getZ_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface);
+        var l_weaponLayer: i64 = jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getY_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getZ_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface);
         if jexc != 0 { return 0; }
-        jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+        jm_append_1__hO__xAllBinaryLayer(l_allbinaryLayerManager, l_weaponLayer);
         if jexc != 0 { return 0; }
     return 0;
 }
-
